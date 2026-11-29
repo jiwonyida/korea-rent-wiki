@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ARTICLES_JS = ROOT / "js" / "articles.js"
 GUIDES_DIR = ROOT / "guides"
-BASE_URL = "https://korea-rent-wiki.pages.dev"
+BASE_URL = "https://korearentwiki.com"
 LAST_VERIFIED = "2026-11-28"
 
 OFFICIAL_SOURCES_BY_CATEGORY = {

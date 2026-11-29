@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://korea-rent-wiki.pages.dev/sitemap.xml
+Sitemap: https://korearentwiki.com/sitemap.xml
