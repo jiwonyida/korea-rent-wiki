@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-page-lang="zh" data-base-depth="1" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>韩国租房百科 (Korea Rent Wiki) | 在韩外国人租房指南与费用计算器</title>
+  <meta name="description" content="依据韩国《住宅租赁保护法》及官方行政流程核实的非营利韩国租房信息档案库，提供押金月租费用模拟与防诈骗指南。">
+  <link rel="canonical" href="https://korearentwiki.com/zh/">
+  <link rel="alternate" hreflang="ko" href="https://korearentwiki.com/">
+  <link rel="alternate" hreflang="en" href="https://korearentwiki.com/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://korearentwiki.com/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://korearentwiki.com/zh-tw/">
+  <link rel="alternate" hreflang="ja" href="https://korearentwiki.com/ja/">
+  <link rel="alternate" hreflang="vi" href="https://korearentwiki.com/vi/">
+  <link rel="alternate" hreflang="th" href="https://korearentwiki.com/th/">
+  <link rel="alternate" hreflang="x-default" href="https://korearentwiki.com/">
+  <meta name="naver-site-verification" content="f2b8e55d4c7ce2a207bc5b00bd3d2e945d7a438f" />
+
+  <!-- OpenGraph / Social Meta -->
+  <meta property="og:title" content="韩国租房百科 (Korea Rent Wiki) - 在韩租房与定居指南">
+  <meta property="og:description" content="免费计算韩国租房初期资金与法定中介费，掌握转入申报、确定日期与防全租诈骗攻略。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://korearentwiki.com/zh/">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d',
+            },
+            navy: {
+              800: '#0f172a',
+              900: '#0a0f1d',
+              950: '#060a14',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="../styles.css?v=20261129b">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+  <!-- 1. NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#hero" class="flex items-center space-x-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-emerald-800 to-teal-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+          <i data-lucide="home" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <span class="block text-xl font-extrabold text-slate-900 tracking-tight leading-none" data-i18n="brandName">
+            韩国租房百科
+          </span>
+          <span class="block text-xs text-slate-500 font-medium mt-1" data-i18n="brandSubtitle">
+            面向在韩外国人的韩国租赁信息与定居指南非营利档案库
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+        <a href="#hero" class="hover:text-emerald-700 transition-colors" data-i18n="navHome">首页</a>
+        <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">租房费用计算器</a>
+        <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">租房攻略</a>
+        <a href="#about" class="hover:text-emerald-700 transition-colors" data-i18n="navFaq">关于与常见问题</a>
+      </nav>
+
+      <!-- Desktop Language Switcher -->
+      <div class="hidden md:flex items-center space-x-4">
+        <div class="relative">
+          <button
+            id="langDropdownBtn"
+            class="flex items-center space-x-2 px-3.5 py-2 rounded-xl border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 transition-all shadow-sm">
+            <span id="currentLangFlag">🇨🇳</span>
+            <span id="currentLangLabel">简体中文</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </button>
+
+          <div
+            id="langDropdownMenu"
+            class="absolute right-0 mt-2 w-44 bg-white border border-slate-200 rounded-2xl shadow-xl py-2 hidden z-50 text-xs font-semibold">
+            <a href="../index.html" data-lang="ko" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇰🇷</span>
+              <span>한국어</span>
+            </a>
+            <a href="../en/index.html" data-lang="en" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇺🇸</span>
+              <span>English</span>
+            </a>
+            <a href="../zh/index.html" data-lang="zh" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇨🇳</span>
+              <span>简体中文</span>
+            </a>
+            <a href="../zh-tw/index.html" data-lang="zh-tw" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇹🇼</span>
+              <span>繁體中文</span>
+            </a>
+            <a href="../ja/index.html" data-lang="ja" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇯🇵</span>
+              <span>日本語</span>
+            </a>
+            <a href="../vi/index.html" data-lang="vi" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇻🇳</span>
+              <span>Tiếng Việt</span>
+            </a>
+            <a href="../th/index.html" data-lang="th" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇹🇭</span>
+              <span>ภาษาไทย</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu & Language Selector -->
+      <div class="md:hidden flex items-center space-x-2">
+        <select
+          id="mobileLangSelect"
+          aria-label="Language"
+          class="px-2 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-bold text-slate-700 focus:outline-none">
+          <option value="ko">🇰🇷 KO</option>
+          <option value="en">🇺🇸 EN</option>
+          <option value="zh" selected>🇨🇳 简体</option>
+          <option value="zh-tw">🇹🇼 繁體</option>
+          <option value="ja">🇯🇵 日本語</option>
+          <option value="vi">🇻🇳 VI</option>
+          <option value="th">🇹🇭 ไทย</option>
+        </select>
+        <button
+          id="mobileMenuOpenBtn"
+          aria-label="Menu"
+          class="p-2 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobileMenuDrawer" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden">
+    <div class="absolute right-0 top-0 bottom-0 w-3/4 max-w-xs bg-white p-6 shadow-2xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-slate-100">
+          <span class="font-extrabold text-slate-900 text-lg">Menu</span>
+          <button id="mobileMenuCloseBtn" class="p-2 text-slate-400 hover:text-slate-700">
+            <i data-lucide="x" class="w-6 h-6"></i>
+          </button>
+        </div>
+        <div class="flex flex-col space-y-4 mt-6 text-base font-semibold text-slate-700">
+          <a href="#hero" class="mobile-nav-link hover:text-emerald-700" data-i18n="navHome">首页</a>
+          <a href="#calculator" class="mobile-nav-link hover:text-emerald-700" data-i18n="navCalculator">租房费用计算器</a>
+          <a href="#guides" class="mobile-nav-link hover:text-emerald-700" data-i18n="navGuides">租房攻略</a>
+          <a href="#about" class="mobile-nav-link hover:text-emerald-700" data-i18n="navFaq">关于与常见问题</a>
+        </div>
+      </div>
+      <div>
+        <a
+          href="#guides"
+          class="mobile-nav-link block w-full py-3 text-center rounded-xl bg-emerald-700 text-white font-bold text-sm shadow-md"
+          data-i18n="btnHeroGuides">
+          浏览租房指南
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. HERO SECTION -->
+  <section id="hero" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden bg-gradient-to-b from-white via-slate-50 to-slate-100">
+    <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-50 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-emerald-100/70 border border-emerald-200 text-emerald-900 text-xs font-bold tracking-wide uppercase mb-6 shadow-sm">
+        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-700"></i>
+        <span data-i18n="heroBadge">2026 在韩外国人租房权威指南</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight max-w-4xl mx-auto" data-i18n="heroTitle">
+        在韩安心租房，透视真实成本，无忧入住。
+      </h1>
+
+      <p class="mt-4 text-xl sm:text-2xl font-semibold text-slate-700 max-w-3xl mx-auto" data-i18n="heroSubtitle">
+        打破信息差，系统掌握韩国高额押金、转入申报与防坑全流程。
+      </p>
+
+      <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="heroDescription">
+        基于韩国不动产实务知识，并依据韩国《住宅租赁保护法》及官方行政流程核实编写的非营利信息档案库，专为在韩留学生与外籍人士打造。
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="#guides"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center space-x-2">
+          <i data-lucide="book-open" class="w-5 h-5"></i>
+          <span data-i18n="btnHeroGuides">浏览租房指南</span>
+        </a>
+        <a
+          href="#calculator"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-bold text-sm sm:text-base shadow-sm hover:shadow transition-all flex items-center justify-center space-x-2">
+          <i data-lucide="calculator" class="w-5 h-5 text-emerald-700"></i>
+          <span data-i18n="btnHeroCalculator">模拟租房费用</span>
+        </a>
+      </div>
+
+      <div class="mt-14 pt-10 border-t border-slate-200 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="globe" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">7 Languages</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statStudents">支持 韩语 · EN · 简体 · 繁體 · 日本语 · 越南语 · 泰语</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="file-check" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">10 Guides</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statGuides">依法核实的核心租房指南</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">100%</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statTransparency">非营利 · 100% 免费公开信息</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. THREE CORE DIFFERENTIATORS -->
+  <section class="py-16 md:py-24 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight" data-i18n="diffTitle">
+          为什么外国人在韩国租房总踩坑？我们如何为你护航
+        </h2>
+        <p class="mt-4 text-base md:text-lg text-slate-600" data-i18n="diffSubtitle">
+          韩国独有的高额押金与租赁法规极其复杂。我们为你梳理最真实的租房规则与法定防护。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="coins" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 uppercase tracking-wide mb-3" data-i18n="diff1Tag">
+              告别预算超支
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff1Title">
+              真实费用穿透计算 (True Cost)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff1Desc">
+              韩国押金动辄数千万韩元！我们帮你提前精准核算：签约初期需准备的全部现金、虚高管理费陷阱，以及未包含的水电燃气隐藏支出。
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="#calculator" class="text-xs font-bold text-emerald-800 hover:text-emerald-950 flex items-center space-x-1">
+              <span data-i18n="btnHeroCalculator">模拟租房费用</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="stamp" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-900 uppercase tracking-wide mb-3" data-i18n="diff2Tag">
+              法定押金优先受偿
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff2Title">
+              外国人友好签约机制 (Legal Protection)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff2Desc">
+              还没拿到外国人登录证（ARC）如何合法签合同？搬入当天如何办理‘转入申报’与‘确定日字（확정일자）’确保押金安全？手把手教你合规操作。
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="guides/fixed-date-and-address-registration.html" class="text-xs font-bold text-blue-800 hover:text-blue-950 flex items-center space-x-1">
+              <span data-i18n="btnReadArticle">阅读全文</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="shield-alert" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-rose-100 text-rose-900 uppercase tracking-wide mb-3" data-i18n="diff3Tag">
+              零风险排查清单
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff3Title">
+              全租暴雷与防诈骗体系 (Scam Prevention)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff3Desc">
+              彻底远离二房东卷款跑路、空罐全租（깡통전세）房东破产风险。教会你如何查验韩国不动产登记簿（등기부등본）与房屋抵押负债比。
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="guides/preventing-jeonse-scams.html" class="text-xs font-bold text-rose-800 hover:text-rose-950 flex items-center space-x-1">
+              <span data-i18n="btnReadArticle">阅读全文</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RENTAL COST CALCULATOR -->
+  <section id="calculator" class="py-16 md:py-24 bg-slate-100 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="calcBadge">
+          核心交互工具
+        </span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="calcTitle">
+          初期资金与真实月住成本计算器
+        </h2>
+        <p class="mt-3 text-base text-slate-600" data-i18n="calcSubtitle">
+          快速模拟你在韩国签约入住时需要立刻拿出的现金，以及每个月的真实总支出。
+        </p>
+
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-2">
+          <span class="text-xs font-bold text-slate-500 mr-2" data-i18n="calcHousingTypeLabel">快速套用房型模板：</span>
+          <button data-preset="student" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
+            <span data-i18n="presetStudent">大学城学生单间 (新村/高丽大等)</span>
+          </button>
+          <button data-preset="officetel" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm ring-2 ring-emerald-600 bg-emerald-50 border-emerald-500 text-emerald-900">
+            <span data-i18n="presetOfficetel">现代高级商务公寓 (江南/麻浦 Officetel)</span>
+          </button>
+          <button data-preset="tworoom" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
+            <span data-i18n="presetTwoRoom">宽敞两室一厅 (在韩职场人/合租)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 bg-white p-6 md:p-8 rounded-3xl border border-slate-200 shadow-md space-y-6">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcDepositNumber" class="text-sm font-bold text-slate-800" data-i18n="labelDeposit">
+                房屋押金 (보증금 - 韩元 KRW)
+              </label>
+              <input type="number" id="calcDepositNumber" min="1000000" max="100000000" step="500000" value="10000000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcDepositRange" min="1000000" max="50000000" step="500000" value="10000000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>1,000,000 ₩</span><span>25,000,000 ₩</span><span>50,000,000 ₩</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcRentNumber" class="text-sm font-bold text-slate-800" data-i18n="labelRent">
+                每月月租 (월세 - 韩元 KRW)
+              </label>
+              <input type="number" id="calcRentNumber" min="200000" max="5000000" step="50000" value="800000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcRentRange" min="200000" max="2500000" step="50000" value="800000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>200,000 ₩</span><span>1,200,000 ₩</span><span>2,500,000 ₩</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcMaintNumber" class="text-sm font-bold text-slate-800" data-i18n="labelMaintenance">
+                每月管理费 (관리비 - 韩元 KRW)
+              </label>
+              <input type="number" id="calcMaintNumber" min="0" max="500000" step="10000" value="120000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcMaintRange" min="0" max="300000" step="10000" value="120000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>0 ₩</span><span>150,000 ₩</span><span>300,000 ₩</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3" data-i18n="labelUtilitiesIncluded">
+              管理费中已包含的项目（勾选已包含项）：
+            </label>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-medium text-slate-700">
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="water" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilWater">自来水费 (수도)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="internet" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilInternet">宽带/Wi-Fi (인터넷)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="cleaning" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilCleaning">楼道公区清洁 (청소)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="elevator" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilElevator">电梯维保费 (승강기)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="gas" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilGas">地暖/燃气 (도시가스)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="electricity" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilElectricity">电费 (전기)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <div class="flex items-center justify-between mb-2">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="labelRealtorFee">
+                不动产中介手续费 (중개보수)
+              </label>
+              <div class="flex items-center space-x-3 text-xs">
+                <label class="flex items-center space-x-1 cursor-pointer">
+                  <input type="radio" name="realtorMode" id="realtorModeAuto" value="auto" checked class="text-emerald-600">
+                  <span class="font-medium text-slate-700">法定自动计算</span>
+                </label>
+                <label class="flex items-center space-x-1 cursor-pointer">
+                  <input type="radio" name="realtorMode" id="realtorModeManual" value="manual" class="text-emerald-600">
+                  <span class="font-medium text-slate-700">手动输入</span>
+                </label>
+              </div>
+            </div>
+            <input type="number" id="manualRealtorFeeInput" disabled placeholder="输入金额（韩元）"
+              class="w-full text-sm border border-slate-200 rounded-lg p-2 font-mono disabled:bg-slate-50 disabled:text-slate-400">
+            <p class="text-[11px] text-slate-400 mt-1" data-i18n="realtorAutoNote">
+              按照韩国国土交通部官方住宅租赁法定费率上限 + 10% 增值税自动计算
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-6">
+          <div class="p-6 md:p-8 rounded-3xl bg-slate-900 text-white shadow-xl relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-40 h-40 bg-emerald-500/20 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="pb-6 border-b border-slate-800">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400" data-i18n="resultTotalMoveIn">
+                  签约入住即刻所需总现金
+                </span>
+                <i data-lucide="wallet" class="w-5 h-5 text-emerald-400"></i>
+              </div>
+              <div class="mt-2 text-3xl sm:text-4xl font-black text-white font-mono tracking-tight" id="outTotalMoveIn">11,320,000 ₩</div>
+              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMoveInCurrencies">≈ $8,203 · ≈ ¥59,578 · ≈ ¥1,230,434</div>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultTotalMoveInSub">签约日与入住当日必须准备齐全的启动资金</p>
+            </div>
+
+            <div class="my-4">
+              <div class="h-2 w-full bg-slate-800 rounded-full overflow-hidden flex">
+                <div id="barDeposit" class="bg-emerald-500 h-full transition-all duration-300" style="width: 85%;"></div>
+                <div id="barRent" class="bg-blue-500 h-full transition-all duration-300" style="width: 10%;"></div>
+                <div id="barOther" class="bg-amber-400 h-full transition-all duration-300" style="width: 5%;"></div>
+              </div>
+              <div class="flex justify-between text-[10px] text-slate-400 mt-1.5">
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-emerald-500 mr-1 inline-block"></span> 押金</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-blue-500 mr-1 inline-block"></span> 首月月租</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-amber-400 mr-1 inline-block"></span> 管理费与中介费</span>
+              </div>
+            </div>
+
+            <div class="pt-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-blue-400" data-i18n="resultMonthlyTrue">
+                  每月真实总居住成本
+                </span>
+                <i data-lucide="calendar" class="w-5 h-5 text-blue-400"></i>
+              </div>
+              <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono" id="outTrueMonthly">975,000 ₩</div>
+              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMonthlyCurrencies">≈ $706 / month · ≈ ¥5,131 / month · ≈ ¥105,978 / month</div>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultMonthlyTrueSub">月租 + 实际管理费 + 未包含的生活杂费预估</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm text-sm space-y-4">
+            <h4 class="font-bold text-slate-900 border-b border-slate-100 pb-2 flex items-center justify-between">
+              <span data-i18n="breakdownTitle">初期资金构成明细 (Move-in Cash)</span>
+              <span class="text-xs font-normal text-slate-400" data-i18n="currencyRef">汇率换算参考（实时估算）：</span>
+            </h4>
+            <div class="space-y-2.5 text-xs">
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemDeposit">全额押金 (退租时房东原额返还)</span>
+                <span class="font-mono font-bold text-slate-900" id="outDepositItem">10,000,000 ₩</span>
+              </div>
+              <div class="text-[11px] text-right text-slate-400" id="outDepositCurrency"></div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemFirstRent">首月月租 (韩国通常为入住前预付)</span>
+                <span class="font-mono font-bold text-slate-900" id="outFirstRentItem">800,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemFirstMaint">首月物业管理费</span>
+                <span class="font-mono font-bold text-slate-900" id="outFirstMaintItem">120,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <div>
+                  <span data-i18n="itemRealtorFee">法定房产中介费 (含增值税估算)</span>
+                  <div class="text-[10px] text-slate-400" id="outRealtorDetails">0.4% rate, capped</div>
+                </div>
+                <span class="font-mono font-bold text-slate-900" id="outRealtorFeeItem">250,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemMoveInSupplies">入住保洁、垃圾袋与生活启动预备金</span>
+                <span class="font-mono font-bold text-slate-900" id="outSetupBufferItem">150,000 ₩</span>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 text-xs bg-emerald-50/60 p-3.5 rounded-xl text-emerald-950 space-y-1.5">
+              <div class="font-bold flex items-center space-x-1.5 text-emerald-900">
+                <i data-lucide="lightbulb" class="w-4 h-4 text-emerald-700"></i>
+                <span data-i18n="cultureTipTitle">韩国租房文化与避坑秘籍：</span>
+              </div>
+              <p class="leading-relaxed" data-i18n="cultureTip1"><strong>高押金可砍月租（전월세 전환율）：</strong> 韩国传统上有‘多给 1000 万韩元押金，每月月租可减免约 5 万韩元’的惯例，资金充足时可尝试与房东协商。</p>
+              <p class="leading-relaxed" data-i18n="cultureTip2"><strong>警惕‘低月租、高管理费’陷阱：</strong> 部分房东为了少缴税或绕过调租上限，将月租标为 45 万，管理费却高达 15 万且不包任何水电！一定要看清管理费明细。</p>
+              <p class="leading-relaxed" data-i18n="cultureTip3"><strong>押金受法律保护的关键一步：</strong> 入住拿到钥匙当天，必须立刻去辖区居民中心办理‘转入申报’并盖‘确定日字’，否则遭遇拍卖时无权优先追回押金！</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. RENTAL GUIDES -->
+  <section id="guides" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="guidesBadge">
+            精选干货知识库
+          </span>
+          <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="guidesTitle">
+            韩国租房与生活深度攻略
+          </h2>
+          <p class="mt-2 text-base text-slate-600 max-w-xl" data-i18n="guidesSubtitle">
+            经法律顾问核实、专为在韩华人及外国友人撰写的实用生存指南。
+          </p>
+        </div>
+
+        <div class="mt-6 md:mt-0 w-full md:w-80 relative">
+          <input type="text" id="guideSearchInput" placeholder="搜索租房攻略 (如：押金、防骗、登录证、考试院、弘大)..." data-i18n-placeholder="searchPlaceholder"
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 shadow-sm">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5"></i>
+        </div>
+      </div>
+
+      <div class="flex items-center space-x-2 overflow-x-auto pb-4 mb-8 text-xs sm:text-sm font-semibold border-b border-slate-100">
+        <button data-category="all" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-slate-900 text-white transition-all shadow-sm" data-i18n="tabAll">全部攻略</button>
+        <button data-category="finding" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabFinding">找房攻略</button>
+        <button data-category="lease" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLease">租赁合同</button>
+        <button data-category="safety" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabSafety">法律与安全</button>
+        <button data-category="living" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLiving">韩国生活</button>
+        <button data-category="chinese" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-rose-700 hover:bg-rose-50 transition-all" data-i18n="tabChinese">中文·특화가이드</button>
+      </div>
+
+      <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-emerald-600 to-cyan-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>5 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-11-26 · Min-jun Kim</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Special Clauses</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Contract</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Protection</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/essential-lease-special-clauses.html" class="hover:underline">韩国租房合同必加的5条“特约条款（특약사항）”：守护押金与免除修缮纠纷</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                韩国标准租房合同并不能自动保护租客免受高额维修费或押金延迟退还的风险。签约前务必让中介加上这5条核心特约条款。
+              </p>
+            </div>
+            <a href="guides/essential-lease-special-clauses.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-blue-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                finding
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-15 · Min-jun Kim &amp; Sarah Jenkins</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Housing Types</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#One-Room</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Officetel</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/finding-housing-types.html" class="hover:underline">One-room、Officetel、Villa：哪种韩国房型最适合你？</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                从大学城周边的经济型单间（One-room），到带电梯安保的商务公寓（Officetel），全面对比各房型的押金、管理费、隔音与生活便利度。
+              </p>
+            </div>
+            <a href="guides/finding-housing-types.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-emerald-600 to-teal-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                finding
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>7 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-10 · Eun-ji Park</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Seoul Districts</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Student Areas</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Subway Line 2</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/finding-neighborhoods-seoul.html" class="hover:underline">首尔外国人居住地图：留学生与职场人热门租房区域深度解析</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                延世/梨大/西江圈的新村弘大、高丽大周边的安岩、成均馆周边的惠化，以及上班族云集的江南，全面盘点各区租金均价与交通生活圈。
+              </p>
+            </div>
+            <a href="guides/finding-neighborhoods-seoul.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-amber-600 to-rose-700 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>8 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-08 · Daniel Cho, Esq.</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Wolse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Key Money</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/jeonse-vs-wolse-guide.html" class="hover:underline">全租（Jeonse）与月租（Wolse）：揭开韩国独特高额押金租赁制度的秘密</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                为什么房东会要求支付数千万甚至上亿韩元的大额押金而免除每月租金？全面解析全租与月租的运行底层逻辑与风险收益比。
+              </p>
+            </div>
+            <a href="guides/jeonse-vs-wolse-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-cyan-600 to-blue-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>5 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-05 · Korea Rent Wiki Team</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#ARC</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Passport Signing</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Immigration</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/essential-documents-arc-timing.html" class="hover:underline">外国人签租房合同全攻略：必备材料与外国人登录证（ARC）办理时间点</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                还没拿到外国人登录证能签正式租房合同吗？答案是可以！使用护照即可签署，但后续转入申报需按步骤补登。
+              </p>
+            </div>
+            <a href="guides/essential-documents-arc-timing.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-red-600 to-rose-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                safety
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>9 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-01 · SafeRent Korea Taskforce</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Scam Prevention</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Registry Check</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Due Diligence</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/preventing-jeonse-scams.html" class="hover:underline">警惕‘空罐全租’与租房诈骗：支付任何押金前必须核查的5大步骤</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                手把手教你读懂韩国不动产登记簿（등기부등본），排查房屋最高抵押负债额，严查防范二房东私自转租卷款跑路。
+              </p>
+            </div>
+            <a href="guides/preventing-jeonse-scams.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-teal-600 to-emerald-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                safety
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-25 · Min-jun Kim</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Fixed Date</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonip Singo</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Priority</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/fixed-date-and-address-registration.html" class="hover:underline">保卫押金的法定护盾：手把手教你办理‘确定日字（확정일자）’与‘转入申报’</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                入住当天务必完成的两项法定手续！为何这直接决定了房屋面临拍卖时，你是否享有全额追回押金的优先受偿权。
+              </p>
+            </div>
+            <a href="guides/fixed-date-and-address-registration.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-sky-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                living
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>7 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-18 · Hannah Lee</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Trash Separation</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Utility Bills</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Internet</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/living-bills-trash-wifi.html" class="hover:underline">韩国独居生活指南：垃圾分类（标准袋）、水电燃气缴费及宽带报装</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                用错垃圾袋可能面临高达 10~30 万韩元的巨额罚款！详解韩国计量垃圾袋购买使用、便利店缴纳公课金与家庭宽带开通全套攻略。
+              </p>
+            </div>
+            <a href="guides/living-bills-trash-wifi.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-rose-600 to-amber-700 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                chinese
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>10 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-12 · 在韩留学生法律互助组</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#留学生专区</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#避坑指南</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#二房东防骗</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/chinese-student-rental-survival-guide.html" class="hover:underline">留学生韩国租房终极避坑手册：防二房东转租、签约陷阱与退租押金追讨</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                专门为在韩中国留学生和语学堂新生打造的避坑指南：手把手揭露二房东套路、合同特约条款撰写规范，以及退租时防止房东恶意扣押金的实战方案。
+              </p>
+            </div>
+            <a href="guides/chinese-student-rental-survival-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-purple-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 分钟阅读</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-10 · Daniel Cho, Esq.</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Realtor Commission</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Legal Cap</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#VAT</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/realtor-fees-and-commission-guide.html" class="hover:underline">韩国不动产中介费详解：法定上限比例、增值税（VAT）与防多收费技巧</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                韩国中介费受政府法定费率严格管控！教你通过‘换算交易额’精准推算自己应当缴纳的法定中介费上限，理直气壮拒绝乱收费。
+              </p>
+            </div>
+            <a href="guides/realtor-fees-and-commission-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>阅读全文</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 p-6 rounded-2xl bg-slate-50 border border-slate-200">
+        <h3 class="text-sm font-extrabold text-slate-900 uppercase tracking-wider mb-3">
+          租房指南完整目录 (10 Guides)
+        </h3>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-700">
+          <li><a href="guides/essential-lease-special-clauses.html" class="hover:text-emerald-700 hover:underline">1. 韩国租房合同必加的5条“特约条款（특약사항）”：守护押金与免除修缮纠纷</a></li>
+          <li><a href="guides/finding-housing-types.html" class="hover:text-emerald-700 hover:underline">2. One-room、Officetel、Villa：哪种韩国房型最适合你？</a></li>
+          <li><a href="guides/finding-neighborhoods-seoul.html" class="hover:text-emerald-700 hover:underline">3. 首尔外国人居住地图：留学生与职场人热门租房区域深度解析</a></li>
+          <li><a href="guides/jeonse-vs-wolse-guide.html" class="hover:text-emerald-700 hover:underline">4. 全租（Jeonse）与月租（Wolse）：揭开韩国独特高额押金租赁制度的秘密</a></li>
+          <li><a href="guides/essential-documents-arc-timing.html" class="hover:text-emerald-700 hover:underline">5. 外国人签租房合同全攻略：必备材料与外国人登录证（ARC）办理时间点</a></li>
+          <li><a href="guides/preventing-jeonse-scams.html" class="hover:text-emerald-700 hover:underline">6. 警惕‘空罐全租’与租房诈骗：支付任何押金前必须核查的5大步骤</a></li>
+          <li><a href="guides/fixed-date-and-address-registration.html" class="hover:text-emerald-700 hover:underline">7. 保卫押金的法定护盾：手把手教你办理‘确定日字（확정일자）’与‘转入申报’</a></li>
+          <li><a href="guides/living-bills-trash-wifi.html" class="hover:text-emerald-700 hover:underline">8. 韩国独居生活指南：垃圾分类（标准袋）、水电燃气缴费及宽带报装</a></li>
+          <li><a href="guides/chinese-student-rental-survival-guide.html" class="hover:text-emerald-700 hover:underline">9. 留学生韩国租房终极避坑手册：防二房东转租、签约陷阱与退租押金追讨</a></li>
+          <li><a href="guides/realtor-fees-and-commission-guide.html" class="hover:text-emerald-700 hover:underline">10. 韩国不动产中介费详解：法定上限比例、增值税（VAT）与防多收费技巧</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ABOUT & FAQ ACCORDION -->
+  <section id="about" class="py-16 md:py-24 bg-white border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-16 p-8 rounded-3xl bg-slate-50 border border-slate-200">
+        <h3 class="text-2xl font-extrabold text-slate-900 mb-4" data-i18n="aboutHeading">
+          关于 Korea Rent Wiki 韩国租房百科
+        </h3>
+        <p class="text-slate-600 leading-relaxed text-sm md:text-base mb-3" data-i18n="aboutP1">
+          本网站是一个非营利性信息档案库，依托韩国不动产实务专业知识，为在韩外籍居住者提供准确的房屋租赁信息与安居定居指南。
+        </p>
+        <p class="text-slate-600 leading-relaxed text-sm md:text-base" data-i18n="aboutP2">
+          所有内容均依据韩国《住宅租赁保护法》及官方行政流程进行核实并编写。
+        </p>
+      </div>
+
+      <div class="text-center mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="faqBadge">
+          答疑解惑
+        </span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="faqTitle">
+          常见问题解答 (FAQ) 与平台介绍
+        </h2>
+        <p class="mt-2 text-base text-slate-600" data-i18n="faqSubtitle">
+          关于在韩合法、安心租房的所有关键疑问，在此一站式获得权威解答。
+        </p>
+      </div>
+
+      <div id="faqContainer" class="space-y-4">
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(0)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">还没有拿到外国人登录证（ARC），可以合法签署韩国租房合同吗？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>完全合法且普遍适用。</strong> 依据韩国《民法》与《住宅租赁保护法》，外国人仅凭本人有效护照即可与房东签署正式的不动产租赁合同。合同中的承租人身份识别码将填写你的护照号。待入境 3~4 周后取得实体外国人登录证，再前往管辖居民中心办理居留地变更登记即可。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">全租（Jeonse）与月租（Wolse）的核心区别是什么？外国人更推荐哪种？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>月租（Wolse）</strong>为支付基准押金（通常 500万~2000万韩元）并按月交纳租金，退租时全额退回押金。<br><br><strong>全租（Jeonse）</strong>则需一次性给房东支付房屋市值的 50%~80%（常在 1.5亿~3亿韩元以上），租期内月租为 0。<strong>强烈建议留学生和中短期外籍工作者选择月租！</strong>全租若遭遇房东破产或债务爆雷，维权极其耗时漫长。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">什么是‘确定日字（확정일자）’？为什么入住当天必须去办理？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">‘确定日字（확정일자）’是由韩国社区居民中心（주민센터）在你的租赁合同原件上加盖的官方生效防伪印章。与实际搬入同日完成，它将赋予你法定的<strong>‘优先受偿权（우선변제권）’</strong>。未来即使房东遭遇经济纠纷导致房产被法院强制拍卖，你的押金清偿顺序也将优先于后续设立的银行抵押权！</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">每月的物业管理费（관리비）通常包含哪些项目？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">在大学城周边的 <strong>One-room 单间</strong>，管理费（通常 3万~6万韩元）大多已包含公区保洁、水费及楼栋公用宽带 Wi-Fi；而在现代化 <strong>Officetel</strong>，基础管理费（10万~20万韩元）通常仅涵盖保安巡视、电梯维保和公摊电费，个人的水费、电费和地暖燃气费每月按独立水电气表另行缴费。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(4)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">如何防范‘空罐全租’（깡통전세）与押金无法退还的诈骗风险？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">1) 签约与入住当天，必须要求中介当场重新打印最新的《不动产登记簿（등기부등본）》；<br>2) 仔细核实甲区（갑구）产权人姓名与你转账收款的银行账户名 100% 一致；<br>3) 坚决不参与任何未经大房东书面签字的二手转租（전대차）；<br>4) 入住当天立即前往居民中心加盖确定日字。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(5)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">在韩国租房，正规房产中介费（복비）的法定收费标准是多少？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">韩国不动产中介费受国土交通部严格限额管控。住宅租赁按‘换算交易基数’核算：折算额在 5000 万韩元以下最高封顶 20 万韩元；5000万~1亿韩元最高封顶 30 万韩元。你可以直接使用本站上方的费用计算器查看你所租房屋的法定中介费上限！</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(6)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">可以和韩国房东协商调整押金金额或砍房租吗？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>完全可以！</strong> 韩国存在‘全月税换算率’惯例：如果你能多提供 1000 万韩元押金，通常可以换取每月房租减免 4万~5万韩元。此外，如果能够迅速入住或同意签订 2 年长约，房东通常也愿意在月租上让步 2万~5万韩元。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(7)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">租约到期准备退房时，若房东故意拖延或找借口扣除押金该如何维权？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">1) 务必在租约期满前至少 2 个月通过 KakaoTalk、短信等可留存凭证的方式书面通知房东到期不续约；<br>2) 若退租时房东拖延付款，千万不要直接迁出户籍！应立即向管辖法院申请<strong>‘租聘权登记命令（임차권등기명령）’</strong>，该登记将被公开记录在房屋登记簿上使其无法出租出售，并依法向房东主张延迟利息。</div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center space-x-2 text-white font-extrabold text-lg">
+            <div class="w-8 h-8 rounded-lg bg-emerald-800 flex items-center justify-center text-white">
+              <i data-lucide="home" class="w-4 h-4"></i>
+            </div>
+            <span data-i18n="brandName">韩国租房百科</span>
+          </div>
+          <p class="max-w-md text-slate-400 leading-relaxed" data-i18n="footerDisclaimer">
+            声明：本网站为基于韩国不动产实务知识与《住宅租赁保护法》及官方行政流程核实的非营利信息档案库，不直接从事房产中介业务或提供个案法律代理。
+          </p>
+        </div>
+
+        <div class="space-y-3">
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="quickLinks">快捷导航</h5>
+          <ul class="space-y-2">
+            <li><a href="#hero" class="hover:text-white transition-colors" data-i18n="navHome">首页</a></li>
+            <li><a href="#calculator" class="hover:text-white transition-colors" data-i18n="navCalculator">租房费用计算器</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="navGuides">租房攻略</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="navFaq">关于与常见问题</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="footerPolicies">政策与法律声明</h5>
+          <ul class="space-y-2">
+            <li><a href="../privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">隐私政策 (Privacy)</a></li>
+            <li><a href="../terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">使用条款与免责声明 (Terms)</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="aboutHeading">关于 Korea Rent Wiki 韩国租房百科</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="tabSafety">法律与安全</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-i18n="footerCopyright">© 2026 Korea Rent Wiki 韩国租房百科. 保留所有权利. 专为在韩国际友人打造.</p>
+        <div class="flex items-center space-x-4">
+          <a href="../privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">隐私政策 (Privacy)</a>
+          <span>·</span>
+          <a href="../terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">使用条款与免责声明 (Terms)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: FULL ARTICLE READER -->
+  <div id="articleModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden overflow-y-auto">
+    <div class="min-h-screen px-4 py-8 flex items-center justify-center">
+      <div class="relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200">
+        <div id="articleModalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/i18n.js?v=20261129b"></script>
+  <script src="../js/articles.js?v=20261129b"></script>
+  <script src="../js/calculator.js?v=20261129b"></script>
+  <script src="../js/app.js?v=20261129b"></script>
+</body>
+</html>

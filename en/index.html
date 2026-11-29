@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en" data-page-lang="en" data-base-depth="1" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korea Rent Wiki | Foreigner Housing, Lease &amp; Rental Cost Guide</title>
+  <meta name="description" content="Non-profit Korean housing &amp; rental information archive verified against the Housing Lease Protection Act, featuring move-in cost &amp; brokerage fee calculators.">
+  <link rel="canonical" href="https://korearentwiki.com/en/">
+  <link rel="alternate" hreflang="ko" href="https://korearentwiki.com/">
+  <link rel="alternate" hreflang="en" href="https://korearentwiki.com/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://korearentwiki.com/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://korearentwiki.com/zh-tw/">
+  <link rel="alternate" hreflang="ja" href="https://korearentwiki.com/ja/">
+  <link rel="alternate" hreflang="vi" href="https://korearentwiki.com/vi/">
+  <link rel="alternate" hreflang="th" href="https://korearentwiki.com/th/">
+  <link rel="alternate" hreflang="x-default" href="https://korearentwiki.com/">
+  <meta name="naver-site-verification" content="f2b8e55d4c7ce2a207bc5b00bd3d2e945d7a438f" />
+
+  <!-- OpenGraph / Social Meta -->
+  <meta property="og:title" content="Korea Rent Wiki - Korean Housing &amp; Rental Guide for Foreigners">
+  <meta property="og:description" content="Calculate true Korean rental move-in costs, understand Jeonse vs. Wolse, and protect your deposit with law-verified guides.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://korearentwiki.com/en/">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d',
+            },
+            navy: {
+              800: '#0f172a',
+              900: '#0a0f1d',
+              950: '#060a14',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="../styles.css?v=20261129b">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+  <!-- 1. NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#hero" class="flex items-center space-x-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-emerald-800 to-teal-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+          <i data-lucide="home" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <span class="block text-xl font-extrabold text-slate-900 tracking-tight leading-none" data-i18n="brandName">
+            Korea Rent Wiki
+          </span>
+          <span class="block text-xs text-slate-500 font-medium mt-1" data-i18n="brandSubtitle">
+            Non-Profit Korean Rental &amp; Settlement Information Archive
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+        <a href="#hero" class="hover:text-emerald-700 transition-colors" data-i18n="navHome">Home</a>
+        <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">Cost Calculator</a>
+        <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">Rental Guides</a>
+        <a href="#about" class="hover:text-emerald-700 transition-colors" data-i18n="navFaq">About &amp; FAQ</a>
+      </nav>
+
+      <!-- Desktop Language Switcher -->
+      <div class="hidden md:flex items-center space-x-4">
+        <div class="relative">
+          <button
+            id="langDropdownBtn"
+            class="flex items-center space-x-2 px-3.5 py-2 rounded-xl border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 transition-all shadow-sm">
+            <span id="currentLangFlag">🇺🇸</span>
+            <span id="currentLangLabel">English</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </button>
+
+          <div
+            id="langDropdownMenu"
+            class="absolute right-0 mt-2 w-44 bg-white border border-slate-200 rounded-2xl shadow-xl py-2 hidden z-50 text-xs font-semibold">
+            <a href="../index.html" data-lang="ko" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇰🇷</span>
+              <span>한국어</span>
+            </a>
+            <a href="../en/index.html" data-lang="en" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇺🇸</span>
+              <span>English</span>
+            </a>
+            <a href="../zh/index.html" data-lang="zh" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇨🇳</span>
+              <span>简体中文</span>
+            </a>
+            <a href="../zh-tw/index.html" data-lang="zh-tw" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇹🇼</span>
+              <span>繁體中文</span>
+            </a>
+            <a href="../ja/index.html" data-lang="ja" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇯🇵</span>
+              <span>日本語</span>
+            </a>
+            <a href="../vi/index.html" data-lang="vi" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇻🇳</span>
+              <span>Tiếng Việt</span>
+            </a>
+            <a href="../th/index.html" data-lang="th" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇹🇭</span>
+              <span>ภาษาไทย</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu & Language Selector -->
+      <div class="md:hidden flex items-center space-x-2">
+        <select
+          id="mobileLangSelect"
+          aria-label="Language"
+          class="px-2 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-bold text-slate-700 focus:outline-none">
+          <option value="ko">🇰🇷 KO</option>
+          <option value="en" selected>🇺🇸 EN</option>
+          <option value="zh">🇨🇳 简体</option>
+          <option value="zh-tw">🇹🇼 繁體</option>
+          <option value="ja">🇯🇵 日本語</option>
+          <option value="vi">🇻🇳 VI</option>
+          <option value="th">🇹🇭 ไทย</option>
+        </select>
+        <button
+          id="mobileMenuOpenBtn"
+          aria-label="Menu"
+          class="p-2 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobileMenuDrawer" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden">
+    <div class="absolute right-0 top-0 bottom-0 w-3/4 max-w-xs bg-white p-6 shadow-2xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-slate-100">
+          <span class="font-extrabold text-slate-900 text-lg">Menu</span>
+          <button id="mobileMenuCloseBtn" class="p-2 text-slate-400 hover:text-slate-700">
+            <i data-lucide="x" class="w-6 h-6"></i>
+          </button>
+        </div>
+        <div class="flex flex-col space-y-4 mt-6 text-base font-semibold text-slate-700">
+          <a href="#hero" class="mobile-nav-link hover:text-emerald-700" data-i18n="navHome">Home</a>
+          <a href="#calculator" class="mobile-nav-link hover:text-emerald-700" data-i18n="navCalculator">Cost Calculator</a>
+          <a href="#guides" class="mobile-nav-link hover:text-emerald-700" data-i18n="navGuides">Rental Guides</a>
+          <a href="#about" class="mobile-nav-link hover:text-emerald-700" data-i18n="navFaq">About &amp; FAQ</a>
+        </div>
+      </div>
+      <div>
+        <a
+          href="#guides"
+          class="mobile-nav-link block w-full py-3 text-center rounded-xl bg-emerald-700 text-white font-bold text-sm shadow-md"
+          data-i18n="btnHeroGuides">
+          Explore Rental Guides
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. HERO SECTION -->
+  <section id="hero" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden bg-gradient-to-b from-white via-slate-50 to-slate-100">
+    <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-50 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-emerald-100/70 border border-emerald-200 text-emerald-900 text-xs font-bold tracking-wide uppercase mb-6 shadow-sm">
+        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-700"></i>
+        <span data-i18n="heroBadge">Official Foreigner Rental Compass 2026</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight max-w-4xl mx-auto" data-i18n="heroTitle">
+        Find Your Home in Korea.
+      </h1>
+
+      <p class="mt-4 text-xl sm:text-2xl font-semibold text-slate-700 max-w-3xl mx-auto" data-i18n="heroSubtitle">
+        Understand Korean rentals, compare real costs, and prepare with confidence.
+      </p>
+
+      <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="heroDescription">
+        A non-profit housing information archive verified against the Korean Housing Lease Protection Act and official administrative procedures. Built to help international students, researchers, and expats navigate Korea&#x27;s rental market.
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="#guides"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center space-x-2">
+          <i data-lucide="book-open" class="w-5 h-5"></i>
+          <span data-i18n="btnHeroGuides">Explore Rental Guides</span>
+        </a>
+        <a
+          href="#calculator"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-bold text-sm sm:text-base shadow-sm hover:shadow transition-all flex items-center justify-center space-x-2">
+          <i data-lucide="calculator" class="w-5 h-5 text-emerald-700"></i>
+          <span data-i18n="btnHeroCalculator">Calculate Rental Cost</span>
+        </a>
+      </div>
+
+      <div class="mt-14 pt-10 border-t border-slate-200 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="globe" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">7 Languages</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statStudents">KO · EN · 简体 · 繁體 · 日本語 · VI · ไทย</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="file-check" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">10 Guides</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statGuides">Law-Verified Rental Guides</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">100%</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statTransparency">Non-Profit &amp; Free Information</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. THREE CORE DIFFERENTIATORS -->
+  <section class="py-16 md:py-24 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight" data-i18n="diffTitle">
+          Why Korean Rentals Confuse Foreigners — And How We Help
+        </h2>
+        <p class="mt-4 text-base md:text-lg text-slate-600" data-i18n="diffSubtitle">
+          Korea&#x27;s unique housing system requires more than basic translation. We break down the real rules.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="coins" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 uppercase tracking-wide mb-3" data-i18n="diff1Tag">
+              Transparent Budgeting
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff1Title">
+              True Cost Breakdown
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff1Desc">
+              Key money deposits (보증금) are significantly higher in Korea. We calculate total upfront cash needed, maintenance fee traps, and hidden utility costs before you sign.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="#calculator" class="text-xs font-bold text-emerald-800 hover:text-emerald-950 flex items-center space-x-1">
+              <span data-i18n="btnHeroCalculator">Calculate Rental Cost</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="stamp" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-900 uppercase tracking-wide mb-3" data-i18n="diff2Tag">
+              Legal Protection
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff2Title">
+              Foreigner-Friendly System
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff2Desc">
+              Step-by-step guidance on signing without an Alien Registration Card (ARC), reporting your change of address (전입신고), and securing your Fixed Date (확정일자).
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="guides/fixed-date-and-address-registration.html" class="text-xs font-bold text-blue-800 hover:text-blue-950 flex items-center space-x-1">
+              <span data-i18n="btnReadArticle">Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="shield-alert" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-rose-100 text-rose-900 uppercase tracking-wide mb-3" data-i18n="diff3Tag">
+              Zero-Risk Checklist
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff3Title">
+              Scam &amp; Jeonse Prevention
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff3Desc">
+              Protect your hard-earned deposit from &#x27;can-jeonse&#x27; (깡통전세) fraud. Learn how to verify building registries (등기부등본) and check building debt ratios.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="guides/preventing-jeonse-scams.html" class="text-xs font-bold text-rose-800 hover:text-rose-950 flex items-center space-x-1">
+              <span data-i18n="btnReadArticle">Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RENTAL COST CALCULATOR -->
+  <section id="calculator" class="py-16 md:py-24 bg-slate-100 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="calcBadge">
+          Interactive Cost Simulator
+        </span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="calcTitle">
+          Rental Cost &amp; Move-in Cash Calculator
+        </h2>
+        <p class="mt-3 text-base text-slate-600" data-i18n="calcSubtitle">
+          Simulate your total upfront move-in cash and realistic monthly living expenses in South Korea.
+        </p>
+
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-2">
+          <span class="text-xs font-bold text-slate-500 mr-2" data-i18n="calcHousingTypeLabel">Recommended Preset:</span>
+          <button data-preset="student" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
+            <span data-i18n="presetStudent">Student One-Room (Sinchon/Anam)</span>
+          </button>
+          <button data-preset="officetel" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm ring-2 ring-emerald-600 bg-emerald-50 border-emerald-500 text-emerald-900">
+            <span data-i18n="presetOfficetel">Modern Officetel (Gangnam/Mapo)</span>
+          </button>
+          <button data-preset="tworoom" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
+            <span data-i18n="presetTwoRoom">Spacious Two-Room (Expats)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 bg-white p-6 md:p-8 rounded-3xl border border-slate-200 shadow-md space-y-6">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcDepositNumber" class="text-sm font-bold text-slate-800" data-i18n="labelDeposit">
+                Security Deposit (보증금 - KRW)
+              </label>
+              <input type="number" id="calcDepositNumber" min="1000000" max="100000000" step="500000" value="10000000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcDepositRange" min="1000000" max="50000000" step="500000" value="10000000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>1,000,000 ₩</span><span>25,000,000 ₩</span><span>50,000,000 ₩</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcRentNumber" class="text-sm font-bold text-slate-800" data-i18n="labelRent">
+                Monthly Rent (월세 - KRW)
+              </label>
+              <input type="number" id="calcRentNumber" min="200000" max="5000000" step="50000" value="800000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcRentRange" min="200000" max="2500000" step="50000" value="800000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>200,000 ₩</span><span>1,200,000 ₩</span><span>2,500,000 ₩</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcMaintNumber" class="text-sm font-bold text-slate-800" data-i18n="labelMaintenance">
+                Monthly Maintenance Fee (관리비 - KRW)
+              </label>
+              <input type="number" id="calcMaintNumber" min="0" max="500000" step="10000" value="120000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcMaintRange" min="0" max="300000" step="10000" value="120000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>0 ₩</span><span>150,000 ₩</span><span>300,000 ₩</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3" data-i18n="labelUtilitiesIncluded">
+              Included in Maintenance Fee (Check all that apply):
+            </label>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-medium text-slate-700">
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="water" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilWater">Water (수도)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="internet" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilInternet">Internet/Wi-Fi (인터넷)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="cleaning" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilCleaning">Hallway Cleaning (청소)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="elevator" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilElevator">Elevator (승강기)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="gas" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilGas">Heating Gas (도시가스)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="electricity" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilElectricity">Electricity (전기)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <div class="flex items-center justify-between mb-2">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="labelRealtorFee">
+                Realtor Brokerage Fee (중개보수)
+              </label>
+              <div class="flex items-center space-x-3 text-xs">
+                <label class="flex items-center space-x-1 cursor-pointer">
+                  <input type="radio" name="realtorMode" id="realtorModeAuto" value="auto" checked class="text-emerald-600">
+                  <span class="font-medium text-slate-700">Statutory Auto</span>
+                </label>
+                <label class="flex items-center space-x-1 cursor-pointer">
+                  <input type="radio" name="realtorMode" id="realtorModeManual" value="manual" class="text-emerald-600">
+                  <span class="font-medium text-slate-700">Custom Input</span>
+                </label>
+              </div>
+            </div>
+            <input type="number" id="manualRealtorFeeInput" disabled placeholder="Enter custom amount (KRW)"
+              class="w-full text-sm border border-slate-200 rounded-lg p-2 font-mono disabled:bg-slate-50 disabled:text-slate-400">
+            <p class="text-[11px] text-slate-400 mt-1" data-i18n="realtorAutoNote">
+              Calculated via Official Korean Statutory Rate cap + 10% VAT
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-6">
+          <div class="p-6 md:p-8 rounded-3xl bg-slate-900 text-white shadow-xl relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-40 h-40 bg-emerald-500/20 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="pb-6 border-b border-slate-800">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400" data-i18n="resultTotalMoveIn">
+                  Total Move-in Cash Needed
+                </span>
+                <i data-lucide="wallet" class="w-5 h-5 text-emerald-400"></i>
+              </div>
+              <div class="mt-2 text-3xl sm:text-4xl font-black text-white font-mono tracking-tight" id="outTotalMoveIn">11,320,000 ₩</div>
+              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMoveInCurrencies">≈ $8,203 · ≈ ¥59,578 · ≈ ¥1,230,434</div>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultTotalMoveInSub">Immediate cash required on or before contract/move-in day</p>
+            </div>
+
+            <div class="my-4">
+              <div class="h-2 w-full bg-slate-800 rounded-full overflow-hidden flex">
+                <div id="barDeposit" class="bg-emerald-500 h-full transition-all duration-300" style="width: 85%;"></div>
+                <div id="barRent" class="bg-blue-500 h-full transition-all duration-300" style="width: 10%;"></div>
+                <div id="barOther" class="bg-amber-400 h-full transition-all duration-300" style="width: 5%;"></div>
+              </div>
+              <div class="flex justify-between text-[10px] text-slate-400 mt-1.5">
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-emerald-500 mr-1 inline-block"></span> Deposit</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-blue-500 mr-1 inline-block"></span> 1st Rent</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-amber-400 mr-1 inline-block"></span> Maint. &amp; Fees</span>
+              </div>
+            </div>
+
+            <div class="pt-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-blue-400" data-i18n="resultMonthlyTrue">
+                  True Monthly Housing Cost
+                </span>
+                <i data-lucide="calendar" class="w-5 h-5 text-blue-400"></i>
+              </div>
+              <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono" id="outTrueMonthly">975,000 ₩</div>
+              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMonthlyCurrencies">≈ $706 / month · ≈ ¥5,131 / month · ≈ ¥105,978 / month</div>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultMonthlyTrueSub">Rent + maintenance fee + estimated unincluded utilities</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm text-sm space-y-4">
+            <h4 class="font-bold text-slate-900 border-b border-slate-100 pb-2 flex items-center justify-between">
+              <span data-i18n="breakdownTitle">Move-in Cash Breakdown</span>
+              <span class="text-xs font-normal text-slate-400" data-i18n="currencyRef">Reference Conversions:</span>
+            </h4>
+            <div class="space-y-2.5 text-xs">
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemDeposit">Full Security Deposit (Returned on move-out)</span>
+                <span class="font-mono font-bold text-slate-900" id="outDepositItem">10,000,000 ₩</span>
+              </div>
+              <div class="text-[11px] text-right text-slate-400" id="outDepositCurrency"></div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemFirstRent">1st Month Rent (Paid in advance)</span>
+                <span class="font-mono font-bold text-slate-900" id="outFirstRentItem">800,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemFirstMaint">1st Month Maintenance Fee</span>
+                <span class="font-mono font-bold text-slate-900" id="outFirstMaintItem">120,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <div>
+                  <span data-i18n="itemRealtorFee">Brokerage Commission (Estimated with VAT)</span>
+                  <div class="text-[10px] text-slate-400" id="outRealtorDetails">0.4% rate, capped</div>
+                </div>
+                <span class="font-mono font-bold text-slate-900" id="outRealtorFeeItem">250,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemMoveInSupplies">Estimated Move-in Cleaning &amp; Setup</span>
+                <span class="font-mono font-bold text-slate-900" id="outSetupBufferItem">150,000 ₩</span>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 text-xs bg-emerald-50/60 p-3.5 rounded-xl text-emerald-950 space-y-1.5">
+              <div class="font-bold flex items-center space-x-1.5 text-emerald-900">
+                <i data-lucide="lightbulb" class="w-4 h-4 text-emerald-700"></i>
+                <span data-i18n="cultureTipTitle">Korea Rental Culture Pro-Tips:</span>
+              </div>
+              <p class="leading-relaxed" data-i18n="cultureTip1"><strong>High Deposit = Lower Rent:</strong> In Korea, offering 10M KRW more in deposit often discounts monthly rent by 50,000 KRW/month (전월세 전환율).</p>
+              <p class="leading-relaxed" data-i18n="cultureTip2"><strong>Maintenance Fee Trap:</strong> Some landlords keep rent under tax thresholds by inflating the maintenance fee (e.g., 500k rent + 150k maintenance). Always verify what is included!</p>
+              <p class="leading-relaxed" data-i18n="cultureTip3"><strong>Your Deposit is Protected Only If:</strong> You complete your Move-in Report (전입신고) and obtain the Fixed Date (확정일자) immediately upon getting keys.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. RENTAL GUIDES -->
+  <section id="guides" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="guidesBadge">
+            Curated Knowledge Hub
+          </span>
+          <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="guidesTitle">
+            Korean Housing &amp; Rental Guides
+          </h2>
+          <p class="mt-2 text-base text-slate-600 max-w-xl" data-i18n="guidesSubtitle">
+            Actionable, legal-checked guides written specifically for international residents in South Korea.
+          </p>
+        </div>
+
+        <div class="mt-6 md:mt-0 w-full md:w-80 relative">
+          <input type="text" id="guideSearchInput" placeholder="Search guides (e.g., deposit, scam, ARC, officetel)..." data-i18n-placeholder="searchPlaceholder"
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 shadow-sm">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5"></i>
+        </div>
+      </div>
+
+      <div class="flex items-center space-x-2 overflow-x-auto pb-4 mb-8 text-xs sm:text-sm font-semibold border-b border-slate-100">
+        <button data-category="all" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-slate-900 text-white transition-all shadow-sm" data-i18n="tabAll">All Guides</button>
+        <button data-category="finding" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabFinding">Finding a Home</button>
+        <button data-category="lease" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLease">Lease &amp; Contracts</button>
+        <button data-category="safety" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabSafety">Safety &amp; Legal</button>
+        <button data-category="living" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLiving">Living in Korea</button>
+        <button data-category="chinese" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-rose-700 hover:bg-rose-50 transition-all" data-i18n="tabChinese">中文·특화가이드</button>
+      </div>
+
+      <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-emerald-600 to-cyan-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>5 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-11-26 · Min-jun Kim</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Special Clauses</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Contract</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Protection</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/essential-lease-special-clauses.html" class="hover:underline">5 Must-Have Special Clauses (특약사항) in Your Korean Lease Contract</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Standard Korean lease forms don&#x27;t automatically protect you from surprise repair bills or deposit delays. Add these 5 special clauses before signing.
+              </p>
+            </div>
+            <a href="guides/essential-lease-special-clauses.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-blue-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                finding
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-15 · Min-jun Kim &amp; Sarah Jenkins</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Housing Types</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#One-Room</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Officetel</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/finding-housing-types.html" class="hover:underline">One-Room vs. Officetel vs. Villa: Which Korean Housing Type Fits You Best?</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                From compact student studios to high-rise officetels with commercial facilities, here is an honest breakdown of space, maintenance fees, and soundproofing.
+              </p>
+            </div>
+            <a href="guides/finding-housing-types.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-emerald-600 to-teal-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                finding
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>7 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-10 · Eun-ji Park</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Seoul Districts</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Student Areas</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Subway Line 2</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/finding-neighborhoods-seoul.html" class="hover:underline">Where Foreigners Live in Seoul: A District Guide for Students and Expats</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                From vibrant Sinchon and Hongdae near Yonsei and Ewha, to Anam near Korea University and high-paced Gangnam, find your ideal neighborhood.
+              </p>
+            </div>
+            <a href="guides/finding-neighborhoods-seoul.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-amber-600 to-rose-700 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>8 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-08 · Daniel Cho, Esq.</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Wolse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Key Money</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/jeonse-vs-wolse-guide.html" class="hover:underline">Jeonse vs. Wolse: Demystifying Korea&#x27;s Unique Key-Money Rental System</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Why do Korean landlords ask for $50,000+ as a deposit for zero monthly rent? Understand how Jeonse works, the conversion rate, and whether you should do it.
+              </p>
+            </div>
+            <a href="guides/jeonse-vs-wolse-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-cyan-600 to-blue-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>5 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-05 · Korea Rent Wiki Team</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#ARC</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Passport Signing</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Immigration</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/essential-documents-arc-timing.html" class="hover:underline">Signing a Lease as a Foreigner: Required Documents and ARC Timing</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Can you sign a lease before your Alien Registration Card arrives? Yes, with your passport! Here is the exact timeline and checklist.
+              </p>
+            </div>
+            <a href="guides/essential-documents-arc-timing.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-red-600 to-rose-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                safety
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>9 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-01 · SafeRent Korea Taskforce</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Scam Prevention</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Registry Check</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Due Diligence</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/preventing-jeonse-scams.html" class="hover:underline">Jeonse Fraud (깡통전세) and Lease Scams: 5 Must-Check Steps Before Paying Any Deposit</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Protect your hard-earned savings. Learn how to verify the certified real estate register (등기부등본) and spot unauthorized subleases.
+              </p>
+            </div>
+            <a href="guides/preventing-jeonse-scams.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-teal-600 to-emerald-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                safety
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-25 · Min-jun Kim</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Fixed Date</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonip Singo</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Priority</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/fixed-date-and-address-registration.html" class="hover:underline">Step-by-Step Guide: How to Get 확정일자 (Fixed Date) and Complete 전입신고</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                The two most crucial administrative steps you must take on move-in day. Why this grants you legal preferential repayment rights if the building is auctioned.
+              </p>
+            </div>
+            <a href="guides/fixed-date-and-address-registration.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-sky-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                living
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>7 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-18 · Hannah Lee</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Trash Separation</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Utility Bills</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Internet</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/living-bills-trash-wifi.html" class="hover:underline">Living in Korea 101: Trash Separation, Utility Bills, and Wi-Fi Installation</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Fines for throwing garbage in regular bags can exceed 100,000 KRW. Master Korea&#x27;s volume-rate waste system, paying gas bills via mobile banking, and fast internet setup.
+              </p>
+            </div>
+            <a href="guides/living-bills-trash-wifi.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-rose-600 to-amber-700 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                chinese
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>10 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-12 · 在韩留学生法律互助组</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#留学生专区</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#避坑指南</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#二房东防骗</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/chinese-student-rental-survival-guide.html" class="hover:underline">The Ultimate Survival Guide for Chinese Students Renting in Korea</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                A comprehensive guide created for international students: avoiding illegal subleases, verifying property registration, and ensuring full deposit return.
+              </p>
+            </div>
+            <a href="guides/chinese-student-rental-survival-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-purple-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 min read</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-10 · Daniel Cho, Esq.</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Realtor Commission</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Legal Cap</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#VAT</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/realtor-fees-and-commission-guide.html" class="hover:underline">Realtor Commission in Korea: Legal Caps, VAT, and How Not to Overpay</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Korean real estate fees are regulated by statutory caps. Learn how the converted transaction value is computed and ensure you never get overcharged.
+              </p>
+            </div>
+            <a href="guides/realtor-fees-and-commission-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 p-6 rounded-2xl bg-slate-50 border border-slate-200">
+        <h3 class="text-sm font-extrabold text-slate-900 uppercase tracking-wider mb-3">
+          Complete Rental Guide Directory (10 Guides)
+        </h3>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-700">
+          <li><a href="guides/essential-lease-special-clauses.html" class="hover:text-emerald-700 hover:underline">1. 5 Must-Have Special Clauses (특약사항) in Your Korean Lease Contract</a></li>
+          <li><a href="guides/finding-housing-types.html" class="hover:text-emerald-700 hover:underline">2. One-Room vs. Officetel vs. Villa: Which Korean Housing Type Fits You Best?</a></li>
+          <li><a href="guides/finding-neighborhoods-seoul.html" class="hover:text-emerald-700 hover:underline">3. Where Foreigners Live in Seoul: A District Guide for Students and Expats</a></li>
+          <li><a href="guides/jeonse-vs-wolse-guide.html" class="hover:text-emerald-700 hover:underline">4. Jeonse vs. Wolse: Demystifying Korea&#x27;s Unique Key-Money Rental System</a></li>
+          <li><a href="guides/essential-documents-arc-timing.html" class="hover:text-emerald-700 hover:underline">5. Signing a Lease as a Foreigner: Required Documents and ARC Timing</a></li>
+          <li><a href="guides/preventing-jeonse-scams.html" class="hover:text-emerald-700 hover:underline">6. Jeonse Fraud (깡통전세) and Lease Scams: 5 Must-Check Steps Before Paying Any Deposit</a></li>
+          <li><a href="guides/fixed-date-and-address-registration.html" class="hover:text-emerald-700 hover:underline">7. Step-by-Step Guide: How to Get 확정일자 (Fixed Date) and Complete 전입신고</a></li>
+          <li><a href="guides/living-bills-trash-wifi.html" class="hover:text-emerald-700 hover:underline">8. Living in Korea 101: Trash Separation, Utility Bills, and Wi-Fi Installation</a></li>
+          <li><a href="guides/chinese-student-rental-survival-guide.html" class="hover:text-emerald-700 hover:underline">9. The Ultimate Survival Guide for Chinese Students Renting in Korea</a></li>
+          <li><a href="guides/realtor-fees-and-commission-guide.html" class="hover:text-emerald-700 hover:underline">10. Realtor Commission in Korea: Legal Caps, VAT, and How Not to Overpay</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ABOUT & FAQ ACCORDION -->
+  <section id="about" class="py-16 md:py-24 bg-white border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-16 p-8 rounded-3xl bg-slate-50 border border-slate-200">
+        <h3 class="text-2xl font-extrabold text-slate-900 mb-4" data-i18n="aboutHeading">
+          About Korea Rent Wiki
+        </h3>
+        <p class="text-slate-600 leading-relaxed text-sm md:text-base mb-3" data-i18n="aboutP1">
+          This site is a non-profit information archive built on practical Korean real estate expertise to provide foreign residents with accurate rental information and settlement guides.
+        </p>
+        <p class="text-slate-600 leading-relaxed text-sm md:text-base" data-i18n="aboutP2">
+          All content is verified and written based on the Korean Housing Lease Protection Act and official administrative procedures.
+        </p>
+      </div>
+
+      <div class="text-center mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="faqBadge">
+          Clear Answers
+        </span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="faqTitle">
+          Frequently Asked Questions &amp; About Us
+        </h2>
+        <p class="mt-2 text-base text-slate-600" data-i18n="faqSubtitle">
+          Everything you need to know about renting a home legally and safely in South Korea.
+        </p>
+      </div>
+
+      <div id="faqContainer" class="space-y-4">
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(0)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Can I legally sign a rental contract before receiving my Alien Registration Card (ARC)?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>Yes, absolutely.</strong> Under the Korean Civil Act and Housing Lease Protection Act, foreign passport holders can legally enter into real estate contracts using their valid Passport Number. Once your physical ARC arrives (typically 3 to 4 weeks after entry), you simply visit the local Community Center to update your registered residence record.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">What is the key difference between Jeonse (전세) and Wolse (월세)? Which is better for foreigners?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>Wolse (월세)</strong> is monthly rent with a moderate key money deposit (typically 5M~20M KRW). You pay rent each month, and the deposit is returned when moving out. <br><br><strong>Jeonse (전세)</strong> requires a massive lump-sum deposit (50%~80% of property market value, often 150M~300M+ KRW) with 0 KRW monthly rent. For international students and non-permanent foreign workers, <strong>Wolse is strongly recommended</strong> because Jeonse exposes tenants to severe fraud and liquidity risk (깡통전세).</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">What is &#x27;Fixed Date&#x27; (확정일자) and why must I get it on the day of move-in?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">The Fixed Date (확정일자) is an official government stamp placed on your lease contract at the local Community Center (주민센터). Together with taking physical possession of the room, it establishes your legal <strong>Preferential Payment Right (우선변제권)</strong>. If the landlord defaults and the building is auctioned, your deposit legally takes precedence over future debts.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">What items are typically covered by the monthly maintenance fee (관리비)?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">In traditional student <strong>One-Rooms</strong>, the maintenance fee (30,000~60,000 KRW) usually covers building cleaning, hallway lighting, water, and building internet/Wi-Fi. In <strong>Officetels</strong>, the fee (100,000~200,000 KRW) covers 24/7 security and elevator maintenance, while water, electricity, and city heating gas are billed separately based on your personal meter.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(4)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">How do I protect myself from &#x27;Can-Jeonse&#x27; (깡통전세) and deposit fraud?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">1) Always pull a certified Real Estate Register (등기부등본) on the morning of contract signing. <br>2) Ensure the bank account owner receiving the deposit matches the registered owner in section Gap-gu (갑구) 100%. <br>3) Never accept private unauthorized subleasing (전대차). <br>4) Get your Fixed Date on day 1.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(5)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">How much is the standard real estate agent commission in Korea?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">Brokerage commission in Korea is strictly capped by the Ministry of Land, Infrastructure and Transport. For rentals under 50M KRW in converted value [Deposit + (Rent × 70 or 100)], the maximum cap is 200,000 KRW. For 50M to 100M KRW, the cap is 300,000 KRW. Use our built-in calculator above to see your exact statutory rate!</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(6)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Can I negotiate the deposit or monthly rent with the landlord?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>Yes!</strong> In Korea, the conversion convention (전월세 전환율) allows you to negotiate: offering an extra 10,000,000 KRW in deposit typically discounts monthly rent by 40,000 to 50,000 KRW/month. If moving in immediately or signing a 2-year lease, landlords are often willing to lower rent by 20,000~50,000 KRW.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(7)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">What should I do if the landlord delays or refuses to return my deposit upon moving out?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">1) Give written notice at least 2 months prior to lease expiration via KakaoTalk or registered mail. <br>2) If the landlord delays returning the deposit, file an <strong>Imcha-gwon Deung-gi Myeong-ryeong (임차권등기명령 - Leasehold Registration Order)</strong> before moving out. This places a public freeze on the property's title, compelling the landlord to pay interest.</div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center space-x-2 text-white font-extrabold text-lg">
+            <div class="w-8 h-8 rounded-lg bg-emerald-800 flex items-center justify-center text-white">
+              <i data-lucide="home" class="w-4 h-4"></i>
+            </div>
+            <span data-i18n="brandName">Korea Rent Wiki</span>
+          </div>
+          <p class="max-w-md text-slate-400 leading-relaxed" data-i18n="footerDisclaimer">
+            Disclaimer: Korea Rent Wiki is a non-profit information archive providing verified rental and settlement guides based on the Korean Housing Lease Protection Act and official administrative procedures. We do not provide real estate brokerage or individual legal representation.
+          </p>
+        </div>
+
+        <div class="space-y-3">
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="quickLinks">Quick Navigation</h5>
+          <ul class="space-y-2">
+            <li><a href="#hero" class="hover:text-white transition-colors" data-i18n="navHome">Home</a></li>
+            <li><a href="#calculator" class="hover:text-white transition-colors" data-i18n="navCalculator">Cost Calculator</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="navGuides">Rental Guides</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="navFaq">About &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="footerPolicies">Policies &amp; Legal</h5>
+          <ul class="space-y-2">
+            <li><a href="../privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">Privacy Policy</a></li>
+            <li><a href="../terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">Terms &amp; Disclaimer</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="aboutHeading">About Korea Rent Wiki</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="tabSafety">Safety &amp; Legal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-i18n="footerCopyright">© 2026 Korea Rent Wiki. All rights reserved. Designed for foreign residents in Korea.</p>
+        <div class="flex items-center space-x-4">
+          <a href="../privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">Privacy Policy</a>
+          <span>·</span>
+          <a href="../terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">Terms &amp; Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: FULL ARTICLE READER -->
+  <div id="articleModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden overflow-y-auto">
+    <div class="min-h-screen px-4 py-8 flex items-center justify-center">
+      <div class="relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200">
+        <div id="articleModalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/i18n.js?v=20261129b"></script>
+  <script src="../js/articles.js?v=20261129b"></script>
+  <script src="../js/calculator.js?v=20261129b"></script>
+  <script src="../js/app.js?v=20261129b"></script>
+</body>
+</html>

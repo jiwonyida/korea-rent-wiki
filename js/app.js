@@ -3,8 +3,12 @@
 
 const SUPPORTED_LANGS = ["en", "zh", "zh-tw", "ko", "ja", "vi", "th"];
 
+const _initialPageLang = document.documentElement.getAttribute("data-page-lang");
+
 const appState = {
-  lang: localStorage.getItem("living_korea_lang") || "ko", // Default to Korean or saved
+  lang: (_initialPageLang && SUPPORTED_LANGS.includes(_initialPageLang))
+    ? _initialPageLang
+    : (localStorage.getItem("living_korea_lang") || "ko"),
   currentCategory: "all",
   searchQuery: "",
   activeArticle: null,
@@ -186,11 +190,25 @@ document.addEventListener("DOMContentLoaded", () => {
   lucide.createIcons();
 });
 
-// Switch language among supported languages
+// Switch language among supported languages (navigates to language URL on Case B pages)
+function getLanguageTargetUrl(lang) {
+  const depth = Number(document.documentElement.getAttribute("data-base-depth") || "0");
+  const up = "../".repeat(depth);
+  if (window.location.protocol === "file:") {
+    return lang === "ko" ? `${up}index.html` : `${up}${lang}/index.html`;
+  }
+  return lang === "ko" ? `${up || "./"}` : `${up}${lang}/`;
+}
+
 function setLanguage(lang) {
   if (!SUPPORTED_LANGS.includes(lang)) lang = "ko";
-  appState.lang = lang;
   localStorage.setItem("living_korea_lang", lang);
+  const pageLang = document.documentElement.getAttribute("data-page-lang");
+  if (pageLang && lang !== pageLang) {
+    window.location.href = getLanguageTargetUrl(lang);
+    return;
+  }
+  appState.lang = lang;
   updateStaticTexts();
   updateCalculatorUI();
   initArticlesGrid();
@@ -215,13 +233,17 @@ function initLanguage() {
   const currentLang = appState.lang;
   updateLanguageDropdownLabels(currentLang);
 
-  // Desktop dropdown listener
+  // Desktop dropdown listener (allow native <a href> navigation across Case B directories)
   document.querySelectorAll(".lang-select-option").forEach(item => {
     item.addEventListener("click", (e) => {
-      e.preventDefault();
       const targetLang = item.getAttribute("data-lang");
-      setLanguage(targetLang);
-      updateLanguageDropdownLabels(targetLang);
+      localStorage.setItem("living_korea_lang", targetLang);
+      const href = item.getAttribute("href");
+      if (!href || href === "#") {
+        e.preventDefault();
+        setLanguage(targetLang);
+        updateLanguageDropdownLabels(targetLang);
+      }
       closeLanguageDropdown();
     });
   });

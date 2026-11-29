@@ -51,12 +51,12 @@ jobs:
           SHORT_SHA="${GITHUB_SHA::7}"
           mkdir -p _site
           cp index.html privacy.html terms.html 404.html robots.txt sitemap.xml .nojekyll styles.css _site/
-          cp -r js guides _site/
+          cp -r js guides en zh zh-tw ja vi th _site/
           if [ -d assets ] && [ -n "$(ls -A assets 2>/dev/null)" ]; then
             cp -r assets _site/
           fi
           # Stamp commit SHA on CSS/JS assets so browsers never serve stale versions
-          for html in _site/*.html _site/guides/*.html; do
+          find _site -name '*.html' -print0 | while IFS= read -r -d '' html; do
             sed -i -E "s/(styles\.css)(\?v=[A-Za-z0-9_-]+)?/\1?v=${SHORT_SHA}/g" "$html"
             sed -i -E "s/(js\/[a-zA-Z0-9_-]+\.js)(\?v=[A-Za-z0-9_-]+)?/\1?v=${SHORT_SHA}/g" "$html"
           done

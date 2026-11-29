@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="vi" data-page-lang="vi" data-base-depth="1" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korea Rent Wiki | Cẩm nang Thuê nhà &amp; Tính chi phí tại Hàn Quốc</title>
+  <meta name="description" content="Kho thông tin thuê nhà phi lợi nhuận tại Hàn Quốc kiểm chứng theo Luật Bảo vệ Thuê nhà, kèm công cụ tính tiền cọc và phí môi giới.">
+  <link rel="canonical" href="https://korearentwiki.com/vi/">
+  <link rel="alternate" hreflang="ko" href="https://korearentwiki.com/">
+  <link rel="alternate" hreflang="en" href="https://korearentwiki.com/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://korearentwiki.com/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://korearentwiki.com/zh-tw/">
+  <link rel="alternate" hreflang="ja" href="https://korearentwiki.com/ja/">
+  <link rel="alternate" hreflang="vi" href="https://korearentwiki.com/vi/">
+  <link rel="alternate" hreflang="th" href="https://korearentwiki.com/th/">
+  <link rel="alternate" hreflang="x-default" href="https://korearentwiki.com/">
+  <meta name="naver-site-verification" content="f2b8e55d4c7ce2a207bc5b00bd3d2e945d7a438f" />
+
+  <!-- OpenGraph / Social Meta -->
+  <meta property="og:title" content="Korea Rent Wiki - Cẩm nang Thuê nhà Hàn Quốc cho Người nước ngoài">
+  <meta property="og:description" content="Mô phỏng tổng tiền mặt cần chuẩn bị khi nhận nhà, phân biệt Jeonse và Wolse, và bảo vệ tiền cọc hợp pháp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://korearentwiki.com/vi/">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d',
+            },
+            navy: {
+              800: '#0f172a',
+              900: '#0a0f1d',
+              950: '#060a14',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="../styles.css?v=20261129b">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+  <!-- 1. NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#hero" class="flex items-center space-x-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-emerald-800 to-teal-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+          <i data-lucide="home" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <span class="block text-xl font-extrabold text-slate-900 tracking-tight leading-none" data-i18n="brandName">
+            Korea Rent Wiki
+          </span>
+          <span class="block text-xs text-slate-500 font-medium mt-1" data-i18n="brandSubtitle">
+            Kho thông tin phi lợi nhuận về thuê nhà &amp; định cư tại Hàn Quốc
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+        <a href="#hero" class="hover:text-emerald-700 transition-colors" data-i18n="navHome">Trang chủ</a>
+        <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">Tính chi phí thuê nhà</a>
+        <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">Cẩm nang thuê nhà</a>
+        <a href="#about" class="hover:text-emerald-700 transition-colors" data-i18n="navFaq">Giới thiệu &amp; FAQ</a>
+      </nav>
+
+      <!-- Desktop Language Switcher -->
+      <div class="hidden md:flex items-center space-x-4">
+        <div class="relative">
+          <button
+            id="langDropdownBtn"
+            class="flex items-center space-x-2 px-3.5 py-2 rounded-xl border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 transition-all shadow-sm">
+            <span id="currentLangFlag">🇻🇳</span>
+            <span id="currentLangLabel">Tiếng Việt</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </button>
+
+          <div
+            id="langDropdownMenu"
+            class="absolute right-0 mt-2 w-44 bg-white border border-slate-200 rounded-2xl shadow-xl py-2 hidden z-50 text-xs font-semibold">
+            <a href="../index.html" data-lang="ko" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇰🇷</span>
+              <span>한국어</span>
+            </a>
+            <a href="../en/index.html" data-lang="en" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇺🇸</span>
+              <span>English</span>
+            </a>
+            <a href="../zh/index.html" data-lang="zh" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇨🇳</span>
+              <span>简体中文</span>
+            </a>
+            <a href="../zh-tw/index.html" data-lang="zh-tw" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇹🇼</span>
+              <span>繁體中文</span>
+            </a>
+            <a href="../ja/index.html" data-lang="ja" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇯🇵</span>
+              <span>日本語</span>
+            </a>
+            <a href="../vi/index.html" data-lang="vi" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇻🇳</span>
+              <span>Tiếng Việt</span>
+            </a>
+            <a href="../th/index.html" data-lang="th" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇹🇭</span>
+              <span>ภาษาไทย</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu & Language Selector -->
+      <div class="md:hidden flex items-center space-x-2">
+        <select
+          id="mobileLangSelect"
+          aria-label="Language"
+          class="px-2 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-bold text-slate-700 focus:outline-none">
+          <option value="ko">🇰🇷 KO</option>
+          <option value="en">🇺🇸 EN</option>
+          <option value="zh">🇨🇳 简体</option>
+          <option value="zh-tw">🇹🇼 繁體</option>
+          <option value="ja">🇯🇵 日本語</option>
+          <option value="vi" selected>🇻🇳 VI</option>
+          <option value="th">🇹🇭 ไทย</option>
+        </select>
+        <button
+          id="mobileMenuOpenBtn"
+          aria-label="Menu"
+          class="p-2 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobileMenuDrawer" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden">
+    <div class="absolute right-0 top-0 bottom-0 w-3/4 max-w-xs bg-white p-6 shadow-2xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-slate-100">
+          <span class="font-extrabold text-slate-900 text-lg">Menu</span>
+          <button id="mobileMenuCloseBtn" class="p-2 text-slate-400 hover:text-slate-700">
+            <i data-lucide="x" class="w-6 h-6"></i>
+          </button>
+        </div>
+        <div class="flex flex-col space-y-4 mt-6 text-base font-semibold text-slate-700">
+          <a href="#hero" class="mobile-nav-link hover:text-emerald-700" data-i18n="navHome">Trang chủ</a>
+          <a href="#calculator" class="mobile-nav-link hover:text-emerald-700" data-i18n="navCalculator">Tính chi phí thuê nhà</a>
+          <a href="#guides" class="mobile-nav-link hover:text-emerald-700" data-i18n="navGuides">Cẩm nang thuê nhà</a>
+          <a href="#about" class="mobile-nav-link hover:text-emerald-700" data-i18n="navFaq">Giới thiệu &amp; FAQ</a>
+        </div>
+      </div>
+      <div>
+        <a
+          href="#guides"
+          class="mobile-nav-link block w-full py-3 text-center rounded-xl bg-emerald-700 text-white font-bold text-sm shadow-md"
+          data-i18n="btnHeroGuides">
+          Xem cẩm nang thuê nhà
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. HERO SECTION -->
+  <section id="hero" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden bg-gradient-to-b from-white via-slate-50 to-slate-100">
+    <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-50 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-emerald-100/70 border border-emerald-200 text-emerald-900 text-xs font-bold tracking-wide uppercase mb-6 shadow-sm">
+        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-700"></i>
+        <span data-i18n="heroBadge">Cẩm nang Thuê nhà Hàn Quốc 2026</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight max-w-4xl mx-auto" data-i18n="heroTitle">
+        Thuê nhà tại Hàn Quốc an toàn, minh bạch mọi chi phí.
+      </h1>
+
+      <p class="mt-4 text-xl sm:text-2xl font-semibold text-slate-700 max-w-3xl mx-auto" data-i18n="heroSubtitle">
+        Hiểu rõ tiền cọc Jeonse/Wolse, so sánh chi phí thực tế và chuẩn bị hợp đồng vững vàng.
+      </p>
+
+      <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="heroDescription">
+        Kho lưu trữ thông tin nhà ở phi lợi nhuận được kiểm chứng theo Luật Bảo vệ Thuê nhà Hàn Quốc và thủ tục hành chính chính thức, dành cho du học sinh và người nước ngoài tại Hàn Quốc.
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="#guides"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center space-x-2">
+          <i data-lucide="book-open" class="w-5 h-5"></i>
+          <span data-i18n="btnHeroGuides">Xem cẩm nang thuê nhà</span>
+        </a>
+        <a
+          href="#calculator"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-bold text-sm sm:text-base shadow-sm hover:shadow transition-all flex items-center justify-center space-x-2">
+          <i data-lucide="calculator" class="w-5 h-5 text-emerald-700"></i>
+          <span data-i18n="btnHeroCalculator">Tính chi phí chuyển vào</span>
+        </a>
+      </div>
+
+      <div class="mt-14 pt-10 border-t border-slate-200 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="globe" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">7 Languages</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statStudents">Hỗ trợ KO · EN · 简/繁 · 日本語 · Tiếng Việt · ไทย</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="file-check" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">10 Guides</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statGuides">Cẩm nang kiểm chứng theo luật</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">100%</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statTransparency">Phi lợi nhuận · Miễn phí 100%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. THREE CORE DIFFERENTIATORS -->
+  <section class="py-16 md:py-24 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight" data-i18n="diffTitle">
+          Vì sao người nước ngoài dễ gặp rủi ro khi thuê nhà ở Hàn Quốc?
+        </h2>
+        <p class="mt-4 text-base md:text-lg text-slate-600" data-i18n="diffSubtitle">
+          Hệ thống thuê nhà Hàn Quốc phức tạp hơn dịch thuật thông thường. Chúng tôi giải thích rõ quy tắc thực tế.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="coins" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 uppercase tracking-wide mb-3" data-i18n="diff1Tag">
+              Ngân sách minh bạch
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff1Title">
+              Tính toán chi phí thực tế (True Cost)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff1Desc">
+              Tiền đặt cọc (보증금) tại Hàn Quốc rất lớn. Công cụ giúp tính tổng tiền mặt cần chuẩn bị ngay khi ký hợp đồng, bẫy phí quản lý và hóa đơn điện nước ẩn.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="#calculator" class="text-xs font-bold text-emerald-800 hover:text-emerald-950 flex items-center space-x-1">
+              <span data-i18n="btnHeroCalculator">Tính chi phí chuyển vào</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="stamp" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-900 uppercase tracking-wide mb-3" data-i18n="diff2Tag">
+              Bảo vệ tiền cọc hợp pháp
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff2Title">
+              Thủ tục thân thiện người nước ngoài
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff2Desc">
+              Hướng dẫn ký hợp đồng bằng hộ chiếu trước khi có thẻ cư trú ARC, đăng ký chuyển địa chỉ (전입신고) và đóng dấu Ngày Xác Định (확정일자).
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="guides/fixed-date-and-address-registration.html" class="text-xs font-bold text-blue-800 hover:text-blue-950 flex items-center space-x-1">
+              <span data-i18n="btnReadArticle">Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="shield-alert" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-rose-100 text-rose-900 uppercase tracking-wide mb-3" data-i18n="diff3Tag">
+              Checklist an toàn
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff3Title">
+              Phòng tránh lừa đảo &amp; Kkangtong Jeonse
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff3Desc">
+              Bảo vệ tiền cọc khỏi lừa đảo &#x27;jeonse rỗng&#x27; (깡통전세) và sang nhượng trái phép. Học cách kiểm tra Sổ đăng ký bất động sản (등기부등본) và tỷ lệ nợ tòa nhà.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="guides/preventing-jeonse-scams.html" class="text-xs font-bold text-rose-800 hover:text-rose-950 flex items-center space-x-1">
+              <span data-i18n="btnReadArticle">Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RENTAL COST CALCULATOR -->
+  <section id="calculator" class="py-16 md:py-24 bg-slate-100 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="calcBadge">
+          Công cụ mô phỏng chi phí
+        </span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="calcTitle">
+          Máy tính Tiền mặt Ban đầu &amp; Chi phí Hàng tháng Thực tế
+        </h2>
+        <p class="mt-3 text-base text-slate-600" data-i18n="calcSubtitle">
+          Ước tính số tiền mặt cần sẵn sàng ngày ký hợp đồng/nhận nhà và tổng chi phí sinh hoạt hàng tháng tại Hàn Quốc.
+        </p>
+
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-2">
+          <span class="text-xs font-bold text-slate-500 mr-2" data-i18n="calcHousingTypeLabel">Mẫu nhà gợi ý:</span>
+          <button data-preset="student" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
+            <span data-i18n="presetStudent">One-Room sinh viên (Sinchon/Anam)</span>
+          </button>
+          <button data-preset="officetel" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm ring-2 ring-emerald-600 bg-emerald-50 border-emerald-500 text-emerald-900">
+            <span data-i18n="presetOfficetel">Officetel hiện đại (Gangnam/Mapo)</span>
+          </button>
+          <button data-preset="tworoom" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
+            <span data-i18n="presetTwoRoom">Two-Room rộng rãi (Người đi làm)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 bg-white p-6 md:p-8 rounded-3xl border border-slate-200 shadow-md space-y-6">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcDepositNumber" class="text-sm font-bold text-slate-800" data-i18n="labelDeposit">
+                Tiền đặt cọc (보증금 - KRW)
+              </label>
+              <input type="number" id="calcDepositNumber" min="1000000" max="100000000" step="500000" value="10000000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcDepositRange" min="1000000" max="50000000" step="500000" value="10000000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>1,000,000 ₩</span><span>25,000,000 ₩</span><span>50,000,000 ₩</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcRentNumber" class="text-sm font-bold text-slate-800" data-i18n="labelRent">
+                Tiền thuê hàng tháng (월세 - KRW)
+              </label>
+              <input type="number" id="calcRentNumber" min="200000" max="5000000" step="50000" value="800000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcRentRange" min="200000" max="2500000" step="50000" value="800000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>200,000 ₩</span><span>1,200,000 ₩</span><span>2,500,000 ₩</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcMaintNumber" class="text-sm font-bold text-slate-800" data-i18n="labelMaintenance">
+                Phí quản lý hàng tháng (관리비 - KRW)
+              </label>
+              <input type="number" id="calcMaintNumber" min="0" max="500000" step="10000" value="120000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcMaintRange" min="0" max="300000" step="10000" value="120000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>0 ₩</span><span>150,000 ₩</span><span>300,000 ₩</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3" data-i18n="labelUtilitiesIncluded">
+              Các khoản đã bao gồm trong phí quản lý (Chọn mục có sẵn):
+            </label>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-medium text-slate-700">
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="water" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilWater">Nước sinh hoạt (수도)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="internet" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilInternet">Internet / Wi-Fi</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="cleaning" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilCleaning">Vệ sinh hành lang (청소)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="elevator" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilElevator">Bảo trì thang máy (승강기)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="gas" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilGas">Gas sưởi ấm (도시가스)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="electricity" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilElectricity">Tiền điện (전기)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <div class="flex items-center justify-between mb-2">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="labelRealtorFee">
+                Phí môi giới bất động sản (중개보수)
+              </label>
+              <div class="flex items-center space-x-3 text-xs">
+                <label class="flex items-center space-x-1 cursor-pointer">
+                  <input type="radio" name="realtorMode" id="realtorModeAuto" value="auto" checked class="text-emerald-600">
+                  <span class="font-medium text-slate-700">Tính tự động theo luật</span>
+                </label>
+                <label class="flex items-center space-x-1 cursor-pointer">
+                  <input type="radio" name="realtorMode" id="realtorModeManual" value="manual" class="text-emerald-600">
+                  <span class="font-medium text-slate-700">Nhập thủ công</span>
+                </label>
+              </div>
+            </div>
+            <input type="number" id="manualRealtorFeeInput" disabled placeholder="Nhập số tiền (KRW)"
+              class="w-full text-sm border border-slate-200 rounded-lg p-2 font-mono disabled:bg-slate-50 disabled:text-slate-400">
+            <p class="text-[11px] text-slate-400 mt-1" data-i18n="realtorAutoNote">
+              Tính tự động theo mức trần luật định Hàn Quốc + 10% thuế VAT
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-6">
+          <div class="p-6 md:p-8 rounded-3xl bg-slate-900 text-white shadow-xl relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-40 h-40 bg-emerald-500/20 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="pb-6 border-b border-slate-800">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400" data-i18n="resultTotalMoveIn">
+                  Tổng tiền mặt cần có khi nhận nhà
+                </span>
+                <i data-lucide="wallet" class="w-5 h-5 text-emerald-400"></i>
+              </div>
+              <div class="mt-2 text-3xl sm:text-4xl font-black text-white font-mono tracking-tight" id="outTotalMoveIn">11,320,000 ₩</div>
+              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMoveInCurrencies">≈ $8,203 · ≈ ¥59,578 · ≈ ¥1,230,434</div>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultTotalMoveInSub">Số tiền cần chuẩn bị ngay trong ngày ký hợp đồng &amp; nhận chìa khóa</p>
+            </div>
+
+            <div class="my-4">
+              <div class="h-2 w-full bg-slate-800 rounded-full overflow-hidden flex">
+                <div id="barDeposit" class="bg-emerald-500 h-full transition-all duration-300" style="width: 85%;"></div>
+                <div id="barRent" class="bg-blue-500 h-full transition-all duration-300" style="width: 10%;"></div>
+                <div id="barOther" class="bg-amber-400 h-full transition-all duration-300" style="width: 5%;"></div>
+              </div>
+              <div class="flex justify-between text-[10px] text-slate-400 mt-1.5">
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-emerald-500 mr-1 inline-block"></span> Tiền cọc</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-blue-500 mr-1 inline-block"></span> Thuê tháng đầu</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-amber-400 mr-1 inline-block"></span> Phí quản lý &amp; môi giới</span>
+              </div>
+            </div>
+
+            <div class="pt-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-blue-400" data-i18n="resultMonthlyTrue">
+                  Chi phí nhà ở thực tế mỗi tháng
+                </span>
+                <i data-lucide="calendar" class="w-5 h-5 text-blue-400"></i>
+              </div>
+              <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono" id="outTrueMonthly">975,000 ₩</div>
+              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMonthlyCurrencies">≈ $706 / month · ≈ ¥5,131 / month · ≈ ¥105,978 / month</div>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultMonthlyTrueSub">Tiền nhà + phí quản lý + ước tính điện/gas chưa bao gồm</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm text-sm space-y-4">
+            <h4 class="font-bold text-slate-900 border-b border-slate-100 pb-2 flex items-center justify-between">
+              <span data-i18n="breakdownTitle">Chi tiết tiền mặt ban đầu</span>
+              <span class="text-xs font-normal text-slate-400" data-i18n="currencyRef">Quy đổi tham khảo:</span>
+            </h4>
+            <div class="space-y-2.5 text-xs">
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemDeposit">Toàn bộ tiền cọc (Hoàn trả khi chuyển đi)</span>
+                <span class="font-mono font-bold text-slate-900" id="outDepositItem">10,000,000 ₩</span>
+              </div>
+              <div class="text-[11px] text-right text-slate-400" id="outDepositCurrency"></div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemFirstRent">Tiền thuê tháng đầu tiên (Trả trước)</span>
+                <span class="font-mono font-bold text-slate-900" id="outFirstRentItem">800,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemFirstMaint">Phí quản lý tháng đầu tiên</span>
+                <span class="font-mono font-bold text-slate-900" id="outFirstMaintItem">120,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <div>
+                  <span data-i18n="itemRealtorFee">Phí môi giới luật định (Đã gồm VAT ước tính)</span>
+                  <div class="text-[10px] text-slate-400" id="outRealtorDetails">0.4% rate, capped</div>
+                </div>
+                <span class="font-mono font-bold text-slate-900" id="outRealtorFeeItem">250,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemMoveInSupplies">Dự phòng dọn dẹp &amp; vật dụng ban đầu</span>
+                <span class="font-mono font-bold text-slate-900" id="outSetupBufferItem">150,000 ₩</span>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 text-xs bg-emerald-50/60 p-3.5 rounded-xl text-emerald-950 space-y-1.5">
+              <div class="font-bold flex items-center space-x-1.5 text-emerald-900">
+                <i data-lucide="lightbulb" class="w-4 h-4 text-emerald-700"></i>
+                <span data-i18n="cultureTipTitle">Mẹo thuê nhà thực tế tại Hàn Quốc:</span>
+              </div>
+              <p class="leading-relaxed" data-i18n="cultureTip1"><strong>Tăng tiền cọc = Giảm tiền thuê tháng:</strong> Tại Hàn Quốc, thêm 10 triệu KRW tiền cọc thường giúp giảm 40.000~50.000 KRW tiền thuê mỗi tháng (전월세 전환율).</p>
+              <p class="leading-relaxed" data-i18n="cultureTip2"><strong>Cẩn thận bẫy phí quản lý cao:</strong> Một số chủ nhà hạ tiền thuê nhưng thu phí quản lý trên 150.000 KRW mà không bao gồm điện nước. Luôn kiểm tra kỹ!</p>
+              <p class="leading-relaxed" data-i18n="cultureTip3"><strong>Điều kiện bảo vệ tiền cọc:</strong> Ngay trong ngày nhận chìa khóa, hãy làm Đăng ký chuyển đến (전입신고) và xin dấu Ngày Xác Định (확정일자) tại trung tâm dân cư.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. RENTAL GUIDES -->
+  <section id="guides" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="guidesBadge">
+            Trung tâm kiến thức chọn lọc
+          </span>
+          <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="guidesTitle">
+            Cẩm nang Thuê nhà &amp; Sinh sống tại Hàn Quốc
+          </h2>
+          <p class="mt-2 text-base text-slate-600 max-w-xl" data-i18n="guidesSubtitle">
+            Các bài hướng dẫn thực tế được kiểm chứng theo pháp luật, viết riêng cho người nước ngoài tại Hàn Quốc.
+          </p>
+        </div>
+
+        <div class="mt-6 md:mt-0 w-full md:w-80 relative">
+          <input type="text" id="guideSearchInput" placeholder="Tìm cẩm nang (vd: tiền cọc, lừa đảo, ARC, officetel)..." data-i18n-placeholder="searchPlaceholder"
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 shadow-sm">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5"></i>
+        </div>
+      </div>
+
+      <div class="flex items-center space-x-2 overflow-x-auto pb-4 mb-8 text-xs sm:text-sm font-semibold border-b border-slate-100">
+        <button data-category="all" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-slate-900 text-white transition-all shadow-sm" data-i18n="tabAll">Tất cả</button>
+        <button data-category="finding" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabFinding">Tìm nhà cơ bản</button>
+        <button data-category="lease" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLease">Hợp đồng thuê</button>
+        <button data-category="safety" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabSafety">An toàn &amp; Pháp lý</button>
+        <button data-category="living" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLiving">Đời sống Hàn Quốc</button>
+        <button data-category="chinese" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-rose-700 hover:bg-rose-50 transition-all" data-i18n="tabChinese">Cẩm nang du học sinh</button>
+      </div>
+
+      <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-emerald-600 to-cyan-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>5 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-11-26 · Min-jun Kim</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Special Clauses</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Contract</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Protection</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/essential-lease-special-clauses.html" class="hover:underline">5 điều khoản đặc biệt (특약사항) bắt buộc phải có trong hợp đồng thuê nhà Hàn Quốc</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Mẫu hợp đồng thuê chuẩn ở Hàn Quốc không tự động bảo vệ bạn khỏi chi phí sửa chữa bất ngờ hay chậm trả cọc. Hãy thêm 5 điều khoản này trước khi ký.
+              </p>
+            </div>
+            <a href="guides/essential-lease-special-clauses.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-blue-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                finding
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-15 · Min-jun Kim &amp; Sarah Jenkins</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Housing Types</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#One-Room</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Officetel</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/finding-housing-types.html" class="hover:underline">One-Room vs. Officetel vs. Villa: Loại hình nhà ở nào ở Hàn Quốc phù hợp nhất với bạn?</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Từ phòng studio sinh viên nhỏ gọn đến cao ốc Officetel đầy đủ tiện ích, bài viết phân tích chi tiết diện tích, phí quản lý và khả năng cách âm.
+              </p>
+            </div>
+            <a href="guides/finding-housing-types.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-emerald-600 to-teal-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                finding
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>7 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-10 · Eun-ji Park</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Seoul Districts</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Student Areas</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Subway Line 2</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/finding-neighborhoods-seoul.html" class="hover:underline">Bản đồ thuê nhà tại Seoul cho du học sinh và người nước ngoài</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Từ khu Sinchon/Hongdae sôi động gần ĐH Yonsei, Ewha đến Anam gần ĐH Korea hay khu tài chính Gangnam—tìm khu vực phù hợp nhất với bạn.
+              </p>
+            </div>
+            <a href="guides/finding-neighborhoods-seoul.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-amber-600 to-rose-700 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>8 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-08 · Daniel Cho, Esq.</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Wolse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Key Money</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/jeonse-vs-wolse-guide.html" class="hover:underline">Jeonse vs. Wolse: Giải mã hệ thống thuê nhà đặt cọc độc đáo của Hàn Quốc</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Vì sao chủ nhà Hàn Quốc yêu cầu tiền cọc hàng chục nghìn USD để miễn tiền thuê tháng? Hiểu rõ cơ chế Jeonse và lý do người nước ngoài nên cẩn trọng.
+              </p>
+            </div>
+            <a href="guides/jeonse-vs-wolse-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-cyan-600 to-blue-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>5 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-05 · Korea Rent Wiki Team</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#ARC</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Passport Signing</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Immigration</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/essential-documents-arc-timing.html" class="hover:underline">Ký hợp đồng thuê nhà cho người nước ngoài: Giấy tờ cần thiết &amp; thời điểm làm ARC</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Bạn có thể ký hợp đồng thuê trước khi có thẻ cư trú ARC không? Hoàn toàn được bằng hộ chiếu! Xem ngay quy trình và giấy tờ cần chuẩn bị.
+              </p>
+            </div>
+            <a href="guides/essential-documents-arc-timing.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-red-600 to-rose-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                safety
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>9 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-01 · SafeRent Korea Taskforce</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Scam Prevention</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Registry Check</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Due Diligence</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/preventing-jeonse-scams.html" class="hover:underline">Phòng tránh lừa đảo Jeonse (깡통전세): 5 bước kiểm tra bắt buộc trước khi chuyển cọc</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Bảo vệ tiền tiết kiệm của bạn: học cách kiểm tra Sổ đăng ký bất động sản (등기부등본) và phát hiện sang nhượng trái phép.
+              </p>
+            </div>
+            <a href="guides/preventing-jeonse-scams.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-teal-600 to-emerald-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                safety
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-25 · Min-jun Kim</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Fixed Date</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonip Singo</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Priority</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/fixed-date-and-address-registration.html" class="hover:underline">Hướng dẫn từng bước: Xin dấu 확정일자 (Ngày Xác Định) và đăng ký cư trú 전입신고</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Hai thủ tục hành chính quan trọng nhất trong ngày nhận nhà để xác lập quyền ưu tiên hoàn trả tiền cọc theo luật Hàn Quốc.
+              </p>
+            </div>
+            <a href="guides/fixed-date-and-address-registration.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-sky-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                living
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>7 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-18 · Hannah Lee</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Trash Separation</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Utility Bills</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Internet</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/living-bills-trash-wifi.html" class="hover:underline">Sống tại Hàn Quốc 101: Phân loại rác, đóng hóa đơn điện nước và lắp Wi-Fi</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Vứt rác sai túi quy định có thể bị phạt trên 100.000 KRW. Nắm vững cách mua túi rác theo quận, thanh toán hóa đơn và lắp mạng nhanh chóng.
+              </p>
+            </div>
+            <a href="guides/living-bills-trash-wifi.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-rose-600 to-amber-700 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                chinese
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>10 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-12 · 在韩留学生法律互助组</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#留学生专区</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#避坑指南</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#二房东防骗</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/chinese-student-rental-survival-guide.html" class="hover:underline">Cẩm nang sinh tồn thuê nhà Hàn Quốc cho du học sinh quốc tế</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Hướng dẫn toàn diện cho du học sinh quốc tế: tránh sang phòng trái phép, kiểm tra sổ đăng ký nhà và đảm bảo nhận lại đủ tiền cọc.
+              </p>
+            </div>
+            <a href="guides/chinese-student-rental-survival-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-purple-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 phút đọc</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-10 · Daniel Cho, Esq.</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Realtor Commission</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Legal Cap</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#VAT</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/realtor-fees-and-commission-guide.html" class="hover:underline">Phí môi giới bất động sản ở Hàn Quốc: Mức trần luật định, VAT và cách tránh bị thu quá</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                Phí môi giới tại Hàn Quốc bị giới hạn theo biểu phí pháp luật. Tìm hiểu công thức tính giá trị quy đổi để không bao giờ bị thu vượt mức.
+              </p>
+            </div>
+            <a href="guides/realtor-fees-and-commission-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>Đọc toàn bộ bài viết</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 p-6 rounded-2xl bg-slate-50 border border-slate-200">
+        <h3 class="text-sm font-extrabold text-slate-900 uppercase tracking-wider mb-3">
+          Danh mục Toàn bộ Cẩm nang (10 Guides)
+        </h3>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-700">
+          <li><a href="guides/essential-lease-special-clauses.html" class="hover:text-emerald-700 hover:underline">1. 5 điều khoản đặc biệt (특약사항) bắt buộc phải có trong hợp đồng thuê nhà Hàn Quốc</a></li>
+          <li><a href="guides/finding-housing-types.html" class="hover:text-emerald-700 hover:underline">2. One-Room vs. Officetel vs. Villa: Loại hình nhà ở nào ở Hàn Quốc phù hợp nhất với bạn?</a></li>
+          <li><a href="guides/finding-neighborhoods-seoul.html" class="hover:text-emerald-700 hover:underline">3. Bản đồ thuê nhà tại Seoul cho du học sinh và người nước ngoài</a></li>
+          <li><a href="guides/jeonse-vs-wolse-guide.html" class="hover:text-emerald-700 hover:underline">4. Jeonse vs. Wolse: Giải mã hệ thống thuê nhà đặt cọc độc đáo của Hàn Quốc</a></li>
+          <li><a href="guides/essential-documents-arc-timing.html" class="hover:text-emerald-700 hover:underline">5. Ký hợp đồng thuê nhà cho người nước ngoài: Giấy tờ cần thiết &amp; thời điểm làm ARC</a></li>
+          <li><a href="guides/preventing-jeonse-scams.html" class="hover:text-emerald-700 hover:underline">6. Phòng tránh lừa đảo Jeonse (깡통전세): 5 bước kiểm tra bắt buộc trước khi chuyển cọc</a></li>
+          <li><a href="guides/fixed-date-and-address-registration.html" class="hover:text-emerald-700 hover:underline">7. Hướng dẫn từng bước: Xin dấu 확정일자 (Ngày Xác Định) và đăng ký cư trú 전입신고</a></li>
+          <li><a href="guides/living-bills-trash-wifi.html" class="hover:text-emerald-700 hover:underline">8. Sống tại Hàn Quốc 101: Phân loại rác, đóng hóa đơn điện nước và lắp Wi-Fi</a></li>
+          <li><a href="guides/chinese-student-rental-survival-guide.html" class="hover:text-emerald-700 hover:underline">9. Cẩm nang sinh tồn thuê nhà Hàn Quốc cho du học sinh quốc tế</a></li>
+          <li><a href="guides/realtor-fees-and-commission-guide.html" class="hover:text-emerald-700 hover:underline">10. Phí môi giới bất động sản ở Hàn Quốc: Mức trần luật định, VAT và cách tránh bị thu quá</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ABOUT & FAQ ACCORDION -->
+  <section id="about" class="py-16 md:py-24 bg-white border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-16 p-8 rounded-3xl bg-slate-50 border border-slate-200">
+        <h3 class="text-2xl font-extrabold text-slate-900 mb-4" data-i18n="aboutHeading">
+          Giới thiệu Korea Rent Wiki
+        </h3>
+        <p class="text-slate-600 leading-relaxed text-sm md:text-base mb-3" data-i18n="aboutP1">
+          Trang web này là kho lưu trữ thông tin phi lợi nhuận dựa trên kiến thức thực tiễn bất động sản Hàn Quốc, cung cấp thông tin thuê nhà và định cư chính xác cho cư dân nước ngoài.
+        </p>
+        <p class="text-slate-600 leading-relaxed text-sm md:text-base" data-i18n="aboutP2">
+          Toàn bộ nội dung được kiểm chứng theo Luật Bảo vệ Thuê nhà Hàn Quốc và quy trình hành chính chính thức.
+        </p>
+      </div>
+
+      <div class="text-center mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="faqBadge">
+          Giải đáp rõ ràng
+        </span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="faqTitle">
+          Câu hỏi thường gặp (FAQ) &amp; Giới thiệu
+        </h2>
+        <p class="mt-2 text-base text-slate-600" data-i18n="faqSubtitle">
+          Những kiến thức bắt buộc phải biết để thuê nhà hợp pháp và an toàn tại Hàn Quốc.
+        </p>
+      </div>
+
+      <div id="faqContainer" class="space-y-4">
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(0)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Tôi có thể ký hợp đồng thuê nhà hợp pháp trước khi nhận Thẻ cư trú người nước ngoài (ARC) không?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>Có, hoàn toàn hợp pháp.</strong> Theo Bộ luật Dân sự và Luật Bảo vệ Thuê nhà Hàn Quốc, người nước ngoài có thể ký hợp đồng thuê nhà chính thức bằng số hộ chiếu còn hiệu lực. Sau khi nhận thẻ cư trú ARC (thường sau 3–4 tuần nhập cảnh), bạn chỉ cần đến trung tâm dân cư địa phương để cập nhật đăng ký nơi cư trú.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Sự khác biệt chính giữa Jeonse (전세) và Wolse (월세) là gì? Hình thức nào an toàn hơn cho người nước ngoài?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>Wolse (월세)</strong> là thuê trả theo tháng kèm tiền cọc vừa phải (thường 5–20 triệu KRW), và tiền cọc được hoàn lại khi hết hạn hợp đồng.<br><br><strong>Jeonse (전세)</strong> yêu cầu đặt cọc một khoản tiền rất lớn (50%–80% giá trị nhà, thường 150–300+ triệu KRW) để không phải trả tiền thuê hàng tháng. Với du học sinh và người lao động nước ngoài, <strong>Wolse được khuyến nghị mạnh mẽ</strong> để tránh rủi ro lừa đảo 'jeonse rỗng' (깡통전세).</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">&#x27;Ngày Xác Định&#x27; (확정일자) là gì và tại sao phải làm ngay trong ngày chuyển vào?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">Ngày Xác Định (확정일자) là con dấu ngày chính thức do Trung tâm Dân cư (주민센터) đóng lên bản gốc hợp đồng thuê. Kết hợp với việc nhận nhà thực tế và đăng ký cư trú, nó tạo lập <strong>Quyền ưu tiên hoàn trả (우선변제권)</strong> nếu chủ nhà vỡ nợ và tài sản bị đấu giá.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Phí quản lý hàng tháng (관리비) thường bao gồm những khoản nào?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">Với phòng <strong>One-Room</strong> sinh viên, phí quản lý (30.000~60.000 KRW) thường bao gồm vệ sinh chung, tiền nước và Wi-Fi tòa nhà. Còn ở <strong>Officetel</strong>, phí quản lý (100.000~200.000 KRW) trả cho bảo vệ 24/7 và thang máy, còn điện, nước và gas sưởi sẽ tính riêng theo đồng hồ.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(4)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Làm sao để tự bảo vệ khỏi lừa đảo &#x27;Can-Jeonse&#x27; (깡통전세) và mất tiền cọc?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">1) Luôn kiểm tra Sổ đăng ký bất động sản (등기부등본) cấp mới ngay trong sáng ngày ký hợp đồng và ngày chuyển tiền.<br>2) Tên chủ tài khoản nhận cọc phải khớp 100% với tên chủ sở hữu ở mục Gap-gu (갑구).<br>3) Không ký hợp đồng sang nhượng (전대차) thiếu sự đồng ý bằng văn bản của chủ nhà.<br>4) Xin dấu Ngày Xác Định (확정일자) ngay ngày đầu tiên.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(5)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Phí môi giới bất động sản tiêu chuẩn theo luật ở Hàn Quốc là bao nhiêu?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">Phí môi giới tại Hàn Quốc bị giới hạn chặt bởi Bộ Đất đai & Giao thông. Với giá trị quy đổi [Tiền cọc + (Tiền thuê × 70 hoặc 100)] dưới 50 triệu KRW, mức trần là 200.000 KRW; từ 50 đến dưới 100 triệu KRW, mức trần là 300.000 KRW. Hãy dùng máy tính phía trên để xem mức chính xác!</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(6)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Tôi có thể thương lượng tăng tiền cọc để giảm tiền thuê tháng với chủ nhà không?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>Hoàn toàn có thể!</strong> Theo thông lệ quy đổi tại Hàn Quốc (전월세 전환율), đặt cọc thêm 10 triệu KRW thường giúp giảm 40.000~50.000 KRW tiền thuê mỗi tháng. Nếu chuyển vào sớm hoặc ký hợp đồng 2 năm, chủ nhà cũng thường đồng ý giảm nhẹ tiền thuê.</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(7)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Tôi nên làm gì nếu chủ nhà trì hoãn hoặc từ chối trả tiền cọc khi hết hợp đồng?</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">1) Thông báo bằng văn bản (KakaoTalk, SMS hoặc thư bảo đảm) ít nhất 2 tháng trước khi hết hạn hợp đồng.<br>2) Nếu chủ nhà chậm trả cọc, tuyệt đối không chuyển đăng ký cư trú đi nơi khác trước khi nộp đơn xin <strong>Lệnh đăng ký quyền thuê (임차권등기명령)</strong> tại tòa án địa phương để bảo vệ quyền ưu tiên đòi cọc và lãi chậm trả.</div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center space-x-2 text-white font-extrabold text-lg">
+            <div class="w-8 h-8 rounded-lg bg-emerald-800 flex items-center justify-center text-white">
+              <i data-lucide="home" class="w-4 h-4"></i>
+            </div>
+            <span data-i18n="brandName">Korea Rent Wiki</span>
+          </div>
+          <p class="max-w-md text-slate-400 leading-relaxed" data-i18n="footerDisclaimer">
+            Miễn trừ trách nhiệm: Korea Rent Wiki là kho thông tin phi lợi nhuận dựa trên Luật Bảo vệ Thuê nhà Hàn Quốc và thủ tục hành chính chính thức. Chúng tôi không cung cấp dịch vụ môi giới hoặc tư vấn pháp lý cá nhân.
+          </p>
+        </div>
+
+        <div class="space-y-3">
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="quickLinks">Điều hướng nhanh</h5>
+          <ul class="space-y-2">
+            <li><a href="#hero" class="hover:text-white transition-colors" data-i18n="navHome">Trang chủ</a></li>
+            <li><a href="#calculator" class="hover:text-white transition-colors" data-i18n="navCalculator">Tính chi phí thuê nhà</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="navGuides">Cẩm nang thuê nhà</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="navFaq">Giới thiệu &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="footerPolicies">Chính sách &amp; Pháp lý</h5>
+          <ul class="space-y-2">
+            <li><a href="../privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">Chính sách bảo mật</a></li>
+            <li><a href="../terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">Điều khoản &amp; Miễn trừ</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="aboutHeading">Giới thiệu Korea Rent Wiki</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="tabSafety">An toàn &amp; Pháp lý</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-i18n="footerCopyright">© 2026 Korea Rent Wiki. Đã đăng ký bản quyền. Xây dựng dành cho cộng đồng người nước ngoài tại Hàn Quốc.</p>
+        <div class="flex items-center space-x-4">
+          <a href="../privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">Chính sách bảo mật</a>
+          <span>·</span>
+          <a href="../terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">Điều khoản &amp; Miễn trừ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: FULL ARTICLE READER -->
+  <div id="articleModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden overflow-y-auto">
+    <div class="min-h-screen px-4 py-8 flex items-center justify-center">
+      <div class="relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200">
+        <div id="articleModalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/i18n.js?v=20261129b"></script>
+  <script src="../js/articles.js?v=20261129b"></script>
+  <script src="../js/calculator.js?v=20261129b"></script>
+  <script src="../js/app.js?v=20261129b"></script>
+</body>
+</html>

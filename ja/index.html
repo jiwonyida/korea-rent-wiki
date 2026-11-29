@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="ja" data-page-lang="ja" data-base-depth="1" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>韓国賃貸ウィキ (Korea Rent Wiki) | 在韓外国人向け韓国住まい・賃貸ガイド</title>
+  <meta name="description" content="韓国の住宅賃貸借保護法および公式行政手続きに基づき検証した在韓外国人向けの非営利賃貸情報アーカイブと初期費用計算機。">
+  <link rel="canonical" href="https://korearentwiki.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://korearentwiki.com/">
+  <link rel="alternate" hreflang="en" href="https://korearentwiki.com/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://korearentwiki.com/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://korearentwiki.com/zh-tw/">
+  <link rel="alternate" hreflang="ja" href="https://korearentwiki.com/ja/">
+  <link rel="alternate" hreflang="vi" href="https://korearentwiki.com/vi/">
+  <link rel="alternate" hreflang="th" href="https://korearentwiki.com/th/">
+  <link rel="alternate" hreflang="x-default" href="https://korearentwiki.com/">
+  <meta name="naver-site-verification" content="f2b8e55d4c7ce2a207bc5b00bd3d2e945d7a438f" />
+
+  <!-- OpenGraph / Social Meta -->
+  <meta property="og:title" content="韓国賃貸ウィキ (Korea Rent Wiki) - 韓国賃貸＆定着ガイド">
+  <meta property="og:description" content="韓国のウォルセ・チョンセ初期費用や法定仲介手数料の試算、確定日付・転入届のやり方をわかりやすく解説。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://korearentwiki.com/ja/">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d',
+            },
+            navy: {
+              800: '#0f172a',
+              900: '#0a0f1d',
+              950: '#060a14',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="../styles.css?v=20261129b">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+  <!-- 1. NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#hero" class="flex items-center space-x-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-emerald-800 to-teal-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+          <i data-lucide="home" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <span class="block text-xl font-extrabold text-slate-900 tracking-tight leading-none" data-i18n="brandName">
+            韓国賃貸ウィキ
+          </span>
+          <span class="block text-xs text-slate-500 font-medium mt-1" data-i18n="brandSubtitle">
+            在韓外国人のための韓国賃貸情報＆定着ガイド非営利アーカイブ
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+        <a href="#hero" class="hover:text-emerald-700 transition-colors" data-i18n="navHome">ホーム</a>
+        <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">初期費用計算機</a>
+        <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">賃貸ガイド</a>
+        <a href="#about" class="hover:text-emerald-700 transition-colors" data-i18n="navFaq">紹介＆FAQ</a>
+      </nav>
+
+      <!-- Desktop Language Switcher -->
+      <div class="hidden md:flex items-center space-x-4">
+        <div class="relative">
+          <button
+            id="langDropdownBtn"
+            class="flex items-center space-x-2 px-3.5 py-2 rounded-xl border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 transition-all shadow-sm">
+            <span id="currentLangFlag">🇯🇵</span>
+            <span id="currentLangLabel">日本語</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </button>
+
+          <div
+            id="langDropdownMenu"
+            class="absolute right-0 mt-2 w-44 bg-white border border-slate-200 rounded-2xl shadow-xl py-2 hidden z-50 text-xs font-semibold">
+            <a href="../index.html" data-lang="ko" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇰🇷</span>
+              <span>한국어</span>
+            </a>
+            <a href="../en/index.html" data-lang="en" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇺🇸</span>
+              <span>English</span>
+            </a>
+            <a href="../zh/index.html" data-lang="zh" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇨🇳</span>
+              <span>简体中文</span>
+            </a>
+            <a href="../zh-tw/index.html" data-lang="zh-tw" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇹🇼</span>
+              <span>繁體中文</span>
+            </a>
+            <a href="../ja/index.html" data-lang="ja" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇯🇵</span>
+              <span>日本語</span>
+            </a>
+            <a href="../vi/index.html" data-lang="vi" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇻🇳</span>
+              <span>Tiếng Việt</span>
+            </a>
+            <a href="../th/index.html" data-lang="th" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇹🇭</span>
+              <span>ภาษาไทย</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu & Language Selector -->
+      <div class="md:hidden flex items-center space-x-2">
+        <select
+          id="mobileLangSelect"
+          aria-label="Language"
+          class="px-2 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-bold text-slate-700 focus:outline-none">
+          <option value="ko">🇰🇷 KO</option>
+          <option value="en">🇺🇸 EN</option>
+          <option value="zh">🇨🇳 简体</option>
+          <option value="zh-tw">🇹🇼 繁體</option>
+          <option value="ja" selected>🇯🇵 日本語</option>
+          <option value="vi">🇻🇳 VI</option>
+          <option value="th">🇹🇭 ไทย</option>
+        </select>
+        <button
+          id="mobileMenuOpenBtn"
+          aria-label="Menu"
+          class="p-2 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobileMenuDrawer" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden">
+    <div class="absolute right-0 top-0 bottom-0 w-3/4 max-w-xs bg-white p-6 shadow-2xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-slate-100">
+          <span class="font-extrabold text-slate-900 text-lg">Menu</span>
+          <button id="mobileMenuCloseBtn" class="p-2 text-slate-400 hover:text-slate-700">
+            <i data-lucide="x" class="w-6 h-6"></i>
+          </button>
+        </div>
+        <div class="flex flex-col space-y-4 mt-6 text-base font-semibold text-slate-700">
+          <a href="#hero" class="mobile-nav-link hover:text-emerald-700" data-i18n="navHome">ホーム</a>
+          <a href="#calculator" class="mobile-nav-link hover:text-emerald-700" data-i18n="navCalculator">初期費用計算機</a>
+          <a href="#guides" class="mobile-nav-link hover:text-emerald-700" data-i18n="navGuides">賃貸ガイド</a>
+          <a href="#about" class="mobile-nav-link hover:text-emerald-700" data-i18n="navFaq">紹介＆FAQ</a>
+        </div>
+      </div>
+      <div>
+        <a
+          href="#guides"
+          class="mobile-nav-link block w-full py-3 text-center rounded-xl bg-emerald-700 text-white font-bold text-sm shadow-md"
+          data-i18n="btnHeroGuides">
+          賃貸ガイドを見る
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. HERO SECTION -->
+  <section id="hero" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden bg-gradient-to-b from-white via-slate-50 to-slate-100">
+    <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-50 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-emerald-100/70 border border-emerald-200 text-emerald-900 text-xs font-bold tracking-wide uppercase mb-6 shadow-sm">
+        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-700"></i>
+        <span data-i18n="heroBadge">2026 在韓外国人向け公式賃貸コンパス</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight max-w-4xl mx-auto" data-i18n="heroTitle">
+        韓国で安心して暮らせる家を、確かな知識で見つけよう。
+      </h1>
+
+      <p class="mt-4 text-xl sm:text-2xl font-semibold text-slate-700 max-w-3xl mx-auto" data-i18n="heroSubtitle">
+        チョンセ・ウォルセの仕組みや初期費用を正しく把握し、安心して契約に備えましょう。
+      </p>
+
+      <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="heroDescription">
+        韓国の不動産実務知識と住宅賃貸借保護法・公式行政手続きを基準に検証した、在韓外国人向けの非営利情報アーカイブです。
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="#guides"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center space-x-2">
+          <i data-lucide="book-open" class="w-5 h-5"></i>
+          <span data-i18n="btnHeroGuides">賃貸ガイドを見る</span>
+        </a>
+        <a
+          href="#calculator"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-bold text-sm sm:text-base shadow-sm hover:shadow transition-all flex items-center justify-center space-x-2">
+          <i data-lucide="calculator" class="w-5 h-5 text-emerald-700"></i>
+          <span data-i18n="btnHeroCalculator">初期費用を試算する</span>
+        </a>
+      </div>
+
+      <div class="mt-14 pt-10 border-t border-slate-200 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="globe" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">7 Languages</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statStudents">韓国語 · EN · 簡体 · 繁体 · 日本語 · ベトナム語 · タイ語</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="file-check" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">10 Guides</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statGuides">法令に基づく検証済みガイド</p>
+          </div>
+        </div>
+        <div class="flex items-center justify-center space-x-3 text-left">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-700"></i>
+          </div>
+          <div>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">100%</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statTransparency">非営利 · 100% 無料公開情報</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. THREE CORE DIFFERENTIATORS -->
+  <section class="py-16 md:py-24 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight" data-i18n="diffTitle">
+          韓国の賃貸が外国人にとって難しい理由と、私たちのサポート
+        </h2>
+        <p class="mt-4 text-base md:text-lg text-slate-600" data-i18n="diffSubtitle">
+          機械翻訳だけでは分からない、韓国特有の高額保証金制度や法的保護手続きを分かりやすく解説。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="coins" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 uppercase tracking-wide mb-3" data-i18n="diff1Tag">
+              透明な予算設計
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff1Title">
+              真の費用を徹底シミュレーション (True Cost)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff1Desc">
+              韓国の保証金（ポジュングム）は数百万円単位と高額です。契約時に今すぐ必要な総現金、管理費の罠、光熱費の隠れた負担まで入居前に明確にします。
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="#calculator" class="text-xs font-bold text-emerald-800 hover:text-emerald-950 flex items-center space-x-1">
+              <span data-i18n="btnHeroCalculator">初期費用を試算する</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="stamp" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-900 uppercase tracking-wide mb-3" data-i18n="diff2Tag">
+              保証金の優先弁済権
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff2Title">
+              外国人フレンドリーな契約手続き (Legal Protection)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff2Desc">
+              外国人登録証（ARC）受け取り前でもパスポートで安全に契約する方法、入居当日に保証金を保護する「確定日付（ファクチョンイルチャ）」と「転入届」を完全サポート。
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="guides/fixed-date-and-address-registration.html" class="text-xs font-bold text-blue-800 hover:text-blue-950 flex items-center space-x-1">
+              <span data-i18n="btnReadArticle">記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="shield-alert" class="w-7 h-7"></i>
+            </div>
+            <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-rose-100 text-rose-900 uppercase tracking-wide mb-3" data-i18n="diff3Tag">
+              安心点検チェックリスト
+            </span>
+            <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff3Title">
+              詐欺・カンチョンセ防止 (Scam Prevention)
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff3Desc">
+              大切な保証金を守るため、不動産登記簿謄本（トゥンギブドゥンボン）の抵当権確認法や、無断転貸（二重契約）を防ぐリスクチェックリストを提供します。
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/60">
+            <a href="guides/preventing-jeonse-scams.html" class="text-xs font-bold text-rose-800 hover:text-rose-950 flex items-center space-x-1">
+              <span data-i18n="btnReadArticle">記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RENTAL COST CALCULATOR -->
+  <section id="calculator" class="py-16 md:py-24 bg-slate-100 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="calcBadge">
+          核心インタラクティブツール
+        </span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="calcTitle">
+          初期費用＆実質月額コスト計算機
+        </h2>
+        <p class="mt-3 text-base text-slate-600" data-i18n="calcSubtitle">
+          韓国でお部屋を契約・入居する際に必要なまとまった初期費用と、毎月の真の固定費を試算します。
+        </p>
+
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-2">
+          <span class="text-xs font-bold text-slate-500 mr-2" data-i18n="calcHousingTypeLabel">おすすめ物件プリセット：</span>
+          <button data-preset="student" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
+            <span data-i18n="presetStudent">大学街の学生ワンルーム (新村/安岩など)</span>
+          </button>
+          <button data-preset="officetel" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm ring-2 ring-emerald-600 bg-emerald-50 border-emerald-500 text-emerald-900">
+            <span data-i18n="presetOfficetel">駅近モダンオフィステル (江南/麻浦)</span>
+          </button>
+          <button data-preset="tworoom" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
+            <span data-i18n="presetTwoRoom">広々ツールーム (社会人/ルームシェア)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 bg-white p-6 md:p-8 rounded-3xl border border-slate-200 shadow-md space-y-6">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcDepositNumber" class="text-sm font-bold text-slate-800" data-i18n="labelDeposit">
+                保証金 (보증금 - ウォン KRW)
+              </label>
+              <input type="number" id="calcDepositNumber" min="1000000" max="100000000" step="500000" value="10000000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcDepositRange" min="1000000" max="50000000" step="500000" value="10000000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>1,000,000 ₩</span><span>25,000,000 ₩</span><span>50,000,000 ₩</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcRentNumber" class="text-sm font-bold text-slate-800" data-i18n="labelRent">
+                家賃 (월세 - ウォン KRW)
+              </label>
+              <input type="number" id="calcRentNumber" min="200000" max="5000000" step="50000" value="800000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcRentRange" min="200000" max="2500000" step="50000" value="800000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>200,000 ₩</span><span>1,200,000 ₩</span><span>2,500,000 ₩</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="calcMaintNumber" class="text-sm font-bold text-slate-800" data-i18n="labelMaintenance">
+                月額管理費 (관리비 - ウォン KRW)
+              </label>
+              <input type="number" id="calcMaintNumber" min="0" max="500000" step="10000" value="120000"
+                class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <input type="range" id="calcMaintRange" min="0" max="300000" step="10000" value="120000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
+              <span>0 ₩</span><span>150,000 ₩</span><span>300,000 ₩</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3" data-i18n="labelUtilitiesIncluded">
+              管理費に含まれている項目（該当をチェック）：
+            </label>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-medium text-slate-700">
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="water" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilWater">水道代 (수도)</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="internet" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilInternet">インターネット/Wi-Fi</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="cleaning" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilCleaning">共用部清掃費</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="elevator" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilElevator">エレベーター保守費</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="gas" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilGas">オンドル/都市ガス</span>
+              </label>
+              <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
+                <input type="checkbox" data-util="electricity" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
+                <span data-i18n="utilElectricity">電気代 (전기)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <div class="flex items-center justify-between mb-2">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="labelRealtorFee">
+                不動産仲介手数料 (중개보수)
+              </label>
+              <div class="flex items-center space-x-3 text-xs">
+                <label class="flex items-center space-x-1 cursor-pointer">
+                  <input type="radio" name="realtorMode" id="realtorModeAuto" value="auto" checked class="text-emerald-600">
+                  <span class="font-medium text-slate-700">法定自動計算</span>
+                </label>
+                <label class="flex items-center space-x-1 cursor-pointer">
+                  <input type="radio" name="realtorMode" id="realtorModeManual" value="manual" class="text-emerald-600">
+                  <span class="font-medium text-slate-700">直接入力</span>
+                </label>
+              </div>
+            </div>
+            <input type="number" id="manualRealtorFeeInput" disabled placeholder="金額を入力（ウォン）"
+              class="w-full text-sm border border-slate-200 rounded-lg p-2 font-mono disabled:bg-slate-50 disabled:text-slate-400">
+            <p class="text-[11px] text-slate-400 mt-1" data-i18n="realtorAutoNote">
+              韓国国土交通省の公式法定上限料率 ＋ 10%付加価値税で自動計算
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-6">
+          <div class="p-6 md:p-8 rounded-3xl bg-slate-900 text-white shadow-xl relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-40 h-40 bg-emerald-500/20 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="pb-6 border-b border-slate-800">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400" data-i18n="resultTotalMoveIn">
+                  契約・入居時にすぐ必要な総初期費用
+                </span>
+                <i data-lucide="wallet" class="w-5 h-5 text-emerald-400"></i>
+              </div>
+              <div class="mt-2 text-3xl sm:text-4xl font-black text-white font-mono tracking-tight" id="outTotalMoveIn">11,320,000 ₩</div>
+              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMoveInCurrencies">≈ $8,203 · ≈ ¥59,578 · ≈ ¥1,230,434</div>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultTotalMoveInSub">契約金および残金決済日までに準備すべき手元現金</p>
+            </div>
+
+            <div class="my-4">
+              <div class="h-2 w-full bg-slate-800 rounded-full overflow-hidden flex">
+                <div id="barDeposit" class="bg-emerald-500 h-full transition-all duration-300" style="width: 85%;"></div>
+                <div id="barRent" class="bg-blue-500 h-full transition-all duration-300" style="width: 10%;"></div>
+                <div id="barOther" class="bg-amber-400 h-full transition-all duration-300" style="width: 5%;"></div>
+              </div>
+              <div class="flex justify-between text-[10px] text-slate-400 mt-1.5">
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-emerald-500 mr-1 inline-block"></span> 保証金</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-blue-500 mr-1 inline-block"></span> 初月家賃</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-amber-400 mr-1 inline-block"></span> 管理費・手数料</span>
+              </div>
+            </div>
+
+            <div class="pt-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-blue-400" data-i18n="resultMonthlyTrue">
+                  毎月の実質的な住居維持費
+                </span>
+                <i data-lucide="calendar" class="w-5 h-5 text-blue-400"></i>
+              </div>
+              <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono" id="outTrueMonthly">975,000 ₩</div>
+              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMonthlyCurrencies">≈ $706 / month · ≈ ¥5,131 / month · ≈ ¥105,978 / month</div>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultMonthlyTrueSub">家賃 ＋ 実質管理費 ＋ 未含有光熱費の想定額</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm text-sm space-y-4">
+            <h4 class="font-bold text-slate-900 border-b border-slate-100 pb-2 flex items-center justify-between">
+              <span data-i18n="breakdownTitle">初期費用の内訳明細 (Move-in Cash)</span>
+              <span class="text-xs font-normal text-slate-400" data-i18n="currencyRef">為替換算の目安（参考）：</span>
+            </h4>
+            <div class="space-y-2.5 text-xs">
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemDeposit">保証金全額 (退去時に原則全額返還)</span>
+                <span class="font-mono font-bold text-slate-900" id="outDepositItem">10,000,000 ₩</span>
+              </div>
+              <div class="text-[11px] text-right text-slate-400" id="outDepositCurrency"></div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemFirstRent">初月家賃 (韓国では前払いが通例)</span>
+                <span class="font-mono font-bold text-slate-900" id="outFirstRentItem">800,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemFirstMaint">初月管理費</span>
+                <span class="font-mono font-bold text-slate-900" id="outFirstMaintItem">120,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <div>
+                  <span data-i18n="itemRealtorFee">法定不動産仲介手数料 (税込概算)</span>
+                  <div class="text-[10px] text-slate-400" id="outRealtorDetails">0.4% rate, capped</div>
+                </div>
+                <span class="font-mono font-bold text-slate-900" id="outRealtorFeeItem">250,000 ₩</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-600">
+                <span data-i18n="itemMoveInSupplies">入居時清掃・生活立ち上げ準備金</span>
+                <span class="font-mono font-bold text-slate-900" id="outSetupBufferItem">150,000 ₩</span>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 text-xs bg-emerald-50/60 p-3.5 rounded-xl text-emerald-950 space-y-1.5">
+              <div class="font-bold flex items-center space-x-1.5 text-emerald-900">
+                <i data-lucide="lightbulb" class="w-4 h-4 text-emerald-700"></i>
+                <span data-i18n="cultureTipTitle">韓国賃貸カルチャー＆プロのアドバイス：</span>
+              </div>
+              <p class="leading-relaxed" data-i18n="cultureTip1"><strong>保証金を増やせば家賃が安くなる（チョンウォルセ転換率）：</strong> 保証金を1,000万ウォン追加することで、月額家賃を約4〜5万ウォン値引き交渉できる韓国の慣習があります。</p>
+              <p class="leading-relaxed" data-i18n="cultureTip2"><strong>「低家賃・高管理費」の罠に注意：</strong> 家賃を安く見せかけて管理費を15万ウォン以上請求し、水道代すら別途請求する物件があります。必ず含まれる内訳を確認しましょう！</p>
+              <p class="leading-relaxed" data-i18n="cultureTip3"><strong>保証金を保護する絶対条件：</strong> 入居日に鍵を受け取ったら、即日管轄の住民センターで「確定日付（확정일자）」を受け、「転入届」を完了することで優先弁済権が確立します。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. RENTAL GUIDES -->
+  <section id="guides" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="guidesBadge">
+            お役立ちナレッジハブ
+          </span>
+          <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="guidesTitle">
+            韓国賃貸＆生活攻略ガイド
+          </h2>
+          <p class="mt-2 text-base text-slate-600 max-w-xl" data-i18n="guidesSubtitle">
+            法律専門家が監修した、在韓外国人・留学生のための実践的サバイバルガイド。
+          </p>
+        </div>
+
+        <div class="mt-6 md:mt-0 w-full md:w-80 relative">
+          <input type="text" id="guideSearchInput" placeholder="ガイドを検索 (例: 保証金, 詐欺, 登録証, オフィステル)..." data-i18n-placeholder="searchPlaceholder"
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 shadow-sm">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5"></i>
+        </div>
+      </div>
+
+      <div class="flex items-center space-x-2 overflow-x-auto pb-4 mb-8 text-xs sm:text-sm font-semibold border-b border-slate-100">
+        <button data-category="all" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-slate-900 text-white transition-all shadow-sm" data-i18n="tabAll">すべてのガイド</button>
+        <button data-category="finding" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabFinding">部屋探しの基本</button>
+        <button data-category="lease" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLease">賃貸契約の知識</button>
+        <button data-category="safety" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabSafety">法律と安全対策</button>
+        <button data-category="living" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLiving">韓国での生活定着</button>
+        <button data-category="chinese" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-rose-700 hover:bg-rose-50 transition-all" data-i18n="tabChinese">中国語·特化ガイド</button>
+      </div>
+
+      <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-emerald-600 to-cyan-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>5 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-11-26 · Min-jun Kim</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Special Clauses</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Contract</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Protection</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/essential-lease-special-clauses.html" class="hover:underline">韓国の賃貸契約書に必ず入れるべき特約事項（특약사항）5選：敷金と修繕トラブルを防ぐ</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                標準賃貸契約書だけでは退去時の原状回復費用や保証金返還の遅延を防げません。契約前に仲介士へ必ず確認・追加すべき5つの特約事項を紹介します。
+              </p>
+            </div>
+            <a href="guides/essential-lease-special-clauses.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-blue-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                finding
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-15 · Min-jun Kim &amp; Sarah Jenkins</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Housing Types</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#One-Room</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Officetel</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/finding-housing-types.html" class="hover:underline">ワンルーム vs オフィステル vs ヴィラ：あなたに最適な韓国の部屋タイプは？</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                大学街のコスパ重視ワンルームから、駅近オートロック完備のオフィステル、広々としたヴィラまで、保証金・管理費・防音性を徹底比較。
+              </p>
+            </div>
+            <a href="guides/finding-housing-types.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-emerald-600 to-teal-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                finding
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>7 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-10 · Eun-ji Park</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Seoul Districts</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Student Areas</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Subway Line 2</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/finding-neighborhoods-seoul.html" class="hover:underline">ソウルの外国人居住マップ：留学生＆社会人に人気の賃貸エリア徹底解説</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                延世大・梨花女子大の新村・弘大、高麗大周辺の安岩、成均館大の恵化、そしてビジネス街の江南まで、家賃相場と住みやすさを比較。
+              </p>
+            </div>
+            <a href="guides/finding-neighborhoods-seoul.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-amber-600 to-rose-700 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>8 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-08 · Daniel Cho, Esq.</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Wolse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Key Money</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/jeonse-vs-wolse-guide.html" class="hover:underline">チョンセ vs ウォルセ：韓国独自の超高額保証金賃貸システムを完全解剖</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                家賃ゼロで数千万円の保証金を預ける「チョンセ」とは何か？外国人にウォルセ（月払い）を強くおすすめする理由とリスク管理を解説。
+              </p>
+            </div>
+            <a href="guides/jeonse-vs-wolse-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-cyan-600 to-blue-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>5 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-05 · Korea Rent Wiki Team</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#ARC</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Passport Signing</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Immigration</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/essential-documents-arc-timing.html" class="hover:underline">外国人向け賃貸契約完全ガイド：外国人登録証（ARC）受け取り前のパスポート契約法</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                外国人登録証がまだ手元になくてもパスポートだけで正式契約できるのか？答えは「完全に合法」です。具体的な手順とタイムライン。
+              </p>
+            </div>
+            <a href="guides/essential-documents-arc-timing.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-red-600 to-rose-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                safety
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>9 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-01 · SafeRent Korea Taskforce</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Scam Prevention</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Registry Check</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Due Diligence</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/preventing-jeonse-scams.html" class="hover:underline">「カンチョンセ詐欺」を防ぐ：保証金を送金する前に必ず確認すべき5つの防衛策</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                不動産登記簿謄本（カプク・ウルク）の確認方法、建物の担保負債比率の計算式、無断転貸トラブルを防ぐ手順を徹底解説。
+              </p>
+            </div>
+            <a href="guides/preventing-jeonse-scams.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-teal-600 to-emerald-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                safety
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-25 · Min-jun Kim</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Fixed Date</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonip Singo</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Priority</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/fixed-date-and-address-registration.html" class="hover:underline">保証金を守る鉄則：入居当日の「確定日付（ファクチョンイルチャ）」取得と転入届の手順</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                鍵を受け取った当日に住民センターへ行くべき理由。競売時にも保証金を最優先で回収できる「優先弁済権」の取得方法。
+              </p>
+            </div>
+            <a href="guides/fixed-date-and-address-registration.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-sky-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                living
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>7 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-18 · Hannah Lee</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Trash Separation</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Utility Bills</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Internet</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/living-bills-trash-wifi.html" class="hover:underline">韓国一人暮らし完全攻略：ゴミ分別（指定ゴミ袋）・光熱費の支払い・Wi-Fi開通</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                指定袋を使わないと10万ウォン以上の過料も！従量制ゴミ袋の買い方、コンビニ・アプリでの公共料金支払い、ネット開通のコツ。
+              </p>
+            </div>
+            <a href="guides/living-bills-trash-wifi.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-rose-600 to-amber-700 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                chinese
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>10 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-03-12 · 在韩留学生法律互助组</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#留学生专区</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#避坑指南</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#二房东防骗</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/chinese-student-rental-survival-guide.html" class="hover:underline">外国人留学生のための賃貸サバイバルガイド：無断転貸詐欺・退去時の敷金トラブル防止策</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                学生コミュニティで多発する個人間サブリース詐欺の手口や、退去時に不当な原状回復費用を請求されないための契約書特約条項。
+              </p>
+            </div>
+            <a href="guides/chinese-student-rental-survival-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+        <div class="group relative flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition-all duration-300">
+          <div class="h-44 bg-gradient-to-br from-purple-600 to-indigo-800 p-6 flex flex-col justify-between text-white relative overflow-hidden">
+            <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center justify-between z-10">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md uppercase tracking-wide">
+                lease
+              </span>
+              <span class="text-xs flex items-center space-x-1 opacity-90">
+                <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
+                <span>6 分で読める</span>
+              </span>
+            </div>
+            <div class="z-10">
+              <p class="text-xs text-white/80 font-medium">2026-02-10 · Daniel Cho, Esq.</p>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Realtor Commission</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Legal Cap</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#VAT</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
+                <a href="guides/realtor-fees-and-commission-guide.html" class="hover:underline">韓国の不動産仲介手数料ガイド：法定上限料率・付加価値税（VAT）と過剰請求防止法</a>
+              </h3>
+              <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
+                月税の換算取引額の計算式、区間ごとの法定上限額、領収書発行など、外国人が知っておくべき仲介手数料の公式ルール。
+              </p>
+            </div>
+            <a href="guides/realtor-fees-and-commission-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
+              <span>記事全文を読む</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 p-6 rounded-2xl bg-slate-50 border border-slate-200">
+        <h3 class="text-sm font-extrabold text-slate-900 uppercase tracking-wider mb-3">
+          賃貸ガイド全アーカイブ目次 (10 Guides)
+        </h3>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-700">
+          <li><a href="guides/essential-lease-special-clauses.html" class="hover:text-emerald-700 hover:underline">1. 韓国の賃貸契約書に必ず入れるべき特約事項（특약사항）5選：敷金と修繕トラブルを防ぐ</a></li>
+          <li><a href="guides/finding-housing-types.html" class="hover:text-emerald-700 hover:underline">2. ワンルーム vs オフィステル vs ヴィラ：あなたに最適な韓国の部屋タイプは？</a></li>
+          <li><a href="guides/finding-neighborhoods-seoul.html" class="hover:text-emerald-700 hover:underline">3. ソウルの外国人居住マップ：留学生＆社会人に人気の賃貸エリア徹底解説</a></li>
+          <li><a href="guides/jeonse-vs-wolse-guide.html" class="hover:text-emerald-700 hover:underline">4. チョンセ vs ウォルセ：韓国独自の超高額保証金賃貸システムを完全解剖</a></li>
+          <li><a href="guides/essential-documents-arc-timing.html" class="hover:text-emerald-700 hover:underline">5. 外国人向け賃貸契約完全ガイド：外国人登録証（ARC）受け取り前のパスポート契約法</a></li>
+          <li><a href="guides/preventing-jeonse-scams.html" class="hover:text-emerald-700 hover:underline">6. 「カンチョンセ詐欺」を防ぐ：保証金を送金する前に必ず確認すべき5つの防衛策</a></li>
+          <li><a href="guides/fixed-date-and-address-registration.html" class="hover:text-emerald-700 hover:underline">7. 保証金を守る鉄則：入居当日の「確定日付（ファクチョンイルチャ）」取得と転入届の手順</a></li>
+          <li><a href="guides/living-bills-trash-wifi.html" class="hover:text-emerald-700 hover:underline">8. 韓国一人暮らし完全攻略：ゴミ分別（指定ゴミ袋）・光熱費の支払い・Wi-Fi開通</a></li>
+          <li><a href="guides/chinese-student-rental-survival-guide.html" class="hover:text-emerald-700 hover:underline">9. 外国人留学生のための賃貸サバイバルガイド：無断転貸詐欺・退去時の敷金トラブル防止策</a></li>
+          <li><a href="guides/realtor-fees-and-commission-guide.html" class="hover:text-emerald-700 hover:underline">10. 韓国の不動産仲介手数料ガイド：法定上限料率・付加価値税（VAT）と過剰請求防止法</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ABOUT & FAQ ACCORDION -->
+  <section id="about" class="py-16 md:py-24 bg-white border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-16 p-8 rounded-3xl bg-slate-50 border border-slate-200">
+        <h3 class="text-2xl font-extrabold text-slate-900 mb-4" data-i18n="aboutHeading">
+          Korea Rent Wiki（韓国賃貸ウィキ）について
+        </h3>
+        <p class="text-slate-600 leading-relaxed text-sm md:text-base mb-3" data-i18n="aboutP1">
+          本サイトは、韓国の不動産実務知識に基づき、在韓外国人居住者に正確な賃貸借情報と定着ガイドを提供する非営利の情報アーカイブです。
+        </p>
+        <p class="text-slate-600 leading-relaxed text-sm md:text-base" data-i18n="aboutP2">
+          すべてのコンテンツは、韓国の住宅賃貸借保護法および公式な行政手続きを基準に検証・作成されています。
+        </p>
+      </div>
+
+      <div class="text-center mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="faqBadge">
+          よくあるご質問
+        </span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="faqTitle">
+          よくあるご質問 (FAQ) ＆ サービス紹介
+        </h2>
+        <p class="mt-2 text-base text-slate-600" data-i18n="faqSubtitle">
+          韓国で適法かつ安全に部屋を借りるために知っておくべき必須事項をまとめました。
+        </p>
+      </div>
+
+      <div id="faqContainer" class="space-y-4">
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(0)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">外国人登録証（ARC）がまだ手元にない状態でも、合法的に賃貸契約を結べますか？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>はい、完全に合法であり、実際によく行われる手続きです。</strong> 韓国の民法および住宅賃貸借保護法に基づき、外国人は有効なパスポート原本とその番号だけで、法的効力を持つ正規の賃貸借契約を締結できます。入国後3〜4週間ほどで実物の外国人登録証が届いたら、管轄の住民センターで滞在地変更届を行えば完了です。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">チョンセ（伝税）とウォルセ（月税）の決定的な違いは何ですか？外国人にはどちらが安全ですか？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>ウォルセ（月税）</strong>は通常500万〜2,000万ウォンの保証金を預け、毎月決まった家賃を支払う方式で、退去時に保証金が全額返還されます。<br><br><strong>チョンセ（伝税）</strong>は住宅価格の50〜80%に相当するまとまった大金（1億〜3億ウォン以上）を預けることで月々の家賃がゼロになる制度です。<strong>外国人留学生や一般的な駐在員・社会人には「ウォルセ」を強くおすすめします。</strong>チョンセは家主の債務超過などによる返還拒否（カンチョンセ詐欺）のリスクがあるためです。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">「確定日付（ファクチョンイルチャ）」とは何ですか？なぜ入居当日に住民センターへ行く必要があるのですか？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">確定日付とは、管轄の住民センター（役場）で賃貸借契約書の原本に公式の日付印を押してもらう公証手続きです。実際の部屋の引き渡し（鍵の受取）と同時にこの印を受けることで、法律上の<strong>「優先弁済権」</strong>が付与されます。万が一住んでいる建物が家主の借金で競売にかけられた場合でも、後から設定された金融機関の抵当権より優先して保証金を返還してもらえる最も重要な防御策です。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">毎月請求される「管理費」には具体的にどのような項目が含まれますか？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">一般的な学生向け<strong>ワンルーム</strong>の場合、管理費（月3万〜6万ウォン程度）に共用部の清掃、水道代、インターネット/Wi-Fi代が含まれているケースが多いです。一方、<strong>オフィステル</strong>の管理費（月10万〜20万ウォン以上）は24時間警備員の人件費やエレベーター保守費が主であり、各部屋の水道代・電気代・オンドル用都市ガス代は毎月のメーター検針に応じて別途実費請求されます。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(4)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">「カンチョンセ（空き缶伝税）詐欺」や保証金未返還トラブルを防ぐには何を一番に確認すべきですか？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">1) 契約日および残金振込当日の朝に発行された最新の<strong>登記簿謄本（등기부등본）</strong>の提示を不動産屋に求めましょう。<br>2) 登記簿謄本の甲区（所有者）の名前と、保証金を振り込む受取人口座名義が100%一致しているか照合します。<br>3) 乙区の抵当権融資額＋全入居者の保証金総額が物件価格の70%を超える物件は避けましょう。<br>4) 個人間の無断転貸（サブリース）は避け、入居初日に必ず確定日付を取得してください。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(5)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">韓国で正規の不動産仲介業者（不動産屋）に支払う法定仲介手数料の基準はいくらですか？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">韓国の住宅賃貸の仲介手数料は、国土交通省の法令により上限が厳格に定められています。家賃の換算取引額［保証金 ＋（家賃 × 100または70）］が5,000万ウォン未満なら上限20万ウォン、5,000万〜1億ウォン未満なら上限30万ウォンと決まっています。当サイト上部の計算機で瞬時に法定手数料をシミュレーションできます。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(6)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">家主と保証金の金額を増やして家賃を下げたり、家賃の値下げ交渉をすることは可能ですか？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100"><strong>はい、十分に可能です。</strong> 韓国には「チョンウォルセ転換率」という慣習があり、保証金を1,000万ウォン上乗せして預けることで、毎月の家賃を約4万〜5万ウォン値引きしてもらう交渉が広く行われています。また即時入居や2年契約を条件に家賃自体の値下げに応じてくれる家主も少なくありません。</div>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
+        <button onclick="toggleFaq(7)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">契約満了で退去する際、家主が「次の入居者が決まらない」などの理由で保証金の返還を引き延ばしたらどう対処すべきですか？</span>
+          <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
+            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+          </span>
+        </button>
+        <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
+          <div class="pt-2 border-t border-slate-100">1) 契約満了の少なくとも2ヶ月前までに、カカオトークやSMS、内容証明など証拠が残る形で契約解除と退去の意思を書面通知します。<br>2) 満了日になっても返還されない場合、絶対に住民票を抜いて引っ越してはいけません。管轄裁判所に<strong>「賃借権登記命令（임차권등기명령）」</strong>を申し立てることで、別の場所に転入した後も優先弁済権を維持し、遅延損害金を請求することができます。</div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center space-x-2 text-white font-extrabold text-lg">
+            <div class="w-8 h-8 rounded-lg bg-emerald-800 flex items-center justify-center text-white">
+              <i data-lucide="home" class="w-4 h-4"></i>
+            </div>
+            <span data-i18n="brandName">韓国賃貸ウィキ</span>
+          </div>
+          <p class="max-w-md text-slate-400 leading-relaxed" data-i18n="footerDisclaimer">
+            免責事項：本サイトは、韓国の不動産実務知識および住宅賃貸借保護法・公式な行政手続きを基準に検証した情報を提供する非営利の情報アーカイブです。実際の不動産仲介業務や個別の法律相談は直接行いません。
+          </p>
+        </div>
+
+        <div class="space-y-3">
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="quickLinks">クイックナビ</h5>
+          <ul class="space-y-2">
+            <li><a href="#hero" class="hover:text-white transition-colors" data-i18n="navHome">ホーム</a></li>
+            <li><a href="#calculator" class="hover:text-white transition-colors" data-i18n="navCalculator">初期費用計算機</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="navGuides">賃貸ガイド</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="navFaq">紹介＆FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="footerPolicies">運営方針＆法的案内</h5>
+          <ul class="space-y-2">
+            <li><a href="../privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">プライバシーポリシー</a></li>
+            <li><a href="../terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">利用規約・免責事項</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="aboutHeading">Korea Rent Wiki（韓国賃貸ウィキ）について</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="tabSafety">法律と安全対策</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-i18n="footerCopyright">© 2026 Korea Rent Wiki（韓国賃貸ウィキ）. All rights reserved. 在韓外国人のために制作されました。</p>
+        <div class="flex items-center space-x-4">
+          <a href="../privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">プライバシーポリシー</a>
+          <span>·</span>
+          <a href="../terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">利用規約・免責事項</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: FULL ARTICLE READER -->
+  <div id="articleModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden overflow-y-auto">
+    <div class="min-h-screen px-4 py-8 flex items-center justify-center">
+      <div class="relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200">
+        <div id="articleModalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/i18n.js?v=20261129b"></script>
+  <script src="../js/articles.js?v=20261129b"></script>
+  <script src="../js/calculator.js?v=20261129b"></script>
+  <script src="../js/app.js?v=20261129b"></script>
+</body>
+</html>
