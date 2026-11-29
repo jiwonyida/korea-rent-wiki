@@ -1,5 +1,5 @@
 // Korea Rent Wiki - Curated Rental Articles
-// High-value articles across 5 categories in English (en), Chinese (zh), Korean (ko), and Japanese (ja)
+// High-value articles across 5 categories in en, zh, zh-tw, ko, ja, vi, and th
 
 const articlesData = [
   {
@@ -17,13 +17,19 @@ const articlesData = [
       en: "5 Must-Have Special Clauses (특약사항) in Your Korean Lease Contract",
       zh: "韩国租房合同必加的5条“特约条款（특약사항）”：守护押金与免除修缮纠纷",
       ko: "외국인 임대차 계약 시 꼭 넣어야 할 필수 특약사항 5가지: 보증금과 수리비 지키는 법",
-      ja: "韓国の賃貸契約書に必ず入れるべき特約事項（특약사항）5選：敷金と修繕トラブルを防ぐ"
+      ja: "韓国の賃貸契約書に必ず入れるべき特約事項（특약사항）5選：敷金と修繕トラブルを防ぐ",
+      "zh-tw": "韓國租屋合約必加的 5 條「特約條款（특약사항）」：守護押金與避免修繕糾紛",
+      vi: "5 điều khoản đặc biệt (특약사항) bắt buộc phải có trong hợp đồng thuê nhà Hàn Quốc",
+      th: "5 เงื่อนไขพิเศษ (특약사항) ที่ต้องใส่ในสัญญาเช่าบ้านเกาหลีเพื่อปกป้องเงินมัดจำ"
     },
     excerpt: {
       en: "Standard Korean lease forms don't automatically protect you from surprise repair bills or deposit delays. Add these 5 special clauses before signing.",
       zh: "韩国标准租房合同并不能自动保护租客免受高额维修费或押金延迟退还的风险。签约前务必让中介加上这5条核心特约条款。",
       ko: "표준 임대차계약서만 믿고 서명했다가 퇴실 시 도배비·수리비 분쟁이나 보증금 반환 지연을 겪는 경우가 많습니다. 계약 전 꼭 확인해야 할 핵심 특약 5가지를 정리했습니다.",
-      ja: "標準賃貸契約書だけでは退去時の原状回復費用や保証金返還の遅延を防げません。契約前に仲介士へ必ず確認・追加すべき5つの特約事項を紹介します。"
+      ja: "標準賃貸契約書だけでは退去時の原状回復費用や保証金返還の遅延を防げません。契約前に仲介士へ必ず確認・追加すべき5つの特約事項を紹介します。",
+      "zh-tw": "韓國標準租賃合約無法自動保障房客免於高額修繕費或押金延遲返還風險，簽約前務必請房仲加入這 5 條核心特約。",
+      vi: "Mẫu hợp đồng thuê chuẩn ở Hàn Quốc không tự động bảo vệ bạn khỏi chi phí sửa chữa bất ngờ hay chậm trả cọc. Hãy thêm 5 điều khoản này trước khi ký.",
+      th: "สัญญาเช่ามาตรฐานในเกาหลีไม่ได้คุ้มครองค่าซ่อมแซมหรือการคืนเงินมัดจำล่าช้าโดยอัตโนมัติ ควรเพิ่ม 5 เงื่อนไขพิเศษนี้ก่อนเซ็นสัญญา"
     },
     content: {
       en: `
@@ -85,6 +91,51 @@ const articlesData = [
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 入居前の未払い管理費・税金の精算</h3>
           <p>入居日以前の公共料金・管理費の未納や家主の税金滞納がないこと、発生時は家主が負担することを明記してください。</p>
         </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">在韓國簽約時，合約底部的「特約事項（특약사항）」往往比標準條文更具決定性。簽約前花五分鐘要求加入以下 5 條特約，可大幅降低退租扣押金與修繕糾紛風險。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 入住登記次日前禁止新增抵押貸款</h3>
+          <p>明訂房東在房客付清尾款並完成外國人滯留地變更／轉入申報（전입신고）及確定日期（확정일자）的隔日之前，不得以該房屋設定新的抵押權或貸款；若違反，房客有權解約並全額退還押金。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 入住前瑕疵修復約定</h3>
+          <p>看房時發現的壁紙破損、冷氣故障、漏水或霉斑，務必拍照並寫入特約，明訂由房東於入住日前完成修繕與清潔。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 自然老化與正常磨損免賠</h3>
+          <p>明訂因正常居住產生的壁紙輕微變色、日照褪色及地板日常使用痕跡屬於自然磨損，退租時不扣除押金。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 房東負責附設家電自然故障修繕</h3>
+          <p>針對全配附家電（풀옵션）物件，約定鍋爐、洗衣機、冷氣、冰箱等因設備老化而非人為損壞導致的故障由房東負擔修繕費。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 結清入住前稅費與水電管理費欠費</h3>
+          <p>註明入住日前產生的水電瓦斯、管理費及房東國稅・地方稅欠費均由房東負責結清。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Tại Hàn Quốc, mục "Điều khoản đặc biệt" (특약사항) ở cuối hợp đồng có giá trị pháp lý rất cao. Yêu cầu ghi rõ 5 điều khoản dưới đây trước khi ký sẽ giúp bạn tránh mất hàng triệu won khi trả nhà.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Cấm thế chấp mới đến hết ngày sau khi nhập hộ khẩu</h3>
+          <p>Yêu cầu chủ nhà cam kết không vay thế chấp mới trên căn nhà cho đến hết ngày sau khi bạn thanh toán đủ, đăng ký cư trú (전입신고) và đóng dấu Ngày Xác Định (확정일자). Nếu vi phạm, hợp đồng có thể hủy và hoàn 100% tiền cọc.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Cam kết sửa chữa và dọn dẹp trước khi nhận nhà</h3>
+          <p>Liệt kê mọi hư hỏng thấy khi xem nhà (ẩm mốc, điều hòa hỏng, giấy dán tường bong) và ghi rõ chủ nhà sẽ sửa xong trước ngày chuyển vào.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Miễn trừ hao mòn tự nhiên</h3>
+          <p>Ghi rõ giấy dán tường ngả màu tự nhiên, vết xước nhẹ do sinh hoạt hằng ngày hay phai màu nắng không bị trừ vào tiền cọc khi trả nhà.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Trách nhiệm sửa chữa thiết bị có sẵn</h3>
+          <p>Với phòng Full-Option, ghi rõ hỏng hóc tự nhiên của bình nóng lạnh, điều hòa, máy giặt, tủ lạnh do cũ hỏng sẽ do chủ nhà chi trả sửa chữa.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Xác nhận không nợ thuế và hóa đơn cũ</h3>
+          <p>Ghi rõ chủ nhà xác nhận không nợ thuế quốc gia/địa phương hoặc hóa đơn điện nước cũ trước ngày chuyển vào.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">ในสัญญาเช่าเกาหลี ช่อง "เงื่อนไขพิเศษ" (특약사항) ท้ายสัญญามีผลทางกฎหมายสำคัญมาก การขอเพิ่ม 5 ข้อนี้ก่อนเซ็นสัญญาช่วยประหยัดเงินได้หลายล้านวอนตอนย้ายออก</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ห้ามนำบ้านไปจำนองเพิ่มจนกว่าจะพ้นวันถัดจากวันแจ้งย้ายเข้า</h3>
+          <p>ระบุให้เจ้าของบ้านตกลงว่าจะไม่กู้ยืมหรือจดจำนองใหม่จนกว่าจะพ้นวันถัดจากวันที่ผู้เช่าจ่ายเงินครบและทำเรื่องแจ้งย้ายที่อยู่ (전입신고) พร้อมประทับตราวันที่แน่นอน (확정일자) หากฝ่าฝืนสามารถยกเลิกสัญญาและขอคืนเงินมัดจำเต็มจำนวน</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. ซ่อมแซมและทำความสะอาดก่อนวันเข้าอยู่</h3>
+          <p>จดบันทึกรอยชำรุดที่พบตอนดูห้อง เช่น เชื้อรา รีโมตแอร์เสีย หรือวอลเปเปอร์หลุด และระบุให้เจ้าของบ้านซ่อมแซมให้เสร็จก่อนวันย้ายเข้า</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ยกเว้นความเสียหายจากการใช้งานปกติ</h3>
+          <p>ระบุให้ชัดเจนว่าสีวอลเปเปอร์ซีดจากแสงแดดหรือรอยขีดข่วนเล็กน้อยจากการใช้งานประจำวันไม่ถือเป็นความเสียหายที่ต้องหักเงินมัดจำ</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. ความรับผิดชอบค่าซ่อมเครื่องใช้ไฟฟ้าในห้อง</h3>
+          <p>สำหรับห้อง Full-Option ให้ระบุว่าความเสียหายของบอยเลอร์ แอร์ เครื่องซักผ้า ตู้เย็น จากอายุการใช้งาน เจ้าของบ้านเป็นผู้รับผิดชอบค่าซ่อม</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. ยืนยันไม่มีภาษีหรือบิลค้างชำระก่อนเข้าอยู่</h3>
+          <p>ระบุว่าเจ้าของบ้านไม่มีหนี้ภาษีค้างชำระ และค่าน้ำไฟค่าส่วนกลางก่อนวันเข้าอยู่เจ้าของบ้านจะเป็นผู้ชำระทั้งหมด</p>
+        </div>
       `
     }
   },
@@ -103,13 +154,19 @@ const articlesData = [
       en: "One-Room vs. Officetel vs. Villa: Which Korean Housing Type Fits You Best?",
       zh: "One-room、Officetel、Villa：哪种韩国房型最适合你？",
       ko: "원룸 vs 오피스텔 vs 빌라: 나에게 가장 잘 맞는 한국 주거 형태는?",
-      ja: "ワンルーム vs オフィステル vs ヴィラ：あなたに最適な韓国の部屋タイプは？"
+      ja: "ワンルーム vs オフィステル vs ヴィラ：あなたに最適な韓国の部屋タイプは？",
+      "zh-tw": "One-Room vs. Officetel vs. Villa：哪種韓國房型最適合你？",
+      vi: "One-Room vs. Officetel vs. Villa: Loại hình nhà ở nào ở Hàn Quốc phù hợp nhất với bạn?",
+      th: "One-Room vs. Officetel vs. Villa: ที่พักแบบไหนในเกาหลีเหมาะกับคุณที่สุด?"
     },
     excerpt: {
       en: "From compact student studios to high-rise officetels with commercial facilities, here is an honest breakdown of space, maintenance fees, and soundproofing.",
       zh: "从大学城周边的经济型单间（One-room），到带电梯安保的商务公寓（Officetel），全面对比各房型的押金、管理费、隔音与生活便利度。",
       ko: "대학가 가성비 분리형 원룸부터 24시간 보안과 역세권 인프라를 갖춘 오피스텔, 넓은 면적의 빌라까지 보증금·관리비·방음을 솔직하게 비교 분석합니다.",
-      ja: "大学街のコスパ重視ワンルームから、駅近オートロック完備のオフィステル、広々としたヴィラまで、保証金・管理費・防音性を徹底比較。"
+      ja: "大学街のコスパ重視ワンルームから、駅近オートロック完備のオフィステル、広々としたヴィラまで、保証金・管理費・防音性を徹底比較。",
+      "zh-tw": "從大學城高 CP 值套房（One-Room）到附電梯保全的商住大樓（Officetel），完整比較押金、管理費、隔音與生活機能。",
+      vi: "Từ phòng studio sinh viên nhỏ gọn đến cao ốc Officetel đầy đủ tiện ích, bài viết phân tích chi tiết diện tích, phí quản lý và khả năng cách âm.",
+      th: "เปรียบเทียบข้อดีข้อเสียเรื่องพื้นที่ ค่าส่วนกลาง เงินมัดจำ และการเก็บเสียงระหว่าง One-Room, Officetel และ Villa อย่างตรงไปตรงมา"
     },
     content: {
       en: `
@@ -188,6 +245,63 @@ const articlesData = [
             <li><strong>管理費：</strong> 高め（10万〜20万ウォン、光熱費別）</li>
           </ul>
         </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">來韓國留學或工作，找房的第一課就是釐清韓國特有的房型分類。「One-Room」與「Officetel」不只外觀不同，每月的管理費與水電開銷差距非常大。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) - 學生高 CP 值套房</h3>
+          <p>臥室與廚房在同一空間。建議優先挑選廚房與睡房之間有拉門的<strong>分離型（분리형）</strong>，可阻隔油煙並提升冬季地暖保溫效果。</p>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>參考押金：</strong> 300萬 ~ 1,000萬韓元</li>
+            <li><strong>參考月租：</strong> 40萬 ~ 65萬韓元</li>
+            <li><strong>管理費：</strong> 較低（通常 3萬 ~ 6萬韓元，大多含水費與 Wi-Fi）</li>
+          </ul>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) - 捷運旁現代商住大樓</h3>
+          <p>位於地鐵站出口附近的高樓層電梯大樓，配有 24 小時警衛、包裹櫃與監視器，深受上班族與獨居女性青睞。</p>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>參考押金：</strong> 1,000萬 ~ 3,000萬韓元</li>
+            <li><strong>參考月租：</strong> 75萬 ~ 130萬韓元</li>
+            <li><strong>管理費：</strong> 較高（10萬 ~ 20萬韓元，水電瓦斯另計）</li>
+          </ul>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Trước khi tìm nhà tại Hàn Quốc, bạn cần phân biệt rõ One-Room và Officetel vì mức tiền cọc và phí quản lý hàng tháng rất khác nhau.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) - Phòng tiêu chuẩn cho sinh viên</h3>
+          <p>Phòng studio gộp phòng ngủ và bếp. Nên ưu tiên loại <em>Bunri-hyeong (분리형)</em> có cửa trượt ngăn bếp để chắn mùi nấu ăn và giữ ấm mùa đông.</p>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>Tiền cọc phổ biến:</strong> 3.000.000 ~ 10.000.000 KRW</li>
+            <li><strong>Tiền thuê tháng:</strong> 400.000 ~ 650.000 KRW</li>
+            <li><strong>Phí quản lý:</strong> Thấp (30k ~ 60k KRW, thường đã gồm nước &amp; Wi-Fi).</li>
+          </ul>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) - Căn hộ hiện đại gần ga tàu</h3>
+          <p>Cao ốc gần ga tàu điện ngầm có bảo vệ 24/7, thang máy và tủ nhận bưu phẩm.</p>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>Tiền cọc phổ biến:</strong> 10.000.000 ~ 30.000.000 KRW</li>
+            <li><strong>Tiền thuê tháng:</strong> 750.000 ~ 1.300.000 KRW</li>
+            <li><strong>Phí quản lý:</strong> Cao (100k ~ 200k KRW + điện/sưởi tính riêng).</li>
+          </ul>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">ก่อนหาที่พักในเกาหลี ควรแยกความต่างระหว่าง One-Room กับ Officetel ให้ชัด เพราะเงินมัดจำและค่าส่วนกลางต่างกันมาก</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) - ห้องยอดนิยมของนักศึกษา</h3>
+          <p>ห้องสตูดิโอที่รวมห้องนอนและครัวไว้ด้วยกัน แนะนำให้หาแบบ <em>Bunri-hyeong (분리형)</em> ที่มีประตูกั้นห้องครัวเพื่อกันกลิ่นอาหารและประหยัดค่าฮีตเตอร์</p>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>เงินมัดจำโดยทั่วไป:</strong> 3,000,000 ~ 10,000,000 วอน</li>
+            <li><strong>ค่าเช่ารายเดือน:</strong> 400,000 ~ 650,000 วอน</li>
+            <li><strong>ค่าส่วนกลาง:</strong> ต่ำ (30,000 ~ 60,000 วอน มักรวมค่าน้ำและ Wi-Fi แล้ว)</li>
+          </ul>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) - คอนโดทันสมัยใกล้รถไฟฟ้า</h3>
+          <p>ตึกสูงใกล้สถานีรถไฟใต้ดิน มีรปภ. 24 ชม. ลิฟต์ และตู้รับพัสดุ</p>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>เงินมัดจำโดยทั่วไป:</strong> 10,000,000 ~ 30,000,000 วอน</li>
+            <li><strong>ค่าเช่ารายเดือน:</strong> 750,000 ~ 1,300,000 วอน</li>
+            <li><strong>ค่าส่วนกลาง:</strong> สูง (100,000 ~ 200,000 วอน + ค่าไฟ/แก๊สแยกต่างหาก)</li>
+          </ul>
+        </div>
       `
     }
   },
@@ -206,13 +320,19 @@ const articlesData = [
       en: "Where Foreigners Live in Seoul: A District Guide for Students and Expats",
       zh: "首尔外国人居住地图：留学生与职场人热门租房区域深度解析",
       ko: "서울 외국인 거주 지도: 유학생과 직장인을 위한 주요 권역별 분석",
-      ja: "ソウルの外国人居住マップ：留学生＆社会人に人気の賃貸エリア徹底解説"
+      ja: "ソウルの外国人居住マップ：留学生＆社会人に人気の賃貸エリア徹底解説",
+      "zh-tw": "首爾外國人居住地圖：留學生與上班族熱門租屋區域解析",
+      vi: "Bản đồ thuê nhà tại Seoul cho du học sinh và người nước ngoài",
+      th: "คู่มือเลือกย่านที่พักในโซลสำหรับนักศึกษาและชาวต่างชาติ"
     },
     excerpt: {
       en: "From vibrant Sinchon and Hongdae near Yonsei and Ewha, to Anam near Korea University and high-paced Gangnam, find your ideal neighborhood.",
       zh: "延世/梨大/西江圈的新村弘大、高丽大周边的安岩、成均馆周边的惠化，以及上班族云集的江南，全面盘点各区租金均价与交通生活圈。",
       ko: "연세·이화·서강의 신촌/홍대부터 고려대의 안암, 성균관대의 혜화, 직장인 중심 강남까지 권역별 평균 시세와 생활 인프라를 정리했습니다.",
-      ja: "延世大・梨花女子大の新村・弘大、高麗大周辺の安岩、成均館大の恵化、そしてビジネス街の江南まで、家賃相場と住みやすさを比較。"
+      ja: "延世大・梨花女子大の新村・弘大、高麗大周辺の安岩、成均館大の恵化、そしてビジネス街の江南まで、家賃相場と住みやすさを比較。",
+      "zh-tw": "從延世/梨大/西江的新村弘大、高麗大學旁的安岩，到上班族聚集的江南區，全面整理各區租金行情與生活圈。",
+      vi: "Từ khu Sinchon/Hongdae sôi động gần ĐH Yonsei, Ewha đến Anam gần ĐH Korea hay khu tài chính Gangnam—tìm khu vực phù hợp nhất với bạn.",
+      th: "เจาะลึกย่านยอดนิยมในโซล ตั้งแต่ชินชน/ฮงแด อานัมใกล้ม.เกาหลี ไปจนถึงกังนัม พร้อมช่วงราคาค่าเช่าและจุดเด่นแต่ละโซน"
     },
     content: {
       en: `
@@ -258,6 +378,39 @@ const articlesData = [
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 江南・駅三エリア</h3>
           <p>企業駐在員やIT系ワーカーが多く住むビジネス中心地。設備が新しく防犯性の高いオフィステルが主流です。</p>
         </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">首爾共有 25 個自治區，各區生活步調、平均月租與對外國人的友善度差異很大，建議依就讀學校或通勤路線挑選。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 新村 / 弘大（地鐵 2 號線・延世、梨大、西江）</h3>
+          <p>首爾最繁華的留學生生活圈，附近房仲具備豐富的外國人簽約經驗。月租約 55萬~75萬韓元、押金 500萬~1,000萬韓元。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 安岩（高麗大學周邊）</h3>
+          <p>高麗大學生活圈，租金比新村低約 15~20%，餐飲平價、CP 值極高。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 江南 / 驛三（商務上班族區）</h3>
+          <p>以現代電梯商住大樓為主，治安與交通便利，月租約 90萬~160萬韓元。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Seoul gồm 25 quận với mức giá thuê, bầu không khí và độ thân thiện với người nước ngoài khác nhau rõ rệt.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Sinchon &amp; Hongdae (Tuyến số 2)</h3>
+          <p>Trung tâm sinh viên quốc tế (ĐH Yonsei, Ewha, Sogang). Môi giới rất quen xử lý hợp đồng cho người nước ngoài. Giá thuê: 550k~750k KRW / Cọc: 5M~10M KRW.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Anam (Seongbuk-gu)</h3>
+          <p>Xung quanh ĐH Korea, giá thuê thấp hơn Sinchon khoảng 15–20% với nhiều quán ăn sinh viên giá rẻ.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Gangnam &amp; Yeoksam</h3>
+          <p>Trung tâm văn phòng và công nghệ với nhiều Officetel hiện đại, an ninh cao (Giá thuê: 900k~1,6M KRW).</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">กรุงโซลมี 25 เขต ซึ่งแต่ละย่านมีบรรยากาศ ระดับค่าเช่า และความสะดวกสำหรับชาวต่างชาติแตกต่างกันมาก</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ชินชน &amp; ฮงแด (รถไฟสาย 2)</h3>
+          <p>ย่านนักศึกษาต่างชาติหลัก (ม.ยอนเซ อีฮวา ซอกัง) นายหน้าเชี่ยวชาญการทำสัญญากับชาวต่างชาติ ค่าเช่า 550,000–750,000 วอน / มัดจำ 5–10 ล้านวอน</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. อานัม (ซองบุกกู)</h3>
+          <p>รอบมหาวิทยาลัยเกาหลี (Korea Univ.) ค่าเช่าถูกกว่าชินชนราว 15–20% และค่าอาหารนักศึกษาประหยัดมาก</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. กังนัม &amp; ยอกซัม</h3>
+          <p>ศูนย์กลางธุรกิจและไอที มีออฟฟิศเทลทันสมัยพร้อมระบบรักษาความปลอดภัยสูง (ค่าเช่า 900,000–1,600,000 วอน)</p>
+        </div>
       `
     }
   },
@@ -276,13 +429,19 @@ const articlesData = [
       en: "Jeonse vs. Wolse: Demystifying Korea's Unique Key-Money Rental System",
       zh: "全租（Jeonse）与月租（Wolse）：揭开韩国独特高额押金租赁制度的秘密",
       ko: "전세 vs 월세: 한국 고유의 고액 보증금 임대차 제도 완벽 이해",
-      ja: "チョンセ vs ウォルセ：韓国独自の超高額保証金賃貸システムを完全解剖"
+      ja: "チョンセ vs ウォルセ：韓国独自の超高額保証金賃貸システムを完全解剖",
+      "zh-tw": "全租（Jeonse）與月租（Wolse）：看懂韓國獨特高額押金租屋制度",
+      vi: "Jeonse vs. Wolse: Giải mã hệ thống thuê nhà đặt cọc độc đáo của Hàn Quốc",
+      th: "Jeonse vs. Wolse: เจาะลึกระบบเช่าบ้านวางเงินมัดจำก้อนใหญ่ของเกาหลี"
     },
     excerpt: {
       en: "Why do Korean landlords ask for $50,000+ as a deposit for zero monthly rent? Understand how Jeonse works, the conversion rate, and whether you should do it.",
       zh: "为什么房东会要求支付数千万甚至上亿韩元的大额押金而免除每月租金？全面解析全租与月租的运行底层逻辑与风险收益比。",
       ko: "수천만 원 이상의 목돈을 맡기고 월세를 내지 않는 전세(Jeonse)와 보증부 월세의 원리, 전월세 전환율 협상법과 외국인의 위험 관리법을 설명합니다.",
-      ja: "家賃ゼロで数千万円の保証金を預ける「チョンセ」とは何か？外国人にウォルセ（月払い）を強くおすすめする理由とリスク管理を解説。"
+      ja: "家賃ゼロで数千万円の保証金を預ける「チョンセ」とは何か？外国人にウォルセ（月払い）を強くおすすめする理由とリスク管理を解説。",
+      "zh-tw": "為何韓國房東會要求數千萬甚至上億韓元押金換取免月租？完整解析全租與月租運作邏輯及外國人風險管理。",
+      vi: "Vì sao chủ nhà Hàn Quốc yêu cầu tiền cọc hàng chục nghìn USD để miễn tiền thuê tháng? Hiểu rõ cơ chế Jeonse và lý do người nước ngoài nên cẩn trọng.",
+      th: "ทำไมเจ้าของบ้านเกาหลีถึงขอเงินมัดจำหลักล้านบาทแลกกับการไม่เก็บค่าเช่ารายเดือน? เข้าใจหลักการและวิธีจัดการความเสี่ยงสำหรับชาวต่างชาติ"
     },
     content: {
       en: `
@@ -320,6 +479,33 @@ const articlesData = [
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. チョンセ (Jeonse / 伝税)</h3>
           <p>数千万円規模のまとまった保証金を預ける代わりに月々の家賃が無料になる制度ですが、家主の債務超過による返還トラブル（カンチョンセ詐欺）のリスクがあるため注意が必要です。</p>
         </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓國租屋有兩套並行制度：<strong>月租（Wolse）</strong> 與 <strong>全租（Jeonse）</strong>。強烈建議外國留學生與一般上班族選擇月租！</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 月租（Wolse）</h3>
+          <p>支付基準押金（通常 500萬~2,000萬韓元）並按月繳租，退租時全額退還押金，風險最低。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 全租（Jeonse）</h3>
+          <p>需一次預付房價 50%~80%（常達數億韓元）以換取免月租，但若遇房東債務違約將面臨「空罐全租」押金追討困難的風險。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Thị trường thuê nhà Hàn Quốc vận hành theo 2 hình thức chính: <strong>Wolse (월세)</strong> và <strong>Jeonse (전세)</strong>. Với đa số du học sinh và người nước ngoài, Wolse an toàn hơn nhiều.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Wolse là gì?</h3>
+          <p>Trả tiền thuê hàng tháng kèm mức cọc 5M~20M KRW. Toàn bộ tiền cọc được hoàn lại khi hết hạn hợp đồng.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Jeonse là gì?</h3>
+          <p>Đặt cọc 50%~80% giá trị căn nhà (thường từ 150M KRW trở lên) với 0 KRW tiền thuê tháng. Tuy nhiên nếu chủ nhà nợ xấu, việc thu hồi tiền cọc có thể gặp rủi ro nghiêm trọng.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">เกาหลีใช้ระบบเช่าหลัก 2 แบบคือ <strong>Wolse (월세)</strong> และ <strong>Jeonse (전세)</strong> สำหรับนักศึกษาและชาวต่างชาติส่วนใหญ่ แนะนำให้เลือก Wolse เพื่อความปลอดภัย</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Wolse คืออะไร?</h3>
+          <p>จ่ายค่าเช่ารายเดือนพร้อมวางมัดจำประมาณ 5–20 ล้านวอน และรับเงินมัดจำคืนเต็มจำนวนเมื่อหมดสัญญา</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Jeonse คืออะไร?</h3>
+          <p>วางเงินมัดจำ 50%–80% ของมูลค่าบ้าน (มักเกิน 150 ล้านวอน) โดยไม่ต้องจ่ายค่าเช่ารายเดือน แต่มีความเสี่ยงสูงหากเจ้าของบ้านมีหนี้สินล้นพ้นตัว</p>
+        </div>
       `
     }
   },
@@ -338,13 +524,19 @@ const articlesData = [
       en: "Signing a Lease as a Foreigner: Required Documents and ARC Timing",
       zh: "外国人签租房合同全攻略：必备材料与外国人登录证（ARC）办理时间点",
       ko: "외국인 임대차 계약 필수 가이드: 외국인등록증(ARC) 발급 전 여권 계약 요령",
-      ja: "外国人向け賃貸契約完全ガイド：外国人登録証（ARC）受け取り前のパスポート契約法"
+      ja: "外国人向け賃貸契約完全ガイド：外国人登録証（ARC）受け取り前のパスポート契約法",
+      "zh-tw": "外國人簽租屋合約全攻略：外國人登錄證（ARC）核發前用護照簽約要點",
+      vi: "Ký hợp đồng thuê nhà cho người nước ngoài: Giấy tờ cần thiết & thời điểm làm ARC",
+      th: "การทำสัญญาเช่าสำหรับชาวต่างชาติ: เอกสารที่ต้องใช้และช่วงเวลารอรับบัตร ARC"
     },
     excerpt: {
       en: "Can you sign a lease before your Alien Registration Card arrives? Yes, with your passport! Here is the exact timeline and checklist.",
       zh: "还没拿到外国人登录证能签正式租房合同吗？答案是可以！使用护照即可签署，但后续转入申报需按步骤补登。",
       ko: "외국인등록증이 나오기 전에도 여권만으로 합법적인 임대차 계약이 가능할까요? 정답은 '가능하다'입니다. 계약 타임라인과 준비 서류를 안내합니다.",
-      ja: "外国人登録証がまだ手元になくてもパスポートだけで正式契約できるのか？答えは「完全に合法」です。具体的な手順とタイムライン。"
+      ja: "外国人登録証がまだ手元になくてもパスポートだけで正式契約できるのか？答えは「完全に合法」です。具体的な手順とタイムライン。",
+      "zh-tw": "還沒拿到外國人登錄證（ARC）能簽正式租屋合約嗎？答案是可以！憑護照即可合法簽約，後續再補辦登錄即可。",
+      vi: "Bạn có thể ký hợp đồng thuê trước khi có thẻ cư trú ARC không? Hoàn toàn được bằng hộ chiếu! Xem ngay quy trình và giấy tờ cần chuẩn bị.",
+      th: "เซ็นสัญญาเช่าก่อนได้รับบัตร ARC ได้ไหม? ได้แน่นอนด้วยพาสปอร์ต! นี่คือไทม์ไลน์และเช็กลิสต์เอกสารที่ต้องเตรียม"
     },
     content: {
       en: `
@@ -394,6 +586,45 @@ const articlesData = [
             <li>本人の直筆サインまたは印鑑（サインも完全な法的効力あり）</li>
           </ul>
         </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">許多剛入境韓國的新生常問：「還沒拿到外國人登錄證（ARC）可以簽正式合約嗎？」依韓國《民法》與《住宅租賃保護法》，<strong>僅憑有效護照號碼即可合法簽約</strong>。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">簽約必備資料</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li>有效護照正本及簽證確認文件</li>
+            <li>簽約訂金（通常為押金的 10%）匯款資金</li>
+            <li>親筆簽名或印章（韓國法律上親筆簽名與印章具同等效力）</li>
+          </ul>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">拿到登錄證後的補登流程</h3>
+          <p>入境約 3~4 週領取實體 ARC 後，請於 14 天內攜帶合約正本與登錄證前往轄區居民中心或出入境事務所辦理滯留地變更申報，並加蓋「確定日期（확정일자）」。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Theo Bộ luật Dân sự và Luật Bảo vệ Thuê nhà Hàn Quốc, <strong>bạn hoàn toàn hợp pháp 100% khi ký hợp đồng thuê nhà chỉ bằng số hộ chiếu</strong> trước khi có thẻ ARC.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Giấy tờ cần khi ký hợp đồng</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li>Hộ chiếu gốc còn hạn và giấy xác nhận visa</li>
+            <li>Tiền đặt cọc giữ nhà (thường 10% tiền cọc)</li>
+            <li>Chữ ký tay hoặc con dấu cá nhân (chữ ký tay có đầy đủ giá trị pháp lý)</li>
+          </ul>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Sau khi nhận thẻ ARC</h3>
+          <p>Khi nhận được thẻ ARC (sau khoảng 3–4 tuần nhập cảnh), hãy đến Trung tâm Dân cư (주민센터) hoặc Cục Xuất nhập cảnh trong vòng 14 ngày để báo cáo thay đổi nơi cư trú và xin dấu Ngày Xác Định (확정일자).</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">ภายใต้กฎหมายแพ่งและกฎหมายคุ้มครองการเช่าบ้านของเกาหลี <strong>การเซ็นสัญญาเช่าด้วยเลขพาสปอร์ตเพียงอย่างเดียวก่อนได้รับบัตร ARC ถือว่าถูกกฎหมาย 100%</strong></p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">เอกสารที่ต้องเตรียมในวันเซ็นสัญญา</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li>พาสปอร์ตตัวจริงที่ยังไม่หมดอายุและเอกสารยืนยันวีซ่า</li>
+            <li>เงินมัดจำทำสัญญา (โดยทั่วไป 10% ของเงินมัดจำทั้งหมด)</li>
+            <li>ลายมือชื่อหรือตราประทับส่วนตัว (ลายเซ็นมีผลทางกฎหมายเต็มรูปแบบในเกาหลี)</li>
+          </ul>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นตอนหลังได้รับบัตร ARC</h3>
+          <p>เมื่อได้รับบัตร ARC ตัวจริง (ปกติ 3–4 สัปดาห์หลังเข้าประเทศ) ให้ไปที่สำนักงานเขต (주민센터) หรือ ตม. ภายใน 14 วัน เพื่อแจ้งเปลี่ยนที่อยู่ (체류지 변경신고) และประทับตราวันที่แน่นอน (확정일자)</p>
+        </div>
       `
     }
   },
@@ -412,13 +643,19 @@ const articlesData = [
       en: "Jeonse Fraud (깡통전세) and Lease Scams: 5 Must-Check Steps Before Paying Any Deposit",
       zh: "警惕‘空罐全租’与租房诈骗：支付任何押金前必须核查的5大步骤",
       ko: "깡통전세 및 임대차 사기 예방: 보증금 송금 전 반드시 확인해야 할 5단계",
-      ja: "「カンチョンセ詐欺」を防ぐ：保証金を送金する前に必ず確認すべき5つの防衛策"
+      ja: "「カンチョンセ詐欺」を防ぐ：保証金を送金する前に必ず確認すべき5つの防衛策",
+      "zh-tw": "防範「空罐全租」與租屋詐騙：匯出押金前必查的 5 大步驟",
+      vi: "Phòng tránh lừa đảo Jeonse (깡통전세): 5 bước kiểm tra bắt buộc trước khi chuyển cọc",
+      th: "ป้องกันกลโกง Kkangtong Jeonse: 5 ขั้นตอนที่ต้องตรวจเช็กก่อนโอนเงินมัดจำ"
     },
     excerpt: {
       en: "Protect your hard-earned savings. Learn how to verify the certified real estate register (등기부등본) and spot unauthorized subleases.",
       zh: "手把手教你读懂韩国不动产登记簿（등기부등본），排查房屋最高抵押负债额，严查防范二房东私自转租卷款跑路。",
       ko: "등기부등본 갑구의 실소유자 일치 여부와 을구의 근저당 채무비율 계산법, 불법 전대차 방지법을 정리했습니다.",
-      ja: "不動産登記簿謄本（カプク・ウルク）の確認方法、建物の担保負債比率の計算式、無断転貸トラブルを防ぐ手順を徹底解説。"
+      ja: "不動産登記簿謄本（カプク・ウルク）の確認方法、建物の担保負債比率の計算式、無断転貸トラブルを防ぐ手順を徹底解説。",
+      "zh-tw": "手把手教您看懂韓國不動產登記簿謄本（등기부등본），計算抵押負債比例並防範二房東私下轉租。",
+      vi: "Bảo vệ tiền tiết kiệm của bạn: học cách kiểm tra Sổ đăng ký bất động sản (등기부등본) và phát hiện sang nhượng trái phép.",
+      th: "ปกป้องเงินมัดจำของคุณด้วยการตรวจเอกสารทะเบียนอสังหาฯ (등기부등본) และวิธีสังเกตการเช่าช่วงผิดกฎหมาย"
     },
     content: {
       en: `
@@ -466,6 +703,39 @@ const articlesData = [
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 乙区（抵当権）の負債比率</h3>
           <p>銀行融資などの抵当権設定額と入居者の保証金の合計が、物件相場の70%を超えている場合は危険物件として契約を避けるべきです。</p>
         </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">守護韓國租屋押金的第一步，是在匯款前核對簽約及尾款當日最新列印的<strong>《不動產登記簿謄本（등기부등본）》</strong>。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第一步：核對甲區（갑구 - 所有權）</h3>
+          <p>確認甲區登記的所有權人姓名與身分證字號，和接收押金的銀行帳戶戶名 100% 一致，切勿將押金匯給未經核實的第三方帳戶。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第二步：檢查乙區（을구 - 抵押權與負債比）</h3>
+          <p>將乙區的最高抵押債權額加上整棟大樓現有租客押金總和，若超過房屋市價 70%，即屬高風險物件，建議果斷放棄。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第三步：拒絕未授權二房東轉租</h3>
+          <p>切勿輕信未取得屋主書面同意的口頭或私下轉租，務必核對原始產權文件。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Bước đầu tiên để bảo vệ tiền cọc là kiểm tra <strong>Sổ đăng ký bất động sản (등기부등본)</strong> bản cấp mới ngay trong ngày ký hợp đồng và ngày chuyển tiền.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 1: Kiểm tra mục Gap-gu (갑구 - Quyền sở hữu)</h3>
+          <p>Đảm bảo tên chủ sở hữu hợp pháp trên Gap-gu khớp 100% với giấy tờ tùy thân và chủ tài khoản ngân hàng nhận tiền cọc của bạn.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 2: Kiểm tra mục Eul-gu (을구 - Thế chấp &amp; Tỷ lệ nợ)</h3>
+          <p>Cộng tổng nợ thế chấp ở Eul-gu và tổng tiền cọc các phòng khác trong tòa nhà; nếu vượt quá 70% giá trị thị trường của tòa nhà thì nên tránh thuê.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 3: Tránh sang nhượng trái phép</h3>
+          <p>Không bao giờ nhận sang phòng nếu không có xác nhận bằng văn bản của chủ sở hữu thực sự của tòa nhà.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">การปกป้องเงินมัดจำเริ่มจากการตรวจสอบ <strong>เอกสารทะเบียนอสังหาริมทรัพย์ (등기부등본)</strong> ฉบับล่าสุดที่ออกในวันทำสัญญาและวันโอนเงินจริง</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 1: ตรวจสอบส่วน Gap-gu (갑구 - กรรมสิทธิ์)</h3>
+          <p>ตรวจสอบให้แน่ใจว่าชื่อเจ้าของกรรมสิทธิ์ใน Gap-gu ตรงกับบัตรประชาชนและชื่อบัญชีธนาคารผู้รับเงินมัดจำ 100%</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 2: ตรวจสอบส่วน Eul-gu (을구 - ภาระจำนอง)</h3>
+          <p>นำยอดจำนองสูงสุดใน Eul-gu รวมกับเงินมัดจำของผู้เช่าทั้งหมดในอาคาร หากเกิน 70% ของราคาประเมินตลาด ถือว่าเสี่ยงสูงและควรหลีกเลี่ยง</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 3: หลีกเลี่ยงการเช่าช่วงผิดกฎหมาย</h3>
+          <p>ห้ามทำสัญญาเช่าช่วงต่อจากคนรู้จักโดยไม่มีหนังสือยินยอมเป็นลายลักษณ์อักษรจากเจ้าของตึกตัวจริง</p>
+        </div>
       `
     }
   },
@@ -484,13 +754,19 @@ const articlesData = [
       en: "Step-by-Step Guide: How to Get 확정일자 (Fixed Date) and Complete 전입신고",
       zh: "保卫押金的法定护盾：手把手教你办理‘确定日字（확정일자）’与‘转入申报’",
       ko: "보증금 보호의 핵심: 입주 당일 확정일자 받는 법과 체류지 변경신고(전입신고)",
-      ja: "保証金を守る鉄則：入居当日の「確定日付（ファクチョンイルチャ）」取得と転入届の手順"
+      ja: "保証金を守る鉄則：入居当日の「確定日付（ファクチョンイルチャ）」取得と転入届の手順",
+      "zh-tw": "保衛押金的法定護盾：入住當天「確定日期（확정일자）」與地址申報教學",
+      vi: "Hướng dẫn từng bước: Xin dấu 확정일자 (Ngày Xác Định) và đăng ký cư trú 전입신고",
+      th: "คู่มือทีละขั้น: วิธีขอตราวันที่แน่นอน (확정일자) และแจ้งย้ายที่อยู่ (전입신고)"
     },
     excerpt: {
       en: "The two most crucial administrative steps you must take on move-in day. Why this grants you legal preferential repayment rights if the building is auctioned.",
       zh: "入住当天务必完成的两项法定手续！为何这直接决定了房屋面临拍卖时，你是否享有全额追回押金的优先受偿权。",
       ko: "입주 당일 주민센터에서 받는 확정일자가 왜 외국인의 보증금 우선변제권에 결정적인지, 방문 절차와 필요 서류를 안내합니다.",
-      ja: "鍵を受け取った当日に住民センターへ行くべき理由。競売時にも保証金を最優先で回収できる「優先弁済権」の取得方法。"
+      ja: "鍵を受け取った当日に住民センターへ行くべき理由。競売時にも保証金を最優先で回収できる「優先弁済権」の取得方法。",
+      "zh-tw": "入住當天必須完成的兩項法定手續！說明為何這決定了房屋遭拍賣時您是否享有優先受償權。",
+      vi: "Hai thủ tục hành chính quan trọng nhất trong ngày nhận nhà để xác lập quyền ưu tiên hoàn trả tiền cọc theo luật Hàn Quốc.",
+      th: "สองขั้นตอนทางราชการที่สำคัญที่สุดในวันย้ายเข้า เพื่อรับสิทธิได้รับเงินมัดจำคืนก่อนหากอาคารถูกประมูลขายทอดตลาด"
     },
     content: {
       en: `
@@ -538,6 +814,42 @@ const articlesData = [
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">「確定日付（ファクチョンイルチャ）」とは？</h3>
           <p>管轄の住民センター（주민센터）で契約書原本に公印を押してもらう公証手続きです。手数料約600ウォンで即日発行され、万が一物件が差し押さえられても保証金を最優先で保護できます。</p>
         </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">即使已簽約並付清押金，若未完成法定登記手續，仍無法取得法律賦予的<strong>對抗力（대항력）</strong>與<strong>優先受償權（우선변제권）</strong>。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">什麼是「確定日期（확정일자）」？</h3>
+          <p>由轄區居民中心或法院登記處於合約正本上加蓋官方日期印章，配合實際入住與住址申報，若房屋日後遭法拍，您的押金受償順位將優先於後順位抵押權。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">入住當天辦理清單</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li>攜帶租賃合約正本、護照或 ARC 與約 600 韓元手續費前往居民中心。</li>
+            <li>領取鑰匙當日同步完成住址變更申報與確定日期加蓋（外國人須於搬家後 14 天內申報）。</li>
+          </ul>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Chỉ ký hợp đồng và đóng tiền cọc chưa đủ để tạo lập <strong>Quyền đối kháng (대항력)</strong> và <strong>Quyền ưu tiên hoàn trả (우선변제권)</strong> trước chủ nợ thứ ba.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Ngày Xác Định (확정일자) là gì?</h3>
+          <p>Con dấu ngày chính thức do Trung tâm Dân cư (주민센터) đóng lên bản gốc hợp đồng, giúp tiền cọc của bạn xếp trước các khoản thế chấp phát sinh sau nếu nhà bị đấu giá.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Việc cần làm ngay ngày chuyển vào</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li>Mang bản gốc hợp đồng, hộ chiếu/ARC và lệ phí nhỏ (khoảng 600 KRW) đến Trung tâm Dân cư.</li>
+            <li>Hoàn tất đăng ký cư trú (전입신고 / 체류지 변경신고) ngay trong ngày nhận chìa khóa (muộn nhất trong 14 ngày).</li>
+          </ul>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">การเซ็นสัญญาและจ่ายมัดจำอย่างเดียวยังไม่ทำให้เกิด <strong>สิทธิยันบุคคลภายนอก (대항력)</strong> และ <strong>สิทธิได้รับเงินคืนก่อน (우선변제권)</strong></p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ตราวันที่แน่นอน (확정일자) คืออะไร?</h3>
+          <p>ตราประทับวันที่อย่างเป็นทางการจากสำนักงานเขต (주민센터) บนสัญญาเช่าฉบับจริง เมื่อทำควบคู่กับการเข้าอยู่จริงและแจ้งย้ายที่อยู่ จะทำให้เงินมัดจำของคุณมีลำดับสิทธิเหนือกว่าหนี้จำนองที่เกิดขึ้นภายหลัง</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">เช็กลิสต์วันย้ายเข้า</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li>นำสัญญาเช่าฉบับจริง พาสปอร์ต/ARC และค่าธรรมเนียมประมาณ 600 วอนไปที่สำนักงานเขต</li>
+            <li>แจ้งเปลี่ยนที่อยู่ (전입신고 / 체류지 변경신고) ทันทีในวันรับกุญแจ (หรือภายใน 14 วันตามกฎหมาย)</li>
+          </ul>
+        </div>
       `
     }
   },
@@ -556,13 +868,19 @@ const articlesData = [
       en: "Living in Korea 101: Trash Separation, Utility Bills, and Wi-Fi Installation",
       zh: "韩国独居生活指南：垃圾分类（标准袋）、水电燃气缴费及宽带报装",
       ko: "한국 생활 정착 101: 종량제 쓰레기 배출법, 공과금 납부 및 인터넷 설치 팁",
-      ja: "韓国一人暮らし完全攻略：ゴミ分別（指定ゴミ袋）・光熱費の支払い・Wi-Fi開通"
+      ja: "韓国一人暮らし完全攻略：ゴミ分別（指定ゴミ袋）・光熱費の支払い・Wi-Fi開通",
+      "zh-tw": "韓國獨居生活指南：專用垃圾袋分類、水電瓦斯繳費與網路申辦",
+      vi: "Sống tại Hàn Quốc 101: Phân loại rác, đóng hóa đơn điện nước và lắp Wi-Fi",
+      th: "การใช้ชีวิตในเกาหลี 101: การแยกขยะ จ่ายบิลค่าน้ำค่าไฟ และติดตั้ง Wi-Fi"
     },
     excerpt: {
       en: "Fines for throwing garbage in regular bags can exceed 100,000 KRW. Master Korea's volume-rate waste system, paying gas bills via mobile banking, and fast internet setup.",
       zh: "用错垃圾袋可能面临高达 10~30 万韩元的巨额罚款！详解韩国计量垃圾袋购买使用、便利店缴纳公课金与家庭宽带开通全套攻略。",
       ko: "일반 비닐봉투 무단투기 시 최대 10만 원 이상의 과태료 부과! 종량제 봉투 구매법, 공과금 가상계좌·편의점 납부법, 인터넷 설치 팁을 정리했습니다.",
-      ja: "指定袋を使わないと10万ウォン以上の過料も！従量制ゴミ袋の買い方、コンビニ・アプリでの公共料金支払い、ネット開通のコツ。"
+      ja: "指定袋を使わないと10万ウォン以上の過料も！従量制ゴミ袋の買い方、コンビニ・アプリでの公共料金支払い、ネット開通のコツ。",
+      "zh-tw": "用錯垃圾袋可能面臨 10 萬韓元以上罰款！完整整理韓國專用垃圾袋購買、超商繳費與網路安裝重點。",
+      vi: "Vứt rác sai túi quy định có thể bị phạt trên 100.000 KRW. Nắm vững cách mua túi rác theo quận, thanh toán hóa đơn và lắp mạng nhanh chóng.",
+      th: "ทิ้งขยะไม่ใช้ถุงขยะเทศบาลอาจถูกปรับเกิน 100,000 วอน! เรียนรู้วิธีซื้อถุงขยะตามเขต จ่ายบิลผ่านแอป/ร้านสะดวกซื้อ และติดตั้งอินเทอร์เน็ต"
     },
     content: {
       en: `
@@ -602,6 +920,33 @@ const articlesData = [
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 公共料金の支払い方法</h3>
           <p>請求書に記載された専用仮想口座への銀行振込か、請求書を持って24時間営業のコンビニのレジでバーコード決済が可能です。</p>
         </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓國的垃圾分類規定十分嚴格，但掌握訣竅後，日常水電瓦斯繳費與網路申辦其實非常便利。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 計量專用垃圾袋（一般垃圾 vs 廚餘）</h3>
+          <p>須於便利商店或超市購買所屬行政區指定專用垃圾袋。請注意：雞骨頭、貝殼、洋蔥皮等硬質或纖維廚餘不屬於食物垃圾，應丟入<strong>一般垃圾袋</strong>。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 水電瓦斯帳單便利繳費</h3>
+          <p>紙本帳單上皆印有專屬虛擬銀行帳號，可用手機網銀轉帳；也可直接拿帳單到 24 小時便利商店櫃台掃條碼付款。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Hàn Quốc áp dụng quy định phân loại rác rất nghiêm ngặt nhưng việc thanh toán hóa đơn điện nước lại vô cùng tiện lợi.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Túi rác quy chuẩn theo quận (종량제 봉투)</h3>
+          <p>Mua túi đựng rác sinh hoạt (thường màu trắng) và túi rác thực phẩm (thường màu vàng) tại cửa hàng tiện lợi gần nhà. Xương gà, vỏ sò, vỏ hành phải bỏ vào <strong>rác sinh hoạt</strong>, không bỏ vào rác thực phẩm.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Thanh toán hóa đơn điện, nước, gas</h3>
+          <p>Mỗi hóa đơn giấy đều in số tài khoản ảo riêng để chuyển khoản qua ứng dụng ngân hàng, hoặc bạn có thể quét mã vạch trả trực tiếp tại cửa hàng tiện lợi 24/7.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">เกาหลีใต้บังคับใช้กฎแยกขยะอย่างเข้มงวด แต่การจ่ายบิลสาธารณูปโภคทำได้สะดวกมากเมื่อรู้ระบบ</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ถุงขยะตามปริมาณของเขต (종량제 봉투)</h3>
+          <p>ซื้อถุงขยะทั่วไปและถุงขยะเศษอาหารที่ร้านสะดวกซื้อหรือซูเปอร์มาร์เก็ตในเขตที่พัก กระดูกไก่ เปลือกหอย และเปลือกหอมใหญ่ต้องทิ้งใน<strong>ถุงขยะทั่วไป</strong> ไม่ใช่ขยะเศษอาหาร</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. วิธีจ่ายบิลแก๊ส ไฟฟ้า และค่าน้ำ</h3>
+          <p>ใบแจ้งหนี้จะระบุเลขบัญชีเสมือนสำหรับโอนผ่านแอปธนาคาร หรือสามารถนำบิลไปสแกนบาร์โค้ดจ่ายที่เคาน์เตอร์ร้านสะดวกซื้อ 24 ชั่วโมงได้ทันที</p>
+        </div>
       `
     }
   },
@@ -620,13 +965,19 @@ const articlesData = [
       en: "The Ultimate Survival Guide for Chinese Students Renting in Korea",
       zh: "留学生韩国租房终极避坑手册：防二房东转租、签约陷阱与退租押金追讨",
       ko: "중화권 유학생 맞춤형 임대차 가이드: 불법 전대차(이중계약) 방지와 보증금 반환 특약",
-      ja: "外国人留学生のための賃貸サバイバルガイド：無断転貸詐欺・退去時の敷金トラブル防止策"
+      ja: "外国人留学生のための賃貸サバイバルガイド：無断転貸詐欺・退去時の敷金トラブル防止策",
+      "zh-tw": "留學生韓國租屋終極避雷手冊：防二房東轉租、簽約陷阱與退租押金追討",
+      vi: "Cẩm nang sinh tồn thuê nhà Hàn Quốc cho du học sinh quốc tế",
+      th: "คู่มือเอาตัวรอดการเช่าบ้านในเกาหลีสำหรับนักศึกษาต่างชาติ"
     },
     excerpt: {
       en: "A comprehensive guide created for international students: avoiding illegal subleases, verifying property registration, and ensuring full deposit return.",
       zh: "专门为在韩中国留学生和语学堂新生打造的避坑指南：手把手揭露二房东套路、合同特约条款撰写规范，以及退租时防止房东恶意扣押金的实战方案。",
       ko: "외국인 커뮤니티에서 빈번하게 일어나는 무단 전대차 사기 수법과, 퇴거 시 원상복구 분쟁을 방지하는 필수 특약사항 작성법을 정리했습니다.",
-      ja: "学生コミュニティで多発する個人間サブリース詐欺の手口や、退去時に不当な原状回復費用を請求されないための契約書特約条項。"
+      ja: "学生コミュニティで多発する個人間サブリース詐欺の手口や、退去時に不当な原状回復費用を請求されないための契約書特約条項。",
+      "zh-tw": "專為在韓留學生與語學堂新生打造的避雷指南：揭露二房東轉租套路、合約特約與退租押金保全方法。",
+      vi: "Hướng dẫn toàn diện cho du học sinh quốc tế: tránh sang phòng trái phép, kiểm tra sổ đăng ký nhà và đảm bảo nhận lại đủ tiền cọc.",
+      th: "คู่มือฉบับสมบูรณ์สำหรับนักศึกษาต่างชาติ: หลีกเลี่ยงการเช่าช่วงผิดกฎหมาย ตรวจสอบโฉนด และรับเงินมัดจำคืนเต็มจำนวน"
     },
     content: {
       en: `
@@ -668,6 +1019,36 @@ const articlesData = [
             <li>契約満了の2〜3ヶ月前には退去の意思を書面（カカオトークやSMS）で通知し、自動更新（黙示的更新）を防ぐ。</li>
           </ul>
         </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">留學生社群中最常發生的租屋損失，是向準備回國的學長姐或熟人繳付押金入住<strong>未獲大房東書面同意的非法轉租房（불법 전대차）</strong>。此類私下轉租不受法律保障，極易發生押金無法追回的糾紛。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">退租時避免押金糾紛的關鍵技巧</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li>入住第一天用高畫質照片與影片記錄壁紙、地板刮痕及家電現況，並傳送給房東或房仲留存。</li>
+            <li>租約到期前至少提前 2 個月透過簡訊或通訊軟體書面通知不再續約，避免觸發自動默示續約（묵시적 갱신）。</li>
+          </ul>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Tranh chấp phổ biến nhất trong cộng đồng du học sinh là <strong>sang nhượng trái phép (불법 전대차)</strong>—đóng cọc cho người quen hoặc khóa trên sắp về nước mà không có sự đồng ý bằng văn bản của chủ nhà.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước quan trọng để bảo vệ tiền cọc khi trả phòng</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li>Chụp ảnh và quay video toàn bộ phòng, giấy dán tường, vết trầy sàn và thiết bị ngay ngày đầu tiên rồi gửi cho chủ nhà/môi giới.</li>
+            <li>Nhắn tin thông báo không gia hạn ít nhất 2 tháng trước ngày hết hạn hợp đồng để tránh tự động gia hạn (묵시적 갱신).</li>
+          </ul>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">ปัญหาที่พบบ่อยที่สุดในกลุ่มนักศึกษาต่างชาติคือ <strong>การเช่าช่วงผิดกฎหมาย (불법 전대차)</strong> โดยจ่ายมัดจำให้รุ่นพี่หรือคนรู้จักที่กำลังจะกลับประเทศโดยไม่มีหนังสือยินยอมจากเจ้าของบ้าน</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">วิธีปกป้องเงินมัดจำเมื่อครบสัญญา</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li>ถ่ายภาพและวิดีโอสภาพห้อง ผนัง พื้น และเครื่องใช้ไฟฟ้าไว้ตั้งแต่วันแรกที่ย้ายเข้า แล้วส่งให้เจ้าของบ้าน/นายหน้าเก็บเป็นหลักฐาน</li>
+            <li>ส่งข้อความแจ้งไม่ต่อสัญญาล่วงหน้าอย่างน้อย 2 เดือนก่อนหมดสัญญา เพื่อป้องกันการต่อสัญญาอัตโนมัติ (묵시적 갱신)</li>
+          </ul>
+        </div>
       `
     }
   },
@@ -686,13 +1067,19 @@ const articlesData = [
       en: "Realtor Commission in Korea: Legal Caps, VAT, and How Not to Overpay",
       zh: "韩国不动产中介费详解：法定上限比例、增值税（VAT）与防多收费技巧",
       ko: "부동산 중개보수 완벽 가이드: 법정 요율 상한선과 부가세(VAT), 과다 청구 예방법",
-      ja: "韓国の不動産仲介手数料ガイド：法定上限料率・付加価値税（VAT）と過剰請求防止法"
+      ja: "韓国の不動産仲介手数料ガイド：法定上限料率・付加価値税（VAT）と過剰請求防止法",
+      "zh-tw": "韓國房仲手續費完全指南：法定上限比例、營業稅（VAT）與防超收技巧",
+      vi: "Phí môi giới bất động sản ở Hàn Quốc: Mức trần luật định, VAT và cách tránh bị thu quá",
+      th: "ค่านายหน้าอสังหาฯ ในเกาหลี: เพดานตามกฎหมาย ภาษี VAT และวิธีป้องกันการเรียกเก็บเกิน"
     },
     excerpt: {
       en: "Korean real estate fees are regulated by statutory caps. Learn how the converted transaction value is computed and ensure you never get overcharged.",
       zh: "韩国中介费受政府法定费率严格管控！教你通过‘换算交易额’精准推算自己应当缴纳的法定中介费上限，理直气壮拒绝乱收费。",
       ko: "환산보증금 계산 공식[보증금 + (월세 × 100)]과 금액대별 법정 한도액, 현금영수증 발행 의무 등 외국인이 알아야 할 중개보수 룰을 정리했습니다.",
-      ja: "月税の換算取引額の計算式、区間ごとの法定上限額、領収書発行など、外国人が知っておくべき仲介手数料の公式ルール。"
+      ja: "月税の換算取引額の計算式、区間ごとの法定上限額、領収書発行など、外国人が知っておくべき仲介手数料の公式ルール。",
+      "zh-tw": "韓國房仲手續費受政府法定費率嚴格規範！教您以「換算交易額」精算應付仲介費上限，拒絕不當超收。",
+      vi: "Phí môi giới tại Hàn Quốc bị giới hạn theo biểu phí pháp luật. Tìm hiểu công thức tính giá trị quy đổi để không bao giờ bị thu vượt mức.",
+      th: "ค่านายหน้าในเกาหลีถูกควบคุมเพดานตามกฎหมาย เรียนรู้สูตรคำนวณมูลค่าแปลงเพื่อไม่ให้ถูกเรียกเก็บเกินจริง"
     },
     content: {
       en: `
@@ -758,6 +1145,54 @@ const articlesData = [
             <li><strong>5,000万ウォン未満：</strong> 上限0.5%（限度額20万ウォン）</li>
             <li><strong>5,000万〜1億ウォン未満：</strong> 上限0.4%（限度額30万ウォン）</li>
             <li><strong>1億〜6億ウォン未満：</strong> 上限0.3%</li>
+          </ul>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓國《公認仲介士法》對房屋租賃仲介手續費（복비）設有嚴格的法定上限，任何超過法定費率標準的收費皆屬違法。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">月租換算交易額計算公式</h3>
+          <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
+            換算交易額 = 押金 + (月租 × 100)
+          </div>
+          <p class="text-sm text-slate-600">※ 若計算結果低於 5,000 萬韓元，則以 <code>押金 + (月租 × 70)</code> 重新計算。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">各級距法定費率與上限</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>未滿 5,000 萬韓元：</strong> 上限費率 0.5%（最高上限 20 萬韓元）</li>
+            <li><strong>5,000 萬 ~ 1 億韓元未滿：</strong> 上限費率 0.4%（最高上限 30 萬韓元）</li>
+            <li><strong>1 億 ~ 6 億韓元未滿：</strong> 上限費率 0.3%（無單獨上限）</li>
+          </ul>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Theo Luật Môi giới Bất động sản Hàn Quốc, mức phí hoa hồng thuê nhà bị giới hạn nghiêm ngặt theo khung pháp lý—thu vượt mức trần là trái luật.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Công thức Giá trị Giao dịch Quy đổi</h3>
+          <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
+            Giá trị quy đổi = Tiền cọc + (Tiền thuê tháng × 100)
+          </div>
+          <p class="text-sm text-slate-600">* Nếu tổng này dưới 50.000.000 KRW, tính lại theo công thức <code>Tiền cọc + (Tiền thuê tháng × 70)</code>.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Mức trần theo từng bậc</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>Dưới 50 triệu KRW:</strong> Tối đa 0.5% (Trần 200.000 KRW)</li>
+            <li><strong>50 triệu ~ 100 triệu KRW:</strong> Tối đa 0.4% (Trần 300.000 KRW)</li>
+            <li><strong>100 triệu ~ 600 triệu KRW:</strong> Tối đa 0.3% (Không giới hạn trần)</li>
+          </ul>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">ภายใต้กฎหมายนายหน้าอสังหาริมทรัพย์ของเกาหลี ค่านายหน้าถูกกำหนดเพดานอย่างเข้มงวด การเรียกเก็บเกินเพดานถือว่าผิดกฎหมาย</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">สูตรคำนวณมูลค่าธุรกรรมแปลง</h3>
+          <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
+            มูลค่าแปลง = เงินมัดจำ + (ค่าเช่ารายเดือน × 100)
+          </div>
+          <p class="text-sm text-slate-600">* หากยอดรวมต่ำกว่า 50,000,000 วอน ให้คำนวณใหม่ด้วย <code>เงินมัดจำ + (ค่าเช่ารายเดือน × 70)</code></p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">อัตราเพดานตามช่วงราคา</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>ต่ำกว่า 50 ล้านวอน:</strong> เพดาน 0.5% (สูงสุดไม่เกิน 200,000 วอน)</li>
+            <li><strong>50 – 100 ล้านวอน:</strong> เพดาน 0.4% (สูงสุดไม่เกิน 300,000 วอน)</li>
+            <li><strong>100 – 600 ล้านวอน:</strong> เพดาน 0.3%</li>
           </ul>
         </div>
       `
