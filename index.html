@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="ko" data-page-lang="ko" data-base-depth="0" class="scroll-smooth">
+<html lang="en" data-page-lang="en" data-base-depth="0" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>코리아 렌트 위키 (Korea Rent Wiki) | 외국인 한국 임대차 정보 &amp; 정착 가이드</title>
-  <meta name="description" content="한국 부동산 실무 지식과 임대차보호법, 공식 행정 절차를 바탕으로 외국인 거주자에게 정확한 임대차 정보와 정착 가이드를 제공하는 비영리 정보 아카이브.">
+  <title>Korea Rent Wiki | Foreigner Housing, Lease &amp; Rental Cost Guide</title>
+  <meta name="description" content="Non-profit Korean housing &amp; rental information archive verified against the Housing Lease Protection Act, featuring move-in cost &amp; brokerage fee calculators.">
   <link rel="canonical" href="https://korearentwiki.com/">
-  <link rel="alternate" hreflang="ko" href="https://korearentwiki.com/">
-  <link rel="alternate" hreflang="en" href="https://korearentwiki.com/en/">
+  <link rel="alternate" hreflang="en" href="https://korearentwiki.com/">
+  <link rel="alternate" hreflang="ko" href="https://korearentwiki.com/ko/">
   <link rel="alternate" hreflang="zh-Hans" href="https://korearentwiki.com/zh/">
   <link rel="alternate" hreflang="zh-Hant" href="https://korearentwiki.com/zh-tw/">
   <link rel="alternate" hreflang="ja" href="https://korearentwiki.com/ja/">
@@ -17,8 +17,8 @@
   <meta name="naver-site-verification" content="f2b8e55d4c7ce2a207bc5b00bd3d2e945d7a438f" />
 
   <!-- OpenGraph / Social Meta -->
-  <meta property="og:title" content="Korea Rent Wiki (코리아 렌트 위키) - 한국 임대차 &amp; 정착 정보 아카이브">
-  <meta property="og:description" content="외국인 유학생·직장인을 위한 한국 전월세 비용 계산기 및 임대차보호법 검증 가이드 아카이브.">
+  <meta property="og:title" content="Korea Rent Wiki - Korean Housing &amp; Rental Guide for Foreigners">
+  <meta property="og:description" content="Calculate true Korean rental move-in costs, understand Jeonse vs. Wolse, and protect your deposit with law-verified guides.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://korearentwiki.com/">
 
@@ -53,7 +53,7 @@
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=20261129b">
+  <link rel="stylesheet" href="styles.css?v=20261129c">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
 
@@ -66,19 +66,19 @@
         </div>
         <div>
           <span class="block text-xl font-extrabold text-slate-900 tracking-tight leading-none" data-i18n="brandName">
-            코리아 렌트 위키
+            Korea Rent Wiki
           </span>
           <span class="block text-xs text-slate-500 font-medium mt-1" data-i18n="brandSubtitle">
-            한국 부동산·임대차 비영리 정보 아카이브
+            Non-Profit Korean Rental &amp; Settlement Information Archive
           </span>
         </div>
       </a>
 
       <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
-        <a href="#hero" class="hover:text-emerald-700 transition-colors" data-i18n="navHome">홈</a>
-        <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">정착 비용 계산기</a>
-        <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">주거 가이드</a>
-        <a href="#about" class="hover:text-emerald-700 transition-colors" data-i18n="navFaq">소개 &amp; FAQ</a>
+        <a href="#hero" class="hover:text-emerald-700 transition-colors" data-i18n="navHome">Home</a>
+        <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">Cost Calculator</a>
+        <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">Rental Guides</a>
+        <a href="#about" class="hover:text-emerald-700 transition-colors" data-i18n="navFaq">About &amp; FAQ</a>
       </nav>
 
       <!-- Desktop Language Switcher -->
@@ -87,21 +87,21 @@
           <button
             id="langDropdownBtn"
             class="flex items-center space-x-2 px-3.5 py-2 rounded-xl border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 transition-all shadow-sm">
-            <span id="currentLangFlag">🇰🇷</span>
-            <span id="currentLangLabel">한국어</span>
+            <span id="currentLangFlag">🇺🇸</span>
+            <span id="currentLangLabel">English</span>
             <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
           </button>
 
           <div
             id="langDropdownMenu"
             class="absolute right-0 mt-2 w-44 bg-white border border-slate-200 rounded-2xl shadow-xl py-2 hidden z-50 text-xs font-semibold">
-            <a href="index.html" data-lang="ko" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
-              <span>🇰🇷</span>
-              <span>한국어</span>
-            </a>
-            <a href="en/index.html" data-lang="en" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+            <a href="index.html" data-lang="en" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
               <span>🇺🇸</span>
               <span>English</span>
+            </a>
+            <a href="ko/index.html" data-lang="ko" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
+              <span>🇰🇷</span>
+              <span>한국어</span>
             </a>
             <a href="zh/index.html" data-lang="zh" class="lang-select-option flex items-center space-x-2 px-4 py-2 hover:bg-emerald-50 hover:text-emerald-800 transition-colors">
               <span>🇨🇳</span>
@@ -133,8 +133,8 @@
           id="mobileLangSelect"
           aria-label="Language"
           class="px-2 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-bold text-slate-700 focus:outline-none">
-          <option value="ko" selected>🇰🇷 KO</option>
-          <option value="en">🇺🇸 EN</option>
+          <option value="en" selected>🇺🇸 EN</option>
+          <option value="ko">🇰🇷 KO</option>
           <option value="zh">🇨🇳 简体</option>
           <option value="zh-tw">🇹🇼 繁體</option>
           <option value="ja">🇯🇵 日本語</option>
@@ -162,10 +162,10 @@
           </button>
         </div>
         <div class="flex flex-col space-y-4 mt-6 text-base font-semibold text-slate-700">
-          <a href="#hero" class="mobile-nav-link hover:text-emerald-700" data-i18n="navHome">홈</a>
-          <a href="#calculator" class="mobile-nav-link hover:text-emerald-700" data-i18n="navCalculator">정착 비용 계산기</a>
-          <a href="#guides" class="mobile-nav-link hover:text-emerald-700" data-i18n="navGuides">주거 가이드</a>
-          <a href="#about" class="mobile-nav-link hover:text-emerald-700" data-i18n="navFaq">소개 &amp; FAQ</a>
+          <a href="#hero" class="mobile-nav-link hover:text-emerald-700" data-i18n="navHome">Home</a>
+          <a href="#calculator" class="mobile-nav-link hover:text-emerald-700" data-i18n="navCalculator">Cost Calculator</a>
+          <a href="#guides" class="mobile-nav-link hover:text-emerald-700" data-i18n="navGuides">Rental Guides</a>
+          <a href="#about" class="mobile-nav-link hover:text-emerald-700" data-i18n="navFaq">About &amp; FAQ</a>
         </div>
       </div>
       <div>
@@ -173,7 +173,7 @@
           href="#guides"
           class="mobile-nav-link block w-full py-3 text-center rounded-xl bg-emerald-700 text-white font-bold text-sm shadow-md"
           data-i18n="btnHeroGuides">
-          주거 가이드 둘러보기
+          Explore Rental Guides
         </a>
       </div>
     </div>
@@ -185,19 +185,19 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-emerald-100/70 border border-emerald-200 text-emerald-900 text-xs font-bold tracking-wide uppercase mb-6 shadow-sm">
         <i data-lucide="shield-check" class="w-4 h-4 text-emerald-700"></i>
-        <span data-i18n="heroBadge">2026 외국인 한국 주거 안심 나침반</span>
+        <span data-i18n="heroBadge">Official Foreigner Rental Compass 2026</span>
       </div>
 
       <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight max-w-4xl mx-auto" data-i18n="heroTitle">
-        외국인도 안전하게, 한국에서 안심하고 집을 구하세요.
+        Find Your Home in Korea.
       </h1>
 
       <p class="mt-4 text-xl sm:text-2xl font-semibold text-slate-700 max-w-3xl mx-auto" data-i18n="heroSubtitle">
-        복잡한 전월세 제도와 보증금, 실제 총비용을 알기 쉽게 비교하고 대비하세요.
+        Understand Korean rentals, compare real costs, and prepare with confidence.
       </p>
 
       <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="heroDescription">
-        한국 임대차보호법과 공식 행정 절차를 기준으로 검증한 외국인 맞춤형 비영리 주거 정보 아카이브입니다. 유학생·연구원·직장인을 위해 실무 기준의 정착 가이드를 제공합니다.
+        A non-profit housing information archive verified against the Korean Housing Lease Protection Act and official administrative procedures. Built to help international students, researchers, and expats navigate Korea&#x27;s rental market.
       </p>
 
       <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -205,13 +205,13 @@
           href="#guides"
           class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center space-x-2">
           <i data-lucide="book-open" class="w-5 h-5"></i>
-          <span data-i18n="btnHeroGuides">주거 가이드 둘러보기</span>
+          <span data-i18n="btnHeroGuides">Explore Rental Guides</span>
         </a>
         <a
           href="#calculator"
           class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-bold text-sm sm:text-base shadow-sm hover:shadow transition-all flex items-center justify-center space-x-2">
           <i data-lucide="calculator" class="w-5 h-5 text-emerald-700"></i>
-          <span data-i18n="btnHeroCalculator">정착 비용 계산해보기</span>
+          <span data-i18n="btnHeroCalculator">Calculate Rental Cost</span>
         </a>
       </div>
 
@@ -222,7 +222,7 @@
           </div>
           <div>
             <p class="text-lg font-extrabold text-slate-900 leading-none">7 Languages</p>
-            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statStudents">한국어 · EN · 简体 · 繁體 · 日本語 · Tiếng Việt · ไทย</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statStudents">KO · EN · 简体 · 繁體 · 日本語 · VI · ไทย</p>
           </div>
         </div>
         <div class="flex items-center justify-center space-x-3 text-left">
@@ -231,7 +231,7 @@
           </div>
           <div>
             <p class="text-lg font-extrabold text-slate-900 leading-none">10 Guides</p>
-            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statGuides">임대차보호법 기반 검증 가이드</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statGuides">Law-Verified Rental Guides</p>
           </div>
         </div>
         <div class="flex items-center justify-center space-x-3 text-left">
@@ -240,7 +240,7 @@
           </div>
           <div>
             <p class="text-lg font-extrabold text-slate-900 leading-none">100%</p>
-            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statTransparency">비영리 · 무료 정보 아카이브</p>
+            <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statTransparency">Non-Profit &amp; Free Information</p>
           </div>
         </div>
       </div>
@@ -252,10 +252,10 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-14">
         <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight" data-i18n="diffTitle">
-          외국인이 한국 집 구할 때 가장 혼란스러운 점, 저희가 해결합니다
+          Why Korean Rentals Confuse Foreigners — And How We Help
         </h2>
         <p class="mt-4 text-base md:text-lg text-slate-600" data-i18n="diffSubtitle">
-          단순 기계 번역이 아닌 한국의 독특한 임대차 제도와 법률 보호 장치를 명쾌하게 정리했습니다.
+          Korea&#x27;s unique housing system requires more than basic translation. We break down the real rules.
         </p>
       </div>
 
@@ -266,18 +266,18 @@
               <i data-lucide="coins" class="w-7 h-7"></i>
             </div>
             <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 uppercase tracking-wide mb-3" data-i18n="diff1Tag">
-              투명한 예산 설계
+              Transparent Budgeting
             </span>
             <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff1Title">
-              실질 비용 투명 분석 (True Cost)
+              True Cost Breakdown
             </h3>
             <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff1Desc">
-              한국의 보증금은 수백~수천만 원 단위로 큽니다. 계약 시 당장 필요한 총 현금과 관리비에 숨겨진 공과금까지 입주 전 정확하게 시뮬레이션합니다.
+              Key money deposits (보증금) are significantly higher in Korea. We calculate total upfront cash needed, maintenance fee traps, and hidden utility costs before you sign.
             </p>
           </div>
           <div class="mt-6 pt-4 border-t border-slate-200/60">
             <a href="#calculator" class="text-xs font-bold text-emerald-800 hover:text-emerald-950 flex items-center space-x-1">
-              <span data-i18n="btnHeroCalculator">정착 비용 계산해보기</span>
+              <span data-i18n="btnHeroCalculator">Calculate Rental Cost</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
             </a>
           </div>
@@ -289,18 +289,18 @@
               <i data-lucide="stamp" class="w-7 h-7"></i>
             </div>
             <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-900 uppercase tracking-wide mb-3" data-i18n="diff2Tag">
-              보증금 우선변제권
+              Legal Protection
             </span>
             <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff2Title">
-              외국인 친화적 법률 보호 (Legal Protection)
+              Foreigner-Friendly System
             </h3>
             <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff2Desc">
-              외국인등록증(ARC) 발급 전 여권 계약법부터, 입주 당일 보증금을 지키는 &#x27;확정일자&#x27;와 &#x27;체류지 변경신고(전입신고)&#x27; 절차를 안내합니다.
+              Step-by-step guidance on signing without an Alien Registration Card (ARC), reporting your change of address (전입신고), and securing your Fixed Date (확정일자).
             </p>
           </div>
           <div class="mt-6 pt-4 border-t border-slate-200/60">
             <a href="guides/fixed-date-and-address-registration.html" class="text-xs font-bold text-blue-800 hover:text-blue-950 flex items-center space-x-1">
-              <span data-i18n="btnReadArticle">가이드 전문 읽기</span>
+              <span data-i18n="btnReadArticle">Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
             </a>
           </div>
@@ -312,18 +312,18 @@
               <i data-lucide="shield-alert" class="w-7 h-7"></i>
             </div>
             <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-rose-100 text-rose-900 uppercase tracking-wide mb-3" data-i18n="diff3Tag">
-              무위험 점검 체크리스트
+              Zero-Risk Checklist
             </span>
             <h3 class="text-xl font-bold text-slate-900 mb-3" data-i18n="diff3Title">
-              깡통전세 및 계약 사기 예방 (Scam Prevention)
+              Scam &amp; Jeonse Prevention
             </h3>
             <p class="text-sm text-slate-600 leading-relaxed" data-i18n="diff3Desc">
-              소중한 보증금을 지키기 위한 등기부등본 갑구·을구 근저당 부채비율 확인법과 불법 전대차(이중계약) 방지 필수 체크리스트를 제공합니다.
+              Protect your hard-earned deposit from &#x27;can-jeonse&#x27; (깡통전세) fraud. Learn how to verify building registries (등기부등본) and check building debt ratios.
             </p>
           </div>
           <div class="mt-6 pt-4 border-t border-slate-200/60">
             <a href="guides/preventing-jeonse-scams.html" class="text-xs font-bold text-rose-800 hover:text-rose-950 flex items-center space-x-1">
-              <span data-i18n="btnReadArticle">가이드 전문 읽기</span>
+              <span data-i18n="btnReadArticle">Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
             </a>
           </div>
@@ -337,25 +337,25 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-12">
         <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="calcBadge">
-          핵심 인터랙티브 시뮬레이터
+          Interactive Cost Simulator
         </span>
         <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="calcTitle">
-          초기 정착 자금 &amp; 실제 월 주거비 계산기
+          Rental Cost &amp; Move-in Cash Calculator
         </h2>
         <p class="mt-3 text-base text-slate-600" data-i18n="calcSubtitle">
-          계약 및 입주 시 당장 필요한 총 목돈과 매월 고정으로 지출되는 진짜 주거 비용을 계산해 보세요.
+          Simulate your total upfront move-in cash and realistic monthly living expenses in South Korea.
         </p>
 
         <div class="mt-6 flex flex-wrap items-center justify-center gap-2">
-          <span class="text-xs font-bold text-slate-500 mr-2" data-i18n="calcHousingTypeLabel">추천 주거 프리셋:</span>
+          <span class="text-xs font-bold text-slate-500 mr-2" data-i18n="calcHousingTypeLabel">Recommended Preset:</span>
           <button data-preset="student" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
-            <span data-i18n="presetStudent">대학가 학생 원룸 (신촌/안암 등)</span>
+            <span data-i18n="presetStudent">Student One-Room (Sinchon/Anam)</span>
           </button>
           <button data-preset="officetel" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm ring-2 ring-emerald-600 bg-emerald-50 border-emerald-500 text-emerald-900">
-            <span data-i18n="presetOfficetel">모던 역세권 오피스텔 (강남/마포)</span>
+            <span data-i18n="presetOfficetel">Modern Officetel (Gangnam/Mapo)</span>
           </button>
           <button data-preset="tworoom" class="calc-preset-btn text-xs font-semibold px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-300 text-slate-700 transition-all shadow-sm">
-            <span data-i18n="presetTwoRoom">넓은 투룸 (직장인/룸메이트)</span>
+            <span data-i18n="presetTwoRoom">Spacious Two-Room (Expats)</span>
           </button>
         </div>
       </div>
@@ -365,7 +365,7 @@
           <div>
             <div class="flex items-center justify-between mb-2">
               <label for="calcDepositNumber" class="text-sm font-bold text-slate-800" data-i18n="labelDeposit">
-                임차 보증금 (Deposit - 원 KRW)
+                Security Deposit (보증금 - KRW)
               </label>
               <input type="number" id="calcDepositNumber" min="1000000" max="100000000" step="500000" value="10000000"
                 class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
@@ -379,7 +379,7 @@
           <div>
             <div class="flex items-center justify-between mb-2">
               <label for="calcRentNumber" class="text-sm font-bold text-slate-800" data-i18n="labelRent">
-                월세 (Monthly Rent - 원 KRW)
+                Monthly Rent (월세 - KRW)
               </label>
               <input type="number" id="calcRentNumber" min="200000" max="5000000" step="50000" value="800000"
                 class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
@@ -393,7 +393,7 @@
           <div>
             <div class="flex items-center justify-between mb-2">
               <label for="calcMaintNumber" class="text-sm font-bold text-slate-800" data-i18n="labelMaintenance">
-                월 관리비 (Maintenance - 원 KRW)
+                Monthly Maintenance Fee (관리비 - KRW)
               </label>
               <input type="number" id="calcMaintNumber" min="0" max="500000" step="10000" value="120000"
                 class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
@@ -406,32 +406,32 @@
 
           <div class="pt-4 border-t border-slate-100">
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3" data-i18n="labelUtilitiesIncluded">
-              관리비에 이미 포함된 항목 (해당 항목 체크):
+              Included in Maintenance Fee (Check all that apply):
             </label>
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-medium text-slate-700">
               <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
                 <input type="checkbox" data-util="water" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
-                <span data-i18n="utilWater">수도세 (Water)</span>
+                <span data-i18n="utilWater">Water (수도)</span>
               </label>
               <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
                 <input type="checkbox" data-util="internet" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
-                <span data-i18n="utilInternet">인터넷/Wi-Fi</span>
+                <span data-i18n="utilInternet">Internet/Wi-Fi (인터넷)</span>
               </label>
               <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
                 <input type="checkbox" data-util="cleaning" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
-                <span data-i18n="utilCleaning">공용 청소비</span>
+                <span data-i18n="utilCleaning">Hallway Cleaning (청소)</span>
               </label>
               <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
                 <input type="checkbox" data-util="elevator" checked class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
-                <span data-i18n="utilElevator">승강기 유지비</span>
+                <span data-i18n="utilElevator">Elevator (승강기)</span>
               </label>
               <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
                 <input type="checkbox" data-util="gas" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
-                <span data-i18n="utilGas">난방/도시가스</span>
+                <span data-i18n="utilGas">Heating Gas (도시가스)</span>
               </label>
               <label class="flex items-center space-x-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200">
                 <input type="checkbox" data-util="electricity" class="util-checkbox rounded text-emerald-600 focus:ring-emerald-500">
-                <span data-i18n="utilElectricity">전기세 (Power)</span>
+                <span data-i18n="utilElectricity">Electricity (전기)</span>
               </label>
             </div>
           </div>
@@ -439,23 +439,23 @@
           <div class="pt-4 border-t border-slate-100">
             <div class="flex items-center justify-between mb-2">
               <label class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="labelRealtorFee">
-                부동산 중개보수 (중개수수료)
+                Realtor Brokerage Fee (중개보수)
               </label>
               <div class="flex items-center space-x-3 text-xs">
                 <label class="flex items-center space-x-1 cursor-pointer">
                   <input type="radio" name="realtorMode" id="realtorModeAuto" value="auto" checked class="text-emerald-600">
-                  <span class="font-medium text-slate-700">법정 자동 계산 (Auto)</span>
+                  <span class="font-medium text-slate-700">Statutory Auto</span>
                 </label>
                 <label class="flex items-center space-x-1 cursor-pointer">
                   <input type="radio" name="realtorMode" id="realtorModeManual" value="manual" class="text-emerald-600">
-                  <span class="font-medium text-slate-700">직접 입력 (Custom)</span>
+                  <span class="font-medium text-slate-700">Custom Input</span>
                 </label>
               </div>
             </div>
-            <input type="number" id="manualRealtorFeeInput" disabled placeholder="직접 입력 금액 (원)"
+            <input type="number" id="manualRealtorFeeInput" disabled placeholder="Enter custom amount (KRW)"
               class="w-full text-sm border border-slate-200 rounded-lg p-2 font-mono disabled:bg-slate-50 disabled:text-slate-400">
             <p class="text-[11px] text-slate-400 mt-1" data-i18n="realtorAutoNote">
-              국토교통부 주택 임대차 법정 요율 상한 + 부가세 10% 자동 계산
+              Calculated via Official Korean Statutory Rate cap + 10% VAT
             </p>
           </div>
         </div>
@@ -466,13 +466,13 @@
             <div class="pb-6 border-b border-slate-800">
               <div class="flex items-center justify-between">
                 <span class="text-xs font-bold uppercase tracking-wider text-emerald-400" data-i18n="resultTotalMoveIn">
-                  계약 및 입주 시 당장 필요한 총 초기 자금
+                  Total Move-in Cash Needed
                 </span>
                 <i data-lucide="wallet" class="w-5 h-5 text-emerald-400"></i>
               </div>
               <div class="mt-2 text-3xl sm:text-4xl font-black text-white font-mono tracking-tight" id="outTotalMoveIn">11,320,000 ₩</div>
               <div class="mt-1 text-xs text-slate-400 font-medium" id="outMoveInCurrencies">≈ $8,203 · ≈ ¥59,578 · ≈ ¥1,230,434</div>
-              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultTotalMoveInSub">계약금 및 잔금 당일까지 실제로 준비해야 하는 총 현금</p>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultTotalMoveInSub">Immediate cash required on or before contract/move-in day</p>
             </div>
 
             <div class="my-4">
@@ -482,53 +482,53 @@
                 <div id="barOther" class="bg-amber-400 h-full transition-all duration-300" style="width: 5%;"></div>
               </div>
               <div class="flex justify-between text-[10px] text-slate-400 mt-1.5">
-                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-emerald-500 mr-1 inline-block"></span> 보증금</span>
-                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-blue-500 mr-1 inline-block"></span> 첫 달 월세</span>
-                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-amber-400 mr-1 inline-block"></span> 관리비·수수료 등</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-emerald-500 mr-1 inline-block"></span> Deposit</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-blue-500 mr-1 inline-block"></span> 1st Rent</span>
+                <span class="flex items-center"><span class="w-2 h-2 rounded-full bg-amber-400 mr-1 inline-block"></span> Maint. &amp; Fees</span>
               </div>
             </div>
 
             <div class="pt-4">
               <div class="flex items-center justify-between">
                 <span class="text-xs font-bold uppercase tracking-wider text-blue-400" data-i18n="resultMonthlyTrue">
-                  매월 나가는 실제 월 주거 비용
+                  True Monthly Housing Cost
                 </span>
                 <i data-lucide="calendar" class="w-5 h-5 text-blue-400"></i>
               </div>
               <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono" id="outTrueMonthly">975,000 ₩</div>
               <div class="mt-1 text-xs text-slate-400 font-medium" id="outMonthlyCurrencies">≈ $706 / month · ≈ ¥5,131 / month · ≈ ¥105,978 / month</div>
-              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultMonthlyTrueSub">월세 + 실제 관리비 + 미포함 공과금 추정액 합산</p>
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultMonthlyTrueSub">Rent + maintenance fee + estimated unincluded utilities</p>
             </div>
           </div>
 
           <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm text-sm space-y-4">
             <h4 class="font-bold text-slate-900 border-b border-slate-100 pb-2 flex items-center justify-between">
-              <span data-i18n="breakdownTitle">초기 필요 자금 상세 구성 (Move-in Cash)</span>
-              <span class="text-xs font-normal text-slate-400" data-i18n="currencyRef">주요 통화 환산 참고 (실시간 환율 기준):</span>
+              <span data-i18n="breakdownTitle">Move-in Cash Breakdown</span>
+              <span class="text-xs font-normal text-slate-400" data-i18n="currencyRef">Reference Conversions:</span>
             </h4>
             <div class="space-y-2.5 text-xs">
               <div class="flex justify-between items-center text-slate-600">
-                <span data-i18n="itemDeposit">임차 보증금 전액 (퇴거 시 전액 반환)</span>
+                <span data-i18n="itemDeposit">Full Security Deposit (Returned on move-out)</span>
                 <span class="font-mono font-bold text-slate-900" id="outDepositItem">10,000,000 ₩</span>
               </div>
               <div class="text-[11px] text-right text-slate-400" id="outDepositCurrency"></div>
               <div class="flex justify-between items-center text-slate-600">
-                <span data-i18n="itemFirstRent">첫 달 월세 (입주 시 선납)</span>
+                <span data-i18n="itemFirstRent">1st Month Rent (Paid in advance)</span>
                 <span class="font-mono font-bold text-slate-900" id="outFirstRentItem">800,000 ₩</span>
               </div>
               <div class="flex justify-between items-center text-slate-600">
-                <span data-i18n="itemFirstMaint">첫 달 관리비</span>
+                <span data-i18n="itemFirstMaint">1st Month Maintenance Fee</span>
                 <span class="font-mono font-bold text-slate-900" id="outFirstMaintItem">120,000 ₩</span>
               </div>
               <div class="flex justify-between items-center text-slate-600">
                 <div>
-                  <span data-i18n="itemRealtorFee">법정 중개보수 (부가세 10% 포함 추정)</span>
+                  <span data-i18n="itemRealtorFee">Brokerage Commission (Estimated with VAT)</span>
                   <div class="text-[10px] text-slate-400" id="outRealtorDetails">0.4% rate, capped</div>
                 </div>
                 <span class="font-mono font-bold text-slate-900" id="outRealtorFeeItem">250,000 ₩</span>
               </div>
               <div class="flex justify-between items-center text-slate-600">
-                <span data-i18n="itemMoveInSupplies">입주 청소 및 생필품·종량제봉투 준비금</span>
+                <span data-i18n="itemMoveInSupplies">Estimated Move-in Cleaning &amp; Setup</span>
                 <span class="font-mono font-bold text-slate-900" id="outSetupBufferItem">150,000 ₩</span>
               </div>
             </div>
@@ -536,11 +536,11 @@
             <div class="mt-4 pt-3 border-t border-slate-100 text-xs bg-emerald-50/60 p-3.5 rounded-xl text-emerald-950 space-y-1.5">
               <div class="font-bold flex items-center space-x-1.5 text-emerald-900">
                 <i data-lucide="lightbulb" class="w-4 h-4 text-emerald-700"></i>
-                <span data-i18n="cultureTipTitle">한국 임대차 문화 &amp; 안심 계약 팁:</span>
+                <span data-i18n="cultureTipTitle">Korea Rental Culture Pro-Tips:</span>
               </div>
-              <p class="leading-relaxed" data-i18n="cultureTip1"><strong>보증금 증액 시 월세 절감(전월세 전환율):</strong> 보증금을 1,000만 원 더 걸면 월세를 약 4~5만 원 깎을 수 있는 관례가 있습니다.</p>
-              <p class="leading-relaxed" data-i18n="cultureTip2"><strong>월세 낮추고 관리비 올리는 함정 주의:</strong> 월세는 싸게 표기하고 관리비를 15만 원 이상 부과하며 공과금을 따로 받는 매물이 있으니 반드시 포함 항목을 확인하세요.</p>
-              <p class="leading-relaxed" data-i18n="cultureTip3"><strong>보증금 법적 보호 필수 조치:</strong> 입주 당일 열쇠를 받자마자 관할 주민센터에서 '확정일자'를 받고 '전입신고'를 마쳐야 보증금 우선변제권이 생깁니다.</p>
+              <p class="leading-relaxed" data-i18n="cultureTip1"><strong>High Deposit = Lower Rent:</strong> In Korea, offering 10M KRW more in deposit often discounts monthly rent by 50,000 KRW/month (전월세 전환율).</p>
+              <p class="leading-relaxed" data-i18n="cultureTip2"><strong>Maintenance Fee Trap:</strong> Some landlords keep rent under tax thresholds by inflating the maintenance fee (e.g., 500k rent + 150k maintenance). Always verify what is included!</p>
+              <p class="leading-relaxed" data-i18n="cultureTip3"><strong>Your Deposit is Protected Only If:</strong> You complete your Move-in Report (전입신고) and obtain the Fixed Date (확정일자) immediately upon getting keys.</p>
             </div>
           </div>
         </div>
@@ -554,30 +554,30 @@
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
         <div>
           <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="guidesBadge">
-            엄선된 주거 정보 허브
+            Curated Knowledge Hub
           </span>
           <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="guidesTitle">
-            한국 주거 &amp; 임대차 가이드 아티클
+            Korean Housing &amp; Rental Guides
           </h2>
           <p class="mt-2 text-base text-slate-600 max-w-xl" data-i18n="guidesSubtitle">
-            법률 및 현장 전문가가 검증한 외국인 맞춤형 한국 정착 실전 가이드입니다.
+            Actionable, legal-checked guides written specifically for international residents in South Korea.
           </p>
         </div>
 
         <div class="mt-6 md:mt-0 w-full md:w-80 relative">
-          <input type="text" id="guideSearchInput" placeholder="가이드 검색 (예: 보증금, 깡통전세, 외국인등록증, 오피스텔)..." data-i18n-placeholder="searchPlaceholder"
+          <input type="text" id="guideSearchInput" placeholder="Search guides (e.g., deposit, scam, ARC, officetel)..." data-i18n-placeholder="searchPlaceholder"
             class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 shadow-sm">
           <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5"></i>
         </div>
       </div>
 
       <div class="flex items-center space-x-2 overflow-x-auto pb-4 mb-8 text-xs sm:text-sm font-semibold border-b border-slate-100">
-        <button data-category="all" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-slate-900 text-white transition-all shadow-sm" data-i18n="tabAll">전체 가이드</button>
-        <button data-category="finding" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabFinding">집 구하기 기초</button>
-        <button data-category="lease" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLease">임대차 계약</button>
-        <button data-category="safety" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabSafety">안전 &amp; 법률</button>
-        <button data-category="living" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLiving">한국 생활 정착</button>
-        <button data-category="chinese" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-rose-700 hover:bg-rose-50 transition-all" data-i18n="tabChinese">중국어·특화가이드</button>
+        <button data-category="all" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-slate-900 text-white transition-all shadow-sm" data-i18n="tabAll">All Guides</button>
+        <button data-category="finding" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabFinding">Finding a Home</button>
+        <button data-category="lease" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLease">Lease &amp; Contracts</button>
+        <button data-category="safety" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabSafety">Safety &amp; Legal</button>
+        <button data-category="living" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-slate-600 hover:bg-slate-100 transition-all" data-i18n="tabLiving">Living in Korea</button>
+        <button data-category="chinese" class="guide-tab-btn whitespace-nowrap px-4 py-2 rounded-xl bg-white text-rose-700 hover:bg-rose-50 transition-all" data-i18n="tabChinese">Student Special</button>
       </div>
 
       <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -590,7 +590,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>5 분 소요</span>
+                <span>5 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -603,14 +603,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Special Clauses</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Contract</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Protection</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/essential-lease-special-clauses.html" class="hover:underline">외국인 임대차 계약 시 꼭 넣어야 할 필수 특약사항 5가지: 보증금과 수리비 지키는 법</a>
+                <a href="guides/essential-lease-special-clauses.html" class="hover:underline">5 Must-Have Special Clauses (특약사항) in Your Korean Lease Contract</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                표준 임대차계약서만 믿고 서명했다가 퇴실 시 도배비·수리비 분쟁이나 보증금 반환 지연을 겪는 경우가 많습니다. 계약 전 꼭 확인해야 할 핵심 특약 5가지를 정리했습니다.
+                Standard Korean lease forms don&#x27;t automatically protect you from surprise repair bills or deposit delays. Add these 5 special clauses before signing.
               </p>
             </div>
             <a href="guides/essential-lease-special-clauses.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -624,7 +624,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>6 분 소요</span>
+                <span>6 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -637,14 +637,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Housing Types</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#One-Room</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Officetel</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/finding-housing-types.html" class="hover:underline">원룸 vs 오피스텔 vs 빌라: 나에게 가장 잘 맞는 한국 주거 형태는?</a>
+                <a href="guides/finding-housing-types.html" class="hover:underline">One-Room vs. Officetel vs. Villa: Which Korean Housing Type Fits You Best?</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                대학가 가성비 분리형 원룸부터 24시간 보안과 역세권 인프라를 갖춘 오피스텔, 넓은 면적의 빌라까지 보증금·관리비·방음을 솔직하게 비교 분석합니다.
+                From compact student studios to high-rise officetels with commercial facilities, here is an honest breakdown of space, maintenance fees, and soundproofing.
               </p>
             </div>
             <a href="guides/finding-housing-types.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -658,7 +658,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>7 분 소요</span>
+                <span>7 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -671,14 +671,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Seoul Districts</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Student Areas</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Subway Line 2</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/finding-neighborhoods-seoul.html" class="hover:underline">서울 외국인 거주 지도: 유학생과 직장인을 위한 주요 권역별 분석</a>
+                <a href="guides/finding-neighborhoods-seoul.html" class="hover:underline">Where Foreigners Live in Seoul: A District Guide for Students and Expats</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                연세·이화·서강의 신촌/홍대부터 고려대의 안암, 성균관대의 혜화, 직장인 중심 강남까지 권역별 평균 시세와 생활 인프라를 정리했습니다.
+                From vibrant Sinchon and Hongdae near Yonsei and Ewha, to Anam near Korea University and high-paced Gangnam, find your ideal neighborhood.
               </p>
             </div>
             <a href="guides/finding-neighborhoods-seoul.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -692,7 +692,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>8 분 소요</span>
+                <span>8 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -705,14 +705,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Wolse</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Key Money</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/jeonse-vs-wolse-guide.html" class="hover:underline">전세 vs 월세: 한국 고유의 고액 보증금 임대차 제도 완벽 이해</a>
+                <a href="guides/jeonse-vs-wolse-guide.html" class="hover:underline">Jeonse vs. Wolse: Demystifying Korea&#x27;s Unique Key-Money Rental System</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                수천만 원 이상의 목돈을 맡기고 월세를 내지 않는 전세(Jeonse)와 보증부 월세의 원리, 전월세 전환율 협상법과 외국인의 위험 관리법을 설명합니다.
+                Why do Korean landlords ask for $50,000+ as a deposit for zero monthly rent? Understand how Jeonse works, the conversion rate, and whether you should do it.
               </p>
             </div>
             <a href="guides/jeonse-vs-wolse-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -726,7 +726,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>5 분 소요</span>
+                <span>5 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -739,14 +739,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#ARC</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Passport Signing</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Immigration</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/essential-documents-arc-timing.html" class="hover:underline">외국인 임대차 계약 필수 가이드: 외국인등록증(ARC) 발급 전 여권 계약 요령</a>
+                <a href="guides/essential-documents-arc-timing.html" class="hover:underline">Signing a Lease as a Foreigner: Required Documents and ARC Timing</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                외국인등록증이 나오기 전에도 여권만으로 합법적인 임대차 계약이 가능할까요? 정답은 &#x27;가능하다&#x27;입니다. 계약 타임라인과 준비 서류를 안내합니다.
+                Can you sign a lease before your Alien Registration Card arrives? Yes, with your passport! Here is the exact timeline and checklist.
               </p>
             </div>
             <a href="guides/essential-documents-arc-timing.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -760,7 +760,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>9 분 소요</span>
+                <span>9 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -773,14 +773,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Scam Prevention</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Registry Check</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Due Diligence</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/preventing-jeonse-scams.html" class="hover:underline">깡통전세 및 임대차 사기 예방: 보증금 송금 전 반드시 확인해야 할 5단계</a>
+                <a href="guides/preventing-jeonse-scams.html" class="hover:underline">Jeonse Fraud (깡통전세) and Lease Scams: 5 Must-Check Steps Before Paying Any Deposit</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                등기부등본 갑구의 실소유자 일치 여부와 을구의 근저당 채무비율 계산법, 불법 전대차 방지법을 정리했습니다.
+                Protect your hard-earned savings. Learn how to verify the certified real estate register (등기부등본) and spot unauthorized subleases.
               </p>
             </div>
             <a href="guides/preventing-jeonse-scams.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -794,7 +794,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>6 분 소요</span>
+                <span>6 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -807,14 +807,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Fixed Date</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Jeonip Singo</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Deposit Priority</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/fixed-date-and-address-registration.html" class="hover:underline">보증금 보호의 핵심: 입주 당일 확정일자 받는 법과 체류지 변경신고(전입신고)</a>
+                <a href="guides/fixed-date-and-address-registration.html" class="hover:underline">Step-by-Step Guide: How to Get 확정일자 (Fixed Date) and Complete 전입신고</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                입주 당일 주민센터에서 받는 확정일자가 왜 외국인의 보증금 우선변제권에 결정적인지, 방문 절차와 필요 서류를 안내합니다.
+                The two most crucial administrative steps you must take on move-in day. Why this grants you legal preferential repayment rights if the building is auctioned.
               </p>
             </div>
             <a href="guides/fixed-date-and-address-registration.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -828,7 +828,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>7 분 소요</span>
+                <span>7 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -841,14 +841,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Trash Separation</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Utility Bills</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Internet</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/living-bills-trash-wifi.html" class="hover:underline">한국 생활 정착 101: 종량제 쓰레기 배출법, 공과금 납부 및 인터넷 설치 팁</a>
+                <a href="guides/living-bills-trash-wifi.html" class="hover:underline">Living in Korea 101: Trash Separation, Utility Bills, and Wi-Fi Installation</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                일반 비닐봉투 무단투기 시 최대 10만 원 이상의 과태료 부과! 종량제 봉투 구매법, 공과금 가상계좌·편의점 납부법, 인터넷 설치 팁을 정리했습니다.
+                Fines for throwing garbage in regular bags can exceed 100,000 KRW. Master Korea&#x27;s volume-rate waste system, paying gas bills via mobile banking, and fast internet setup.
               </p>
             </div>
             <a href="guides/living-bills-trash-wifi.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -862,7 +862,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>10 분 소요</span>
+                <span>10 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -875,14 +875,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#留学生专区</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#避坑指南</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#二房东防骗</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/chinese-student-rental-survival-guide.html" class="hover:underline">중화권 유학생 맞춤형 임대차 가이드: 불법 전대차(이중계약) 방지와 보증금 반환 특약</a>
+                <a href="guides/chinese-student-rental-survival-guide.html" class="hover:underline">The Ultimate Survival Guide for Chinese Students Renting in Korea</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                외국인 커뮤니티에서 빈번하게 일어나는 무단 전대차 사기 수법과, 퇴거 시 원상복구 분쟁을 방지하는 필수 특약사항 작성법을 정리했습니다.
+                A comprehensive guide created for international students: avoiding illegal subleases, verifying property registration, and ensuring full deposit return.
               </p>
             </div>
             <a href="guides/chinese-student-rental-survival-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -896,7 +896,7 @@
               </span>
               <span class="text-xs flex items-center space-x-1 opacity-90">
                 <i data-lucide="clock" class="w-3.5 h-3.5 inline"></i>
-                <span>6 분 소요</span>
+                <span>6 min read</span>
               </span>
             </div>
             <div class="z-10">
@@ -909,14 +909,14 @@
                 <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Realtor Commission</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#Legal Cap</span><span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">#VAT</span>
               </div>
               <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors line-clamp-2 mb-2">
-                <a href="guides/realtor-fees-and-commission-guide.html" class="hover:underline">부동산 중개보수 완벽 가이드: 법정 요율 상한선과 부가세(VAT), 과다 청구 예방법</a>
+                <a href="guides/realtor-fees-and-commission-guide.html" class="hover:underline">Realtor Commission in Korea: Legal Caps, VAT, and How Not to Overpay</a>
               </h3>
               <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">
-                환산보증금 계산 공식[보증금 + (월세 × 100)]과 금액대별 법정 한도액, 현금영수증 발행 의무 등 외국인이 알아야 할 중개보수 룰을 정리했습니다.
+                Korean real estate fees are regulated by statutory caps. Learn how the converted transaction value is computed and ensure you never get overcharged.
               </p>
             </div>
             <a href="guides/realtor-fees-and-commission-guide.html" class="inline-flex items-center justify-between w-full pt-4 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:text-emerald-950 transition-colors">
-              <span>가이드 전문 읽기</span>
+              <span>Read Full Guide</span>
               <i data-lucide="arrow-right" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"></i>
             </a>
           </div>
@@ -925,19 +925,19 @@
 
       <div class="mt-10 p-6 rounded-2xl bg-slate-50 border border-slate-200">
         <h3 class="text-sm font-extrabold text-slate-900 uppercase tracking-wider mb-3">
-          전체 주거 가이드 아카이브 목차 (10 Guides)
+          Complete Rental Guide Directory (10 Guides)
         </h3>
         <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-700">
-          <li><a href="guides/essential-lease-special-clauses.html" class="hover:text-emerald-700 hover:underline">1. 외국인 임대차 계약 시 꼭 넣어야 할 필수 특약사항 5가지: 보증금과 수리비 지키는 법</a></li>
-          <li><a href="guides/finding-housing-types.html" class="hover:text-emerald-700 hover:underline">2. 원룸 vs 오피스텔 vs 빌라: 나에게 가장 잘 맞는 한국 주거 형태는?</a></li>
-          <li><a href="guides/finding-neighborhoods-seoul.html" class="hover:text-emerald-700 hover:underline">3. 서울 외국인 거주 지도: 유학생과 직장인을 위한 주요 권역별 분석</a></li>
-          <li><a href="guides/jeonse-vs-wolse-guide.html" class="hover:text-emerald-700 hover:underline">4. 전세 vs 월세: 한국 고유의 고액 보증금 임대차 제도 완벽 이해</a></li>
-          <li><a href="guides/essential-documents-arc-timing.html" class="hover:text-emerald-700 hover:underline">5. 외국인 임대차 계약 필수 가이드: 외국인등록증(ARC) 발급 전 여권 계약 요령</a></li>
-          <li><a href="guides/preventing-jeonse-scams.html" class="hover:text-emerald-700 hover:underline">6. 깡통전세 및 임대차 사기 예방: 보증금 송금 전 반드시 확인해야 할 5단계</a></li>
-          <li><a href="guides/fixed-date-and-address-registration.html" class="hover:text-emerald-700 hover:underline">7. 보증금 보호의 핵심: 입주 당일 확정일자 받는 법과 체류지 변경신고(전입신고)</a></li>
-          <li><a href="guides/living-bills-trash-wifi.html" class="hover:text-emerald-700 hover:underline">8. 한국 생활 정착 101: 종량제 쓰레기 배출법, 공과금 납부 및 인터넷 설치 팁</a></li>
-          <li><a href="guides/chinese-student-rental-survival-guide.html" class="hover:text-emerald-700 hover:underline">9. 중화권 유학생 맞춤형 임대차 가이드: 불법 전대차(이중계약) 방지와 보증금 반환 특약</a></li>
-          <li><a href="guides/realtor-fees-and-commission-guide.html" class="hover:text-emerald-700 hover:underline">10. 부동산 중개보수 완벽 가이드: 법정 요율 상한선과 부가세(VAT), 과다 청구 예방법</a></li>
+          <li><a href="guides/essential-lease-special-clauses.html" class="hover:text-emerald-700 hover:underline">1. 5 Must-Have Special Clauses (특약사항) in Your Korean Lease Contract</a></li>
+          <li><a href="guides/finding-housing-types.html" class="hover:text-emerald-700 hover:underline">2. One-Room vs. Officetel vs. Villa: Which Korean Housing Type Fits You Best?</a></li>
+          <li><a href="guides/finding-neighborhoods-seoul.html" class="hover:text-emerald-700 hover:underline">3. Where Foreigners Live in Seoul: A District Guide for Students and Expats</a></li>
+          <li><a href="guides/jeonse-vs-wolse-guide.html" class="hover:text-emerald-700 hover:underline">4. Jeonse vs. Wolse: Demystifying Korea&#x27;s Unique Key-Money Rental System</a></li>
+          <li><a href="guides/essential-documents-arc-timing.html" class="hover:text-emerald-700 hover:underline">5. Signing a Lease as a Foreigner: Required Documents and ARC Timing</a></li>
+          <li><a href="guides/preventing-jeonse-scams.html" class="hover:text-emerald-700 hover:underline">6. Jeonse Fraud (깡통전세) and Lease Scams: 5 Must-Check Steps Before Paying Any Deposit</a></li>
+          <li><a href="guides/fixed-date-and-address-registration.html" class="hover:text-emerald-700 hover:underline">7. Step-by-Step Guide: How to Get 확정일자 (Fixed Date) and Complete 전입신고</a></li>
+          <li><a href="guides/living-bills-trash-wifi.html" class="hover:text-emerald-700 hover:underline">8. Living in Korea 101: Trash Separation, Utility Bills, and Wi-Fi Installation</a></li>
+          <li><a href="guides/chinese-student-rental-survival-guide.html" class="hover:text-emerald-700 hover:underline">9. The Ultimate Survival Guide for Chinese Students Renting in Korea</a></li>
+          <li><a href="guides/realtor-fees-and-commission-guide.html" class="hover:text-emerald-700 hover:underline">10. Realtor Commission in Korea: Legal Caps, VAT, and How Not to Overpay</a></li>
         </ul>
       </div>
     </div>
@@ -948,115 +948,115 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-16 p-8 rounded-3xl bg-slate-50 border border-slate-200">
         <h3 class="text-2xl font-extrabold text-slate-900 mb-4" data-i18n="aboutHeading">
-          Korea Rent Wiki (코리아 렌트 위키) 소개
+          About Korea Rent Wiki
         </h3>
         <p class="text-slate-600 leading-relaxed text-sm md:text-base mb-3" data-i18n="aboutP1">
-          본 사이트는 한국 부동산 실무 지식을 바탕으로 외국인 거주자에게 정확한 임대차 정보와 정착 가이드를 제공하는 비영리 정보 아카이브입니다.
+          This site is a non-profit information archive built on practical Korean real estate expertise to provide foreign residents with accurate rental information and settlement guides.
         </p>
         <p class="text-slate-600 leading-relaxed text-sm md:text-base" data-i18n="aboutP2">
-          모든 콘텐츠는 한국 임대차보호법 및 공식 행정 절차를 기준으로 검증하여 작성됩니다.
+          All content is verified and written based on the Korean Housing Lease Protection Act and official administrative procedures.
         </p>
       </div>
 
       <div class="text-center mb-10">
         <span class="text-xs font-extrabold uppercase tracking-widest text-emerald-800 px-3 py-1 rounded-full bg-emerald-100" data-i18n="faqBadge">
-          명쾌한 답변
+          Clear Answers
         </span>
         <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-3" data-i18n="faqTitle">
-          자주 묻는 질문 (FAQ) &amp; 서비스 소개
+          Frequently Asked Questions &amp; About Us
         </h2>
         <p class="mt-2 text-base text-slate-600" data-i18n="faqSubtitle">
-          한국에서 집을 합법적이고 안전하게 구하기 위해 꼭 알아야 할 필수 지식입니다.
+          Everything you need to know about renting a home legally and safely in South Korea.
         </p>
       </div>
 
       <div id="faqContainer" class="space-y-4">
       <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
         <button onclick="toggleFaq(0)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
-          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">외국인등록증(ARC)이 아직 발급되지 않은 상태에서도 합법적으로 임대차 계약을 체결할 수 있나요?</span>
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Can I legally sign a rental contract before receiving my Alien Registration Card (ARC)?</span>
           <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
             <i data-lucide="chevron-down" class="w-5 h-5"></i>
           </span>
         </button>
         <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
-          <div class="pt-2 border-t border-slate-100"><strong>네, 100% 합법적이며 실제로 매우 흔한 방식입니다.</strong> 대한민국 민법과 주택임대차보호법에 따라, 외국인은 유효한 여권 원본과 여권 번호만으로 법적 효력을 갖는 정식 임대차 계약을 체결할 수 있습니다. 입국 후 약 3~4주 뒤 실물 외국인등록증을 수령하면 관할 주민센터를 방문하여 체류지 변경 신고를 완료하시면 됩니다.</div>
+          <div class="pt-2 border-t border-slate-100"><strong>Yes, absolutely.</strong> Under the Korean Civil Act and Housing Lease Protection Act, foreign passport holders can legally enter into real estate contracts using their valid Passport Number. Once your physical ARC arrives (typically 3 to 4 weeks after entry), you simply visit the local Community Center to update your registered residence record.</div>
         </div>
       </div>
       <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
         <button onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
-          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">전세와 월세의 결정적인 차이점은 무엇이며, 외국인에게는 어떤 방식이 더 안전한가요?</span>
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">What is the key difference between Jeonse (전세) and Wolse (월세)? Which is better for foreigners?</span>
           <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
             <i data-lucide="chevron-down" class="w-5 h-5"></i>
           </span>
         </button>
         <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
-          <div class="pt-2 border-t border-slate-100"><strong>월세(보증부 월세)</strong>는 통상 500만~2,000만 원 선의 보증금을 맡기고 매월 고정 월세를 내는 방식으로, 계약 종료 시 보증금을 전액 돌려받습니다.<br><br><strong>전세</strong>는 집값의 50~80%에 달하는 목돈(1억~3억 이상)을 집주인에게 예치하고 월세를 내지 않는 제도입니다. <strong>외국인 유학생과 일반 직장인에게는 월세를 강력히 추천합니다.</strong> 전세는 집주인의 과다 부채나 주택 시세 하락으로 보증금을 돌려받지 못하는 '깡통전세' 위험이 크기 때문입니다.</div>
+          <div class="pt-2 border-t border-slate-100"><strong>Wolse (월세)</strong> is monthly rent with a moderate key money deposit (typically 5M~20M KRW). You pay rent each month, and the deposit is returned when moving out. <br><br><strong>Jeonse (전세)</strong> requires a massive lump-sum deposit (50%~80% of property market value, often 150M~300M+ KRW) with 0 KRW monthly rent. For international students and non-permanent foreign workers, <strong>Wolse is strongly recommended</strong> because Jeonse exposes tenants to severe fraud and liquidity risk (깡통전세).</div>
         </div>
       </div>
       <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
         <button onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
-          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">확정일자(確定日字)란 무엇이며, 왜 입주 당일 주민센터에서 반드시 받아야 하나요?</span>
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">What is &#x27;Fixed Date&#x27; (확정일자) and why must I get it on the day of move-in?</span>
           <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
             <i data-lucide="chevron-down" class="w-5 h-5"></i>
           </span>
         </button>
         <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
-          <div class="pt-2 border-t border-slate-100">확정일자는 관할 주민센터나 법원 등기소에서 임대차계약서 원본에 당일의 날짜가 찍힌 공식 공증 도장을 받는 절차입니다. 실제 주택의 인도(열쇠 수령)와 함께 확정일자를 받으면 법적인 <strong>'우선변제권(優先辨濟權)'</strong>을 획득하게 됩니다. 만약 거주 중인 건물이 집주인의 채무로 인해 경매로 넘어가더라도, 후순위 채권자보다 나의 소중한 보증금을 법적으로 먼저 배당받을 수 있는 가장 중요한 안전장치입니다.</div>
+          <div class="pt-2 border-t border-slate-100">The Fixed Date (확정일자) is an official government stamp placed on your lease contract at the local Community Center (주민센터). Together with taking physical possession of the room, it establishes your legal <strong>Preferential Payment Right (우선변제권)</strong>. If the landlord defaults and the building is auctioned, your deposit legally takes precedence over future debts.</div>
         </div>
       </div>
       <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
         <button onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
-          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">매달 청구되는 관리비(Maintenance Fee)에는 구체적으로 어떤 항목들이 포함되나요?</span>
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">What items are typically covered by the monthly maintenance fee (관리비)?</span>
           <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
             <i data-lucide="chevron-down" class="w-5 h-5"></i>
           </span>
         </button>
         <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
-          <div class="pt-2 border-t border-slate-100">일반 대학가 <strong>원룸</strong>의 경우, 관리비(약 3만~6만 원)에 복도 청소, 건물 수도세, 건물 공동 인터넷/Wi-Fi가 포함된 경우가 많습니다. 반면 <strong>오피스텔</strong>은 관리비(10만~20만 원 이상)에 24시간 경비 인건비와 엘리베이터 유지비, 공용 전기가 주로 포함되며, 개별 세대의 수도세, 전기세, 난방 도시가스는 사용량 계량기에 따라 매달 별도로 고지됩니다.</div>
+          <div class="pt-2 border-t border-slate-100">In traditional student <strong>One-Rooms</strong>, the maintenance fee (30,000~60,000 KRW) usually covers building cleaning, hallway lighting, water, and building internet/Wi-Fi. In <strong>Officetels</strong>, the fee (100,000~200,000 KRW) covers 24/7 security and elevator maintenance, while water, electricity, and city heating gas are billed separately based on your personal meter.</div>
         </div>
       </div>
       <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
         <button onclick="toggleFaq(4)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
-          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">깡통전세 사기나 보증금 미반환 사고를 예방하려면 어떤 점을 가장 먼저 확인해야 하나요?</span>
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">How do I protect myself from &#x27;Can-Jeonse&#x27; (깡통전세) and deposit fraud?</span>
           <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
             <i data-lucide="chevron-down" class="w-5 h-5"></i>
           </span>
         </button>
         <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
-          <div class="pt-2 border-t border-slate-100">1) 계약서 작성 당일 및 잔금 입금 직전, 공인중개사에게 당일 열람된 최신 <strong>등기부등본</strong> 출력을 요구하세요.<br>2) 등기부등본 갑구의 소유자 명의와 보증금을 이체하는 은행 통장 예금주가 100% 일치해야 합니다.<br>3) 등기부 을구의 근저당권 채권최고액과 건물 전체 세입자 보증금 합이 시세의 70%를 넘지 않아야 합니다.<br>4) 집주인 동의 없는 개인 간 무단 전대차(지인 양도)를 피하고 입주 당일 확정일자를 받으세요.</div>
+          <div class="pt-2 border-t border-slate-100">1) Always pull a certified Real Estate Register (등기부등본) on the morning of contract signing. <br>2) Ensure the bank account owner receiving the deposit matches the registered owner in section Gap-gu (갑구) 100%. <br>3) Never accept private unauthorized subleasing (전대차). <br>4) Get your Fixed Date on day 1.</div>
         </div>
       </div>
       <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
         <button onclick="toggleFaq(5)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
-          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">한국에서 부동산 공인중개사에게 지불해야 하는 법정 중개수수료(복비) 기준은 어떻게 되나요?</span>
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">How much is the standard real estate agent commission in Korea?</span>
           <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
             <i data-lucide="chevron-down" class="w-5 h-5"></i>
           </span>
         </button>
         <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
-          <div class="pt-2 border-t border-slate-100">한국의 주택 임대차 중개보수는 국토교통부 법정 요율 상한이 법적으로 정해져 있습니다. 월세 환산금액[보증금 + (월세 × 100 또는 70)] 기준 5,000만 원 미만은 최대 20만 원, 5,000만~1억 원 미만은 최대 30만 원으로 상한선이 정해져 있습니다. 본 사이트 상단의 계산기를 통해 내 조건의 정확한 법정 중개수수료를 즉시 계산해 볼 수 있습니다.</div>
+          <div class="pt-2 border-t border-slate-100">Brokerage commission in Korea is strictly capped by the Ministry of Land, Infrastructure and Transport. For rentals under 50M KRW in converted value [Deposit + (Rent × 70 or 100)], the maximum cap is 200,000 KRW. For 50M to 100M KRW, the cap is 300,000 KRW. Use our built-in calculator above to see your exact statutory rate!</div>
         </div>
       </div>
       <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
         <button onclick="toggleFaq(6)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
-          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">집주인과 보증금을 올리고 월세를 깎거나, 월세 가격 자체를 협상하는 것이 가능한가요?</span>
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">Can I negotiate the deposit or monthly rent with the landlord?</span>
           <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
             <i data-lucide="chevron-down" class="w-5 h-5"></i>
           </span>
         </button>
         <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
-          <div class="pt-2 border-t border-slate-100"><strong>네, 충분히 가능합니다.</strong> 한국에는 '전월세 전환율'이라는 문화적 관례가 있어, 보증금을 1,000만 원 올리면 매월 내는 월세를 약 4만~5만 원 할인해 주는 협상이 널리 통용됩니다. 또한 공실 기간을 줄여 바로 입주할 수 있거나 2년 장기 계약을 제안하면 월세 2만~5만 원 할인을 수락하는 임대인이 많습니다.</div>
+          <div class="pt-2 border-t border-slate-100"><strong>Yes!</strong> In Korea, the conversion convention (전월세 전환율) allows you to negotiate: offering an extra 10,000,000 KRW in deposit typically discounts monthly rent by 40,000 to 50,000 KRW/month. If moving in immediately or signing a 2-year lease, landlords are often willing to lower rent by 20,000~50,000 KRW.</div>
         </div>
       </div>
       <div class="border border-slate-200 rounded-2xl overflow-hidden transition-all duration-200 bg-white hover:border-slate-300">
         <button onclick="toggleFaq(7)" class="w-full px-6 py-5 text-left flex items-center justify-between space-x-4 focus:outline-none">
-          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">계약 만기가 다 되었는데 집주인이 다음 세입자가 안 들어왔다며 보증금 반환을 미루면 어떻게 대처해야 하나요?</span>
+          <span class="font-bold text-slate-900 text-base md:text-lg flex-1">What should I do if the landlord delays or refuses to return my deposit upon moving out?</span>
           <span class="p-2 rounded-full bg-slate-100 text-slate-500 transition-transform duration-200">
             <i data-lucide="chevron-down" class="w-5 h-5"></i>
           </span>
         </button>
         <div class="px-6 pb-6 text-slate-600 text-sm md:text-base leading-relaxed hidden">
-          <div class="pt-2 border-t border-slate-100">1) 만기일 최소 2개월 전, 카카오톡이나 문자메시지, 내용증명 등으로 반드시 계약 만료 및 퇴거 의사를 서면 통지해 증거를 남겨야 합니다.<br>2) 만기일이 지났음에도 보증금을 돌려주지 않을 경우 절대로 짐을 다 빼거나 주소를 다른 곳으로 전출하지 마세요. 관할 법원에 <strong>'임차권등기명령(賃借權登記命令)'</strong>을 신청해야 대항력과 우선변제권을 유지하면서 연체이자(법정 연 12%)를 청구할 수 있습니다.</div>
+          <div class="pt-2 border-t border-slate-100">1) Give written notice at least 2 months prior to lease expiration via KakaoTalk or registered mail. <br>2) If the landlord delays returning the deposit, file an <strong>Imcha-gwon Deung-gi Myeong-ryeong (임차권등기명령 - Leasehold Registration Order)</strong> before moving out. This places a public freeze on the property's title, compelling the landlord to pay interest.</div>
         </div>
       </div>
       </div>
@@ -1072,40 +1072,40 @@
             <div class="w-8 h-8 rounded-lg bg-emerald-800 flex items-center justify-center text-white">
               <i data-lucide="home" class="w-4 h-4"></i>
             </div>
-            <span data-i18n="brandName">코리아 렌트 위키</span>
+            <span data-i18n="brandName">Korea Rent Wiki</span>
           </div>
           <p class="max-w-md text-slate-400 leading-relaxed" data-i18n="footerDisclaimer">
-            안내: 본 사이트는 한국 부동산 실무 지식을 바탕으로 외국인 거주자에게 정확한 임대차 정보와 정착 가이드를 제공하는 비영리 정보 아카이브입니다. 모든 콘텐츠는 한국 임대차보호법 및 공식 행정 절차를 기준으로 검증하여 작성되며, 실제 계약 체결 전 관할 기관 및 공인중개사 확인을 권장합니다.
+            Disclaimer: Korea Rent Wiki is a non-profit information archive providing verified rental and settlement guides based on the Korean Housing Lease Protection Act and official administrative procedures. We do not provide real estate brokerage or individual legal representation.
           </p>
         </div>
 
         <div class="space-y-3">
-          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="quickLinks">빠른 메뉴</h5>
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="quickLinks">Quick Navigation</h5>
           <ul class="space-y-2">
-            <li><a href="#hero" class="hover:text-white transition-colors" data-i18n="navHome">홈</a></li>
-            <li><a href="#calculator" class="hover:text-white transition-colors" data-i18n="navCalculator">정착 비용 계산기</a></li>
-            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="navGuides">주거 가이드</a></li>
-            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="navFaq">소개 &amp; FAQ</a></li>
+            <li><a href="#hero" class="hover:text-white transition-colors" data-i18n="navHome">Home</a></li>
+            <li><a href="#calculator" class="hover:text-white transition-colors" data-i18n="navCalculator">Cost Calculator</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="navGuides">Rental Guides</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="navFaq">About &amp; FAQ</a></li>
           </ul>
         </div>
 
         <div class="space-y-3">
-          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="footerPolicies">운영 정책 &amp; 법적 안내</h5>
+          <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="footerPolicies">Policies &amp; Legal</h5>
           <ul class="space-y-2">
-            <li><a href="privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">개인정보처리방침</a></li>
-            <li><a href="terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">이용약관 및 면책조항</a></li>
-            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="aboutHeading">Korea Rent Wiki (코리아 렌트 위키) 소개</a></li>
-            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="tabSafety">안전 &amp; 법률</a></li>
+            <li><a href="privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">Privacy Policy</a></li>
+            <li><a href="terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">Terms &amp; Disclaimer</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="aboutHeading">About Korea Rent Wiki</a></li>
+            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="tabSafety">Safety &amp; Legal</a></li>
           </ul>
         </div>
       </div>
 
       <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <p data-i18n="footerCopyright">© 2026 Korea Rent Wiki (코리아 렌트 위키). All rights reserved. 대한민국 거주 외국인을 위해 제작되었습니다.</p>
+        <p data-i18n="footerCopyright">© 2026 Korea Rent Wiki. All rights reserved. Designed for foreign residents in Korea.</p>
         <div class="flex items-center space-x-4">
-          <a href="privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">개인정보처리방침</a>
+          <a href="privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">Privacy Policy</a>
           <span>·</span>
-          <a href="terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">이용약관 및 면책조항</a>
+          <a href="terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">Terms &amp; Disclaimer</a>
         </div>
       </div>
     </div>
@@ -1121,9 +1121,9 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/i18n.js?v=20261129b"></script>
-  <script src="js/articles.js?v=20261129b"></script>
-  <script src="js/calculator.js?v=20261129b"></script>
-  <script src="js/app.js?v=20261129b"></script>
+  <script src="js/i18n.js?v=20261129c"></script>
+  <script src="js/articles.js?v=20261129c"></script>
+  <script src="js/calculator.js?v=20261129c"></script>
+  <script src="js/app.js?v=20261129c"></script>
 </body>
 </html>

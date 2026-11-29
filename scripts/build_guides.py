@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import re
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -11,12 +12,12 @@ I18N_JS = ROOT / "js" / "i18n.js"
 ARTICLES_JS = ROOT / "js" / "articles.js"
 APP_JS = ROOT / "js" / "app.js"
 BASE_URL = "https://korearentwiki.com"
-ASSET_VERSION = "20261129b"
+ASSET_VERSION = "20261129c"
 LAST_VERIFIED = "2026-11-29"
 
 LANGS = [
-    {"code": "ko", "html_lang": "ko", "hreflang": "ko", "dir": "", "label": "한국어", "short": "KO", "flag": "🇰🇷"},
-    {"code": "en", "html_lang": "en", "hreflang": "en", "dir": "en", "label": "English", "short": "EN", "flag": "🇺🇸"},
+    {"code": "en", "html_lang": "en", "hreflang": "en", "dir": "", "label": "English", "short": "EN", "flag": "🇺🇸"},
+    {"code": "ko", "html_lang": "ko", "hreflang": "ko", "dir": "ko", "label": "한국어", "short": "KO", "flag": "🇰🇷"},
     {"code": "zh", "html_lang": "zh-Hans", "hreflang": "zh-Hans", "dir": "zh", "label": "简体中文", "short": "简体", "flag": "🇨🇳"},
     {"code": "zh-tw", "html_lang": "zh-Hant", "hreflang": "zh-Hant", "dir": "zh-tw", "label": "繁體中文", "short": "繁體", "flag": "🇹🇼"},
     {"code": "ja", "html_lang": "ja", "hreflang": "ja", "dir": "ja", "label": "日本語", "short": "日本語", "flag": "🇯🇵"},
@@ -420,7 +421,7 @@ def build_hreflang_links(subpath: str = "") -> str:
     for l in LANGS:
         href = lang_url(l["code"], subpath)
         lines.append(f'  <link rel="alternate" hreflang="{l["hreflang"]}" href="{href}">')
-    lines.append(f'  <link rel="alternate" hreflang="x-default" href="{lang_url("ko", subpath)}">')
+    lines.append(f'  <link rel="alternate" hreflang="x-default" href="{lang_url("en", subpath)}">')
     return "\n".join(lines)
 
 
@@ -1371,7 +1372,7 @@ def build_sitemap(articles: list[dict]) -> str:
             f'    <xhtml:link rel="alternate" hreflang="{l["hreflang"]}" href="{lang_url(l["code"], subpath)}"/>'
             for l in LANGS
         ]
-        lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{lang_url("ko", subpath)}"/>')
+        lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{lang_url("en", subpath)}"/>')
         return "\n".join(lines)
 
     url_blocks = []
@@ -1422,6 +1423,10 @@ def build_sitemap(articles: list[dict]) -> str:
 
 
 def main() -> None:
+    stale_en = ROOT / "en"
+    if stale_en.exists():
+        shutil.rmtree(stale_en)
+
     i18n = parse_i18n(I18N_JS.read_text(encoding="utf-8"))
     articles = parse_articles(ARTICLES_JS.read_text(encoding="utf-8"))
     faqs = parse_faqs(APP_JS.read_text(encoding="utf-8"))

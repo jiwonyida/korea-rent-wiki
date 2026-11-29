@@ -8,7 +8,7 @@ const _initialPageLang = document.documentElement.getAttribute("data-page-lang")
 const appState = {
   lang: (_initialPageLang && SUPPORTED_LANGS.includes(_initialPageLang))
     ? _initialPageLang
-    : (localStorage.getItem("living_korea_lang") || "ko"),
+    : (localStorage.getItem("living_korea_lang") || "en"),
   currentCategory: "all",
   searchQuery: "",
   activeArticle: null,
@@ -195,9 +195,9 @@ function getLanguageTargetUrl(lang) {
   const depth = Number(document.documentElement.getAttribute("data-base-depth") || "0");
   const up = "../".repeat(depth);
   if (window.location.protocol === "file:") {
-    return lang === "ko" ? `${up}index.html` : `${up}${lang}/index.html`;
+    return lang === "en" ? `${up}index.html` : `${up}${lang}/index.html`;
   }
-  return lang === "ko" ? `${up || "./"}` : `${up}${lang}/`;
+  return lang === "en" ? `${up || "./"}` : `${up}${lang}/`;
 }
 
 function setLanguage(lang) {
