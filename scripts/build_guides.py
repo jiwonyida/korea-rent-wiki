@@ -154,7 +154,7 @@ def render_guide_html(article: dict, all_articles: list[dict]) -> str:
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
-  <link rel="stylesheet" href="../styles.css?v=20261128">
+  <link rel="stylesheet" href="../styles.css?v=20261129">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
 
@@ -288,8 +288,8 @@ def render_guide_html(article: dict, all_articles: list[dict]) -> str:
     </div>
   </footer>
 
-  <script src="../js/i18n.js?v=20261128"></script>
-  <script src="../js/articles.js?v=20261128"></script>
+  <script src="../js/i18n.js?v=20261129"></script>
+  <script src="../js/articles.js?v=20261129"></script>
   <script>
     (function () {{
       const articleId = "{art_id}";
