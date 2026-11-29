@@ -53,7 +53,7 @@
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="../styles.css?v=20261129c">
+  <link rel="stylesheet" href="../styles.css?v=20261129d">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
 
@@ -367,12 +367,12 @@
               <label for="calcDepositNumber" class="text-sm font-bold text-slate-800" data-i18n="labelDeposit">
                 租屋保證金 / 押金 (보증금 - 韓元 KRW)
               </label>
-              <input type="number" id="calcDepositNumber" min="1000000" max="100000000" step="500000" value="10000000"
+              <input type="number" id="calcDepositNumber" min="0" max="500000000" step="500000" value="10000000"
                 class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
             </div>
-            <input type="range" id="calcDepositRange" min="1000000" max="50000000" step="500000" value="10000000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <input type="range" id="calcDepositRange" min="1000000" max="100000000" step="500000" value="10000000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
             <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
-              <span>1,000,000 ₩</span><span>25,000,000 ₩</span><span>50,000,000 ₩</span>
+              <span>1,000,000 ₩</span><span>50,000,000 ₩</span><span>100,000,000 ₩</span>
             </div>
           </div>
 
@@ -381,12 +381,12 @@
               <label for="calcRentNumber" class="text-sm font-bold text-slate-800" data-i18n="labelRent">
                 每月月租 (월세 - 韓元 KRW)
               </label>
-              <input type="number" id="calcRentNumber" min="200000" max="5000000" step="50000" value="800000"
+              <input type="number" id="calcRentNumber" min="0" max="10000000" step="50000" value="800000"
                 class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
             </div>
-            <input type="range" id="calcRentRange" min="200000" max="2500000" step="50000" value="800000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <input type="range" id="calcRentRange" min="0" max="3000000" step="50000" value="800000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
             <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
-              <span>200,000 ₩</span><span>1,200,000 ₩</span><span>2,500,000 ₩</span>
+              <span>0 ₩</span><span>1,500,000 ₩</span><span>3,000,000 ₩</span>
             </div>
           </div>
 
@@ -395,12 +395,12 @@
               <label for="calcMaintNumber" class="text-sm font-bold text-slate-800" data-i18n="labelMaintenance">
                 每月管理費 (관리비 - 韓元 KRW)
               </label>
-              <input type="number" id="calcMaintNumber" min="0" max="500000" step="10000" value="120000"
+              <input type="number" id="calcMaintNumber" min="0" max="1000000" step="10000" value="120000"
                 class="w-36 text-right font-mono font-bold text-slate-900 border border-slate-200 rounded-lg px-2 py-1 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
             </div>
-            <input type="range" id="calcMaintRange" min="0" max="300000" step="10000" value="120000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
+            <input type="range" id="calcMaintRange" min="0" max="500000" step="10000" value="120000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer">
             <div class="flex justify-between text-[11px] text-slate-400 font-mono mt-1">
-              <span>0 ₩</span><span>150,000 ₩</span><span>300,000 ₩</span>
+              <span>0 ₩</span><span>250,000 ₩</span><span>500,000 ₩</span>
             </div>
           </div>
 
@@ -463,6 +463,19 @@
         <div class="lg:col-span-5 space-y-6">
           <div class="p-6 md:p-8 rounded-3xl bg-slate-900 text-white shadow-xl relative overflow-hidden">
             <div class="absolute -top-12 -right-12 w-40 h-40 bg-emerald-500/20 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="flex items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-800 relative z-10">
+              <span class="text-[11px] font-medium text-emerald-300" id="outFxRateBadge">Live FX (2026-11-29): 1 USD ≈ 1,335 ₩</span>
+              <select id="calcCurrencySelect" aria-label="Display Currency"
+                class="bg-slate-800 border border-slate-700 text-white text-xs font-bold rounded-lg px-2.5 py-1.5 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                <option value="USD">🇺🇸 USD ($)</option>
+                <option value="CNY">🇨🇳 CNY (¥)</option>
+                <option value="TWD">🇹🇼 TWD (NT$)</option>
+                <option value="JPY">🇯🇵 JPY (¥)</option>
+                <option value="VND">🇻🇳 VND (₫)</option>
+                <option value="THB">🇹🇭 THB (฿)</option>
+                <option value="EUR">🇪🇺 EUR (€)</option>
+              </select>
+            </div>
             <div class="pb-6 border-b border-slate-800">
               <div class="flex items-center justify-between">
                 <span class="text-xs font-bold uppercase tracking-wider text-emerald-400" data-i18n="resultTotalMoveIn">
@@ -470,15 +483,16 @@
                 </span>
                 <i data-lucide="wallet" class="w-5 h-5 text-emerald-400"></i>
               </div>
-              <div class="mt-2 text-3xl sm:text-4xl font-black text-white font-mono tracking-tight" id="outTotalMoveIn">11,320,000 ₩</div>
-              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMoveInCurrencies">≈ $8,203 · ≈ ¥59,578 · ≈ ¥1,230,434</div>
+              <div class="mt-2 text-3xl sm:text-4xl font-black text-white font-mono tracking-tight" id="outTotalMoveIn">11,400,000 ₩</div>
+              <div class="mt-1 text-sm font-bold text-emerald-300" id="outMoveInSelectedCurrency">≈ $8,539 (USD)</div>
+              <div class="mt-1 text-[11px] text-slate-400 font-medium leading-relaxed" id="outMoveInCurrencies">USD $8,539 · CNY ¥56,601 · TWD NT$281,580 · JPY ¥1,360,579</div>
               <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultTotalMoveInSub">簽約日及交屋尾款日必須備妥的即時現金</p>
             </div>
 
             <div class="my-4">
               <div class="h-2 w-full bg-slate-800 rounded-full overflow-hidden flex">
-                <div id="barDeposit" class="bg-emerald-500 h-full transition-all duration-300" style="width: 85%;"></div>
-                <div id="barRent" class="bg-blue-500 h-full transition-all duration-300" style="width: 10%;"></div>
+                <div id="barDeposit" class="bg-emerald-500 h-full transition-all duration-300" style="width: 88%;"></div>
+                <div id="barRent" class="bg-blue-500 h-full transition-all duration-300" style="width: 7%;"></div>
                 <div id="barOther" class="bg-amber-400 h-full transition-all duration-300" style="width: 5%;"></div>
               </div>
               <div class="flex justify-between text-[10px] text-slate-400 mt-1.5">
@@ -495,8 +509,9 @@
                 </span>
                 <i data-lucide="calendar" class="w-5 h-5 text-blue-400"></i>
               </div>
-              <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono" id="outTrueMonthly">975,000 ₩</div>
-              <div class="mt-1 text-xs text-slate-400 font-medium" id="outMonthlyCurrencies">≈ $706 / month · ≈ ¥5,131 / month · ≈ ¥105,978 / month</div>
+              <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono" id="outTrueMonthly">1,012,000 ₩</div>
+              <div class="mt-1 text-sm font-bold text-blue-300" id="outMonthlySelectedCurrency">≈ $758 / mo (USD)</div>
+              <div class="mt-1 text-[11px] text-slate-400 font-medium leading-relaxed" id="outMonthlyCurrencies">USD $758 · CNY ¥5,025 · TWD NT$24,996 · JPY ¥120,781</div>
               <p class="text-[11px] text-slate-400 mt-1" data-i18n="resultMonthlyTrueSub">月租 ＋ 管理費 ＋ 未含項目水電瓦斯預估值</p>
             </div>
           </div>
@@ -523,13 +538,33 @@
               <div class="flex justify-between items-center text-slate-600">
                 <div>
                   <span data-i18n="itemRealtorFee">法定房仲手續費 (含稅估算)</span>
-                  <div class="text-[10px] text-slate-400" id="outRealtorDetails">0.4% rate, capped</div>
+                  <div class="text-[10px] text-slate-400" id="outRealtorDetails">0.4%, cap 300,000 ₩ + 10% VAT</div>
                 </div>
-                <span class="font-mono font-bold text-slate-900" id="outRealtorFeeItem">250,000 ₩</span>
+                <span class="font-mono font-bold text-slate-900" id="outRealtorFeeItem">330,000 ₩</span>
               </div>
               <div class="flex justify-between items-center text-slate-600">
                 <span data-i18n="itemMoveInSupplies">入住清潔、專用垃圾袋與生活採買預備金</span>
                 <span class="font-mono font-bold text-slate-900" id="outSetupBufferItem">150,000 ₩</span>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100">
+              <h4 class="font-bold text-slate-900 pb-2 text-xs uppercase tracking-wider" data-i18n="monthlyBreakdownTitle">
+                每月固定支出明細
+              </h4>
+              <div class="space-y-2 text-xs">
+                <div class="flex justify-between items-center text-slate-600">
+                  <span data-i18n="itemBaseRent">合約基準月租</span>
+                  <span class="font-mono font-bold text-slate-900" id="outBaseRentItem">800,000 ₩</span>
+                </div>
+                <div class="flex justify-between items-center text-slate-600">
+                  <span data-i18n="itemBaseMaint">基準管理費</span>
+                  <span class="font-mono font-bold text-slate-900" id="outBaseMaintItem">120,000 ₩</span>
+                </div>
+                <div class="flex justify-between items-center text-slate-600">
+                  <span data-i18n="itemEstimatedUtilities">未含水電瓦斯預估費用</span>
+                  <span class="font-mono font-bold text-slate-900" id="outExtraUtilsItem">92,000 ₩</span>
+                </div>
               </div>
             </div>
 
@@ -1121,9 +1156,9 @@
   </div>
 
   <!-- Scripts -->
-  <script src="../js/i18n.js?v=20261129c"></script>
-  <script src="../js/articles.js?v=20261129c"></script>
-  <script src="../js/calculator.js?v=20261129c"></script>
-  <script src="../js/app.js?v=20261129c"></script>
+  <script src="../js/i18n.js?v=20261129d"></script>
+  <script src="../js/articles.js?v=20261129d"></script>
+  <script src="../js/calculator.js?v=20261129d"></script>
+  <script src="../js/app.js?v=20261129d"></script>
 </body>
 </html>

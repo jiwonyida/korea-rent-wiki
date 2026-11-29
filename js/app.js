@@ -314,6 +314,37 @@ function updateStaticTexts() {
 // ----------------------------------------------------
 // Rental Cost Calculator Integration
 // ----------------------------------------------------
+const LANG_DEFAULT_CURRENCY = {
+  en: "USD",
+  ko: "USD",
+  zh: "CNY",
+  "zh-tw": "TWD",
+  ja: "JPY",
+  vi: "VND",
+  th: "THB"
+};
+
+function syncCalculatorInputsFromState() {
+  const depositRange = document.getElementById("calcDepositRange");
+  const depositNumber = document.getElementById("calcDepositNumber");
+  const rentRange = document.getElementById("calcRentRange");
+  const rentNumber = document.getElementById("calcRentNumber");
+  const maintRange = document.getElementById("calcMaintRange");
+  const maintNumber = document.getElementById("calcMaintNumber");
+
+  if (depositRange) depositRange.value = window.calculator.state.deposit;
+  if (depositNumber) depositNumber.value = window.calculator.state.deposit;
+  if (rentRange) rentRange.value = window.calculator.state.rent;
+  if (rentNumber) rentNumber.value = window.calculator.state.rent;
+  if (maintRange) maintRange.value = window.calculator.state.maintenance;
+  if (maintNumber) maintNumber.value = window.calculator.state.maintenance;
+
+  document.querySelectorAll(".util-checkbox").forEach(cb => {
+    const utilKey = cb.getAttribute("data-util");
+    cb.checked = !!window.calculator.state.utilities[utilKey];
+  });
+}
+
 function initCalculator() {
   const depositRange = document.getElementById("calcDepositRange");
   const depositNumber = document.getElementById("calcDepositNumber");
@@ -321,6 +352,26 @@ function initCalculator() {
   const rentNumber = document.getElementById("calcRentNumber");
   const maintRange = document.getElementById("calcMaintRange");
   const maintNumber = document.getElementById("calcMaintNumber");
+  const currencySelect = document.getElementById("calcCurrencySelect");
+
+  // Default currency from active page language (or user-saved selection)
+  const savedCurrency = localStorage.getItem("korea_rent_currency");
+  const defaultCurrency = (savedCurrency && window.calculator.currencies[savedCurrency])
+    ? savedCurrency
+    : (LANG_DEFAULT_CURRENCY[appState.lang] || "USD");
+  window.calculator.fx.selectedCurrency = defaultCurrency;
+  if (currencySelect) {
+    currencySelect.value = defaultCurrency;
+    currencySelect.addEventListener("change", (e) => {
+      const code = e.target.value;
+      window.calculator.fx.selectedCurrency = code;
+      localStorage.setItem("korea_rent_currency", code);
+      updateCalculatorUI();
+    });
+  }
+
+  // Ensure initial DOM values match calculatorState 100%
+  syncCalculatorInputsFromState();
 
   syncInputAndSlider(depositRange, depositNumber, val => {
     window.calculator.state.deposit = val;
@@ -342,18 +393,7 @@ function initCalculator() {
     btn.addEventListener("click", () => {
       const presetType = btn.getAttribute("data-preset");
       window.calculator.applyPreset(presetType);
-      
-      if (depositRange) depositRange.value = window.calculator.state.deposit;
-      if (depositNumber) depositNumber.value = window.calculator.state.deposit;
-      if (rentRange) rentRange.value = window.calculator.state.rent;
-      if (rentNumber) rentNumber.value = window.calculator.state.rent;
-      if (maintRange) maintRange.value = window.calculator.state.maintenance;
-      if (maintNumber) maintNumber.value = window.calculator.state.maintenance;
-
-      document.querySelectorAll(".util-checkbox").forEach(cb => {
-        const utilKey = cb.getAttribute("data-util");
-        cb.checked = !!window.calculator.state.utilities[utilKey];
-      });
+      syncCalculatorInputsFromState();
 
       document.querySelectorAll(".calc-preset-btn").forEach(b => {
         b.classList.remove("ring-2", "ring-emerald-600", "bg-emerald-50", "border-emerald-500", "text-emerald-900");
@@ -402,67 +442,86 @@ function initCalculator() {
   }
 
   updateCalculatorUI();
+
+  // Fetch today's live daily KRW exchange rates asynchronously
+  if (window.calculator.fetchLiveExchangeRates) {
+    window.calculator.fetchLiveExchangeRates(() => {
+      updateCalculatorUI();
+    });
+  }
 }
 
 function syncInputAndSlider(slider, numberInput, onChange) {
   if (!slider || !numberInput) return;
   slider.addEventListener("input", (e) => {
-    const val = Number(e.target.value);
+    const val = Math.max(0, Number(e.target.value) || 0);
     numberInput.value = val;
     onChange(val);
   });
   numberInput.addEventListener("input", (e) => {
-    const val = Number(e.target.value);
-    slider.value = val;
+    const val = Math.max(0, Number(e.target.value) || 0);
+    slider.value = Math.min(Number(slider.max) || val, val);
     onChange(val);
   });
 }
 
 function updateCalculatorUI() {
-  const result = window.calculator.computeRentalCosts();
+  const calc = window.calculator;
+  const result = calc.computeRentalCosts();
+  const selCode = calc.fx.selectedCurrency || "USD";
 
-  // Primary numbers
-  const outMoveIn = document.getElementById("outTotalMoveIn");
-  const outMonthly = document.getElementById("outTrueMonthly");
-  if (outMoveIn) outMoveIn.textContent = window.calculator.formatKRW(result.totalMoveIn);
-  if (outMonthly) outMonthly.textContent = window.calculator.formatKRW(result.trueMonthly);
+  // Primary KRW numbers
+  setElementText("outTotalMoveIn", calc.formatKRW(result.totalMoveIn));
+  setElementText("outTrueMonthly", calc.formatKRW(result.trueMonthly));
 
-  // Sub-currency tags (USD, CNY, JPY)
+  // Primary selected foreign currency highlight
+  const selMoveIn = calc.formatCurrency(calc.convertFromKRW(result.totalMoveIn, selCode), selCode);
+  const selMonthly = calc.formatCurrency(calc.convertFromKRW(result.trueMonthly, selCode), selCode);
+  setElementText("outMoveInSelectedCurrency", `≈ ${selMoveIn} (${selCode})`);
+  setElementText("outMonthlySelectedCurrency", `≈ ${selMonthly} / mo (${selCode})`);
+
+  // Live exchange rate badge
+  const fxPrefix = calc.fx.source === "live" ? "Live FX" : "Est. FX";
+  setElementText("outFxRateBadge", `${fxPrefix} (${calc.fx.date}): ${calc.getUnitRateText(selCode)}`);
+
+  // Multi-currency reference strip
   const outMoveInCurrencies = document.getElementById("outMoveInCurrencies");
   const outMonthlyCurrencies = document.getElementById("outMonthlyCurrencies");
   if (outMoveInCurrencies) {
-    outMoveInCurrencies.textContent = `≈ ${window.calculator.formatUSD(result.currencyEstimates.moveInUSD)} · ≈ ${window.calculator.formatCNY(result.currencyEstimates.moveInCNY)} · ≈ ${window.calculator.formatJPY(result.currencyEstimates.moveInJPY)}`;
+    outMoveInCurrencies.textContent = `USD ${calc.formatCurrency(result.currencyEstimates.moveInUSD, "USD")} · CNY ${calc.formatCurrency(result.currencyEstimates.moveInCNY, "CNY")} · TWD ${calc.formatCurrency(result.currencyEstimates.moveInTWD, "TWD")} · JPY ${calc.formatCurrency(result.currencyEstimates.moveInJPY, "JPY")} · VND ${calc.formatCurrency(result.currencyEstimates.moveInVND, "VND")} · THB ${calc.formatCurrency(result.currencyEstimates.moveInTHB, "THB")}`;
   }
   if (outMonthlyCurrencies) {
-    outMonthlyCurrencies.textContent = `≈ ${window.calculator.formatUSD(result.currencyEstimates.monthlyUSD)} · ≈ ${window.calculator.formatCNY(result.currencyEstimates.monthlyCNY)} · ≈ ${window.calculator.formatJPY(result.currencyEstimates.monthlyJPY)}`;
+    outMonthlyCurrencies.textContent = `USD ${calc.formatCurrency(result.currencyEstimates.monthlyUSD, "USD")} · CNY ${calc.formatCurrency(result.currencyEstimates.monthlyCNY, "CNY")} · TWD ${calc.formatCurrency(result.currencyEstimates.monthlyTWD, "TWD")} · JPY ${calc.formatCurrency(result.currencyEstimates.monthlyJPY, "JPY")} · VND ${calc.formatCurrency(result.currencyEstimates.monthlyVND, "VND")} · THB ${calc.formatCurrency(result.currencyEstimates.monthlyTHB, "THB")}`;
   }
 
-  // Breakdown values
-  setElementText("outDepositItem", window.calculator.formatKRW(result.deposit));
-  setElementText("outDepositCurrency", `(≈ ${window.calculator.formatUSD(result.currencyEstimates.depositUSD)} / ${window.calculator.formatCNY(result.currencyEstimates.depositCNY)} / ${window.calculator.formatJPY(result.currencyEstimates.depositJPY)})`);
-  setElementText("outFirstRentItem", window.calculator.formatKRW(result.rent));
-  setElementText("outFirstMaintItem", window.calculator.formatKRW(result.maintenance));
-  setElementText("outRealtorFeeItem", window.calculator.formatKRW(result.effectiveRealtorFee));
-  setElementText("outRealtorDetails", `${result.statutory.ratePercent} rate, converted value ${window.calculator.formatKRW(result.statutory.convertedAmount)}`);
-  setElementText("outSetupBufferItem", window.calculator.formatKRW(result.setupBuffer));
+  // Move-in cash breakdown values
+  setElementText("outDepositItem", calc.formatKRW(result.deposit));
+  const selDeposit = calc.formatCurrency(calc.convertFromKRW(result.deposit, selCode), selCode);
+  setElementText("outDepositCurrency", `≈ ${selDeposit} (${selCode}) · ${calc.formatUSD(result.currencyEstimates.depositUSD)} / ${calc.formatCNY(result.currencyEstimates.depositCNY)} / ${calc.formatJPY(result.currencyEstimates.depositJPY)}`);
+  setElementText("outFirstRentItem", calc.formatKRW(result.rent));
+  setElementText("outFirstMaintItem", calc.formatKRW(result.maintenance));
+  setElementText("outRealtorFeeItem", calc.formatKRW(result.effectiveRealtorFee));
+  const capText = result.statutory.hasCap ? `, cap ${calc.formatKRW(result.statutory.capAmount)}` : "";
+  setElementText("outRealtorDetails", `${result.statutory.ratePercent}${capText} + 10% VAT (${calc.formatKRW(result.statutory.convertedAmount)})`);
+  setElementText("outSetupBufferItem", calc.formatKRW(result.setupBuffer));
 
-  // Monthly breakdown values
-  setElementText("outBaseRentItem", window.calculator.formatKRW(result.rent));
-  setElementText("outBaseMaintItem", window.calculator.formatKRW(result.maintenance));
-  setElementText("outExtraUtilsItem", window.calculator.formatKRW(result.estimatedExtraUtilities));
+  // Monthly ongoing breakdown values
+  setElementText("outBaseRentItem", calc.formatKRW(result.rent));
+  setElementText("outBaseMaintItem", calc.formatKRW(result.maintenance));
+  setElementText("outExtraUtilsItem", calc.formatKRW(result.estimatedExtraUtilities));
 
-  // Update visual progress proportions
+  // Update visual progress proportions (always sums cleanly to 100%)
   const total = result.totalMoveIn || 1;
-  const depPct = Math.round((result.deposit / total) * 100);
-  const rentPct = Math.round((result.rent / total) * 100);
-  const otherPct = 100 - depPct - rentPct;
+  const depPct = Math.min(100, Math.round((result.deposit / total) * 100));
+  const rentPct = Math.min(100 - depPct, Math.round((result.rent / total) * 100));
+  const otherPct = Math.max(0, 100 - depPct - rentPct);
 
   const barDeposit = document.getElementById("barDeposit");
   const barRent = document.getElementById("barRent");
   const barOther = document.getElementById("barOther");
   if (barDeposit) barDeposit.style.width = `${depPct}%`;
   if (barRent) barRent.style.width = `${rentPct}%`;
-  if (barOther) barOther.style.width = `${Math.max(0, otherPct)}%`;
+  if (barOther) barOther.style.width = `${otherPct}%`;
 }
 
 function setElementText(id, text) {
