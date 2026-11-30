@@ -34,107 +34,149 @@ const articlesData = [
     content: {
       en: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">In Korea, the "Special Terms" (특약사항) box at the bottom of a standard lease contract carries strong legal weight. Taking five minutes to request clear wording before signing can save millions of KRW at move-out.</p>
+          <p class="lead text-lg font-medium text-slate-700">In South Korea, the <strong>Special Terms (특약사항)</strong> section at the bottom of a standard lease contract carries strong legal weight and overrides generic boilerplate. Taking five minutes to request clear wording before signing—and showing your realtor the Korean template phrases below—can save you millions of KRW at move-out.</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Ban New Mortgages Until Move-In &amp; Fixed Date</h3>
-          <p>Ensure the landlord agrees not to take out any loans or register new collateral on the property until the day after your balance payment and <em>Jeonip-singo</em> (address registration) take effect. If violated, the contract can be voided with full deposit refund.</p>
+          <p>Because your Opposing Power (대항력) starts at 00:00 the day <em>after</em> you move in and register your address, a landlord could theoretically register a bank loan on the exact day you pay your deposit. Protect yourself by requiring no new mortgages until the day after your balance payment and registration take effect.</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>Korean Clause to Show Your Agent:</strong> "임대인은 잔금 지급 및 임차인의 체류지 등록(전입신고)·확정일자 효력 발생 익일까지 추가 근저당권 등 담보권을 설정하지 않으며, 위반 시 계약을 해지하고 보증금 전액을 즉시 반환한다."</div>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Pre-Move-In Repair &amp; Cleaning Commitment</h3>
-          <p>List every defect spotted during the viewing—such as mold, broken air-conditioner remote, or peeling wallpaper—and state that the landlord will repair them prior to your move-in date.</p>
+          <p>List every defect spotted during the viewing—such as bathroom mold, broken AC remote, torn wallpaper, or leaky faucets—and specify that the landlord will repair them at their own expense prior to your move-in date.</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Normal Wear and Tear Exemption</h3>
-          <p>Clarify that natural discoloration of wallpaper, minor floor scuffs from everyday living, and sunlight fading are excluded from tenant restoration charges.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Clear Appliance Repair Responsibility</h3>
-          <p>For furnished ("Full-Option") studios, specify that breakdowns of built-in appliances (boiler, AC, washing machine, fridge) due to aging or normal use are repaired at the landlord's expense.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Tax &amp; Utility Arrears Confirmation</h3>
-          <p>State that the landlord confirms there are no unpaid national/local taxes or prior utility bills on the property, and any outstanding balance before move-in is settled by the landlord.</p>
+          <p>Clarify that natural discoloration of wallpaper, sunlight fading, and minor floor marks from everyday furniture use are excluded from tenant restoration charges at move-out.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Clear Appliance &amp; Boiler Repair Responsibility</h3>
+          <p>For furnished ("Full-Option") studios, specify that breakdowns of built-in appliances (boiler, AC, washing machine, refrigerator, induction stove) due to aging or normal use are repaired by the landlord, while minor consumables (light bulbs, batteries) are replaced by the tenant.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Tax, Utility Arrears &amp; Deposit Insurance Safety</h3>
+          <p>State that the landlord confirms zero unpaid national/local taxes or prior utility bills before move-in. For larger Jeonse or Ban-jeonse deposits, also add a clause stating the contract is void with full deposit refund if Jeonse Deposit Return Insurance (HUG/SGI) is rejected due to property or landlord issues.</p>
         </div>
       `,
       zh: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">在韩国签约时，合同底部的“特约事项（특약사항）”往往比标准正文更具决定性。签约前花五分钟要求加入以下5条特约，可大幅降低退房扣押金与维修纠纷风险。</p>
+          <p class="lead text-lg font-medium text-slate-700">在韩国签租房合同时，合同底部的<strong>“特约事项（특약사항）”</strong>往往比标准正文更具决定性效力。签约前花五分钟要求加入以下 5 条核心特约（可直接将韩文模板出示给中介），能帮您在退房时省下大笔维修和押金纠纷成本。</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 入住登记次日前禁止新增抵押贷款</h3>
-          <p>写明房东在租客付清尾款并完成外国人滞留地变更/转入申报（전입신고）及确定日期（확정일자）的次日之前，不得以该房产设定新的抵押权或贷款；若违反，租客有权解除合同并全额退还押金。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 入住前瑕疵修复约定</h3>
-          <p>看房时发现的墙纸破损、空调故障、漏水或霉斑，务必拍照并写入特约，明确由房东在入住日前完成维修与清洁。</p>
+          <p>由于租客的“对抗力”在入住并完成住址申报的<strong>次日 0 时</strong>才生效，若房东在付尾款当天悄悄办理银行抵押，您的押金顺位就会受损。务必写入以下保护条款：</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>可直接给中介看的韩文条款：</strong> "임대인은 잔금 지급 및 임차인의 체류지 등록(전입신고)·확정일자 효력 발생 익일까지 추가 근저당권 등 담보권을 설정하지 않으며, 위반 시 계약을 해지하고 보증금 전액을 즉시 반환한다."</div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 入住前瑕疵修复与清洁约定</h3>
+          <p>看房时发现的墙纸破损、空调故障、漏水或浴室霉斑，务必拍照并写入特约，明确由房东在入住日前自费完成维修与基本清洁。</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 自然老化与正常磨损免赔</h3>
-          <p>明确因正常居住引起的墙纸轻微变色、日照褪色及地板轻微使用痕迹属于自然磨损，退房时不扣除押金。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 房东负责家电自然故障维修</h3>
-          <p>针对精装带家电（풀옵션）房屋，约定锅炉、洗衣机、空调、冰箱等因设备老化而非人为损坏导致的故障由房东承担维修费。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 结清入住前税费与公用事业欠费</h3>
-          <p>注明入住日前产生的水电燃气、管理费及房东国税·地方税欠费均由房东负责结清。</p>
+          <p>明确因正常居住引起的墙纸轻微变色、日照褪色及家具放置压痕属于自然磨损，退房时不扣除押金。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 明确精装家电（풀옵션）维修责任</h3>
+          <p>约定地暖锅炉、洗衣机、空调、冰箱、电磁炉等内置家电因设备老化或正常使用导致的故障由房东承担维修费，灯泡、遥控器电池等日常消耗品由租客自行更换。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 结清入住前税费与押金保险兜底</h3>
+          <p>注明入住日前产生的水电燃气、管理费及房东国税·地方税欠费均由房东结清。若押金较高，建议补充“因房屋或房东原因导致无法投保 HUG/SGI 押金返还保险时，合同无条件解除并全额退还押金”。</p>
         </div>
       `,
       ko: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">한국 임대차계약서에서 가장 중요한 영역은 본문 하단의 <strong>특약사항</strong>입니다. 표준 조항만으로는 보증금 보호나 퇴실 시 수리비 분쟁을 막기 어렵기 때문에, 계약서에 도장을 찍기 전 아래 5가지 특약을 꼭 요청해 두는 것이 안전합니다.</p>
+          <p class="lead text-lg font-medium text-slate-700">한국 임대차계약서에서 가장 중요한 영역은 표준 조항 아래에 들어가는 <strong>특약사항</strong>입니다. 법적으로 표준 조항보다 우선 적용되므로, 계약서에 도장을 찍기 전 아래 5가지 특약과 실제 문구 예시를 공인중개사에게 꼭 요청해 두세요.</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 대항력 발생 익일까지 추가 근저당 설정 금지</h3>
-          <p>잔금 지급 및 전입신고(외국인은 체류지 변경신고)·확정일자 효력이 발생하는 다음 날까지 임대인이 해당 주택에 새로운 근저당이나 담보권을 설정하지 않으며, 위반 시 계약을 해지하고 계약금·보증금 전액을 반환한다는 문구를 넣어야 합니다.</p>
+          <p>임차인의 대항력은 잔금을 치르고 체류지 변경신고(전입신고)를 마친 <strong>다음 날 0시</strong>에 생깁니다. 그 사이 집주인이 대출을 받는 것을 막기 위해 아래 문구가 필수입니다.</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>계약서 기재 예시:</strong> "임대인은 잔금 지급 및 임차인의 체류지 등록(전입신고)·확정일자 효력 발생 익일까지 추가 근저당권 등 담보권을 설정하지 않으며, 위반 시 임차인은 계약을 해지하고 임대인은 보증금 전액을 즉시 반환한다."</div>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 입주 전 하자 수리 및 기본 청소 이행</h3>
-          <p>방문을 둘러볼 때 발견한 곰팡이, 도배 훼손, 문고리 고장, 누수 흔적 등을 사진으로 찍어두고 입주일 전까지 임대인 부담으로 수리해 준다는 내용을 명시하세요.</p>
+          <p>집을 볼 때 발견한 곰팡이, 벽지 훼손, 문고리·수전 고장, 방충망 파손 등은 사진으로 찍어두고 입주일 전까지 임대인 비용으로 수리·청소해 준다는 내용을 구체적으로 명시하세요.</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 통상적 사용에 의한 자연 마모 면책</h3>
-          <p>고의나 중대한 과실이 아닌 일상생활 중 자연스럽게 생기는 벽지 변색, 햇빛 바램, 가구 자국 등에 대해서는 퇴거 시 원상복구 비용을 청구하지 않는다는 특약이 있으면 도배비 분쟁을 줄일 수 있습니다.</p>
+          <p>임차인의 고의나 중대한 과실이 아닌 일상생활 중 자연스럽게 생기는 벽지 변색, 햇빛 바램, 가구 자국 등은 퇴거 시 원상복구 비용에서 제외한다는 문구를 넣어 도배비 분쟁을 예방하세요.</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 풀옵션 가전·보일러 노후 고장 수리 책임</h3>
-          <p>원룸이나 오피스텔의 기본 옵션(세탁기, 냉장고, 에어컨, 보일러)이 임차인의 과실 없이 노후로 고장 난 경우 임대인이 수리·교체 비용을 부담한다는 점을 분명히 적어두세요.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 입주 전 미납 공과금 및 세금 정산</h3>
-          <p>입주 기준일 이전의 관리비·공과금 체납분과 임대인의 국세·지방세 체납이 없음을 확인하고, 미납금이 발견될 경우 임대인이 즉시 정산한다는 문구를 포함하세요.</p>
+          <p>원룸이나 오피스텔의 기본 옵션(세탁기·냉장고·에어컨·인덕션·보일러)이 노후로 고장 난 경우 임대인이 수리·교체 비용을 부담하고, 전구·건전지 등 소모품만 임차인이 부담한다는 기준을 분명히 적어두세요.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 입주 전 미납 공과금·세금 정산 및 보증보험 협조</h3>
+          <p>입주 기준일 이전의 관리비·공과금 체납분과 임대인의 국세·지방세 체납이 없음을 확인하세요. 보증금이 큰 반전세·전세 계약이라면 "임대인·목적물 사유로 전세보증금반환보증(HUG·SGI) 가입이 거절될 경우 본 계약은 무효로 하고 보증금을 전액 반환한다"는 특약을 함께 넣는 것이 안전합니다.</p>
         </div>
       `,
       ja: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">韓国の賃貸契約書で最も重要なのが、契約書下部にある<strong>特約事項（특약사항）</strong>です。標準条項だけでは保証金保護や退去時の修繕トラブルを防ぎにくいため、署名・捺印の前に以下の5項目を入れてもらうのが安心です。</p>
+          <p class="lead text-lg font-medium text-slate-700">韓国の賃貸契約書で標準条項以上に強い効力を持つのが、下部の<strong>特約事項（특약사항）</strong>です。契約前に以下の5つのポイント（韓国語例文付き）を不動産屋に依頼しておくだけで、将来のトラブルを大幅に減らせます。</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 対抗力発生の翌日まで新規抵当権設定を禁止</h3>
-          <p>残金支払いおよび転入届（外国人は滞留地変更届）・確定日付の効力が発生する翌日までは、家主が物件に新たな抵当権を設定しないことを明記します。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 入居前の不具合修繕・クリーニング約束</h3>
-          <p>内見時に確認した壁紙の剥がれ、カビ、設備の不具合は写真で記録し、入居日前までに家主負担で修繕する旨を記載しましょう。</p>
+          <p>賃借人の対抗力は届出の翌日0時に発生するため、その隙に借入が行われるのを防ぐ以下の特約が不可欠です。</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>韓国語例文：</strong> "임대인은 잔금 지급 및 임차인의 체류지 등록(전입신고)·확정일자 효력 발생 익일까지 추가 근저당권 등 담보권을 설정하지 않으며, 위반 시 계약을 해지하고 보증금 전액을 즉시 반환한다."</div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 入居前の不具合修繕・クリーニング</h3>
+          <p>内見時に見つけたカビや壁紙の剥がれ、設備不良を具体的に書き出し、入居日前までに家主負担で修繕することを明記します。</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 通常使用による自然損耗の免責</h3>
-          <p>故意・重過失ではなく日常生活で生じる壁紙の変色や日焼けなどの自然消耗は、退去時の原状回復費用の対象外とすることを明記します。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 備え付け家電・ボイラーの経年故障対応</h3>
-          <p>フルオプション物件の洗濯機・冷蔵庫・エアコン・ボイラーが経年劣化で故障した場合は、家主が修理費を負担する旨を確認しておきます。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 入居前の未払い管理費・税金の精算</h3>
-          <p>入居日以前の公共料金・管理費の未納や家主の税金滞納がないこと、発生時は家主が負担することを明記してください。</p>
+          <p>日焼けや経年による壁紙の変色、家具の跡などは退去時の原状回復費用の対象外とすることを明記します。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 備え付け家電・ボイラーの修理責任</h3>
+          <p>洗濯機・冷蔵庫・エアコン・ボイラーの経年故障は家主負担、電球や電池などの消耗品は借主負担と明確化しましょう。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 入居前の未払い精算・保証保険特約</h3>
+          <p>入居前の管理費や家主の税金滞納がないことを確認し、高額保証金の場合は「保証保険加入不可時は契約解除・全額返金」の特約を付けておくと万全です。</p>
         </div>
       `,
       "zh-tw": `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">在韓國簽約時，合約底部的「特約事項（특약사항）」往往比標準條文更具決定性。簽約前花五分鐘要求加入以下 5 條特約，可大幅降低退租扣押金與修繕糾紛風險。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 入住登記次日前禁止新增抵押貸款</h3>
-          <p>明訂房東在房客付清尾款並完成外國人滯留地變更／轉入申報（전입신고）及確定日期（확정일자）的隔日之前，不得以該房屋設定新的抵押權或貸款；若違反，房客有權解約並全額退還押金。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 入住前瑕疵修復約定</h3>
-          <p>看房時發現的壁紙破損、冷氣故障、漏水或霉斑，務必拍照並寫入特約，明訂由房東於入住日前完成修繕與清潔。</p>
+          <p class="lead text-lg font-medium text-slate-700">在韓國簽約時，合約底部的<strong>「特約事項（특약사항）」</strong>具有優先於標準條文的法律效力。簽約前請務必將以下 5 項特約（可直接出示韓文範例給房仲）寫入合約。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 入住登記次日前禁止新增抵押設定</h3>
+          <p>由於對抗力於申報隔日凌晨 0 時才生效，務必加入此條款防止空窗期抵押風險：</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>韓文條款範例：</strong> "임대인은 잔금 지급 및 임차인의 체류지 등록(전입신고)·확정일자 효력 발생 익일까지 추가 근저당권 등 담보권을 설정하지 않으며, 위반 시 계약을 해지하고 보증금 전액을 즉시 반환한다."</div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 入住前瑕疵修繕與清潔</h3>
+          <p>看房發現的發霉、壁紙破損或水電故障須拍照寫明於入住前由房東自費修妥。</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 自然老化與正常磨損免賠</h3>
-          <p>明訂因正常居住產生的壁紙輕微變色、日照褪色及地板日常使用痕跡屬於自然磨損，退租時不扣除押金。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 房東負責附設家電自然故障修繕</h3>
-          <p>針對全配附家電（풀옵션）物件，約定鍋爐、洗衣機、冷氣、冰箱等因設備老化而非人為損壞導致的故障由房東負擔修繕費。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 結清入住前稅費與水電管理費欠費</h3>
-          <p>註明入住日前產生的水電瓦斯、管理費及房東國稅・地方稅欠費均由房東負責結清。</p>
+          <p>正常居住造成的壁紙變色、日照褪色與家具壓痕不列入退租扣款項目。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 附設家電自然故障由房東修繕</h3>
+          <p>鍋爐、洗衣機、冷氣、冰箱因老化故障由房東負責修繕，僅燈泡、電池等消耗品由房客自理。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 入住前欠費結清與返還保險條款</h3>
+          <p>確認入住前無欠繳管理費與稅金；高額押金建議加註「若因屋況或房東原因無法投保 HUG/SGI 返還保險，合約無條件解除並全額退押金」。</p>
         </div>
       `,
       vi: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Tại Hàn Quốc, mục "Điều khoản đặc biệt" (특약사항) ở cuối hợp đồng có giá trị pháp lý rất cao. Yêu cầu ghi rõ 5 điều khoản dưới đây trước khi ký sẽ giúp bạn tránh mất hàng triệu won khi trả nhà.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Cấm thế chấp mới đến hết ngày sau khi nhập hộ khẩu</h3>
-          <p>Yêu cầu chủ nhà cam kết không vay thế chấp mới trên căn nhà cho đến hết ngày sau khi bạn thanh toán đủ, đăng ký cư trú (전입신고) và đóng dấu Ngày Xác Định (확정일자). Nếu vi phạm, hợp đồng có thể hủy và hoàn 100% tiền cọc.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Cam kết sửa chữa và dọn dẹp trước khi nhận nhà</h3>
-          <p>Liệt kê mọi hư hỏng thấy khi xem nhà (ẩm mốc, điều hòa hỏng, giấy dán tường bong) và ghi rõ chủ nhà sẽ sửa xong trước ngày chuyển vào.</p>
+          <p class="lead text-lg font-medium text-slate-700">Tại Hàn Quốc, mục <strong>Điều khoản đặc biệt (특약사항)</strong> ở cuối hợp đồng có giá trị pháp lý rất cao và được ưu tiên áp dụng. Hãy đưa cho môi giới các mẫu câu tiếng Hàn dưới đây trước khi ký để bảo vệ tiền cọc và tránh tranh chấp lúc trả phòng.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Cấm thế chấp mới đến hết ngày sau khi nhập cư trú</h3>
+          <p>Vì quyền đối kháng chỉ bắt đầu từ 00:00 ngày hôm sau khi đăng ký, điều khoản này ngăn chủ nhà vay thế chấp ngay trong ngày bạn chuyển tiền:</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>Mẫu tiếng Hàn:</strong> "임대인은 잔금 지급 및 임차인의 체류지 등록(전입신고)·확정일자 효력 발생 익일까지 추가 근저당권 등 담보권을 설정하지 않으며, 위반 시 계약을 해지하고 보증금 전액을 즉시 반환한다."</div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Cam kết sửa chữa &amp; dọn dẹp trước khi nhận nhà</h3>
+          <p>Ghi rõ các lỗi thấy khi xem nhà (ẩm mốc, điều hòa hỏng, giấy dán tường bong) và yêu cầu chủ nhà sửa xong trước ngày dọn vào.</p>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Miễn trừ hao mòn tự nhiên</h3>
-          <p>Ghi rõ giấy dán tường ngả màu tự nhiên, vết xước nhẹ do sinh hoạt hằng ngày hay phai màu nắng không bị trừ vào tiền cọc khi trả nhà.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Trách nhiệm sửa chữa thiết bị có sẵn</h3>
-          <p>Với phòng Full-Option, ghi rõ hỏng hóc tự nhiên của bình nóng lạnh, điều hòa, máy giặt, tủ lạnh do cũ hỏng sẽ do chủ nhà chi trả sửa chữa.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Xác nhận không nợ thuế và hóa đơn cũ</h3>
-          <p>Ghi rõ chủ nhà xác nhận không nợ thuế quốc gia/địa phương hoặc hóa đơn điện nước cũ trước ngày chuyển vào.</p>
+          <p>Giấy dán tường ngả màu, phai nắng hay vết hằn nhẹ từ đồ đạc sinh hoạt bình thường không bị trừ tiền cọc khi trả phòng.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Trách nhiệm sửa chữa thiết bị Full-Option</h3>
+          <p>Hỏng hóc tự nhiên do cũ hỏng của bình nóng lạnh, điều hòa, máy giặt, tủ lạnh do chủ nhà chi trả; người thuê chỉ thay vật tư tiêu hao nhỏ như bóng đèn, pin.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Xác nhận không nợ thuế &amp; Điều khoản bảo hiểm tiền cọc</h3>
+          <p>Chủ nhà cam kết không nợ thuế hay hóa đơn cũ trước ngày nhận nhà; với tiền cọc lớn, nên thêm điều khoản hoàn 100% cọc nếu bị từ chối bảo hiểm HUG/SGI do lỗi phía chủ nhà.</p>
         </div>
       `,
       th: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">ในสัญญาเช่าเกาหลี ช่อง "เงื่อนไขพิเศษ" (특약사항) ท้ายสัญญามีผลทางกฎหมายสำคัญมาก การขอเพิ่ม 5 ข้อนี้ก่อนเซ็นสัญญาช่วยประหยัดเงินได้หลายล้านวอนตอนย้ายออก</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ห้ามนำบ้านไปจำนองเพิ่มจนกว่าจะพ้นวันถัดจากวันแจ้งย้ายเข้า</h3>
-          <p>ระบุให้เจ้าของบ้านตกลงว่าจะไม่กู้ยืมหรือจดจำนองใหม่จนกว่าจะพ้นวันถัดจากวันที่ผู้เช่าจ่ายเงินครบและทำเรื่องแจ้งย้ายที่อยู่ (전입신고) พร้อมประทับตราวันที่แน่นอน (확정일자) หากฝ่าฝืนสามารถยกเลิกสัญญาและขอคืนเงินมัดจำเต็มจำนวน</p>
+          <p class="lead text-lg font-medium text-slate-700">ในสัญญาเช่าเกาหลี ช่อง <strong>เงื่อนไขพิเศษ (특약사항)</strong> ท้ายสัญญามีผลบังคับใช้ทางกฎหมายสูงกว่าข้อความทั่วไป ควรให้เอเจนต์เพิ่ม 5 ข้อต่อไปนี้ (พร้อมตัวอย่างภาษาเกาหลี) ก่อนเซ็นสัญญาทุกครั้ง</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ห้ามจดจำนองเพิ่มจนกว่าจะพ้นวันถัดจากวันแจ้งย้ายเข้า</h3>
+          <p>เพื่อป้องกันช่องว่างเวลา 1 วันก่อนสิทธิยันบุคคลภายนอกจะมีผล ควรระบุข้อความต่อไปนี้ในสัญญา:</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>ตัวอย่างภาษาเกาหลี:</strong> "임대인은 잔금 지급 및 임차인의 체류지 등록(전입신고)·확정일자 효력 발생 익일까지 추가 근저당권 등 담보권을 설정하지 않으며, 위반 시 계약을 해지하고 보증금 전액을 즉시 반환한다."</div>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. ซ่อมแซมและทำความสะอาดก่อนวันเข้าอยู่</h3>
-          <p>จดบันทึกรอยชำรุดที่พบตอนดูห้อง เช่น เชื้อรา รีโมตแอร์เสีย หรือวอลเปเปอร์หลุด และระบุให้เจ้าของบ้านซ่อมแซมให้เสร็จก่อนวันย้ายเข้า</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ยกเว้นความเสียหายจากการใช้งานปกติ</h3>
-          <p>ระบุให้ชัดเจนว่าสีวอลเปเปอร์ซีดจากแสงแดดหรือรอยขีดข่วนเล็กน้อยจากการใช้งานประจำวันไม่ถือเป็นความเสียหายที่ต้องหักเงินมัดจำ</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. ความรับผิดชอบค่าซ่อมเครื่องใช้ไฟฟ้าในห้อง</h3>
-          <p>สำหรับห้อง Full-Option ให้ระบุว่าความเสียหายของบอยเลอร์ แอร์ เครื่องซักผ้า ตู้เย็น จากอายุการใช้งาน เจ้าของบ้านเป็นผู้รับผิดชอบค่าซ่อม</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. ยืนยันไม่มีภาษีหรือบิลค้างชำระก่อนเข้าอยู่</h3>
-          <p>ระบุว่าเจ้าของบ้านไม่มีหนี้ภาษีค้างชำระ และค่าน้ำไฟค่าส่วนกลางก่อนวันเข้าอยู่เจ้าของบ้านจะเป็นผู้ชำระทั้งหมด</p>
+          <p>ระบุรายการชำรุดที่พบตอนดูห้อง เช่น เชื้อรา แอร์เสีย วอลเปเปอร์หลุด ให้เจ้าของบ้านซ่อมเสร็จก่อนวันย้ายเข้า</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ยกเว้นความเสื่อมสภาพจากการใช้งานปกติ</h3>
+          <p>สีวอลเปเปอร์ซีดหรือรอยใช้งานเล็กน้อยตามปกติไม่ถือเป็นความเสียหายที่ต้องหักเงินมัดจำตอนย้ายออก</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. ความรับผิดชอบค่าซ่อมเครื่องใช้ไฟฟ้า</h3>
+          <p>บอยเลอร์ แอร์ เครื่องซักผ้า ตู้เย็น ที่เสียตามอายุการใช้งาน เจ้าของบ้านเป็นผู้รับผิดชอบค่าซ่อม ส่วนวัสดุสิ้นเปลืองอย่างหลอดไฟหรือถ่านรีโมตผู้เช่าเปลี่ยนเอง</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. ยืนยันไม่มีหนี้ค้างชำระและเงื่อนไขประกันมัดจำ</h3>
+          <p>ระบุว่าเจ้าของบ้านไม่มีภาษีหรือบิลค้างชำระก่อนวันย้ายเข้า และหากวางมัดจำสูงควรเพิ่มเงื่อนไขคืนเงินเต็มจำนวนหากทำประกัน HUG/SGI ไม่ผ่านเพราะปัญหาของเจ้าของบ้าน</p>
         </div>
       `
     }
@@ -171,136 +213,156 @@ const articlesData = [
     content: {
       en: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Moving to Korea for university or work? Before browsing listings, you must understand Korea’s distinct residential categories. What Koreans call a "One-Room" is not the same as an "Officetel," and picking the wrong one can double your monthly maintenance fees.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) - The Student Standard</h3>
-          <p>A One-Room is a studio apartment where bedroom and kitchen are combined. Look for <em>Bunri-hyeong (분리형)</em> with a sliding glass door separating the kitchen to block cooking smells and save heating costs.</p>
+          <p class="lead text-lg font-medium text-slate-700">Before browsing Korean real estate listings, you need to understand how local housing types differ. What Koreans call a "One-Room," an "Officetel," and a "Villa" differ not only in layout, but also in monthly management fees, security, and whether you can legally register your address for your ARC.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) — The Student Standard</h3>
+          <p>A One-Room is a compact studio apartment where the bedroom and kitchen share one space, usually inside a 4- to 5-story multi-household building (다가구주택). Most come "Full-Option" (풀옵션) with a bed, fridge, washing machine, AC, and desk. Look for <strong>Bunri-hyeong (분리형)</strong> with a sliding door separating the kitchen to block cooking odors and retain winter heat.</p>
           <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>Typical Deposit:</strong> 3,000,000 ~ 10,000,000 KRW</li>
-            <li><strong>Typical Monthly Rent:</strong> 400,000 ~ 650,000 KRW</li>
-            <li><strong>Maintenance Fee:</strong> Low (usually 30k ~ 60k KRW, often covers water & Wi-Fi).</li>
+            <li><strong>Typical Deposit / Rent:</strong> 3M–10M KRW deposit / 400,000–650,000 KRW rent.</li>
+            <li><strong>Management Fee:</strong> Low (30,000–60,000 KRW, often including water and internet).</li>
+            <li><strong>Watch out for:</strong> Thin walls in older buildings, lack of elevators, and checking senior tenant deposits on the whole building.</li>
           </ul>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) - Modern Urban Living</h3>
-          <p>Modern high-rise commercial-residential complexes near subway stations with 24/7 security, elevators, and parcel lockers.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) — Security &amp; Station Convenience</h3>
+          <p>Officetels are modern high-rise residential-commercial buildings located 1–5 minutes from subway stations. They feature 24/7 security guards, keycard access, elevators, and parcel lockers, making them popular with expats and solo female residents.</p>
           <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>Typical Deposit:</strong> 10,000,000 ~ 30,000,000 KRW</li>
-            <li><strong>Typical Monthly Rent:</strong> 750,000 ~ 1,300,000 KRW</li>
-            <li><strong>Maintenance Fee:</strong> High (100k ~ 200k KRW + electricity/heating).</li>
+            <li><strong>Typical Deposit / Rent:</strong> 10M–30M KRW deposit / 750,000–1,300,000+ KRW rent.</li>
+            <li><strong>Management Fee:</strong> High (100,000–200,000 KRW, excluding electricity and heating).</li>
+            <li><strong>Critical Check:</strong> Some officetels are registered strictly for business use and include a "no residence registration (전입신고 불가)" condition. Never sign such a unit—you need legal address registration for both your ARC and deposit protection.</li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Villa / Two-Room (빌라 / 투룸) — More Space, Lower Fees</h3>
+          <p>In Korea, "Villa" (빌라) refers to low-rise multi-unit apartment buildings (다세대/연립주택) up to 4–5 floors, not a luxury detached house. They offer larger floor plans (two-room or three-room) for the same price as a small officetel, with low management fees (30,000–50,000 KRW). However, unlike apartments, market prices are harder to verify, so check the Property Registry and inspect for mold or dampness carefully.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Always Check the Building Ledger (건축물대장)</h3>
+          <p>Ask your realtor for the <strong>Building Ledger (건축물대장)</strong> to confirm the unit is legally zoned as residential housing (주택) rather than an illegal commercial conversion (근린생활시설) or unauthorized split unit (방쪼개기), which can block deposit insurance and cause eviction risks.</p>
         </div>
       `,
       zh: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">无论你是赴韩留学的学生还是在首尔工作的职场人，开始找房前的第一课就是彻底厘清韩国独有的房型分类。韩国人所说的“One-room”和“Officetel”有着天壤之别，选错可能导致你的每月固定支出多出数十万韩元！</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) - 留学生高性价比单间</h3>
-          <p>卧室与厨房在同一空间。重点寻找带推拉门的“分离型（분리형）”，能有效阻隔油烟并大幅提升冬季地暖保温效率。</p>
+          <p class="lead text-lg font-medium text-slate-700">在韩国找房前，必须先分清“One-Room（单间）”、“Officetel（商住公寓）”与“Villa（多层住宅）”的本质区别。它们不仅空间大小不同，每月的管理费、安保等级以及能否正常办理外国人登录证地址登记也完全不一样。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) — 留学生高性价比单间</h3>
+          <p>卧室与厨房在同一空间，多位于 4~5 层的小型住宅楼内，通常配备“全套家电（풀옵션）”。建议优先选择厨房和卧室之间有推拉门的<strong>分离型（분리형）</strong>，既能阻隔油烟又利于冬季地暖保温。</p>
           <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>参考押金：</strong> 300万 ~ 1000万 韩元</li>
-            <li><strong>参考月租：</strong> 40万 ~ 65万 韩元</li>
-            <li><strong>管理费：</strong> 极低（3万 ~ 6万 韩元，大多包水网）</li>
+            <li><strong>参考价格：</strong> 押金 300 万~1,000 万韩元 / 月租 40 万~65 万韩元。</li>
+            <li><strong>管理费：</strong> 较低（3 万~6 万韩元，常包含水费和网络）。</li>
+            <li><strong>注意事项：</strong> 老式建筑隔音较弱、多无电梯；签约前需核查整栋楼的先顺位押金总额。</li>
           </ul>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) - 现代白领品质公寓</h3>
-          <p>地铁站口高层电梯楼，24小时保安、快递柜、CCTV安保齐全，独居女性首选。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) — 地铁口现代安保公寓</h3>
+          <p>位于地铁站步行 1~5 分钟内的高层电梯楼，配有门禁刷卡、24 小时保安、快递柜与便利店，非常适合重视安全的上班族与独居女生。</p>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>参考价格：</strong> 押金 1,000 万~3,000 万韩元 / 月租 75 万~130 万韩元以上。</li>
+            <li><strong>管理费：</strong> 较高（10 万~20 万韩元，水电燃气另计）。</li>
+            <li><strong>核心避坑：</strong> 部分商业用途 Officetel 会要求“禁止转入申报（전입신고 불가）”。需要办理 ARC 地址登记及保护押金的外国人切勿签约此类房源。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Villa / Two-Room (빌라 / 투룸) — 空间大、管理费低</h3>
+          <p>韩国的“Villa”并非独栋别墅，而是 4~5 层的多户低层公寓。用接近小型 Officetel 的预算就能租到两居室（투룸），且管理费仅 3 万~5 万韩元。缺点是部分老旧 Villa 采光或防潮较差，看房时要仔细检查墙角有无霉斑与水压情况。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 签约前核查《建筑物台账（건축물대장）》</h3>
+          <p>务必请中介出示《建筑物台账》，确认该房间属于合法住宅用途，而非由商铺非法隔断改造的“近邻生活设施（근린생활시설）”或违建分间房。</p>
         </div>
       `,
       ko: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">한국에 유학이나 취업으로 처음 입국하는 외국인들이 가장 먼저 맞닥뜨리는 질문은 "어떤 주거 형태를 골라야 하는가?"입니다. 원룸과 오피스텔은 외관뿐만 아니라 매달 청구되는 관리비와 보증금 체계가 완전히 다릅니다.</p>
-          
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 원룸 (One-Room) - 가성비 중심의 표준 주거</h3>
-          <p>방 하나에 주방과 욕실이 딸려 있는 원룸은 학생들에게 가장 인기가 높습니다. 주방과 침실 사이에 중문이 있는 <strong>분리형 원룸</strong>을 선택하면 요리 냄새를 차단하고 겨울철 난방비를 크게 아낄 수 있습니다.</p>
+          <p class="lead text-lg font-medium text-slate-700">한국에서 집을 구할 때 가장 먼저 고민하는 것이 <strong>원룸, 오피스텔, 빌라(투룸)</strong> 중 어떤 형태를 고를지입니다. 세 가지는 외관뿐만 아니라 매달 나가는 관리비, 보안, 그리고 외국인 체류지 등록 가능 여부까지 크게 다릅니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 원룸 (One-Room) — 대학가 중심의 가성비 주거</h3>
+          <p>방 하나에 주방과 욕실이 함께 있는 형태로, 대부분 침대·냉장고·세탁기·에어컨이 갖춰진 풀옵션입니다. 주방과 침실 사이에 중문이 설치된 <strong>분리형 원룸</strong>을 고르면 음식 냄새 차단과 겨울철 난방비 절약에 유리합니다.</p>
           <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>평균 보증금:</strong> 300만 ~ 1,000만 원</li>
-            <li><strong>평균 월세:</strong> 40만 ~ 65만 원</li>
-            <li><strong>관리비:</strong> 3만 ~ 6만 원 수준 (수도세 및 인터넷이 포함된 경우가 많음)</li>
-            <li><strong>장점:</strong> 대학가 인접, 낮은 보증금 부담, 상대적으로 쉬운 외국인 계약</li>
-            <li><strong>단점:</strong> 연식이 오래된 건물의 경우 방음 취약, 엘리베이터 및 주차 공간 부족</li>
+            <li><strong>평균 시세:</strong> 보증금 300만~1,000만 원 / 월세 40만~65만 원 선.</li>
+            <li><strong>관리비:</strong> 3만~6만 원 수준 (수도세·인터넷 포함인 경우가 많음).</li>
+            <li><strong>장단점:</strong> 초기 목돈 부담이 적고 학교 접근성이 좋지만, 구옥은 방음이 약하고 엘리베이터가 없는 경우가 많습니다.</li>
           </ul>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 오피스텔 (Officetel) - 보안과 생활 인프라 중심</h3>
-          <p>지하철역 도보 1~3분 초역세권에 위치한 고층 주상복합 건물입니다. 24시간 경비실, 무인 택배함, CCTV, 상가 편의시설이 완비되어 있어 치안과 청결을 중시하는 직장인 및 여학생에게 적합합니다.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 오피스텔 (Officetel) — 보안과 역세권 편의성</h3>
+          <p>지하철역 인근 고층 건물에 경비실, 무인 택배함, 카드키 출입문, 엘리베이터가 잘 갖춰져 있어 치안을 중시하는 직장인이나 1인 여성 거주자에게 인기가 높습니다.</p>
           <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>평균 보증금:</strong> 1,000만 ~ 3,000만 원</li>
-            <li><strong>평균 월세:</strong> 75만 ~ 130만 원</li>
-            <li><strong>관리비:</strong> 10만 ~ 20만 원 + 개별 수도/전기/도시가스 별도 청구</li>
+            <li><strong>평균 시세:</strong> 보증금 1,000만~3,000만 원 / 월세 75만~130만 원 이상.</li>
+            <li><strong>관리비:</strong> 10만~20만 원 이상으로 높은 편 (개별 전기·가스·수도 별도 부과).</li>
+            <li><strong>핵심 주의사항:</strong> 업무용으로 등록된 일부 오피스텔은 임대인이 ‘전입신고 불가’ 조건을 거는 경우가 있습니다. 외국인은 ARC 체류지 등록과 대항력 확보가 필수이므로 전입(체류지 등록)이 가능한 주거용 매물인지 반드시 확인하세요.</li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 빌라 / 투룸 (다세대·연립주택) — 넓은 공간과 낮은 관리비</h3>
+          <p>4~5층 이하의 저층 공동주택으로, 같은 예산으로 오피스텔보다 훨씬 넓은 공간(거실+방 1~2개)을 쓸 수 있고 관리비도 월 3만~5만 원대로 저렴합니다. 다만 경비실이 없는 경우가 많고 구옥은 결로·곰팡이·누수 여부를 꼼꼼히 살펴야 합니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 계약 전 ‘건축물대장’으로 불법 용도변경 확인하기</h3>
+          <p>공인중개사에게 <strong>건축물대장</strong>을 요청해 실제 거주할 호실이 합법적인 주택 용도인지, 근린생활시설(상가)을 불법 개조하거나 무허가로 방을 쪼갠 매물(방쪼개기)은 아닌지 꼭 확인하세요. 위반건축물은 보증보험 가입이 거절될 수 있습니다.</p>
         </div>
       `,
       ja: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">韓国へ留学やワーキングホリデー、就職で来られた方が最初に直面するのが「どの部屋タイプを選ぶべきか」という問題です。ワンルームとオフィステルでは、家賃だけでなく毎月の管理費や光熱費の仕組みが大きく異なります。</p>
+          <p class="lead text-lg font-medium text-slate-700">韓国で部屋を探す際、<strong>ワンルーム・オフィステル・ヴィラ（2ルーム）</strong>の違いを理解しておくことは非常に重要です。家賃だけでなく、毎月の管理費、セキュリティ、そして外国人登録証の住所登録が可能かどうかも変わってきます。</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ワンルーム (원룸) - 留学生定番の高コスパ物件</h3>
-          <p>1つの部屋の中にベッドスペースとキッチン、バスルームが収まったタイプです。キッチンと寝室の間に引き戸がある<strong>分離型ワンルーム (분리형)</strong>を選ぶと、料理の匂いを遮断し、冬場のオンドル暖房効率も高まります。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ワンルーム (원룸) — コスパ重視の学生定番</h3>
+          <p>ベッドとキッチンが同じ空間にあるコンパクトな住居で、家電付き（フルオプション）が一般的です。キッチンと寝室の間に仕切り戸がある<strong>分離型ワンルーム (분리형)</strong>を選ぶと、料理の匂い防止や冬の暖房費節約に効果的です。</p>
           <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>平均保証金：</strong> 300万〜1,000万ウォン（約33万〜110万円）</li>
-            <li><strong>平均家賃：</strong> 40万〜65万ウォン（約4.4万〜7.1万円）</li>
-            <li><strong>管理費：</strong> 安い（月3万〜6万ウォン、水道代やネット代込みが多い）</li>
+            <li><strong>相場目安：</strong> 保証金300万〜1,000万ウォン / 月額40万〜65万ウォン。</li>
+            <li><strong>管理費：</strong> 3万〜6万ウォン（水道・ネット代込みが多い）。</li>
           </ul>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. オフィステル (오피스텔) - 駅近・安心セキュリティ</h3>
-          <p>駅の真上や徒歩数分に位置する高層マンションタイプです。24時間管理人常駐、オートロック、防犯カメラ、宅配ボックス完備で、女性の一人暮らしや駐在員に大人気です。</p>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>平均保証金：</strong> 1,000万〜3,000万ウォン</li>
-            <li><strong>平均家賃：</strong> 75万〜130万ウォン</li>
-            <li><strong>管理費：</strong> 高め（10万〜20万ウォン、光熱費別）</li>
-          </ul>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. オフィステル (오피스텔) — 駅近・高セキュリティ</h3>
+          <p>駅直結や徒歩数分の高層マンションで、24時間管理人・オートロック・宅配ボックス完備で安心感があります。ただし管理費が月10万〜20万ウォンと高めです。</p>
+          <p><strong>注意点：</strong> 一部の業務用オフィステルでは「転入届不可（전입신고 불가）」の条件が付くことがあります。ARC登録と保証金保護のため、必ず住所登録が可能な住居用物件か確認してください。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ヴィラ / トゥールーム (빌라 / 투룸) — 広さと低管理費</h3>
+          <p>4〜5階建て以下の低層集合住宅で、同予算でも広い間取りを確保でき管理費も安価（月3万〜5万ウォン）です。内見時は日当たりや湿気・カビの有無をよく確認しましょう。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 建築物台帳（건축물대장）のチェック</h3>
+          <p>仲介士に建築物台帳を見せてもらい、違法な用途変更（近隣生活施設からの違法改造）や無許可分割物件でないか必ず確認してください。</p>
         </div>
       `,
       "zh-tw": `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">來韓國留學或工作，找房的第一課就是釐清韓國特有的房型分類。「One-Room」與「Officetel」不只外觀不同，每月的管理費與水電開銷差距非常大。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) - 學生高 CP 值套房</h3>
-          <p>臥室與廚房在同一空間。建議優先挑選廚房與睡房之間有拉門的<strong>分離型（분리형）</strong>，可阻隔油煙並提升冬季地暖保溫效果。</p>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>參考押金：</strong> 300萬 ~ 1,000萬韓元</li>
-            <li><strong>參考月租：</strong> 40萬 ~ 65萬韓元</li>
-            <li><strong>管理費：</strong> 較低（通常 3萬 ~ 6萬韓元，大多含水費與 Wi-Fi）</li>
-          </ul>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) - 捷運旁現代商住大樓</h3>
-          <p>位於地鐵站出口附近的高樓層電梯大樓，配有 24 小時警衛、包裹櫃與監視器，深受上班族與獨居女性青睞。</p>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>參考押金：</strong> 1,000萬 ~ 3,000萬韓元</li>
-            <li><strong>參考月租：</strong> 75萬 ~ 130萬韓元</li>
-            <li><strong>管理費：</strong> 較高（10萬 ~ 20萬韓元，水電瓦斯另計）</li>
-          </ul>
+          <p class="lead text-lg font-medium text-slate-700">在韓國找房前，先搞懂「One-Room（套房）」、「Officetel（商住大樓）」與「Villa（多戶低層公寓）」的差別，能幫您精準控管管理費並避開無法辦理地址登記的物件。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) — 學生高 CP 值套房</h3>
+          <p>多位於 4～5 層樓住宅內，附全套家電（풀옵션）。建議挑選廚房與臥室間有拉門的<strong>分離型（분리형）</strong>。押金約 300萬～1,000萬韓元、月租 40萬～65萬韓元，管理費低（約 3萬～6萬韓元，常含水費與網路）。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) — 捷運旁現代保全大樓</h3>
+          <p>配有電梯、24 小時警衛與包裹櫃，月租約 75萬～130萬韓元以上、管理費較高（10萬～20萬韓元）。務必確認該戶<strong>可以辦理住址申報（전입신고 가능）</strong>，切勿簽約「禁止申報」的純商業用途戶別。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Villa / Two-Room (빌라 / 투룸) — 空間寬敞、管理費低</h3>
+          <p>指 4～5 層以下的多戶公寓，空間比同價位商住大樓更寬敞且管理費低（3萬～5萬韓元），看房時留意潮濕、發霉與水壓即可。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 簽約前確認《建築物台帳（건축물대장）》</h3>
+          <p>請房仲出示建築物台帳，確認物件為合法住宅用途，而非違規隔間或商用非法改建房。</p>
         </div>
       `,
       vi: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Trước khi tìm nhà tại Hàn Quốc, bạn cần phân biệt rõ One-Room và Officetel vì mức tiền cọc và phí quản lý hàng tháng rất khác nhau.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) - Phòng tiêu chuẩn cho sinh viên</h3>
-          <p>Phòng studio gộp phòng ngủ và bếp. Nên ưu tiên loại <em>Bunri-hyeong (분리형)</em> có cửa trượt ngăn bếp để chắn mùi nấu ăn và giữ ấm mùa đông.</p>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>Tiền cọc phổ biến:</strong> 3.000.000 ~ 10.000.000 KRW</li>
-            <li><strong>Tiền thuê tháng:</strong> 400.000 ~ 650.000 KRW</li>
-            <li><strong>Phí quản lý:</strong> Thấp (30k ~ 60k KRW, thường đã gồm nước &amp; Wi-Fi).</li>
-          </ul>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) - Căn hộ hiện đại gần ga tàu</h3>
-          <p>Cao ốc gần ga tàu điện ngầm có bảo vệ 24/7, thang máy và tủ nhận bưu phẩm.</p>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>Tiền cọc phổ biến:</strong> 10.000.000 ~ 30.000.000 KRW</li>
-            <li><strong>Tiền thuê tháng:</strong> 750.000 ~ 1.300.000 KRW</li>
-            <li><strong>Phí quản lý:</strong> Cao (100k ~ 200k KRW + điện/sưởi tính riêng).</li>
-          </ul>
+          <p class="lead text-lg font-medium text-slate-700">Trước khi tìm nhà ở Hàn Quốc, bạn cần phân biệt rõ 3 loại hình phổ biến: <strong>One-Room, Officetel và Villa (Two-Room)</strong> vì chúng khác biệt lớn về phí quản lý hàng tháng, an ninh và khả năng đăng ký cư trú cho thẻ ARC.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) — Tiêu chuẩn tiết kiệm cho sinh viên</h3>
+          <p>Phòng studio thường trang bị sẵn nội thất cơ bản (Full-option). Nên chọn loại <em>Bunri-hyeong (분리형)</em> có cửa kính ngăn bếp để chắn mùi và giữ nhiệt mùa đông. Cọc 3–10 triệu KRW, thuê 400.000–650.000 KRW, phí quản lý thấp (30.000–60.000 KRW).</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) — Hiện đại, an ninh cao</h3>
+          <p>Cao ốc gần ga tàu điện ngầm có bảo vệ 24/7, thang máy và tủ nhận hàng. Cọc 10–30 triệu KRW, thuê 750.000–1.300.000+ KRW, phí quản lý cao (100.000–200.000 KRW chưa tính điện/gas). <strong>Lưu ý quan trọng:</strong> Tuyệt đối không ký căn Officetel ghi điều kiện "không được đăng ký cư trú (전입신고 불가)" vì bạn cần đăng ký địa chỉ cho thẻ ARC và bảo vệ tiền cọc.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Villa / Two-Room (빌라 / 투룸) — Rộng rãi, phí quản lý thấp</h3>
+          <p>Là chung cư thấp tầng (4–5 tầng), diện tích rộng hơn với mức giá hợp lý và phí quản lý chỉ 30.000–50.000 KRW. Khi xem nhà cần kiểm tra kỹ ẩm mốc và áp lực nước.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Kiểm tra Sổ quản lý công trình (건축물대장)</h3>
+          <p>Yêu cầu môi giới cho xem Sổ quản lý công trình để chắc chắn phòng thuộc diện nhà ở hợp pháp, không phải mặt bằng thương mại ngăn phòng trái phép.</p>
         </div>
       `,
       th: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">ก่อนหาที่พักในเกาหลี ควรแยกความต่างระหว่าง One-Room กับ Officetel ให้ชัด เพราะเงินมัดจำและค่าส่วนกลางต่างกันมาก</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) - ห้องยอดนิยมของนักศึกษา</h3>
-          <p>ห้องสตูดิโอที่รวมห้องนอนและครัวไว้ด้วยกัน แนะนำให้หาแบบ <em>Bunri-hyeong (분리형)</em> ที่มีประตูกั้นห้องครัวเพื่อกันกลิ่นอาหารและประหยัดค่าฮีตเตอร์</p>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>เงินมัดจำโดยทั่วไป:</strong> 3,000,000 ~ 10,000,000 วอน</li>
-            <li><strong>ค่าเช่ารายเดือน:</strong> 400,000 ~ 650,000 วอน</li>
-            <li><strong>ค่าส่วนกลาง:</strong> ต่ำ (30,000 ~ 60,000 วอน มักรวมค่าน้ำและ Wi-Fi แล้ว)</li>
-          </ul>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) - คอนโดทันสมัยใกล้รถไฟฟ้า</h3>
-          <p>ตึกสูงใกล้สถานีรถไฟใต้ดิน มีรปภ. 24 ชม. ลิฟต์ และตู้รับพัสดุ</p>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>เงินมัดจำโดยทั่วไป:</strong> 10,000,000 ~ 30,000,000 วอน</li>
-            <li><strong>ค่าเช่ารายเดือน:</strong> 750,000 ~ 1,300,000 วอน</li>
-            <li><strong>ค่าส่วนกลาง:</strong> สูง (100,000 ~ 200,000 วอน + ค่าไฟ/แก๊สแยกต่างหาก)</li>
-          </ul>
+          <p class="lead text-lg font-medium text-slate-700">ก่อนหาที่พักในเกาหลี ควรเข้าใจความแตกต่างระหว่าง <strong>One-Room, Officetel และ Villa (Two-Room)</strong> เพราะมีผลโดยตรงต่อค่าส่วนกลาง ความปลอดภัย และสิทธิในการแจ้งย้ายที่อยู่สำหรับบัตร ARC</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. One-Room (원룸) — ยอดนิยมและประหยัดสำหรับนักศึกษา</h3>
+          <p>ห้องสตูดิโอพร้อมเฟอร์นิเจอร์และเครื่องใช้ไฟฟ้าครบ (Full-option) แนะนำแบบ <em>Bunri-hyeong (분리형)</em> ที่มีประตูกั้นห้องครัว เงินมัดจำ 3–10 ล้านวอน ค่าเช่า 400,000–650,000 วอน ค่าส่วนกลางต่ำ (30,000–60,000 วอน มักรวมค่าน้ำและเน็ต)</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Officetel (오피스텔) — ใกล้รถไฟฟ้าและปลอดภัยสูง</h3>
+          <p>ตึกสูงใกล้สถานีรถไฟใต้ดิน มี รปภ. 24 ชม. ลิฟต์ และตู้รับพัสดุ มัดจำ 10–30 ล้านวอน ค่าเช่า 750,000–1,300,000+ วอน ค่าส่วนกลางสูง (100,000–200,000 วอน ไม่รวมค่าไฟ/แก๊ส) <strong>ข้อควรระวัง:</strong> ห้ามเซ็นสัญญาห้องที่ระบุว่า "ห้ามแจ้งย้ายที่อยู่ (전입신고 불가)" เพราะจะกระทบทั้งการทำบัตร ARC และความคุ้มครองเงินมัดจำ</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Villa / Two-Room (빌라 / 투룸) — กว้างขวาง ค่าส่วนกลางถูก</h3>
+          <p>อาคารพักอาศัยสูงไม่เกิน 4–5 ชั้น ได้พื้นที่กว้างกว่าในงบใกล้เคียงกันและค่าส่วนกลางต่ำ (30,000–50,000 วอน) ควรตรวจดูความชื้นและคราบราให้ละเอียดก่อนตัดสินใจ</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. ตรวจสอบทะเบียนอาคาร (건축물대장)</h3>
+          <p>ขอให้นายหน้าเปิดดูทะเบียนอาคารเพื่อยืนยันว่าเป็นห้องพักอาศัยที่ถูกต้องตามกฎหมาย ไม่ใช่พื้นที่พาณิชย์ที่นำมาดัดแปลงกั้นห้องผิดกฎหมาย</p>
         </div>
       `
     }
@@ -1099,81 +1161,142 @@ const articlesData = [
     content: {
       en: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Protecting your rental deposit starts before you transfer a single won. Always verify a fresh <strong>Certified Real Estate Register (등기부등본)</strong> issued on the exact day of signing and balance payment.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Step 1: Verify Gap-gu (갑구 - Ownership Section)</h3>
-          <p>Check that the legal owner's name and partial resident number in Gap-gu match the landlord's ID and the bank account receiving your deposit 100%. Never wire a deposit to an unverified third party.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Step 2: Check Eul-gu (을구 - Mortgage &amp; Debt Ratio)</h3>
-          <p>Add the maximum mortgage claim amount in Eul-gu plus all existing tenant deposits in the building. If that combined figure exceeds 70% of the building's market value, treat it as high-risk and walk away.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Step 3: Avoid Unauthorized Subleases</h3>
-          <p>Never sign an informal room takeover without the actual building owner's written consent and official contract verification.</p>
+          <p class="lead text-lg font-medium text-slate-700">Protecting your rental deposit in South Korea starts before you transfer a single won. Always verify a fresh <strong>Certified Real Estate Register (등기부등본)</strong> issued on the exact day of signing and again on balance payment day, and run through these 5 essential fraud checks.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Step 1: Verify Gap-gu (갑구 — Ownership &amp; Seizures)</h3>
+          <p>Check Section A (갑구) of the registry to confirm the legal owner's name and birth date match the landlord's ID and the bank account receiving your deposit 100%. Also verify there are no red-flag entries such as <strong>provisional seizure (가압류), seizure (압류), auction notice (경매개시결정), or trust ownership (신탁)</strong>. If a property is under a trust (신탁), signing without the trust company's written consent makes your lease invalid.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Step 2: Calculate Eul-gu Debt Ratio (을구 — Mortgages)</h3>
+          <p>In Section B (을구), check the <strong>Maximum Mortgage Claim Amount (채권최고액)</strong>—usually 110%–120% of the actual bank loan. Add that mortgage amount to all existing tenant deposits in the building. If the combined total exceeds <strong>70% of the property's market value</strong>, treat it as high risk ("Kkong-ttong Jeonse") and walk away.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Step 3: Check Senior Deposits in Multi-Household Buildings (다가구주택)</h3>
+          <p>In studio buildings owned by a single landlord (다가구주택), your priority in an auction depends on how much deposit earlier tenants already hold. Always ask the licensed realtor to show the <strong>Property Confirmation Statement (중개대상물 확인·설명서)</strong> and verify the total senior deposits (선순위 임차보증금) before signing.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Step 4: Check Landlord's Unpaid National &amp; Local Taxes</h3>
+          <p>Under Korean law, unpaid national or local taxes owed by the landlord can take priority over your deposit in an auction. Ask the landlord to provide a <strong>Certificate of Tax Payment (국세·지방세 완납증명서)</strong> or consent to an unpaid-tax inquiry, and include a special clause confirming zero tax arrears.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Step 5: Verify Proxy Contracts &amp; Deposit Return Insurance</h3>
+          <p>If someone signs on the owner's behalf, require a <strong>Power of Attorney (위임장)</strong> stamped with the owner's registered seal, a <strong>Certificate of Seal Impression (인감증명서)</strong> issued within 3 months, and a direct video/phone confirmation with the owner—and still wire the deposit only to the <em>owner's</em> bank account. For high deposits, also confirm eligibility for <strong>HUG or SGI Jeonse Deposit Return Insurance</strong>.</p>
         </div>
       `,
       zh: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">守护韩国租房押金的第一步，是在转账前查验签约及尾款当日最新打印的<strong>《不动产登记簿（등기부등본）》</strong>。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第一步：核实甲区（갑구 - 房屋所有权）</h3>
-          <p>确认甲区登记的产权人姓名与身份证信息，与接收押金的银行账户名 100% 一致。切勿将押金转入未经核实的第三方个人账户。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第二步：排查乙区（을구 - 抵押权与负债率）</h3>
-          <p>将乙区登记的最高抵押债权额与整栋楼现有租户押金总额相加，若超过房屋市场价的 70%，则存在“空罐全租”暴雷风险，建议果断避开。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第三步：拒绝无权转租</h3>
-          <p>切勿轻信未取得大房东书面同意的口头或私下二手转租，务必核验原始产权文件。</p>
+          <p class="lead text-lg font-medium text-slate-700">守护韩国租房押金的第一步，是在转账前查验签约及尾款当日最新打印的<strong>《不动产登记簿（등기부등본）》</strong>，并逐项完成以下 5 步防骗核查。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第一步：核实甲区（갑구 — 所有权与查封记录）</h3>
+          <p>确认甲区登记的产权人姓名与出生日期，与房东身份证及收款银行账户户名 100% 一致。同时检查是否存在<strong>临时查封（가압류）、查封（압류）、拍卖开始决定（경매개시결정）或信托登记（신탁）</strong>。若房屋处于信托状态，未获信托公司书面同意直接与原房东签约将不受法律保护。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第二步：核算乙区（을구 — 抵押权与负债率）</h3>
+          <p>查看乙区的<strong>最高抵押债权额（채권최고액）</strong>，将其与整栋楼现有租户押金总额相加。如果总负债超过房屋市场价的 <strong>70%</strong>，即属于高危“空罐房”风险，建议果断放弃。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第三步：核对多户住宅（다가구주택）的先顺位押金</h3>
+          <p>整栋归同一房东所有的单间楼（다가구주택），万一被拍卖时需先偿还早于您入住的其他租户押金。签约前务必请持牌中介在《中介标的物确认·说明书》上写明所有先顺位租户押金总额。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第四步：确认房东是否欠缴国税与地方税</h3>
+          <p>韩国税法规定，房东欠缴的国税与地方税在拍卖分配时可能优先于租客押金受偿。请要求房东出示<strong>完税证明（국세·지방세 완납증명서）</strong>或在合同特约中写明无欠税。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第五步：核查代理签约授权与返还保险资格</h3>
+          <p>如由他人代签，必须核对房东印章签署的<strong>委托书（위임장）</strong>、3 个月内开具的<strong>印鉴证明书（인감증명서）</strong>，并与房东本人通话确认，且押金只转入房东本人账户。高额押金建议提前确认是否可投保 <strong>HUG 或 SGI 押金返还保险</strong>。</p>
         </div>
       `,
       ko: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">소중한 보증금을 지키기 위해서는 계약 당일 아침 발급된 <strong>등기부등본</strong>을 반드시 확인해야 합니다.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1단계: 갑구(소유권) 확인</h3>
-          <p>등기부등본 갑구에 적힌 실소유자의 성명 및 주민등록번호 앞자리가 보증금을 입금받는 은행 계좌 예금주와 100% 일치해야 합니다.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2단계: 을구(근저당권) 부채 비율</h3>
-          <p>근저당권 채권최고액과 건물 내 모든 세입자 보증금의 합이 매매 시세의 70%를 초과하는 건물은 위험하므로 피해야 합니다.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3단계: 선순위 임차인 보증금 합계 확인 (다가구주택 주의)</h3>
-          <p>원룸 건물이 통째로 한 집주인 소유인 다가구주택은 나보다 먼저 들어온 세입자들의 보증금 합계를 반드시 공인중개사의 '중개대상물 확인·설명서'로 확인해야 합니다.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4단계: 임대인 국세·지방세 체납 여부</h3>
-          <p>계약 전 임대인의 동의를 받아 미납 국세·지방세 열람을 요청하거나 계약서 특약으로 세금 체납이 없음을 확인하세요. 미납 세금은 보증금보다 우선 징수될 수 있습니다.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5단계: 불법 전대차 및 대리계약 검증</h3>
-          <p>집주인이 아닌 제3자나 기존 세입자와 계약할 때는 임대인의 인감도장이 날인된 위임장과 인감증명서, 집주인 직접 통화·동의서를 반드시 확인하세요.</p>
+          <p class="lead text-lg font-medium text-slate-700">소중한 보증금을 지키기 위해서는 계약 당일 아침과 잔금 지급 당일 발급된 최신 <strong>등기부등본</strong>을 반드시 확인해야 합니다. 전세·고액 월세 보증금 사기를 막기 위한 실전 5단계 검증 절차를 정리했습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1단계: 갑구(소유권 및 압류·신탁 여부) 확인</h3>
+          <p>등기부등본 갑구에 적힌 실소유자의 성명 및 생년월일이 임대인 신분증, 그리고 보증금을 입금받는 계좌 예금주와 100% 일치해야 합니다. 또한 갑구에 <strong>압류, 가압류, 경매개시결정, 신탁(信託)</strong> 등기가 있다면 즉시 계약을 중단해야 합니다. 특히 ‘신탁’ 등기가 된 건물은 신탁회사의 서면 동의 없이 집주인과 계약하면 대항력이 인정되지 않습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2단계: 을구(근저당권) 부채 비율 70% 계산</h3>
+          <p>을구에 기재된 <strong>근저당권 채권최고액</strong>(보통 실제 대출금의 110~120%)과 건물 내 모든 세입자 보증금의 합계가 매매 시세의 <strong>70%를 초과</strong>하는 건물은 경매 시 보증금을 전액 회수하지 못할 위험이 크므로 피해야 합니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3단계: 선순위 임차인 보증금 합계 확인 (다가구주택 필수)</h3>
+          <p>원룸 건물이 통째로 한 집주인 소유인 <strong>다가구주택</strong>은 나보다 먼저 들어온 세입자들의 보증금 합계가 내 배당 순위에 직접 영향을 미칩니다. 반드시 공인중개사에게 확정일자 부여현황 및 <strong>중개대상물 확인·설명서</strong>상 선순위 보증금 총액을 서면으로 확인받으세요.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4단계: 임대인 국세·지방세 체납 여부 확인</h3>
+          <p>임대인의 미납 국세·지방세는 세입자 보증금보다 법정 우선순위가 앞설 수 있습니다. 계약 전 임대인에게 <strong>국세·지방세 완납증명서</strong>를 요청하거나 미납 조세 열람 동의를 받고, 계약서 특약에도 세금 체납이 없음을 명시하세요.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5단계: 대리계약·불법 전대차 검증 및 보증보험 확인</h3>
+          <p>집주인이 아닌 대리인과 계약할 때는 임대인의 인감도장이 날인된 <strong>위임장</strong>, 3개월 이내 발급된 <strong>인감증명서</strong>, 집주인과의 직접 영상통화·동의를 모두 확인하고 보증금은 반드시 집주인 본인 계좌로 송금하세요. 보증금이 큰 경우 계약 전 <strong>HUG 또는 SGI 전세보증금반환보증</strong> 가입 가능 여부도 확인하는 것이 안전합니다.</p>
         </div>
       `,
       ja: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">大切な保証金を失わないために、契約当日の朝に発行された最新の<strong>登記簿謄本（등기부등본）</strong>を必ず確認しましょう。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 甲区（所有権）の確認</h3>
-          <p>登記簿の甲区（カプク）に記載された所有者名と、保証金を振り込む銀行口座の名義人が100%一致しているか確認します。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 乙区（抵当権）の負債比率</h3>
-          <p>銀行融資などの抵当権設定額と入居者の保証金の合計が、物件相場の70%を超えている場合は危険物件として契約を避けるべきです。</p>
+          <p class="lead text-lg font-medium text-slate-700">大切な保証金を守るためには、契約当日および残金支払当日に発行された最新の<strong>登記簿謄本（등기부등본）</strong>を確認し、以下の5ステップを必ずチェックすることが不可欠です。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 甲区（所有権・差押え・信託）の確認</h3>
+          <p>登記簿の甲区（カプク）に記載された所有者名と、保証金を振り込む銀行口座の名義が100%一致しているか確認します。<strong>差押え（압류）、仮差押え（가압류）、競売開始決定、信託（신탁）</strong>の記載がある物件は極めて危険です。特に信託物件は信託会社の同意なしに契約すると保護されません。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 乙区（抵当権）の負債比率70%ルール</h3>
+          <p>乙区に記載された<strong>債権最高額（채권최고액）</strong>と建物内の既存入居者の保証金合計が、物件相場の<strong>70%を超える</strong>場合は「空き缶チョンセ」のリスクが高いため避けるべきです。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 多世帯住宅（다가구주택）の先順位保証金確認</h3>
+          <p>1棟を1人の家主が所有するワンルームビルでは、先に入居している人の保証金総額が競売時の回収に影響します。仲介士に「仲介対象物確認・説明書」で先順位保証金の総額を必ず確認しましょう。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 家主の国税・地方税滞納の有無</h3>
+          <p>家主の未納税金は保証金より優先回収される場合があるため、契約前に<strong>納税証明書</strong>の提示を求め、特約にも滞納がない旨を記載してもらいましょう。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 代理契約の検証と返還保証保険</h3>
+          <p>代理人と契約する場合は、実印付き委任状・印鑑証明書（3ヶ月以内）・家主本人への直接連絡が必須です。高額保証金の場合はHUGやSGIの返還保証保険への加入可否も事前確認しましょう。</p>
         </div>
       `,
       "zh-tw": `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">守護韓國租屋押金的第一步，是在匯款前核對簽約及尾款當日最新列印的<strong>《不動產登記簿謄本（등기부등본）》</strong>。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第一步：核對甲區（갑구 - 所有權）</h3>
-          <p>確認甲區登記的所有權人姓名與身分證字號，和接收押金的銀行帳戶戶名 100% 一致，切勿將押金匯給未經核實的第三方帳戶。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第二步：檢查乙區（을구 - 抵押權與負債比）</h3>
-          <p>將乙區的最高抵押債權額加上整棟大樓現有租客押金總和，若超過房屋市價 70%，即屬高風險物件，建議果斷放棄。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第三步：拒絕未授權二房東轉租</h3>
-          <p>切勿輕信未取得屋主書面同意的口頭或私下轉租，務必核對原始產權文件。</p>
+          <p class="lead text-lg font-medium text-slate-700">守護韓國租屋押金的第一步，是在匯款前核對簽約及尾款當日最新列印的<strong>《不動產登記簿謄本（등기부등본）》</strong>，並完成以下 5 步驟查驗。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第一步：核對甲區（갑구 — 所有權與查封/信託）</h3>
+          <p>確認甲區所有權人姓名與收款銀行帳戶戶名 100% 一致，並確認無<strong>假扣押（가압류）、查封（압류）、拍賣決定或信託（신탁）</strong>登記。信託物件若未獲信託公司書面同意簽約將無效。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第二步：檢查乙區（을구 — 抵押權負債比）</h3>
+          <p>將乙區最高抵押債權額加上整棟現有房客押金總和，若超過房屋市價 <strong>70%</strong>，即屬高風險物件，建議果斷放棄。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第三步：確認多戶住宅（다가구주택）先順位押金總額</h3>
+          <p>整棟同一屋主的套房大樓，須請仲介在《仲介標的物確認·說明書》上明確列出先入住房客的押金總額。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第四步：確認房東無欠繳國稅或地方稅</h3>
+          <p>房東欠稅在法拍時可能優先於房客押金受償，請要求出示<strong>完稅證明</strong>並於合約特約註明無欠稅。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第五步：驗證代理簽約與押金返還保險</h3>
+          <p>若為代理人簽約，須核對印鑑委託書、3 個月內印鑑證明書並與屋主本人通話確認，押金僅匯入屋主帳戶；高額押金建議確認可投保 <strong>HUG 或 SGI 返還保險</strong>。</p>
         </div>
       `,
       vi: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Bước đầu tiên để bảo vệ tiền cọc là kiểm tra <strong>Sổ đăng ký bất động sản (등기부등본)</strong> bản cấp mới ngay trong ngày ký hợp đồng và ngày chuyển tiền.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 1: Kiểm tra mục Gap-gu (갑구 - Quyền sở hữu)</h3>
-          <p>Đảm bảo tên chủ sở hữu hợp pháp trên Gap-gu khớp 100% với giấy tờ tùy thân và chủ tài khoản ngân hàng nhận tiền cọc của bạn.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 2: Kiểm tra mục Eul-gu (을구 - Thế chấp &amp; Tỷ lệ nợ)</h3>
-          <p>Cộng tổng nợ thế chấp ở Eul-gu và tổng tiền cọc các phòng khác trong tòa nhà; nếu vượt quá 70% giá trị thị trường của tòa nhà thì nên tránh thuê.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 3: Tránh sang nhượng trái phép</h3>
-          <p>Không bao giờ nhận sang phòng nếu không có xác nhận bằng văn bản của chủ sở hữu thực sự của tòa nhà.</p>
+          <p class="lead text-lg font-medium text-slate-700">Để bảo vệ tiền cọc tại Hàn Quốc, bạn cần kiểm tra <strong>Sổ đăng ký bất động sản (등기부등본)</strong> bản cấp mới ngay trong ngày ký hợp đồng và ngày thanh toán số dư, đồng thời thực hiện đủ 5 bước kiểm tra sau.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 1: Kiểm tra mục Gap-gu (갑구 — Quyền sở hữu &amp; Kê biên)</h3>
+          <p>Đảm bảo tên chủ sở hữu trên Gap-gu khớp 100% với giấy tờ tùy thân và tài khoản ngân hàng nhận cọc. Tránh tuyệt đối nhà đang có <strong>kê biên (압류/가압류), quyết định đấu giá, hoặc ủy thác (신탁)</strong> mà không có văn bản đồng ý của công ty ủy thác.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 2: Kiểm tra mục Eul-gu (을구 — Tỷ lệ nợ thế chấp 70%)</h3>
+          <p>Cộng tổng khoản thế chấp tối đa ở Eul-gu và tổng tiền cọc các phòng khác trong tòa nhà; nếu vượt quá <strong>70% giá trị thị trường</strong> thì nên từ chối thuê.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 3: Kiểm tra tiền cọc người thuê trước (Nhà 다가구주택)</h3>
+          <p>Với tòa nhà nhiều phòng chung một chủ, hãy yêu cầu môi giới ghi rõ tổng tiền cọc của các phòng đã thuê trước trong Bản xác nhận thông tin bất động sản.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 4: Kiểm tra nợ thuế của chủ nhà</h3>
+          <p>Thuế chưa nộp của chủ nhà có thể được ưu tiên thu trước tiền cọc khi đấu giá. Hãy đề nghị chủ nhà xuất trình giấy xác nhận đã hoàn thành nghĩa vụ thuế.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 5: Xác minh người đại diện &amp; Bảo hiểm hoàn trả tiền cọc</h3>
+          <p>Nếu ký qua người đại diện, phải có giấy ủy quyền đóng dấu cá nhân, giấy chứng nhận con dấu cấp trong 3 tháng và gọi xác nhận trực tiếp với chủ nhà, chỉ chuyển tiền vào tài khoản của chính chủ sở hữu.</p>
         </div>
       `,
       th: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">การปกป้องเงินมัดจำเริ่มจากการตรวจสอบ <strong>เอกสารทะเบียนอสังหาริมทรัพย์ (등기부등본)</strong> ฉบับล่าสุดที่ออกในวันทำสัญญาและวันโอนเงินจริง</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 1: ตรวจสอบส่วน Gap-gu (갑구 - กรรมสิทธิ์)</h3>
-          <p>ตรวจสอบให้แน่ใจว่าชื่อเจ้าของกรรมสิทธิ์ใน Gap-gu ตรงกับบัตรประชาชนและชื่อบัญชีธนาคารผู้รับเงินมัดจำ 100%</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 2: ตรวจสอบส่วน Eul-gu (을구 - ภาระจำนอง)</h3>
-          <p>นำยอดจำนองสูงสุดใน Eul-gu รวมกับเงินมัดจำของผู้เช่าทั้งหมดในอาคาร หากเกิน 70% ของราคาประเมินตลาด ถือว่าเสี่ยงสูงและควรหลีกเลี่ยง</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 3: หลีกเลี่ยงการเช่าช่วงผิดกฎหมาย</h3>
-          <p>ห้ามทำสัญญาเช่าช่วงต่อจากคนรู้จักโดยไม่มีหนังสือยินยอมเป็นลายลักษณ์อักษรจากเจ้าของตึกตัวจริง</p>
+          <p class="lead text-lg font-medium text-slate-700">การปกป้องเงินมัดจำในเกาหลีเริ่มจากการตรวจสอบ <strong>เอกสารทะเบียนอสังหาริมทรัพย์ (등기부등본)</strong> ฉบับล่าสุดในวันทำสัญญาและวันโอนเงินงวดสุดท้าย พร้อมตรวจเช็ก 5 ขั้นตอนต่อไปนี้</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 1: ตรวจสอบส่วน Gap-gu (갑구 — กรรมสิทธิ์และคำสั่งอายัด)</h3>
+          <p>ชื่อเจ้าของกรรมสิทธิ์ต้องตรงกับบัตรประชาชนและชื่อบัญชีผู้รับโอนเงิน 100% และต้องไม่มีรายการ <strong>อายัดทรัพย์ (압류/가압류) คำสั่งขายทอดตลาด หรือทรัสต์ (신탁)</strong> หากเป็นทรัพย์สินติดทรัสต์ต้องมีหนังสือยินยอมจากบริษัททรัสต์ด้วย</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 2: คำนวณสัดส่วนหนี้ใน Eul-gu (을구 — เกณฑ์ 70%)</h3>
+          <p>นำยอดจำนองสูงสุดรวมกับเงินมัดจำของผู้เช่าทั้งหมดในอาคาร หากเกิน <strong>70% ของราคาตลาด</strong> ถือว่าเสี่ยงสูงและควรหลีกเลี่ยง</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 3: ตรวจสอบเงินมัดจำผู้เช่ารายเดิม (อาคาร 다가구주택)</h3>
+          <p>สำหรับตึกที่มีเจ้าของคนเดียวทั้งตึก ควรขอให้นายหน้าแสดงยอดรวมเงินมัดจำของผู้เช่าที่อยู่ก่อนหน้าในเอกสารชี้แจงรายละเอียดทรัพย์สิน</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 4: ตรวจสอบการค้างชำระภาษีของเจ้าของบ้าน</h3>
+          <p>ภาษีค้างชำระของเจ้าของบ้านอาจมีสิทธิได้รับคืนก่อนเงินมัดจำของผู้เช่า ควรขอดูหนังสือรับรองการชำระภาษีครบถ้วนก่อนทำสัญญา</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 5: ตรวจสอบผู้รับมอบอำนาจและประกันคืนเงินมัดจำ</h3>
+          <p>หากทำสัญญากับตัวแทน ต้องตรวจหนังสือมอบอำนาจ หนังสือรับรองตราประทับอายุไม่เกิน 3 เดือน และโทรยืนยันกับเจ้าของบ้านโดยตรง โดยโอนเงินเข้าบัญชีเจ้าของบ้านเท่านั้น</p>
         </div>
       `
     }
@@ -1182,8 +1305,8 @@ const articlesData = [
     id: "fixed-date-and-address-registration",
     category: "safety",
     tags: ["Fixed Date", "Jeonip Singo", "Deposit Priority", "Community Center"],
-    readTime: 6,
-    publishDate: "2026-02-25",
+    readTime: 8,
+    publishDate: "2026-11-30",
     author: {
       name: "Min-jun Kim",
       role: "Housing Rights Advocate"
@@ -1210,84 +1333,152 @@ const articlesData = [
     content: {
       en: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Paying your deposit and signing a lease alone does not automatically grant you legal <strong>Opposing Power (대항력)</strong> or <strong>Preferential Repayment Rights (우선변제권)</strong> against third-party creditors.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">What is the Fixed Date (확정일자)?</h3>
-          <p>An official date stamp issued by your local Community Center (주민센터) or court registry office on your original lease contract. Combined with moving in and registering your address, it places your deposit ahead of later mortgages if the property is auctioned.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Move-In Day Checklist</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li>Bring your original signed lease contract, passport/ARC, and a small stamp fee (approx. 600 KRW).</li>
-            <li>Complete your residence registration (전입신고 / 체류지 변경신고) on the same day you receive your keys.</li>
+          <p class="lead text-lg font-medium text-slate-700">Simply signing a lease and wiring your deposit does <strong>not</strong> automatically protect your money if the building is later sold or auctioned. Under Korea's Housing Lease Protection Act, you must complete two legal steps on move-in day to gain <strong>Opposing Power (대항력)</strong> and <strong>Preferential Repayment Rights (우선변제권)</strong>.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Opposing Power vs. Preferential Repayment Right</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Opposing Power (대항력)</strong>: Acquired when you physically move in (주택 인도) and register your address (체류지 변경신고). It allows you to stay until your lease ends and claim your deposit from a new owner even if the building is sold.</li>
+            <li><strong>Preferential Repayment Right (우선변제권)</strong>: Acquired when you add the <strong>Fixed Date stamp (확정일자)</strong> on top of Opposing Power. If the property goes to court auction, your deposit is repaid ahead of any mortgages or creditors registered after your Fixed Date.</li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. How Foreigners Register (체류지 변경신고 &amp; 확정일자)</h3>
+          <p>While Korean citizens file <em>Jeonip Singo (전입신고)</em>, foreign ARC holders file a <strong>Change of Residence (체류지 변경신고)</strong>—which legally carries the exact same Opposing Power under the Housing Lease Protection Act.</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Deadline:</strong> Must be completed within <strong>14 days</strong> of moving in (late reporting triggers fines under the Immigration Control Act). Ideally, do it on <strong>move-in day</strong>.</li>
+            <li><strong>Where to Go:</strong> Your new neighborhood Community Center (주민센터 / 행정복지센터) or City/District Office (시·군·구청). You can also file Change of Residence online via HiKorea and apply for Fixed Date online via the Supreme Court Registry (IROS), or handle both in one visit at the Community Center.</li>
+            <li><strong>Required Items:</strong> Original signed lease contract, Passport, ARC (if already issued), and ~600 KRW stamp fee.</li>
+            <li><strong>Lease Transaction Report Note:</strong> If your deposit exceeds 60M KRW or monthly rent exceeds 300,000 KRW, filing the mandatory Housing Lease Report (주택임대차 계약신고) within 30 days of signing automatically grants a Fixed Date as well.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Critical Timing Trap: The "Next Day 00:00" Rule</h3>
+          <p>Opposing Power takes legal effect at <strong>00:00 (midnight) on the day AFTER</strong> you complete move-in and address registration. Meanwhile, a landlord's bank mortgage takes effect on the <em>same day</em> it is registered. Always include a special clause barring the landlord from registering new mortgages until the day after your move-in and balance payment.</p>
         </div>
       `,
       zh: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">即使签署了租房合同并付清押金，若未完成法定登记手续，仍无法对抗第三方债权人，也无法获得法律赋予的<strong>对抗力（대항력）</strong>与<strong>优先受偿权（우선변제권）</strong>。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">什么是“确定日期（확정일자）”？</h3>
-          <p>由辖区居民中心或法院登记所在租赁合同原件上加盖的官方日期印章，用以公证合同存在的准确日期。配合实际入住与住址申报，万一房屋日后被司法拍卖，你的押金将优先于后顺位抵押权获得清偿。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">入住当天办理要点</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li>携带租赁合同原件、护照或外国人登录证，以及约 600 韩元手续费前往居民中心。</li>
-            <li>领取钥匙入住当日即刻同步完成住址变更/转入申报与确定日期加盖。</li>
+          <p class="lead text-lg font-medium text-slate-700">即使签了正式合同并付清押金，如果未在入住当天完成法定登记，房屋一旦被出售或拍卖，您的押金依然可能血本无归。依据韩国《住宅租赁保护法》，必须同时具备<strong>对抗力（대항력）</strong>与<strong>优先受偿权（우선변제권）</strong>才能真正锁住押金安全。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 什么是“对抗力”与“优先受偿权”？</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>对抗力（대항력）</strong>：由“实际入住 + 滞留地登记”构成。即使房东中途把房子卖给他人，您也有权继续住满租期并向新房东要求退还押金。</li>
+            <li><strong>优先受偿权（우선변제권）</strong>：在拥有对抗力的基础上，再于合同原件加盖<strong>确定日期（확정일자）</strong>即可取得。房屋被法院拍卖时，您的押金受偿顺位优先于确定日期之后登记的抵押权与债权。</li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 外国人办理滞留地变更与确定日期步骤</h3>
+          <p>韩国公民办理“转入申报（전입신고）”，而持外国人登录证（ARC）的外籍人士则办理<strong>“滞留地变更申报（체류지 변경신고）”</strong>——二者在《住宅租赁保护法》上具有完全同等的对抗力效力。</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>法定截止期限：</strong> 搬家入住后 <strong>14 天内</strong>必须申报（逾期将依《出入境管理法》处以罚款），但最安全的是在<strong>领取钥匙入住当天</strong>立即办理。</li>
+            <li><strong>办理地点：</strong> 新住址管辖居民中心（주민센터）或市·郡·区厅窗口；也可在 HiKorea 网上申报滞留地，并通过大法院网上登记所（IROS）申请电子确定日期。</li>
+            <li><strong>携带材料：</strong> 租赁合同原件、护照、外国人登录证（ARC）及约 600 韩元盖章手续费。</li>
+            <li><strong>高额租约申报提醒：</strong> 若押金超过 6,000 万韩元或月租超过 30 万韩元，签约后 30 天内办理住宅租赁合同申报时会自动获发确定日期。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 务必注意“次日凌晨 0 点”生效陷阱</h3>
+          <p>对抗力是在完成入住与地址申报后的<strong>次日 0 时</strong>才正式生效，而银行抵押权则是登记<strong>当天</strong>即生效。因此务必在合同特约中写明：“房东在尾款支付次日前不得新增任何抵押登记”。</p>
         </div>
       `,
       ko: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">임대차 계약을 맺고 잔금을 치렀더라도 법적인 <strong>대항력</strong>과 <strong>우선변제권</strong>을 취득하지 않으면 제3자 채권자에게 대항할 수 없습니다.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">확정일자(確定日字)란?</h3>
-          <p>주민센터에서 임대차계약서 원본에 날짜 도장을 찍어주는 것으로, 해당 날짜에 계약이 존재했음을 공적으로 증명합니다. 훗날 건물이 경매로 넘어가더라도 후순위 근저당권자보다 보증금을 먼저 배당받을 수 있는 법적 방패가 됩니다.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">외국인 체류지 변경신고(전입신고) 절차</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>신고 기한:</strong> 이사한 날로부터 <strong>14일 이내</strong> (기한 초과 시 출입국관리법상 과태료 부과 가능)</li>
-            <li><strong>방문 장소:</strong> 새로운 주소지 관할 시·군·구청 또는 읍·면·동 주민센터(행정복지센터), 또는 하이코리아(HiKorea) 온라인 신고</li>
-            <li><strong>준비 서류:</strong> 여권, 외국인등록증(ARC), 임대차계약서 원본, 수수료(확정일자 약 600원)</li>
+          <p class="lead text-lg font-medium text-slate-700">임대차 계약을 맺고 잔금을 치렀더라도 법적인 <strong>대항력</strong>과 <strong>우선변제권</strong>을 갖추지 않으면 집이 매매되거나 경매로 넘어갔을 때 보증금을 지킬 수 없습니다. 입주 당일 반드시 마쳐야 하는 두 가지 핵심 절차를 정리했습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 대항력과 우선변제권의 차이</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>대항력(對抗力)</strong>: 실제 입주(주택 인도)와 주소 등록(체류지 변경신고)을 마치면 생깁니다. 집주인이 바뀌어도 계약 기간 동안 계속 거주할 수 있고, 새 집주인에게 보증금 반환을 요구할 수 있는 힘입니다.</li>
+            <li><strong>우선변제권(優先辨濟權)</strong>: 대항력 요건에 <strong>확정일자</strong>까지 받으면 취득합니다. 건물이 경매로 넘어갔을 때 확정일자 이후에 설정된 근저당권이나 일반 채권자보다 보증금을 먼저 배당받을 수 있습니다.</li>
           </ul>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">대항력 발생 시점 주의사항</h3>
-          <p>주택 인도(실제 입주)와 전입신고를 마친 <strong>다음 날 0시</strong>부터 대항력이 생깁니다. 따라서 계약 특약에 '잔금 지급 다음 날까지 집주인이 추가 근저당을 설정하지 않는다'는 조항을 함께 넣어야 안전합니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 외국인 체류지 변경신고 및 확정일자 받는 법</h3>
+          <p>내국인은 ‘전입신고’를 하지만, 외국인등록증(ARC) 소지자는 출입국관리법에 따른 <strong>‘체류지 변경신고’</strong>를 하며 이는 주택임대차보호법상 전입신고와 동일한 대항력 효력을 가집니다.</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>신고 기한:</strong> 이사한 날로부터 <strong>14일 이내</strong> (기한 초과 시 출입국관리법상 과태료 부과). 보증금 보호를 위해서는 <strong>입주 당일</strong> 바로 처리하는 것이 가장 안전합니다.</li>
+            <li><strong>방문 장소:</strong> 새 주소지 관할 주민센터(행정복지센터) 또는 시·군·구청. 온라인으로는 하이코리아(HiKorea)에서 체류지 변경신고를, 대법원 인터넷등기소(IROS)에서 확정일자를 신청할 수 있습니다.</li>
+            <li><strong>준비 서류:</strong> 여권, 외국인등록증(ARC), 임대차계약서 원본, 수수료(확정일자 약 600원).</li>
+            <li><strong>주택임대차 계약신고 참고:</strong> 보증금 6,000만 원 초과 또는 월세 30만 원 초과 계약은 계약일로부터 30일 이내에 임대차 신고를 해야 하며, 신고 시 확정일자가 자동으로 부여됩니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 가장 중요한 함정: ‘다음 날 0시’ 효력 발생</h3>
+          <p>대항력은 입주와 체류지 신고를 마친 <strong>다음 날 0시</strong>부터 효력이 발생하지만, 집주인의 은행 근저당권은 등기 접수 <strong>당일</strong> 바로 효력이 생깁니다. 이 하루 차이를 악용하는 사기를 막기 위해 계약서 특약에 ‘잔금일 다음 날까지 추가 근저당을 설정하지 않는다’는 문구를 반드시 넣어야 합니다.</p>
         </div>
       `,
       ja: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">契約を結び残金を支払っただけでは、法律上の<strong>対抗力</strong>と<strong>優先弁済権</strong>は発生しません。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">「確定日付（ファクチョンイルチャ）」とは？</h3>
-          <p>管轄の住民センター（주민센터）で契約書原本に公印を押してもらう公証手続きです。手数料約600ウォンで即日発行され、万が一物件が差し押さえられても保証金を最優先で保護できます。</p>
+          <p class="lead text-lg font-medium text-slate-700">契約を結び残金を支払っただけでは、物件が売却・競売された際に保証金を守るための<strong>対抗力</strong>と<strong>優先弁済権</strong>は発生しません。入居当日に必ず完了すべき2つの手続きを解説します。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 対抗力と優先弁済権の違い</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>対抗力（대항력）</strong>：実際の入居と住所登録（滞留地変更申告）で発生し、家主が変わっても契約期間中の居住と保証金返還を主張できます。</li>
+            <li><strong>優先弁済権（우선변제권）</strong>：対抗力に加えて契約書原本に<strong>確定日付（확정일자）</strong>を受けることで発生し、競売時に後順位の抵当権より優先して保証金を回収できます。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 外国人の滞留地変更申告・確定日付の手順</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>期限：</strong> 転居から<strong>14日以内</strong>（遅れると過料対象）。安全のため<strong>入居当日</strong>に行うのがベストです。</li>
+            <li><strong>場所：</strong> 新住所管轄の住民センター（주민센터）または市・区役所（HiKoreaでのオンライン申告やIROSでの確定日付も可能）。</li>
+            <li><strong>持ち物：</strong> パスポート、ARC、賃貸契約書原本、手数料（確定日付約600ウォン）。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 「翌日午前0時」ルールの注意点</h3>
+          <p>対抗力は届出完了の<strong>翌日0時</strong>から効力が生じる一方、抵当権は登記当日に効力が生じます。残金支払日の翌日まで新たな抵当権を設定しない旨の特約を必ず入れておきましょう。</p>
         </div>
       `,
       "zh-tw": `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">即使已簽約並付清押金，若未完成法定登記手續，仍無法取得法律賦予的<strong>對抗力（대항력）</strong>與<strong>優先受償權（우선변제권）</strong>。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">什麼是「確定日期（확정일자）」？</h3>
-          <p>由轄區居民中心或法院登記處於合約正本上加蓋官方日期印章，配合實際入住與住址申報，若房屋日後遭法拍，您的押金受償順位將優先於後順位抵押權。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">入住當天辦理清單</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li>攜帶租賃合約正本、護照或 ARC 與約 600 韓元手續費前往居民中心。</li>
-            <li>領取鑰匙當日同步完成住址變更申報與確定日期加蓋（外國人須於搬家後 14 天內申報）。</li>
+          <p class="lead text-lg font-medium text-slate-700">僅簽約並付清押金，若未在入住當天完成法定登記，房屋遭出售或拍賣時仍無法取得<strong>對抗力（대항력）</strong>與<strong>優先受償權（우선변제권）</strong>。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 對抗力與優先受償權的差別</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>對抗力（대항력）</strong>：完成實際入住與住址申報後取得，即便房東換人也能繼續住到約滿並向新屋主請求退還押金。</li>
+            <li><strong>優先受償權（우선변제권）</strong>：具備對抗力並於合約正本加蓋<strong>確定日期（확정일자）</strong>後取得，房屋遭法拍時押金優先於後順位抵押權受償。</li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 外國人申辦步驟與期限</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>期限：</strong> 搬遷後 <strong>14 天內</strong>須完成滯留地變更申報（逾期將罰鍰），建議於<strong>入住當日</strong>一次辦妥。</li>
+            <li><strong>地點與文件：</strong> 攜帶護照、ARC、合約正本與約 600 韓元手續費至轄區居民中心（주민센터）或區廳辦理；押金逾 6,000 萬或月租逾 30 萬韓元須於簽約 30 天內完成租賃申報。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 務必留意「隔日凌晨 0 點」生效時間差</h3>
+          <p>對抗力於入住與申報完成後的<strong>隔日 0 時</strong>生效，銀行抵押權則於登記當日生效，因此合約特約務必約定尾款支付隔日前不得新增抵押。</p>
         </div>
       `,
       vi: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Chỉ ký hợp đồng và đóng tiền cọc chưa đủ để tạo lập <strong>Quyền đối kháng (대항력)</strong> và <strong>Quyền ưu tiên hoàn trả (우선변제권)</strong> trước chủ nợ thứ ba.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Ngày Xác Định (확정일자) là gì?</h3>
-          <p>Con dấu ngày chính thức do Trung tâm Dân cư (주민센터) đóng lên bản gốc hợp đồng, giúp tiền cọc của bạn xếp trước các khoản thế chấp phát sinh sau nếu nhà bị đấu giá.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Việc cần làm ngay ngày chuyển vào</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li>Mang bản gốc hợp đồng, hộ chiếu/ARC và lệ phí nhỏ (khoảng 600 KRW) đến Trung tâm Dân cư.</li>
-            <li>Hoàn tất đăng ký cư trú (전입신고 / 체류지 변경신고) ngay trong ngày nhận chìa khóa (muộn nhất trong 14 ngày).</li>
+          <p class="lead text-lg font-medium text-slate-700">Chỉ ký hợp đồng và chuyển tiền cọc chưa đủ để tạo lập <strong>Quyền đối kháng (대항력)</strong> và <strong>Quyền ưu tiên hoàn trả (우선변제권)</strong>. Bạn cần hoàn tất hai thủ tục hành chính ngay trong ngày dọn vào để bảo vệ tiền cọc trước các chủ nợ khác.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Phân biệt Quyền đối kháng và Quyền ưu tiên hoàn trả</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Quyền đối kháng (대항력)</strong>: Có hiệu lực khi bạn dọn vào ở thực tế và khai báo cư trú, giúp bạn tiếp tục ở hết hợp đồng và đòi cọc từ chủ mới ngay cả khi nhà bị bán.</li>
+            <li><strong>Quyền ưu tiên hoàn trả (우선변제권)</strong>: Có thêm khi bạn xin <strong>dấu Ngày Xác Định (확정일자)</strong> trên hợp đồng gốc, giúp tiền cọc được xếp trước các khoản thế chấp phát sinh sau nếu tòa nhà bị đấu giá.</li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Thủ tục dành cho người nước ngoài</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Thời hạn:</strong> Phải khai báo thay đổi nơi cư trú (체류지 변경신고) trong vòng <strong>14 ngày</strong> kể từ khi chuyển đến (quá hạn sẽ bị phạt). Tốt nhất nên làm ngay trong <strong>ngày nhận chìa khóa</strong>.</li>
+            <li><strong>Địa điểm &amp; Giấy tờ:</strong> Mang hợp đồng gốc, hộ chiếu, thẻ ARC và lệ phí khoảng 600 KRW tới Trung tâm Dân cư (주민센터) hoặc Ủy ban quận; nếu tiền cọc trên 60 triệu hoặc tiền thuê trên 300.000 KRW/tháng, cần khai báo hợp đồng trong 30 ngày kể từ ngày ký.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Lưu ý quy tắc "0 giờ ngày hôm sau"</h3>
+          <p>Quyền đối kháng chỉ có hiệu lực từ <strong>00:00 ngày hôm sau</strong> sau khi đăng ký, trong khi thế chấp ngân hàng có hiệu lực ngay trong ngày đăng ký. Vì vậy hãy luôn thêm điều khoản cấm chủ nhà thế chấp mới cho đến hết ngày hôm sau ngày thanh toán.</p>
         </div>
       `,
       th: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">การเซ็นสัญญาและจ่ายมัดจำอย่างเดียวยังไม่ทำให้เกิด <strong>สิทธิยันบุคคลภายนอก (대항력)</strong> และ <strong>สิทธิได้รับเงินคืนก่อน (우선변제권)</strong></p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ตราวันที่แน่นอน (확정일자) คืออะไร?</h3>
-          <p>ตราประทับวันที่อย่างเป็นทางการจากสำนักงานเขต (주민센터) บนสัญญาเช่าฉบับจริง เมื่อทำควบคู่กับการเข้าอยู่จริงและแจ้งย้ายที่อยู่ จะทำให้เงินมัดจำของคุณมีลำดับสิทธิเหนือกว่าหนี้จำนองที่เกิดขึ้นภายหลัง</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">เช็กลิสต์วันย้ายเข้า</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li>นำสัญญาเช่าฉบับจริง พาสปอร์ต/ARC และค่าธรรมเนียมประมาณ 600 วอนไปที่สำนักงานเขต</li>
-            <li>แจ้งเปลี่ยนที่อยู่ (전입신고 / 체류지 변경신고) ทันทีในวันรับกุญแจ (หรือภายใน 14 วันตามกฎหมาย)</li>
+          <p class="lead text-lg font-medium text-slate-700">การเซ็นสัญญาและจ่ายมัดจำอย่างเดียวยังไม่ทำให้เกิด <strong>สิทธิยันบุคคลภายนอก (대항력)</strong> และ <strong>สิทธิได้รับเงินคืนก่อน (우선변제권)</strong> คุณต้องดำเนินการ 2 ขั้นตอนสำคัญในวันย้ายเข้าเพื่อปกป้องเงินมัดจำตามกฎหมาย</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ความแตกต่างของสิทธิทั้งสองแบบ</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>สิทธิยันบุคคลภายนอก (대항력)</strong>: เกิดขึ้นเมื่อย้ายเข้าอยู่จริงและแจ้งย้ายที่อยู่ ทำให้คุณอยู่ต่อจนครบสัญญาและเรียกเงินมัดจำคืนจากเจ้าของใหม่ได้แม้ตึกถูกขายต่อ</li>
+            <li><strong>สิทธิได้รับเงินคืนก่อน (우선변제권)</strong>: เกิดขึ้นเมื่อประทับตรา <strong>วันที่แน่นอน (확정일자)</strong> เพิ่มเติม ทำให้เงินมัดจำมีลำดับสิทธิเหนือหนี้จำนองที่จดทะเบียนภายหลังหากตึกถูกประมูลขายทอดตลาด</li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. ขั้นตอนสำหรับชาวต่างชาติ</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>กำหนดเวลา:</strong> ต้องแจ้งเปลี่ยนที่อยู่ (체류지 변경신고) ภายใน <strong>14 วัน</strong> หลังย้ายเข้า (เกินกำหนดมีค่าปรับ) และควรทำทันทีใน<strong>วันรับกุญแจ</strong></li>
+            <li><strong>สถานที่และเอกสาร:</strong> นำสัญญาเช่าฉบับจริง พาสปอร์ต บัตร ARC และค่าธรรมเนียมประมาณ 600 วอนไปที่สำนักงานเขต (주민센터) หากมัดจำเกิน 60 ล้านวอนหรือค่าเช่าเกิน 300,000 วอน/เดือน ต้องแจ้งข้อมูลสัญญาเช่าภายใน 30 วันด้วย</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ข้อควรระวังเรื่องเวลา "เที่ยงคืนวันถัดไป"</h3>
+          <p>สิทธิยันบุคคลภายนอกเริ่มมีผลเวลา <strong>00:00 น. ของวันถัดไป</strong> แต่การจดจำนองธนาคารมีผลทันทีในวันที่จด จึงควรระบุข้อตกลงพิเศษห้ามเจ้าของบ้านจดจำนองเพิ่มจนกว่าจะพ้นวันถัดจากวันจ่ายเงินงวดสุดท้าย</p>
         </div>
       `
     }
@@ -1716,8 +1907,8 @@ const articlesData = [
     id: "realtor-fees-and-commission-guide",
     category: "lease",
     tags: ["Realtor Commission", "Legal Cap", "VAT", "Brokerage Law"],
-    readTime: 6,
-    publishDate: "2026-02-10",
+    readTime: 7,
+    publishDate: "2026-11-30",
     author: {
       name: "Daniel Cho, Esq.",
       role: "Certified Real Estate Broker & Legal Advisor"
@@ -1744,116 +1935,209 @@ const articlesData = [
     content: {
       en: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Under Korea's Licensed Real Estate Agents Act, brokerage commissions are strictly capped by statutory rate tables—charging above the legal ceiling is illegal.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Converted Transaction Value Formula</h3>
+          <p class="lead text-lg font-medium text-slate-700">Under Korea's Licensed Real Estate Agents Act, brokerage commissions (중개보수 / 복비) are strictly capped by statutory rate tables. Charging above the legal maximum—even if a tenant agreed to it—is illegal and void for the excess amount.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Converted Transaction Value Formula (환산보증금)</h3>
           <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
             Converted Value = Deposit + (Monthly Rent × 100)
           </div>
-          <p class="text-sm text-slate-600">* If that total is under 50,000,000 KRW, it is recalculated using <code>Deposit + (Monthly Rent × 70)</code>.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Statutory Rate &amp; Cap Tiers</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+          <p class="text-sm text-slate-600">* If that total is <strong>under 50,000,000 KRW</strong>, recalculate using <code>Deposit + (Monthly Rent × 70)</code>.</p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>Real Calculation Example:</strong><br>
+            • <strong>Case A (Deposit 10M + Rent 600,000 KRW):</strong> 10M + (600k × 100) = 70M KRW → 0.4% cap = <strong>280,000 KRW</strong> (+ VAT if applicable).<br>
+            • <strong>Case B (Deposit 5M + Rent 400,000 KRW):</strong> 5M + (400k × 100) = 45M KRW (under 50M!) → Recalculate: 5M + (400k × 70) = 33M KRW → 0.5% cap = <strong>165,000 KRW</strong>.
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Statutory Rate &amp; Cap Tiers (Residential Housing)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>Under 50M KRW:</strong> 0.5% max rate (200,000 KRW cap)</li>
-            <li><strong>50M ~ 100M KRW:</strong> 0.4% max rate (300,000 KRW cap)</li>
-            <li><strong>100M ~ 600M KRW:</strong> 0.3% max rate (no fixed cap)</li>
+            <li><strong>50M ~ Under 100M KRW:</strong> 0.4% max rate (300,000 KRW cap)</li>
+            <li><strong>100M ~ Under 600M KRW:</strong> 0.3% max rate (no fixed cap)</li>
+            <li><strong>600M ~ Under 1.2B KRW:</strong> 0.4% max rate</li>
+            <li><strong>Residential Officetels (주거용 오피스텔 ≤ 85㎡):</strong> Subject to a separate flat <strong>0.4% max rate</strong> for leases rather than the tiered table above.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. VAT (10%) &amp; Mandatory Cash Receipts</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>General vs. Simplified Taxpayers:</strong> Only a <em>General Taxpayer (일반과세자)</em> realtor may add 10% VAT on top of the statutory fee. A <em>Simplified Taxpayer (간이과세자)</em> cannot charge a separate 10% VAT—always check the Business Registration Certificate posted on the office wall.</li>
+            <li><strong>Mandatory Cash Receipt (현금영수증):</strong> For brokerage fees of 100,000 KRW or more, issuing a cash receipt is legally mandatory upon payment, even if paid in cash or bank transfer.</li>
+            <li><strong>When Is It Paid?</strong> Unless agreed otherwise, the brokerage fee is paid on the <strong>move-in / balance payment date</strong>, not when you only look at rooms. If an agent demands more than the legal cap, you can report it to the local district office (시·군·구청 부동산 담당부서).</li>
           </ul>
         </div>
       `,
       zh: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">韩国《公认中介士法》对房屋租赁中介手续费（복비）设有严格的法定上限，任何超出法定费率标准的收费均属违法。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">月租换算交易额计算公式</h3>
+          <p class="lead text-lg font-medium text-slate-700">韩国《公认中介士法》对房屋租赁中介手续费（복비）设有严格的法定上限。超出法定上限的收费即便事先口头同意也属违法，超额部分无效。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 月租换算交易额计算公式</h3>
           <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
             换算交易额 = 押金 + (月租 × 100)
           </div>
-          <p class="text-sm text-slate-600">※ 若计算结果低于 5,000 万韩元，则按 <code>押金 + (月租 × 70)</code> 重新核算。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">各区间法定费率与封顶上限</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>5,000 万韩元以下：</strong> 上限费率 0.5%（最高封顶 20 万韩元）</li>
-            <li><strong>5,000 万 ~ 1 亿韩元以下：</strong> 上限费率 0.4%（最高封顶 30 万韩元）</li>
-            <li><strong>1 亿 ~ 6 亿韩元以下：</strong> 上限费率 0.3%（无单独封顶）</li>
+          <p class="text-sm text-slate-600">※ 若计算结果<strong>低于 5,000 万韩元</strong>，则按 <code>押金 + (月租 × 70)</code> 重新核算。</p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>实际计算示例：</strong><br>
+            • <strong>案例 A（押金 1,000 万 + 月租 60 万韩元）：</strong> 1,000 万 + (60 万 × 100) = 7,000 万韩元 → 上限 0.4% = <strong>28 万韩元</strong>。<br>
+            • <strong>案例 B（押金 500 万 + 月租 40 万韩元）：</strong> 500 万 + (40 万 × 100) = 4,500 万韩元（低于 5,000 万！）→ 重新按 70 倍计算：500 万 + (40 万 × 70) = 3,300 万韩元 → 上限 0.5% = <strong>16.5 万韩元</strong>。
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 住宅租赁各区间法定费率与封顶上限</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>5,000 万韩元以下：</strong> 上限 0.5%（最高封顶 20 万韩元）</li>
+            <li><strong>5,000 万 ~ 1 亿韩元以下：</strong> 上限 0.4%（最高封顶 30 万韩元）</li>
+            <li><strong>1 亿 ~ 6 亿韩元以下：</strong> 上限 0.3%（无单独封顶）</li>
+            <li><strong>6 亿 ~ 12 亿韩元以下：</strong> 上限 0.4%</li>
+            <li><strong>居住用商住公寓（주거용 오피스텔，85㎡以下）：</strong> 适用单独标准，租赁中介费上限固定为 <strong>0.4%</strong>。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 增值税（VAT 10%）与现金收据规定</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>一般纳税人与简易纳税人区别：</strong> 只有“一般纳税人（일반과세자）”中介才可在法定手续费之外另收 10% 增值税；“简易纳税人（간이과세자）”不得单独加收 10% 增值税，签约时可查看墙上悬挂的营业执照。</li>
+            <li><strong>必须开具现金收据（현금영수증）：</strong> 中介费满 10 万韩元以上时，无论现金还是转账，中介均须依法开具现金收据或正式发票。</li>
+            <li><strong>支付时间与维权：</strong> 除另有约定外，中介费通常在<strong>入住结清尾款当天</strong>支付；若遇乱收费，可向辖区政府（시·군·구청）不动产管理部门投诉。</li>
           </ul>
         </div>
       `,
       ko: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">대한민국 공인중개사법은 중개보수의 상한선을 법으로 엄격히 규정하고 있으며, 이를 초과하여 수수료를 수수하는 것은 불법입니다.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">월세 환산보증금 계산 공식</h3>
+          <p class="lead text-lg font-medium text-slate-700">대한민국 공인중개사법은 주택 임대차 중개보수의 상한 요율과 한도액을 법으로 엄격히 규정하고 있습니다. 법정 상한을 초과해 수수료를 요구하거나 받는 것은 불법이며, 설령 임차인이 모르고 합의했더라도 초과분은 무효입니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 월세 환산거래금액 계산 공식</h3>
           <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
             환산거래금액 = 보증금 + (월세 × 100)
           </div>
-          <p class="text-sm text-slate-600">※ 단, 계산된 금액이 5,000만 원 미만일 경우: 보증금 + (월세 × 70)으로 재계산합니다.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">법정 요율 및 한도액 기준</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+          <p class="text-sm text-slate-600">※ 단, 위 공식으로 계산한 금액이 <strong>5,000만 원 미만</strong>이면 <code>보증금 + (월세 × 70)</code>으로 다시 계산합니다.</p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>실전 계산 예시:</strong><br>
+            • <strong>예시 A (보증금 1,000만 원 + 월세 60만 원):</strong> 1,000만 + (60만 × 100) = 7,000만 원 → 0.4% 적용 = <strong>28만 원</strong> (상한 30만 원 이내)<br>
+            • <strong>예시 B (보증금 500만 원 + 월세 40만 원):</strong> 500만 + (40만 × 100) = 4,500만 원(5,000만 원 미만!) → 재계산: 500만 + (40만 × 70) = 3,300만 원 → 0.5% 적용 = <strong>16만 5,000원</strong>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 주택 임대차 법정 요율 및 한도액 (매물 유형별 주의)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>5,000만 원 미만:</strong> 상한 요율 0.5% (한도액 20만 원)</li>
             <li><strong>5,000만 ~ 1억 원 미만:</strong> 상한 요율 0.4% (한도액 30만 원)</li>
-            <li><strong>1억 ~ 6억 원 미만:</strong> 상한 요율 0.3% (별도 한도액 없음)</li>
+            <li><strong>1억 ~ 6억 원 미만:</strong> 상한 요율 0.3% (한도액 없음)</li>
+            <li><strong>6억 ~ 12억 원 미만:</strong> 상한 요율 0.4%</li>
+            <li><strong>주거용 오피스텔(전용 85㎡ 이하):</strong> 일반 주택 요율표가 아니라 임대차 기준 <strong>상한 요율 0.4%</strong>가 일괄 적용됩니다.</li>
           </ul>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">부가세(VAT) 10%와 현금영수증 확인</h3>
-          <p>일반과세자 공인중개사는 법정 중개보수에 부가가치세 10%를 별도 청구할 수 있으나, 간이과세자는 부가세 10% 전체를 청구할 수 없습니다(사업자등록증 확인 가능). 중개보수를 계좌이체할 때는 반드시 <strong>현금영수증</strong> 또는 영수증을 요청해 두세요.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 부가세(VAT) 10%, 현금영수증 및 지급 시기</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>일반과세자 vs 간이과세자:</strong> 중개사무소 벽면에 게시된 사업자등록증상 <strong>일반과세자</strong>만 법정 중개보수에 부가가치세 10%를 별도 청구할 수 있습니다. 간이과세자는 부가세 10% 전체를 별도 청구할 수 없습니다.</li>
+            <li><strong>현금영수증 발행 의무:</strong> 중개보수가 10만 원 이상인 경우 현금·계좌이체 지급 시 소비자의 요청이 없어도 현금영수증 발행이 의무입니다.</li>
+            <li><strong>지급 시기와 과다 청구 대응:</strong> 별도 약정이 없다면 중개보수는 계약 완료 시점인 <strong>잔금 지급일(입주일)</strong>에 지불합니다. 법정 한도를 넘겨 요구한다면 본 사이트 계산기로 확인한 뒤 거절하거나 관할 시·군·구청 부동산 담당부서에 신고할 수 있습니다.</li>
+          </ul>
         </div>
       `,
       ja: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">韓国の公認仲介士法では、仲介手数料の上限が法律で厳格に定められており、上限を超える請求は違法です。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">月税の換算取引額の計算式</h3>
+          <p class="lead text-lg font-medium text-slate-700">韓国の公認仲介士法では、住宅賃貸の仲介手数料（복비）の上限料率と限度額が厳格に定められており、上限を超える請求は違法です。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 月税の換算取引額の計算式</h3>
           <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
             換算額 = 保証金 + (月額家賃 × 100)
           </div>
-          <p class="text-sm text-slate-600">※ 換算額が5,000万ウォン未満の場合は「保証金 + (月額家賃 × 70)」で再計算。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">法定料率と上限金額</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+          <p class="text-sm text-slate-600">※ 計算結果が<strong>5,000万ウォン未満</strong>の場合は、<code>保証金 + (月額家賃 × 70)</code>で再計算します。</p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>計算例：</strong><br>
+            • <strong>例A（保証金1,000万＋家賃60万ウォン）：</strong> 7,000万ウォン × 0.4% ＝ <strong>28万ウォン</strong><br>
+            • <strong>例B（保証金500万＋家賃40万ウォン）：</strong> 100倍だと4,500万ウォン（5,000万未満）になるため70倍で再計算 → 3,300万ウォン × 0.5% ＝ <strong>16万5,000ウォン</strong>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 法定料率と上限金額</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>5,000万ウォン未満：</strong> 上限0.5%（限度額20万ウォン）</li>
             <li><strong>5,000万〜1億ウォン未満：</strong> 上限0.4%（限度額30万ウォン）</li>
-            <li><strong>1億〜6億ウォン未満：</strong> 上限0.3%</li>
+            <li><strong>1億〜6億ウォン未満：</strong> 上限0.3%（限度額なし）</li>
+            <li><strong>住居用オフィステル（専用85㎡以下）：</strong> 上記の段階表ではなく、賃貸時一律<strong>上限0.4%</strong>が適用されます。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 付加価値税（VAT 10%）と領収書</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>一般課税者と簡易課税者：</strong> 店頭に掲示された事業者登録証が「一般課税者（일반과세자）」の場合のみ、手数料に加えて10%のVATを別途請求できます。簡易課税者は10%のVATを別途請求できません。</li>
+            <li><strong>現金領収書の発行義務：</strong> 10万ウォン以上の手数料には現金領収書の発行義務があります。支払い時期は原則として残金支払日（入居日）です。</li>
           </ul>
         </div>
       `,
       "zh-tw": `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">韓國《公認仲介士法》對房屋租賃仲介手續費（복비）設有嚴格的法定上限，任何超過法定費率標準的收費皆屬違法。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">月租換算交易額計算公式</h3>
+          <p class="lead text-lg font-medium text-slate-700">韓國《公認仲介士法》對住宅租賃仲介手續費（복비）設有嚴格法定上限，超出法定標準的收費皆屬違法。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 月租換算交易額計算公式</h3>
           <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
             換算交易額 = 押金 + (月租 × 100)
           </div>
-          <p class="text-sm text-slate-600">※ 若計算結果低於 5,000 萬韓元，則以 <code>押金 + (月租 × 70)</code> 重新計算。</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">各級距法定費率與上限</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>未滿 5,000 萬韓元：</strong> 上限費率 0.5%（最高上限 20 萬韓元）</li>
-            <li><strong>5,000 萬 ~ 1 億韓元未滿：</strong> 上限費率 0.4%（最高上限 30 萬韓元）</li>
-            <li><strong>1 億 ~ 6 億韓元未滿：</strong> 上限費率 0.3%（無單獨上限）</li>
+          <p class="text-sm text-slate-600">※ 若計算結果<strong>低於 5,000 萬韓元</strong>，則改以 <code>押金 + (月租 × 70)</code> 重新核算。</p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>試算範例：</strong><br>
+            • <strong>範例 A（押金 1,000 萬 + 月租 60 萬韓元）：</strong> 7,000 萬韓元 × 0.4% = <strong>28 萬韓元</strong><br>
+            • <strong>範例 B（押金 500 萬 + 月租 40 萬韓元）：</strong> 原為 4,500 萬（未滿 5,000 萬），改以 70 倍計算為 3,300 萬 × 0.5% = <strong>16.5 萬韓元</strong>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 各級距法定費率與上限</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>未滿 5,000 萬韓元：</strong> 上限 0.5%（最高 20 萬韓元）</li>
+            <li><strong>5,000 萬 ~ 1 億韓元未滿：</strong> 上限 0.4%（最高 30 萬韓元）</li>
+            <li><strong>1 億 ~ 6 億韓元未滿：</strong> 上限 0.3%</li>
+            <li><strong>住宅用商住大樓（주거용 오피스텔 ≤ 85㎡）：</strong> 租賃仲介費上限統一為 <strong>0.4%</strong>。</li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 營業稅（VAT 10%）與收據規定</h3>
+          <p>僅「一般課稅者（일반과세자）」仲介得另收 10% VAT；「簡易課稅者」不得另收 10% VAT。仲介費滿 10 萬韓元以上依法須開立現金收據（현금영수증），通常於入住尾款日支付。</p>
         </div>
       `,
       vi: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Theo Luật Môi giới Bất động sản Hàn Quốc, mức phí hoa hồng thuê nhà bị giới hạn nghiêm ngặt theo khung pháp lý—thu vượt mức trần là trái luật.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Công thức Giá trị Giao dịch Quy đổi</h3>
+          <p class="lead text-lg font-medium text-slate-700">Theo Luật Môi giới Bất động sản Hàn Quốc, mức phí hoa hồng thuê nhà bị giới hạn nghiêm ngặt theo khung pháp lý—mọi khoản thu vượt trần đều bất hợp pháp.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Công thức Giá trị Giao dịch Quy đổi</h3>
           <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
             Giá trị quy đổi = Tiền cọc + (Tiền thuê tháng × 100)
           </div>
-          <p class="text-sm text-slate-600">* Nếu tổng này dưới 50.000.000 KRW, tính lại theo công thức <code>Tiền cọc + (Tiền thuê tháng × 70)</code>.</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Mức trần theo từng bậc</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
-            <li><strong>Dưới 50 triệu KRW:</strong> Tối đa 0.5% (Trần 200.000 KRW)</li>
-            <li><strong>50 triệu ~ 100 triệu KRW:</strong> Tối đa 0.4% (Trần 300.000 KRW)</li>
-            <li><strong>100 triệu ~ 600 triệu KRW:</strong> Tối đa 0.3% (Không giới hạn trần)</li>
+          <p class="text-sm text-slate-600">* Nếu tổng này <strong>dưới 50.000.000 KRW</strong>, tính lại bằng <code>Tiền cọc + (Tiền thuê tháng × 70)</code>.</p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>Ví dụ thực tế:</strong><br>
+            • <strong>Ví dụ A (Cọc 10 triệu + Thuê 600k):</strong> 70 triệu × 0,4% = <strong>280.000 KRW</strong>.<br>
+            • <strong>Ví dụ B (Cọc 5 triệu + Thuê 400k):</strong> 45 triệu (&lt; 50 triệu) → Tính lại: 5 triệu + (400k × 70) = 33 triệu × 0,5% = <strong>165.000 KRW</strong>.
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Mức trần theo từng bậc</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Dưới 50 triệu KRW:</strong> Tối đa 0,5% (Trần 200.000 KRW)</li>
+            <li><strong>50 triệu ~ dưới 100 triệu KRW:</strong> Tối đa 0,4% (Trần 300.000 KRW)</li>
+            <li><strong>100 triệu ~ dưới 600 triệu KRW:</strong> Tối đa 0,3%</li>
+            <li><strong>Officetel dùng để ở (≤ 85㎡):</strong> Áp dụng mức trần riêng là <strong>0,4%</strong>.</li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Thuế VAT 10% &amp; Hóa đơn tiền mặt</h3>
+          <p>Chỉ văn phòng thuộc diện <em>Đóng thuế thông thường (일반과세자)</em> mới được thu thêm 10% VAT; văn phòng <em>Đóng thuế đơn giản (간이과세자)</em> không được thu thêm 10% VAT. Phí từ 100.000 KRW trở lên bắt buộc phải xuất hóa đơn tiền mặt (현금영수증) và thường thanh toán vào ngày dọn vào nhận chìa khóa.</p>
         </div>
       `,
       th: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">ภายใต้กฎหมายนายหน้าอสังหาริมทรัพย์ของเกาหลี ค่านายหน้าถูกกำหนดเพดานอย่างเข้มงวด การเรียกเก็บเกินเพดานถือว่าผิดกฎหมาย</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">สูตรคำนวณมูลค่าธุรกรรมแปลง</h3>
+          <p class="lead text-lg font-medium text-slate-700">ภายใต้กฎหมายนายหน้าอสังหาริมทรัพย์ของเกาหลี ค่านายหน้าเช่าบ้านถูกกำหนดเพดานไว้อย่างเข้มงวด การเรียกเก็บเกินเพดานถือว่าผิดกฎหมาย</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. สูตรคำนวณมูลค่าธุรกรรมแปลง (환산보증금)</h3>
           <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
             มูลค่าแปลง = เงินมัดจำ + (ค่าเช่ารายเดือน × 100)
           </div>
-          <p class="text-sm text-slate-600">* หากยอดรวมต่ำกว่า 50,000,000 วอน ให้คำนวณใหม่ด้วย <code>เงินมัดจำ + (ค่าเช่ารายเดือน × 70)</code></p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">อัตราเพดานตามช่วงราคา</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+          <p class="text-sm text-slate-600">* หากยอดรวม<strong>ต่ำกว่า 50,000,000 วอน</strong> ให้คำนวณใหม่ด้วย <code>เงินมัดจำ + (ค่าเช่ารายเดือน × 70)</code></p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>ตัวอย่างการคำนวณ:</strong><br>
+            • <strong>กรณี A (มัดจำ 10 ล้าน + ค่าเช่า 600k):</strong> 70 ล้าน × 0.4% = <strong>280,000 วอน</strong><br>
+            • <strong>กรณี B (มัดจำ 5 ล้าน + ค่าเช่า 400k):</strong> ยอดแรกได้ 45 ล้าน (ต่ำกว่า 50 ล้าน) → คำนวณใหม่: 5 ล้าน + (400k × 70) = 33 ล้าน × 0.5% = <strong>165,000 วอน</strong>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. อัตราเพดานตามช่วงราคา</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>ต่ำกว่า 50 ล้านวอน:</strong> เพดาน 0.5% (สูงสุดไม่เกิน 200,000 วอน)</li>
             <li><strong>50 – 100 ล้านวอน:</strong> เพดาน 0.4% (สูงสุดไม่เกิน 300,000 วอน)</li>
             <li><strong>100 – 600 ล้านวอน:</strong> เพดาน 0.3%</li>
+            <li><strong>ออฟฟิศเทลสำหรับอยู่อาศัย (≤ 85 ตร.ม.):</strong> ใช้เพดานอัตราเดียวที่ <strong>0.4%</strong></li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ภาษีมูลค่าเพิ่ม (VAT 10%) และใบเสร็จเงินสด</h3>
+          <p>เฉพาะสำนักงานนายหน้าที่จดทะเบียนแบบ <em>ผู้เสียภาษีทั่วไป (일반과세자)</em> เท่านั้นที่เรียกเก็บ VAT 10% เพิ่มได้ ส่วนแบบ <em>ผู้เสียภาษีอย่างง่าย (간이과세자)</em> ไม่มีสิทธิเก็บเพิ่ม 10% และค่านายหน้าตั้งแต่ 100,000 วอนขึ้นไปต้องออกใบเสร็จเงินสด (현금영수증) โดยชำระในวันย้ายเข้า</p>
         </div>
       `
     }

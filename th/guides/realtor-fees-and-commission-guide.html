@@ -77,8 +77,8 @@
         <span class="font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-100 text-emerald-900">
           สัญญาเช่า
         </span>
-        <span class="text-slate-500 font-medium">· 6 นาทีในการอ่าน</span>
-        <span class="text-slate-500 font-medium">· วันที่เผยแพร่: 2026-02-10</span>
+        <span class="text-slate-500 font-medium">· 7 นาทีในการอ่าน</span>
+        <span class="text-slate-500 font-medium">· วันที่เผยแพร่: 2026-11-30</span>
         <span class="text-emerald-800 font-semibold bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-200">
           ตรวจสอบตามกฎหมาย: 2026-11-29
         </span>
@@ -111,18 +111,29 @@
 
       <div id="guideBody" class="article-body-content text-slate-700 leading-relaxed space-y-6 pt-8">
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">ภายใต้กฎหมายนายหน้าอสังหาริมทรัพย์ของเกาหลี ค่านายหน้าถูกกำหนดเพดานอย่างเข้มงวด การเรียกเก็บเกินเพดานถือว่าผิดกฎหมาย</p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">สูตรคำนวณมูลค่าธุรกรรมแปลง</h3>
+          <p class="lead text-lg font-medium text-slate-700">ภายใต้กฎหมายนายหน้าอสังหาริมทรัพย์ของเกาหลี ค่านายหน้าเช่าบ้านถูกกำหนดเพดานไว้อย่างเข้มงวด การเรียกเก็บเกินเพดานถือว่าผิดกฎหมาย</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. สูตรคำนวณมูลค่าธุรกรรมแปลง (환산보증금)</h3>
           <div class="my-3 p-3 bg-slate-100 rounded-lg font-mono text-sm text-slate-800">
             มูลค่าแปลง = เงินมัดจำ + (ค่าเช่ารายเดือน × 100)
           </div>
-          <p class="text-sm text-slate-600">* หากยอดรวมต่ำกว่า 50,000,000 วอน ให้คำนวณใหม่ด้วย <code>เงินมัดจำ + (ค่าเช่ารายเดือน × 70)</code></p>
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">อัตราเพดานตามช่วงราคา</h3>
-          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+          <p class="text-sm text-slate-600">* หากยอดรวม<strong>ต่ำกว่า 50,000,000 วอน</strong> ให้คำนวณใหม่ด้วย <code>เงินมัดจำ + (ค่าเช่ารายเดือน × 70)</code></p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>ตัวอย่างการคำนวณ:</strong><br>
+            • <strong>กรณี A (มัดจำ 10 ล้าน + ค่าเช่า 600k):</strong> 70 ล้าน × 0.4% = <strong>280,000 วอน</strong><br>
+            • <strong>กรณี B (มัดจำ 5 ล้าน + ค่าเช่า 400k):</strong> ยอดแรกได้ 45 ล้าน (ต่ำกว่า 50 ล้าน) → คำนวณใหม่: 5 ล้าน + (400k × 70) = 33 ล้าน × 0.5% = <strong>165,000 วอน</strong>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. อัตราเพดานตามช่วงราคา</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>ต่ำกว่า 50 ล้านวอน:</strong> เพดาน 0.5% (สูงสุดไม่เกิน 200,000 วอน)</li>
             <li><strong>50 – 100 ล้านวอน:</strong> เพดาน 0.4% (สูงสุดไม่เกิน 300,000 วอน)</li>
             <li><strong>100 – 600 ล้านวอน:</strong> เพดาน 0.3%</li>
+            <li><strong>ออฟฟิศเทลสำหรับอยู่อาศัย (≤ 85 ตร.ม.):</strong> ใช้เพดานอัตราเดียวที่ <strong>0.4%</strong></li>
           </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ภาษีมูลค่าเพิ่ม (VAT 10%) และใบเสร็จเงินสด</h3>
+          <p>เฉพาะสำนักงานนายหน้าที่จดทะเบียนแบบ <em>ผู้เสียภาษีทั่วไป (일반과세자)</em> เท่านั้นที่เรียกเก็บ VAT 10% เพิ่มได้ ส่วนแบบ <em>ผู้เสียภาษีอย่างง่าย (간이과세자)</em> ไม่มีสิทธิเก็บเพิ่ม 10% และค่านายหน้าตั้งแต่ 100,000 วอนขึ้นไปต้องออกใบเสร็จเงินสด (현금영수증) โดยชำระในวันย้ายเข้า</p>
         </div>
       </div>
 
