@@ -34,7 +34,7 @@ jobs:
             echo "ERROR: Found disabled placeholder/consultation code in index.html"
             exit 1
           fi
-          for required in index.html privacy.html terms.html 404.html robots.txt sitemap.xml styles.css; do
+          for required in index.html about.html contact.html privacy.html terms.html 404.html robots.txt sitemap.xml styles.css; do
             if [ ! -f "$required" ]; then
               echo "ERROR: Missing required file $required"
               exit 1
@@ -50,7 +50,7 @@ jobs:
         run: |
           SHORT_SHA="${GITHUB_SHA::7}"
           mkdir -p _site
-          cp index.html privacy.html terms.html 404.html robots.txt sitemap.xml .nojekyll styles.css _site/
+          cp index.html about.html contact.html privacy.html terms.html 404.html robots.txt sitemap.xml .nojekyll styles.css _site/
           cp *.txt _site/ 2>/dev/null || true
           if [ -f _redirects ]; then cp _redirects _site/; fi
           cp -r js guides ko zh zh-tw ja vi th _site/

@@ -1165,15 +1165,19 @@ def render_index_html(
           <ul class="space-y-2">
             <li><a href="{up}privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">{html.escape(t["linkPrivacy"])}</a></li>
             <li><a href="{up}terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">{html.escape(t["linkTerms"])}</a></li>
-            <li><a href="#about" class="hover:text-white transition-colors" data-i18n="aboutHeading">{html.escape(t["aboutHeading"])}</a></li>
-            <li><a href="#guides" class="hover:text-white transition-colors" data-i18n="tabSafety">{html.escape(t["tabSafety"])}</a></li>
+            <li><a href="{up}about.html" class="hover:text-white transition-colors" data-i18n="aboutHeading">{html.escape(t["aboutHeading"])}</a></li>
+            <li><a href="{up}contact.html" class="hover:text-white transition-colors">Contact</a></li>
           </ul>
         </div>
       </div>
 
       <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p data-i18n="footerCopyright">{html.escape(t["footerCopyright"])}</p>
-        <div class="flex items-center space-x-4">
+        <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+          <a href="{up}about.html" class="hover:text-white transition-colors">About</a>
+          <span>·</span>
+          <a href="{up}contact.html" class="hover:text-white transition-colors">Contact</a>
+          <span>·</span>
           <a href="{up}privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">{html.escape(t["linkPrivacy"])}</a>
           <span>·</span>
           <a href="{up}terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">{html.escape(t["linkTerms"])}</a>
@@ -1383,8 +1387,10 @@ def render_guide_html(
   <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800 text-xs mt-12">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
       <p>{html.escape(t["footerCopyright"])}</p>
-      <div class="flex items-center space-x-4">
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
         <a href="{home_rel}" class="hover:text-white underline">{html.escape(t["navHome"])}</a>
+        <a href="{up}about.html" class="hover:text-white underline">About</a>
+        <a href="{up}contact.html" class="hover:text-white underline">Contact</a>
         <a href="{up}privacy.html" class="hover:text-white underline">{html.escape(t["linkPrivacy"])}</a>
         <a href="{up}terms.html" class="hover:text-white underline">{html.escape(t["linkTerms"])}</a>
       </div>
@@ -1423,8 +1429,8 @@ def build_sitemap(articles: list[dict]) -> str:
   </url>"""
         )
 
-    # Legal pages
-    for legal in ("privacy.html", "terms.html"):
+    # Trust & Legal pages
+    for legal in ("about.html", "contact.html", "privacy.html", "terms.html"):
         url_blocks.append(
             f"""  <url>
     <loc>{BASE_URL}/{legal}</loc>
