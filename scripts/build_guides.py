@@ -355,8 +355,8 @@ def parse_articles(source: str) -> list[dict]:
             "excerpt": grab_lang_obj("excerpt"),
             "content": grab_lang_obj("content"),
         })
-    if len(articles) != 10:
-        raise RuntimeError(f"Expected 10 articles, parsed {len(articles)}")
+    if len(articles) < 10:
+        raise RuntimeError(f"Expected at least 10 articles, parsed {len(articles)}")
     return articles
 
 
