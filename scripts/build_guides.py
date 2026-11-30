@@ -583,6 +583,7 @@ def render_index_html(
         <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">{html.escape(t["navCalculator"])}</a>
         <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">{html.escape(t["navGuides"])}</a>
         <a href="#about" class="hover:text-emerald-700 transition-colors" data-i18n="navFaq">{html.escape(t["navFaq"])}</a>
+        <a href="{up}contact.html" class="hover:text-emerald-700 transition-colors">Contact</a>
       </nav>
 
       <!-- Desktop Language Switcher -->
@@ -637,6 +638,7 @@ def render_index_html(
           <a href="#calculator" class="mobile-nav-link hover:text-emerald-700" data-i18n="navCalculator">{html.escape(t["navCalculator"])}</a>
           <a href="#guides" class="mobile-nav-link hover:text-emerald-700" data-i18n="navGuides">{html.escape(t["navGuides"])}</a>
           <a href="#about" class="mobile-nav-link hover:text-emerald-700" data-i18n="navFaq">{html.escape(t["navFaq"])}</a>
+          <a href="{up}contact.html" class="mobile-nav-link hover:text-emerald-700">Contact</a>
         </div>
       </div>
       <div>
@@ -1291,6 +1293,7 @@ def render_guide_html(
         <a href="{home_rel}#calculator" class="hover:text-emerald-700 transition-colors">{html.escape(t["navCalculator"])}</a>
         <a href="{home_rel}#guides" class="text-emerald-700 font-bold">{html.escape(t["navGuides"])}</a>
         <a href="{home_rel}#about" class="hover:text-emerald-700 transition-colors">{html.escape(t["navFaq"])}</a>
+        <a href="{up}contact.html" class="hover:text-emerald-700 transition-colors">Contact</a>
       </nav>
 
       <div class="flex items-center space-x-2">
