@@ -1,86 +1,89 @@
 <!DOCTYPE html>
-<html lang="ko" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>소개 및 편집 기준 (About) | Korea Rent Wiki</title>
-  <meta name="description" content="Korea Rent Wiki (코리아 렌트 위키) 소개, 운영자 배경, 그리고 한국 주택임대차보호법 기반 콘텐츠 검증 기준을 안내합니다.">
+  <title>About &amp; Editorial Standards | Korea Rent Wiki</title>
+  <meta name="description" content="About Korea Rent Wiki: our mission, editorial background, and verification standards based on the Korean Housing Lease Protection Act.">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="styles.css?v=20261130">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
   <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a id="brandHomeLink" href="index.html" class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight shrink-0">
         Korea Rent Wiki
       </a>
-      <nav class="flex items-center space-x-4 sm:space-x-5 text-xs sm:text-sm font-semibold text-slate-600">
-        <a href="index.html" class="hover:text-emerald-700 transition-colors">홈 (Home)</a>
-        <a href="contact.html" class="hover:text-emerald-700 transition-colors">문의 (Contact)</a>
-        <a href="privacy.html" class="hover:text-emerald-700 transition-colors">개인정보처리방침</a>
+      <nav class="hidden sm:flex items-center space-x-5 text-xs sm:text-sm font-semibold text-slate-600">
+        <a id="navHomeLink" href="index.html" class="hover:text-emerald-700 transition-colors" data-t="navHome">Home</a>
+        <a id="navContactLink" href="contact.html" class="hover:text-emerald-700 transition-colors" data-t="navContact">Contact</a>
+        <a href="privacy.html" class="hover:text-emerald-700 transition-colors" data-t="navPrivacy">Privacy</a>
       </nav>
+      <div class="flex items-center space-x-2">
+        <select
+          id="pageLangSelect"
+          aria-label="Language"
+          class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+        >
+          <option value="en">English</option>
+          <option value="ko">한국어</option>
+          <option value="zh">简体中文</option>
+          <option value="zh-tw">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="th">ภาษาไทย</option>
+        </select>
+      </div>
     </div>
   </header>
 
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 md:py-16 space-y-10">
     <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-8">
       <div class="border-b border-slate-100 pb-6">
-        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3" data-t="badge">
           About Us
         </span>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
-          Korea Rent Wiki 소개 (About Korea Rent Wiki)
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900" data-t="heading">
+          About Korea Rent Wiki
         </h1>
-        <p class="text-xs text-slate-500 mt-2">최종 업데이트 / Last Updated: 2026-11-30</p>
+        <p class="text-xs text-slate-500 mt-2" data-t="updated">Last Updated: 2026-11-30</p>
       </div>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">1. 사이트 설립 목적 (Our Mission)</h2>
-        <p>
-          <strong>Korea Rent Wiki (코리아 렌트 위키)</strong>는 한국에서 집을 구하고 정착하려는 외국인 유학생, 직장인 및 거주자들에게 정확하고 실질적인 임대차 정보를 제공하기 위해 운영되는 <strong>비영리 정보 아카이브</strong>입니다.
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec1Title">1. Our Mission</h2>
+        <p data-t="sec1P1">
+          <strong>Korea Rent Wiki</strong> is a <strong>non-profit informational archive</strong> dedicated to providing international students, expats, and foreign residents in South Korea with accurate, practical housing and settlement guides.
         </p>
-        <p>
-          한국 특유의 전세·월세 구조, 확정일자·전입신고 절차, 중개보수 법정 상한, 임대차 특약사항 등은 한국인에게도 까다로우며, 언어 장벽이 있는 외국인 거주자는 정보 부족으로 보증금 손실이나 불리한 계약에 노출되기 쉽습니다. 본 사이트는 이러한 정보 비대칭을 줄이기 위해 누구나 무료로 참고할 수 있는 실무 가이드를 제공합니다.
-        </p>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> Korea Rent Wiki is a non-profit informational archive dedicated to helping international students, expats, and foreign residents in South Korea navigate local housing contracts, legal protections, and settlement procedures safely and transparently.
+        <p data-t="sec1P2">
+          South Korea's unique Jeonse and Wolse lease structures, Fixed Date (확정일자), Address Registration (전입신고), statutory brokerage caps, and special contract clauses can be complex even for locals. Due to language barriers, foreign residents are especially vulnerable to deposit loss or unfavorable terms. This archive exists to reduce that information gap freely and transparently.
         </p>
       </section>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">2. 운영자 및 편집 배경 (Editorial Background)</h2>
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec2Title">2. Editorial Background</h2>
         <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-          <p class="font-bold text-slate-900">Korea Rent Wiki 운영 및 편집팀</p>
+          <p class="font-bold text-slate-900" data-t="edName">Korea Rent Wiki Editorial Team</p>
           <ul class="list-disc pl-5 space-y-1.5 text-slate-700">
-            <li><strong>자격 기반 실무 지식</strong>: 제35회 대한민국 공인중개사 자격시험 합격을 바탕으로 주택임대차보호법, 부동산 중개 실무 및 권리분석 기초를 다루고 있습니다.</li>
-            <li><strong>현장 정착 지원 경험</strong>: 충남 천안·아산 지역을 중심으로 외국인 거주자 및 유학생의 한국 주거 정착, 계약 과정 확인, 행정 절차 안내를 다수 지원한 경험을 바탕으로 실제 현장에서 자주 부딪히는 문제들을 정리합니다.</li>
+            <li data-t="edItem1"><strong>Licensed Real Estate Knowledge</strong>: Built on practical Korean real estate expertise (35th Korean Certified Real Estate Agent Exam passer), covering the Housing Lease Protection Act, brokerage rules, and title/registry basics.</li>
+            <li data-t="edItem2"><strong>Hands-on Settlement Support</strong>: Informed by extensive experience assisting foreign residents and international students with housing, contract checks, and administrative procedures in the Cheonan &amp; Asan area.</li>
           </ul>
-          <p class="text-slate-600 text-sm pt-2 border-t border-slate-200/80">
-            <strong>EN:</strong> Curated with practical Korean real estate knowledge (35th Korean Certified Real Estate Agent Exam passer) and extensive hands-on experience assisting foreign residents and international students with housing and settlement in the Cheonan/Asan area.
-          </p>
         </div>
       </section>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">3. 콘텐츠 작성 및 검증 기준 (Editorial &amp; Verification Standards)</h2>
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec3Title">3. Editorial &amp; Verification Standards</h2>
         <ul class="list-disc pl-5 space-y-1.5">
-          <li><strong>공식 법령·기관 기준</strong>: 모든 가이드와 계산기는 대한민국 「주택임대차보호법」, 「공인중개사법」, 법제처 국가법령정보센터, 대법원 인터넷등기소, 정부24 및 하이코리아(HiKorea) 등 공식 기관의 안내를 기준으로 작성·검토합니다.</li>
-          <li><strong>비영리 중립 정보</strong>: 특정 부동산 중개업소나 매물을 알선·홍보하지 않으며, 객관적인 절차와 리스크 예방에 초점을 맞춥니다.</li>
-          <li><strong>지속적인 오류 수정</strong>: 법령 개정이나 행정 절차 변경 사항이 확인되면 신속히 반영하며, 독자 제보를 통해 최신성을 유지합니다.</li>
+          <li data-t="std1"><strong>Official Statutes &amp; Agencies</strong>: All guides and calculators are verified against the Korean Housing Lease Protection Act, Licensed Real Estate Agents Act, Korea Law Information Center, Supreme Court Registry (IROS), Gov24, and HiKorea.</li>
+          <li data-t="std2"><strong>Non-Profit Neutrality</strong>: We do not promote specific listings or real estate agencies; our focus is solely on objective procedures and risk prevention.</li>
+          <li data-t="std3"><strong>Continuous Updates</strong>: Whenever laws or administrative procedures change, content is updated promptly based on official announcements and reader feedback.</li>
         </ul>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> All articles and tools are verified against official Korean statutes (Housing Lease Protection Act, Licensed Real Estate Agents Act) and public agency guidelines. We do not promote specific listings or brokerage agencies.
-        </p>
       </section>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">4. 안내 및 면책 (Disclaimer)</h2>
-        <p>
-          본 사이트의 모든 콘텐츠는 일반 정보 제공 및 학습 목적이며, 개별 부동산 중개 행위나 법률 대리·자문을 대체하지 않습니다. 구체적인 계약 체결이나 분쟁 상황에서는 개업공인중개사, 대한법률구조공단(132), 또는 외국인종합안내센터(1345) 등 전문 기관의 확인을 거치시기 바랍니다. 자세한 내용은 <a href="terms.html" class="text-emerald-700 underline font-medium">이용약관 및 면책조항</a>에서 확인하실 수 있습니다.
-        </p>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> Content on this site is for general informational purposes only and does not constitute real estate brokerage or legal advice. Please consult a licensed professional or official agencies (e.g., Korea Legal Aid Corporation 132, Immigration Contact Center 1345) for individual cases.
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec4Title">4. Disclaimer</h2>
+        <p data-t="sec4P1">
+          All content on this site is provided for general informational and educational purposes only and does not replace licensed real estate brokerage or legal advice. For specific contracts or disputes, please consult a licensed realtor, the Korea Legal Aid Corporation (132), or the Immigration Contact Center (1345). See our <a href="terms.html" class="text-emerald-700 underline font-medium">Terms &amp; Disclaimer</a> for details.
         </p>
       </section>
     </div>
@@ -90,14 +93,184 @@
     <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
       <span>© 2026 Korea Rent Wiki. Non-Profit Information Archive.</span>
       <div class="flex flex-wrap justify-center gap-x-4 gap-y-1">
-        <a href="index.html" class="hover:text-slate-800 underline">홈</a>
-        <a href="about.html" class="font-bold text-slate-800 underline">소개</a>
-        <a href="contact.html" class="hover:text-slate-800 underline">문의하기</a>
-        <a href="privacy.html" class="hover:text-slate-800 underline">개인정보처리방침</a>
-        <a href="terms.html" class="hover:text-slate-800 underline">이용약관 및 면책조항</a>
+        <a id="footHomeLink" href="index.html" class="hover:text-slate-800 underline" data-t="navHome">Home</a>
+        <a href="about.html" class="font-bold text-slate-800 underline" data-t="navAbout">About</a>
+        <a id="footContactLink" href="contact.html" class="hover:text-slate-800 underline" data-t="navContact">Contact</a>
+        <a href="privacy.html" class="hover:text-slate-800 underline" data-t="navPrivacy">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-slate-800 underline" data-t="navTerms">Terms &amp; Disclaimer</a>
       </div>
     </div>
   </footer>
 
+  <script>
+    const ABOUT_I18N = {
+      en: {
+        title: "About & Editorial Standards | Korea Rent Wiki",
+        navHome: "Home", navAbout: "About", navContact: "Contact", navPrivacy: "Privacy Policy", navTerms: "Terms & Disclaimer",
+        badge: "About Us", heading: "About Korea Rent Wiki", updated: "Last Updated: 2026-11-30",
+        sec1Title: "1. Our Mission",
+        sec1P1: "<strong>Korea Rent Wiki</strong> is a <strong>non-profit informational archive</strong> dedicated to providing international students, expats, and foreign residents in South Korea with accurate, practical housing and settlement guides.",
+        sec1P2: "South Korea's unique Jeonse and Wolse lease structures, Fixed Date (확정일자), Address Registration (전입신고), statutory brokerage caps, and special contract clauses can be complex even for locals. Due to language barriers, foreign residents are especially vulnerable to deposit loss or unfavorable terms. This archive exists to reduce that information gap freely and transparently.",
+        sec2Title: "2. Editorial Background", edName: "Korea Rent Wiki Editorial Team",
+        edItem1: "<strong>Licensed Real Estate Knowledge</strong>: Built on practical Korean real estate expertise (35th Korean Certified Real Estate Agent Exam passer), covering the Housing Lease Protection Act, brokerage rules, and title/registry basics.",
+        edItem2: "<strong>Hands-on Settlement Support</strong>: Informed by extensive experience assisting foreign residents and international students with housing, contract checks, and administrative procedures in the Cheonan &amp; Asan area.",
+        sec3Title: "3. Editorial & Verification Standards",
+        std1: "<strong>Official Statutes &amp; Agencies</strong>: All guides and calculators are verified against the Korean Housing Lease Protection Act, Licensed Real Estate Agents Act, Korea Law Information Center, Supreme Court Registry (IROS), Gov24, and HiKorea.",
+        std2: "<strong>Non-Profit Neutrality</strong>: We do not promote specific listings or real estate agencies; our focus is solely on objective procedures and risk prevention.",
+        std3: "<strong>Continuous Updates</strong>: Whenever laws or administrative procedures change, content is updated promptly based on official announcements and reader feedback.",
+        sec4Title: "4. Disclaimer",
+        sec4P1: "All content on this site is provided for general informational and educational purposes only and does not replace licensed real estate brokerage or legal advice. For specific contracts or disputes, please consult a licensed realtor, the Korea Legal Aid Corporation (132), or the Immigration Contact Center (1345). See our <a href=\"terms.html\" class=\"text-emerald-700 underline font-medium\">Terms &amp; Disclaimer</a> for details."
+      },
+      ko: {
+        title: "소개 및 편집 기준 (About) | Korea Rent Wiki",
+        navHome: "홈", navAbout: "소개", navContact: "문의하기", navPrivacy: "개인정보처리방침", navTerms: "이용약관 및 면책조항",
+        badge: "About Us", heading: "Korea Rent Wiki 소개", updated: "최종 업데이트: 2026-11-30",
+        sec1Title: "1. 사이트 설립 목적",
+        sec1P1: "<strong>Korea Rent Wiki (코리아 렌트 위키)</strong>는 한국에서 집을 구하고 정착하려는 외국인 유학생, 직장인 및 거주자들에게 정확하고 실질적인 임대차 정보를 제공하기 위해 운영되는 <strong>비영리 정보 아카이브</strong>입니다.",
+        sec1P2: "한국 특유의 전세·월세 구조, 확정일자·전입신고 절차, 중개보수 법정 상한, 임대차 특약사항 등은 한국인에게도 까다로우며, 언어 장벽이 있는 외국인 거주자는 정보 부족으로 보증금 손실이나 불리한 계약에 노출되기 쉽습니다. 본 사이트는 이러한 정보 비대칭을 줄이기 위해 누구나 무료로 참고할 수 있는 실무 가이드를 제공합니다.",
+        sec2Title: "2. 운영자 및 편집 배경", edName: "Korea Rent Wiki 운영 및 편집팀",
+        edItem1: "<strong>자격 기반 실무 지식</strong>: 제35회 대한민국 공인중개사 자격시험 합격을 바탕으로 주택임대차보호법, 부동산 중개 실무 및 권리분석 기초를 다루고 있습니다.",
+        edItem2: "<strong>현장 정착 지원 경험</strong>: 충남 천안·아산 지역을 중심으로 외국인 거주자 및 유학생의 한국 주거 정착, 계약 과정 확인, 행정 절차 안내를 다수 지원한 경험을 바탕으로 실제 현장에서 자주 부딪히는 문제들을 정리합니다.",
+        sec3Title: "3. 콘텐츠 작성 및 검증 기준",
+        std1: "<strong>공식 법령·기관 기준</strong>: 모든 가이드와 계산기는 대한민국 「주택임대차보호법」, 「공인중개사법」, 법제처 국가법령정보센터, 대법원 인터넷등기소, 정부24 및 하이코리아(HiKorea) 등 공식 기관의 안내를 기준으로 작성·검토합니다.",
+        std2: "<strong>비영리 중립 정보</strong>: 특정 부동산 중개업소나 매물을 알선·홍보하지 않으며, 객관적인 절차와 리스크 예방에 초점을 맞춥니다.",
+        std3: "<strong>지속적인 오류 수정</strong>: 법령 개정이나 행정 절차 변경 사항이 확인되면 신속히 반영하며, 독자 제보를 통해 최신성을 유지합니다.",
+        sec4Title: "4. 안내 및 면책",
+        sec4P1: "본 사이트의 모든 콘텐츠는 일반 정보 제공 및 학습 목적이며, 개별 부동산 중개 행위나 법률 대리·자문을 대체하지 않습니다. 구체적인 계약 체결이나 분쟁 상황에서는 개업공인중개사, 대한법률구조공단(132), 또는 외국인종합안내센터(1345) 등 전문 기관의 확인을 거치시기 바랍니다. 자세한 내용은 <a href=\"terms.html\" class=\"text-emerald-700 underline font-medium\">이용약관 및 면책조항</a>에서 확인하실 수 있습니다."
+      },
+      zh: {
+        title: "关于我们与编辑标准 | Korea Rent Wiki",
+        navHome: "首页", navAbout: "关于我们", navContact: "联系我们", navPrivacy: "隐私政策", navTerms: "使用条款与免责声明",
+        badge: "关于我们", heading: "关于 Korea Rent Wiki", updated: "最后更新: 2026-11-30",
+        sec1Title: "1. 建站宗旨",
+        sec1P1: "<strong>Korea Rent Wiki</strong> 是一个<strong>非营利信息档案库</strong>，致力于为在韩外籍留学生、职场人士及外籍居民提供准确、实用的租房与定居指南。",
+        sec1P2: "韩国特有的全租（Jeonse）与月租（Wolse）制度、确定日期、迁入申报、法定中介费上限及合同特约条款对本地人而言也颇为复杂，外籍居民更易因语言障碍面临押金风险。本网站旨在免费、透明地消除这一信息差。",
+        sec2Title: "2. 运营与编辑背景", edName: "Korea Rent Wiki 编辑团队",
+        edItem1: "<strong>专业资格背景</strong>: 基于第35届韩国公认中介士资格考试通过者的实务知识，系统整理《住宅租赁保护法》及不动产登记核查要点。",
+        edItem2: "<strong>一线定居支持经验</strong>: 结合在忠南天安·牙山地区多次协助外籍居民及留学生解决租房、合同核查与行政申报的实践经验编写。",
+        sec3Title: "3. 内容编写与审核标准",
+        std1: "<strong>依据官方法律法规</strong>: 所有攻略和计算器均依据韩国《住宅租赁保护法》、国家法令信息中心、大法院网上登记所及 HiKorea 等官方渠道审核。",
+        std2: "<strong>非营利中立原则</strong>: 不推广任何特定中介机构或房源，仅专注客观流程与风险防范。",
+        std3: "<strong>持续更新</strong>: 法律法规调整或收到读者反馈后将及时修订内容。",
+        sec4Title: "4. 免责声明",
+        sec4P1: "本网站内容仅供一般信息参考与学习，不构成个别房产中介服务或法律代理意见。具体签约或纠纷请咨询持牌中介士、大韩法律救助公团（132）或外国人综合服务中心（1345）。详见 <a href=\"terms.html\" class=\"text-emerald-700 underline font-medium\">使用条款与免责声明</a>。"
+      },
+      "zh-tw": {
+        title: "關於我們與編輯標準 | Korea Rent Wiki",
+        navHome: "首頁", navAbout: "關於我們", navContact: "聯絡我們", navPrivacy: "隱私權政策", navTerms: "使用條款與免責聲明",
+        badge: "關於我們", heading: "關於 Korea Rent Wiki", updated: "最後更新: 2026-11-30",
+        sec1Title: "1. 建站宗旨",
+        sec1P1: "<strong>Korea Rent Wiki</strong> 是一個<strong>非營利資訊檔案庫</strong>，致力於為在韓外籍留學生、職場人士及外籍居民提供準確、實用的租屋與定居指南。",
+        sec1P2: "韓國特有的全租（Jeonse）與月租（Wolse）制度、確定日期、遷入申報、法定仲介費上限及合約特約條款對當地人而言也頗為複雜，外籍居民更容易因語言隔閡面臨押金風險。本網站旨在免費、透明地縮小資訊落差。",
+        sec2Title: "2. 營運與編輯背景", edName: "Korea Rent Wiki 編輯團隊",
+        edItem1: "<strong>專業資格背景</strong>: 基於第35屆韓國公認仲介士資格考試及格者的實務知識，系統整理《住宅租賃保護法》及不動產登記查驗重點。",
+        edItem2: "<strong>實務定居協助經驗</strong>: 結合於忠南天安·牙山地區多次協助外籍居民及留學生處理租屋、合約檢視與行政申報的實戰經驗編寫。",
+        sec3Title: "3. 內容編寫與審核標準",
+        std1: "<strong>依據官方法律法規</strong>: 所有攻略與計算機皆依據韓國《住宅租賃保護法》、國家法令資訊中心、大法院網路登記所及 HiKorea 等官方資料審核。",
+        std2: "<strong>非營利中立原則</strong>: 不推廣任何特定仲介業者或物件，僅專注於客觀流程與風險預防。",
+        std3: "<strong>持續更新</strong>: 法規修訂或收到讀者回報後將即時更新。",
+        sec4Title: "4. 免責聲明",
+        sec4P1: "本網站內容僅供一般資訊參考與學習，不構成個別房產仲介服務或法律代理意見。具體簽約或糾紛請諮詢執業仲介士、大韓法律救助公團（132）或外國人綜合服務中心（1345）。詳見 <a href=\"terms.html\" class=\"text-emerald-700 underline font-medium\">使用條款與免責聲明</a>。"
+      },
+      ja: {
+        title: "サイト紹介・編集基準 | Korea Rent Wiki",
+        navHome: "ホーム", navAbout: "サイト紹介", navContact: "お問い合わせ", navPrivacy: "プライバシーポリシー", navTerms: "利用規約・免責事項",
+        badge: "About Us", heading: "Korea Rent Wiki について", updated: "最終更新日: 2026-11-30",
+        sec1Title: "1. 設立目的",
+        sec1P1: "<strong>Korea Rent Wiki</strong> は、韓国で住まいを探し定住しようとする外国人留学生・駐在員・在住者向けに、正確で実践的な賃貸情報を提供する<strong>非営利の情報アーカイブ</strong>です。",
+        sec1P2: "韓国特有のチョンセ・ウォルセ制度、確定日付・転入届、法定仲介手数料の上限、契約特約事項などは現地の人にとっても複雑であり、言語の壁がある外国人居住者は保証金トラブルに遭いやすいのが実情です。当サイトはこうした情報格差をなくすため、無料で実務ガイドを公開しています。",
+        sec2Title: "2. 運営・編集背景", edName: "Korea Rent Wiki 編集チーム",
+        edItem1: "<strong>資格に基づく実務知識</strong>: 第35回韓国公認仲介士試験合格の実務知識をベースに、住宅賃貸借保護法や不動産登記確認の基礎を解説しています。",
+        edItem2: "<strong>現場での定住支援経験</strong>: 忠清南道・天安（チョナン）・牙山（アサン）エリアを中心に、外国人居住者や留学生の住まい探し・契約確認・行政手続きを多数支援してきた経験をもとに構成しています。",
+        sec3Title: "3. コンテンツ作成・検証基準",
+        std1: "<strong>公式法令・公的機関基準</strong>: すべてのガイドと計算機は、韓国「住宅賃貸借保護法」「公認仲介士法」、法制処国家法令情報センター、大法院インターネット登記所、政府24、HiKorea 等の公式情報に基づき検証しています。",
+        std2: "<strong>非営利・中立性</strong>: 特定の不動産会社や物件の斡旋・宣伝は一切行わず、客観的な手続きとリスク予防に徹しています。",
+        std3: "<strong>継続的な更新</strong>: 法改正や手続き変更があった場合、速やかに内容を更新します。",
+        sec4Title: "4. 免責事項",
+        sec4P1: "当サイトの情報は一般的な情報提供および学習を目的としており、個別の不動産仲介や法律代理・助言に代わるものではありません。具体的な契約や紛争については、開業公認仲介士、大韓法律救助公団（132）、または外国人総合案内センター（1345）へご相談ください。詳細は <a href=\"terms.html\" class=\"text-emerald-700 underline font-medium\">利用規約・免責事項</a> をご確認ください。"
+      },
+      vi: {
+        title: "Giới thiệu & Tiêu chuẩn biên tập | Korea Rent Wiki",
+        navHome: "Trang chủ", navAbout: "Giới thiệu", navContact: "Liên hệ", navPrivacy: "Chính sách bảo mật", navTerms: "Điều khoản & Miễn trừ",
+        badge: "Giới thiệu", heading: "Về Korea Rent Wiki", updated: "Cập nhật lần cuối: 2026-11-30",
+        sec1Title: "1. Sứ mệnh của chúng tôi",
+        sec1P1: "<strong>Korea Rent Wiki</strong> là <strong>kho lưu trữ thông tin phi lợi nhuận</strong> nhằm cung cấp cho du học sinh và người nước ngoài tại Hàn Quốc các hướng dẫn thuê nhà và ổn định cuộc sống chính xác, thực tế.",
+        sec1P2: "Hệ thống thuê nhà Jeonse và Wolse đặc thù của Hàn Quốc, thủ tục Ngày xác định (확정일자), Đăng ký cư trú (전입신고) hay mức trần phí môi giới rất phức tạp ngay cả với người bản địa. Trang web được xây dựng để thu hẹp khoảng cách thông tin này một cách miễn phí và minh bạch.",
+        sec2Title: "2. Nền tảng biên tập", edName: "Ban biên tập Korea Rent Wiki",
+        edItem1: "<strong>Kiến thức chuyên môn</strong>: Được xây dựng trên nền tảng kiến thức bất động sản thực tế tại Hàn Quốc (đỗ kỳ thi Môi giới Bất động sản được cấp phép lần thứ 35), bám sát Luật Bảo vệ Thuê nhà ở.",
+        edItem2: "<strong>Kinh nghiệm hỗ trợ thực tế</strong>: Đúc kết từ nhiều kinh nghiệm hỗ trợ người nước ngoài và du học sinh tìm nhà, kiểm tra hợp đồng và làm thủ tục hành chính tại khu vực Cheonan &amp; Asan.",
+        sec3Title: "3. Tiêu chuẩn kiểm chứng nội dung",
+        std1: "<strong>Căn cứ pháp luật chính thức</strong>: Mọi bài viết và công cụ tính toán đều được đối chiếu với Luật Bảo vệ Thuê nhà ở Hàn Quốc, Cổng thông tin Pháp luật Quốc gia, Sổ đăng ký Tòa án Tối cao (IROS), Gov24 và HiKorea.",
+        std2: "<strong>Trung lập, phi lợi nhuận</strong>: Không quảng cáo hay môi giới bất động sản cụ thể, chỉ tập trung vào quy trình khách quan và phòng ngừa rủi ro.",
+        std3: "<strong>Cập nhật liên tục</strong>: Nội dung được rà soát và cập nhật kịp thời khi pháp luật thay đổi.",
+        sec4Title: "4. Miễn trừ trách nhiệm",
+        sec4P1: "Nội dung chỉ mang tính chất tham khảo thông tin chung, không thay thế dịch vụ môi giới hay tư vấn pháp lý cá nhân. Với các hợp đồng hoặc tranh chấp cụ thể, vui lòng liên hệ môi giới có phép, Tổng đài Trợ giúp Pháp lý Hàn Quốc (132) hoặc Trung tâm Hỗ trợ Người nước ngoài (1345). Xem thêm <a href=\"terms.html\" class=\"text-emerald-700 underline font-medium\">Điều khoản &amp; Miễn trừ</a>."
+      },
+      th: {
+        title: "เกี่ยวกับเราและมาตรฐานข้อมูล | Korea Rent Wiki",
+        navHome: "หน้าแรก", navAbout: "เกี่ยวกับเรา", navContact: "ติดต่อเรา", navPrivacy: "นโยบายความเป็นส่วนตัว", navTerms: "ข้อกำหนดและข้อจำกัดความรับผิดชอบ",
+        badge: "เกี่ยวกับเรา", heading: "เกี่ยวกับ Korea Rent Wiki", updated: "อัปเดตล่าสุด: 2026-11-30",
+        sec1Title: "1. พันธกิจของเรา",
+        sec1P1: "<strong>Korea Rent Wiki</strong> เป็น<strong>คลังข้อมูลไม่แสวงหาผลกำไร</strong> ที่จัดทำขึ้นเพื่อมอบคู่มือการเช่าบ้านและการตั้งถิ่นฐานในเกาหลีใต้ที่ถูกต้องและใช้งานได้จริงสำหรับนักศึกษาต่างชาติและชาวต่างชาติที่พำนักในเกาหลี",
+        sec1P2: "ระบบเช่าแบบจอนเซ (Jeonse) และวอลเซ (Wolse) รวมถึงการลงวันที่รับรองสัญญา การแจ้งย้ายที่อยู่ และเพดานค่านายหน้าตามกฎหมายมีความซับซ้อน เว็บไซต์นี้จัดทำขึ้นเพื่อลดช่องว่างทางข้อมูลอย่างโปร่งใสและไม่มีค่าใช้จ่าย",
+        sec2Title: "2. ประวัติและประสบการณ์ผู้จัดทำ", edName: "ทีมบรรณาธิการ Korea Rent Wiki",
+        edItem1: "<strong>ความรู้ด้านอสังหาริมทรัพย์ตามกฎหมาย</strong>: อ้างอิงความรู้ภาคปฏิบัติจากการสอบผ่านใบอนุญาตนายหน้าอสังหาริมทรัพย์เกาหลีใต้ รุ่นที่ 35 ครอบคลุมกฎหมายคุ้มครองผู้เช่าและหลักการตรวจสอบเอกสารสิทธิ",
+        edItem2: "<strong>ประสบการณ์ช่วยเหลือชาวต่างชาติจริง</strong>: รวบรวมจากประสบการณ์การช่วยเหลือชาวต่างชาติและนักศึกษาในการเช่าบ้าน ตรวจสัญญา และดำเนินการด้านเอกสารในพื้นที่ชอนันและอาซาน (Cheonan &amp; Asan)",
+        sec3Title: "3. มาตรฐานการตรวจสอบข้อมูล",
+        std1: "<strong>อ้างอิงกฎหมายและหน่วยงานทางการ</strong>: ตรวจสอบกับกฎหมายคุ้มครองผู้เช่าบ้านเกาหลีใต้ ศูนย์ข้อมูลกฎหมายแห่งชาติ สำนักงานทะเบียนศาลฎีกา (IROS) Gov24 และ HiKorea",
+        std2: "<strong>เป็นกลาง ไม่แสวงหาผลกำไร</strong>: ไม่โฆษณาหรือเป็นนายหน้าแนะนำห้องเช่า มุ่งเน้นการป้องกันความเสี่ยงและขั้นตอนที่ถูกต้องเท่านั้น",
+        std3: "<strong>อัปเดตอย่างต่อเนื่อง</strong>: ปรับปรุงข้อมูลทันทีเมื่อมีการแก้ไขกฎหมายหรือได้รับแจ้งจากผู้อ่าน",
+        sec4Title: "4. ข้อจำกัดความรับผิดชอบ",
+        sec4P1: "เนื้อหาทั้งหมดมีไว้เพื่อให้ข้อมูลทั่วไปเท่านั้น ไม่ถือเป็นบริการนายหน้าหรือคำปรึกษาทางกฎหมายรายบุคคล หากมีข้อพิพาทโปรดติดต่อศูนย์ช่วยเหลือทางกฎหมายเกาหลี (132) หรือศูนย์บริการชาวต่างชาติ (1345) ดูรายละเอียดเพิ่มเติมที่ <a href=\"terms.html\" class=\"text-emerald-700 underline font-medium\">ข้อกำหนดและข้อจำกัดความรับผิดชอบ</a>"
+      }
+    };
+
+    function applyPageLang(lang) {
+      if (!ABOUT_I18N[lang]) lang = "en";
+      const t = ABOUT_I18N[lang];
+      document.documentElement.lang = lang;
+      document.title = t.title;
+      localStorage.setItem("living_korea_lang", lang);
+
+      const sel = document.getElementById("pageLangSelect");
+      if (sel) sel.value = lang;
+
+      const homeHref = lang === "en" ? "index.html" : `${lang}/index.html`;
+      const contactHref = lang === "en" ? "contact.html" : `contact.html?lang=${lang}`;
+      ["brandHomeLink", "navHomeLink", "footHomeLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = homeHref;
+      });
+      ["navContactLink", "footContactLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = contactHref;
+      });
+
+      document.querySelectorAll("[data-t]").forEach((el) => {
+        const key = el.getAttribute("data-t");
+        if (t[key]) el.innerHTML = t[key];
+      });
+    }
+
+    (function initAboutLang() {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get("lang");
+      const saved = localStorage.getItem("living_korea_lang");
+      const initial = ABOUT_I18N[qLang] ? qLang : (ABOUT_I18N[saved] ? saved : "en");
+      applyPageLang(initial);
+
+      const sel = document.getElementById("pageLangSelect");
+      if (sel) {
+        sel.addEventListener("change", (e) => {
+          const next = e.target.value;
+          applyPageLang(next);
+          const url = new URL(window.location.href);
+          if (next === "en") url.searchParams.delete("lang");
+          else url.searchParams.set("lang", next);
+          window.history.replaceState({}, "", url.toString());
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

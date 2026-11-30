@@ -1,54 +1,66 @@
 <!DOCTYPE html>
-<html lang="ko" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>문의하기 (Contact) | Korea Rent Wiki</title>
-  <meta name="description" content="Korea Rent Wiki (코리아 렌트 위키) 콘텐츠 오류 제보, 법령 업데이트 요청, 번역 개선 및 운영 문의를 위한 공식 연락처 안내 페이지입니다.">
+  <title>Contact &amp; Feedback | Korea Rent Wiki</title>
+  <meta name="description" content="Official contact channels for Korea Rent Wiki: report content errors, legal updates, translation feedback, or general inquiries.">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="styles.css?v=20261130">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
   <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a id="brandHomeLink" href="index.html" class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight shrink-0">
         Korea Rent Wiki
       </a>
-      <nav class="flex items-center space-x-4 sm:space-x-5 text-xs sm:text-sm font-semibold text-slate-600">
-        <a href="index.html" class="hover:text-emerald-700 transition-colors">홈 (Home)</a>
-        <a href="about.html" class="hover:text-emerald-700 transition-colors">소개 (About)</a>
-        <a href="privacy.html" class="hover:text-emerald-700 transition-colors">개인정보처리방침</a>
+      <nav class="hidden sm:flex items-center space-x-5 text-xs sm:text-sm font-semibold text-slate-600">
+        <a id="navHomeLink" href="index.html" class="hover:text-emerald-700 transition-colors" data-t="navHome">Home</a>
+        <a id="navAboutLink" href="about.html" class="hover:text-emerald-700 transition-colors" data-t="navAbout">About</a>
+        <a href="privacy.html" class="hover:text-emerald-700 transition-colors" data-t="navPrivacy">Privacy</a>
       </nav>
+      <div class="flex items-center space-x-2">
+        <select
+          id="pageLangSelect"
+          aria-label="Language"
+          class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+        >
+          <option value="en">English</option>
+          <option value="ko">한국어</option>
+          <option value="zh">简体中文</option>
+          <option value="zh-tw">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="th">ภาษาไทย</option>
+        </select>
+      </div>
     </div>
   </header>
 
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 md:py-16 space-y-10">
     <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-8">
       <div class="border-b border-slate-100 pb-6">
-        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3" data-t="badge">
           Contact Us
         </span>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
-          문의 및 제보 안내 (Contact &amp; Feedback)
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900" data-t="heading">
+          Contact &amp; Feedback
         </h1>
-        <p class="text-xs text-slate-500 mt-2">최종 업데이트 / Last Updated: 2026-11-30</p>
+        <p class="text-xs text-slate-500 mt-2" data-t="updated">Last Updated: 2026-11-30</p>
       </div>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">1. 공식 연락처 (Official Contact Channels)</h2>
-        <p>
-          Korea Rent Wiki의 콘텐츠 오류 제보, 법령·제도 변경 사항 안내, 다국어 번역 개선 의견 및 기타 사이트 운영 관련 문의는 아래 채널로 보내주시면 확인 후 답변드리겠습니다.
-        </p>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> For content corrections, legal or policy update reports, translation feedback, or general archive inquiries, please reach out through either of the channels below.
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec1Title">1. Official Contact Channels</h2>
+        <p data-t="sec1Desc">
+          For content corrections, legal or policy update reports, translation feedback, or general inquiries about Korea Rent Wiki, please reach out through either of the channels below.
         </p>
 
         <div class="grid sm:grid-cols-2 gap-4 pt-2">
           <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2">
             <p class="text-xs font-bold uppercase tracking-wider text-emerald-800">Email</p>
-            <p class="font-bold text-slate-900 text-base">운영자 이메일 문의</p>
-            <p class="text-sm text-slate-600">일반 문의, 오류 제보, 정책·저작권 관련 연락</p>
+            <p class="font-bold text-slate-900 text-base" data-t="emailTitle">Editorial Team Email</p>
+            <p class="text-sm text-slate-600" data-t="emailDesc">General inquiries, error reports, policy &amp; copyright matters</p>
             <a href="mailto:imkateeee@naver.com" class="inline-block mt-1 text-emerald-700 font-bold underline break-all">
               imkateeee@naver.com
             </a>
@@ -56,25 +68,22 @@
 
           <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
             <p class="text-xs font-bold uppercase tracking-wider text-slate-600">Open Feedback</p>
-            <p class="font-bold text-slate-900 text-base">GitHub Issues 피드백</p>
-            <p class="text-sm text-slate-600">가이드 오탈자, 계산기 개선 제안, 자료 출처 제보</p>
-            <a href="https://github.com/jiwonyida/korea-rent-wiki/issues" target="_blank" rel="noopener noreferrer" class="inline-block mt-1 text-emerald-700 font-bold underline">
-              GitHub Issues 바로가기 →
+            <p class="font-bold text-slate-900 text-base" data-t="ghTitle">GitHub Issues</p>
+            <p class="text-sm text-slate-600" data-t="ghDesc">Guide typos, calculator suggestions, official source updates</p>
+            <a href="https://github.com/jiwonyida/korea-rent-wiki/issues" target="_blank" rel="noopener noreferrer" class="inline-block mt-1 text-emerald-700 font-bold underline" data-t="ghLink">
+              Open GitHub Issues →
             </a>
           </div>
         </div>
       </section>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">2. 문의 전 참고사항 (Before You Reach Out)</h2>
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec2Title">2. Before You Reach Out</h2>
         <ul class="list-disc pl-5 space-y-1.5">
-          <li><strong>답변 소요 시간</strong>: 접수된 이메일은 확인 후 영업일 기준 2~5일 이내에 순차적으로 회신드립니다.</li>
-          <li><strong>개인정보 보호</strong>: 문의 시 불필요한 개인 민감정보(여권번호, 외국인등록번호, 계좌번호, 계약서 원본 사진 등)는 첨부하지 말아 주세요.</li>
-          <li><strong>개별 중개·법률 자문 불가</strong>: 본 사이트는 비영리 정보 아카이브로, 개별 매물 알선, 부동산 중개 또는 법적 분쟁 대리 상담은 제공하지 않습니다. 긴급한 임대차 분쟁이나 행정 문의는 대한법률구조공단(132), 주택임대차분쟁조정위원회, 또는 외국인종합안내센터(1345)를 이용해 주세요.</li>
+          <li data-t="note1"><strong>Response Time</strong>: Emails are reviewed and answered sequentially within 2–5 business days.</li>
+          <li data-t="note2"><strong>Privacy Protection</strong>: Please do not attach sensitive personal documents (passport numbers, ARC numbers, bank accounts, or signed contracts).</li>
+          <li data-t="note3"><strong>No Brokerage or Legal Representation</strong>: As a non-profit informational archive, we cannot provide individual property brokerage or legal representation. For urgent rental disputes or official guidance, contact the Korea Legal Aid Corporation (132) or the Immigration Contact Center (1345).</li>
         </ul>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> Please do not send sensitive personal documents (passport numbers, ARC numbers, or signed contracts). As a non-profit informational archive, we cannot provide individual brokerage services or legal representation.
-        </p>
       </section>
     </div>
   </main>
@@ -83,14 +92,156 @@
     <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
       <span>© 2026 Korea Rent Wiki. Non-Profit Information Archive.</span>
       <div class="flex flex-wrap justify-center gap-x-4 gap-y-1">
-        <a href="index.html" class="hover:text-slate-800 underline">홈</a>
-        <a href="about.html" class="hover:text-slate-800 underline">소개</a>
-        <a href="contact.html" class="font-bold text-slate-800 underline">문의하기</a>
-        <a href="privacy.html" class="hover:text-slate-800 underline">개인정보처리방침</a>
-        <a href="terms.html" class="hover:text-slate-800 underline">이용약관 및 면책조항</a>
+        <a id="footHomeLink" href="index.html" class="hover:text-slate-800 underline" data-t="navHome">Home</a>
+        <a id="footAboutLink" href="about.html" class="hover:text-slate-800 underline" data-t="navAbout">About</a>
+        <a href="contact.html" class="font-bold text-slate-800 underline" data-t="navContact">Contact</a>
+        <a href="privacy.html" class="hover:text-slate-800 underline" data-t="navPrivacy">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-slate-800 underline" data-t="navTerms">Terms &amp; Disclaimer</a>
       </div>
     </div>
   </footer>
 
+  <script>
+    const CONTACT_I18N = {
+      en: {
+        title: "Contact & Feedback | Korea Rent Wiki",
+        navHome: "Home", navAbout: "About", navContact: "Contact", navPrivacy: "Privacy Policy", navTerms: "Terms & Disclaimer",
+        badge: "Contact Us", heading: "Contact & Feedback", updated: "Last Updated: 2026-11-30",
+        sec1Title: "1. Official Contact Channels",
+        sec1Desc: "For content corrections, legal or policy update reports, translation feedback, or general inquiries about Korea Rent Wiki, please reach out through either of the channels below.",
+        emailTitle: "Editorial Team Email", emailDesc: "General inquiries, error reports, policy & copyright matters",
+        ghTitle: "GitHub Issues", ghDesc: "Guide typos, calculator suggestions, official source updates", ghLink: "Open GitHub Issues →",
+        sec2Title: "2. Before You Reach Out",
+        note1: "<strong>Response Time</strong>: Emails are reviewed and answered sequentially within 2–5 business days.",
+        note2: "<strong>Privacy Protection</strong>: Please do not attach sensitive personal documents (passport numbers, ARC numbers, bank accounts, or signed contracts).",
+        note3: "<strong>No Brokerage or Legal Representation</strong>: As a non-profit informational archive, we cannot provide individual property brokerage or legal representation. For urgent rental disputes or official guidance, contact the Korea Legal Aid Corporation (132) or the Immigration Contact Center (1345)."
+      },
+      ko: {
+        title: "문의하기 (Contact) | Korea Rent Wiki",
+        navHome: "홈", navAbout: "소개", navContact: "문의하기", navPrivacy: "개인정보처리방침", navTerms: "이용약관 및 면책조항",
+        badge: "Contact Us", heading: "문의 및 제보 안내", updated: "최종 업데이트: 2026-11-30",
+        sec1Title: "1. 공식 연락처",
+        sec1Desc: "Korea Rent Wiki의 콘텐츠 오류 제보, 법령·제도 변경 사항 안내, 다국어 번역 개선 의견 및 기타 사이트 운영 관련 문의는 아래 채널로 보내주시면 확인 후 답변드리겠습니다.",
+        emailTitle: "운영자 이메일 문의", emailDesc: "일반 문의, 오류 제보, 정책·저작권 관련 연락",
+        ghTitle: "GitHub Issues 피드백", ghDesc: "가이드 오탈자, 계산기 개선 제안, 자료 출처 제보", ghLink: "GitHub Issues 바로가기 →",
+        sec2Title: "2. 문의 전 참고사항",
+        note1: "<strong>답변 소요 시간</strong>: 접수된 이메일은 확인 후 영업일 기준 2~5일 이내에 순차적으로 회신드립니다.",
+        note2: "<strong>개인정보 보호</strong>: 문의 시 불필요한 개인 민감정보(여권번호, 외국인등록번호, 계좌번호, 계약서 원본 사진 등)는 첨부하지 말아 주세요.",
+        note3: "<strong>개별 중개·법률 자문 불가</strong>: 본 사이트는 비영리 정보 아카이브로, 개별 매물 알선, 부동산 중개 또는 법적 분쟁 대리 상담은 제공하지 않습니다. 긴급한 임대차 분쟁이나 행정 문의는 대한법률구조공단(132) 또는 외국인종합안내센터(1345)를 이용해 주세요."
+      },
+      zh: {
+        title: "联系我们 | Korea Rent Wiki",
+        navHome: "首页", navAbout: "关于我们", navContact: "联系我们", navPrivacy: "隐私政策", navTerms: "使用条款与免责声明",
+        badge: "联系我们", heading: "联系与反馈", updated: "最后更新: 2026-11-30",
+        sec1Title: "1. 官方联系方式",
+        sec1Desc: "如您对 Korea Rent Wiki 有内容纠错、法律法规更新提醒、多语言翻译改进建议或网站运营相关咨询，请通过以下渠道联系我们。",
+        emailTitle: "运营团队邮箱", emailDesc: "一般咨询、错误反馈、政策及版权相关联系",
+        ghTitle: "GitHub Issues 反馈", ghDesc: "攻略错别字、计算器改进建议、官方资料来源补充", ghLink: "前往 GitHub Issues →",
+        sec2Title: "2. 联系前注意事项",
+        note1: "<strong>回复时间</strong>: 我们将在收到邮件后的 2–5 个工作日内按顺序回复。",
+        note2: "<strong>隐私保护</strong>: 联系时请勿附加敏感个人信息（如护照号、外国人登录证号、银行账号或合同原件照片等）。",
+        note3: "<strong>不提供中介或法律代理</strong>: 本网站为非营利信息档案库，不提供房源中介、房产经纪或个人法律代理服务。如遇紧急租房纠纷，请拨打大韩法律救助公团（132）或外国人综合服务中心（1345）。"
+      },
+      "zh-tw": {
+        title: "聯絡我們 | Korea Rent Wiki",
+        navHome: "首頁", navAbout: "關於我們", navContact: "聯絡我們", navPrivacy: "隱私權政策", navTerms: "使用條款與免責聲明",
+        badge: "聯絡我們", heading: "聯絡與意見回饋", updated: "最後更新: 2026-11-30",
+        sec1Title: "1. 官方聯絡管道",
+        sec1Desc: "若您對 Korea Rent Wiki 有內容錯誤回報、法規制度更新提醒、多語言翻譯改善建議或網站營運相關詢問，歡迎透過以下管道與我們聯繫。",
+        emailTitle: "營運團隊電子郵件", emailDesc: "一般諮詢、錯誤回報、政策與版權相關聯繫",
+        ghTitle: "GitHub Issues 回饋", ghDesc: "攻略錯字、計算機改善建議、官方資料來源補充", ghLink: "前往 GitHub Issues →",
+        sec2Title: "2. 聯絡前注意事項",
+        note1: "<strong>回覆時間</strong>: 收到郵件後，將於 2–5 個工作日內依序回覆。",
+        note2: "<strong>隱私保護</strong>: 聯絡時請勿附上敏感個人資料（如護照號碼、外國人登錄證號碼、銀行帳號或合約原件照片等）。",
+        note3: "<strong>不提供仲介或法律代理</strong>: 本網站為非營利資訊檔案庫，不提供物件仲介、房地產經紀或個人法律代理服務。若遇緊急租屋糾紛，請聯繫大韓法律救助公團（132）或外國人綜合服務中心（1345）。"
+      },
+      ja: {
+        title: "お問い合わせ | Korea Rent Wiki",
+        navHome: "ホーム", navAbout: "サイト紹介", navContact: "お問い合わせ", navPrivacy: "プライバシーポリシー", navTerms: "利用規約・免責事項",
+        badge: "Contact Us", heading: "お問い合わせ・ご意見", updated: "最終更新日: 2026-11-30",
+        sec1Title: "1. 公式連絡先",
+        sec1Desc: "Korea Rent Wiki のコンテンツ誤記報告、法令・制度の改定情報、多言語翻訳の改善提案、その他サイト運営に関するお問い合わせは、以下の窓口よりご連絡ください。",
+        emailTitle: "運営チームメール", emailDesc: "一般的なお問い合わせ、誤記報告、ポリシー・著作権関連",
+        ghTitle: "GitHub Issues", ghDesc: "ガイドの誤字脱字、計算ツールの改善提案、出典情報の提供", ghLink: "GitHub Issues を開く →",
+        sec2Title: "2. お問い合わせ前のご注意",
+        note1: "<strong>返信目安</strong>: 受信後、2〜5営業日以内に順次ご返信いたします。",
+        note2: "<strong>個人情報保護</strong>: お問い合わせの際、機微な個人情報（パスポート番号、外国人登録番号、銀行口座、契約書原本の写真など）は添付しないでください。",
+        note3: "<strong>仲介・法律代理の不可</strong>: 当サイトは非営利の情報アーカイブであり、個別の物件紹介、不動産仲介、または法的紛争の代理相談は行っておりません。緊急のトラブルは大韓法律救助公団（132）または外国人総合案内センター（1345）へご相談ください。"
+      },
+      vi: {
+        title: "Liên hệ | Korea Rent Wiki",
+        navHome: "Trang chủ", navAbout: "Giới thiệu", navContact: "Liên hệ", navPrivacy: "Chính sách bảo mật", navTerms: "Điều khoản & Miễn trừ",
+        badge: "Liên hệ", heading: "Liên hệ & Góp ý", updated: "Cập nhật lần cuối: 2026-11-30",
+        sec1Title: "1. Kênh liên hệ chính thức",
+        sec1Desc: "Mọi đóng góp sửa lỗi nội dung, cập nhật quy định pháp luật, cải thiện bản dịch hoặc thắc mắc về Korea Rent Wiki, vui lòng liên hệ qua các kênh dưới đây.",
+        emailTitle: "Email Ban biên tập", emailDesc: "Thắc mắc chung, báo lỗi nội dung, chính sách & bản quyền",
+        ghTitle: "GitHub Issues", ghDesc: "Báo lỗi chính tả, đề xuất công cụ tính chi phí, nguồn tài liệu", ghLink: "Mở GitHub Issues →",
+        sec2Title: "2. Lưu ý trước khi liên hệ",
+        note1: "<strong>Thời gian phản hồi</strong>: Email sẽ được kiểm tra và phản hồi lần lượt trong vòng 2–5 ngày làm việc.",
+        note2: "<strong>Bảo mật thông tin</strong>: Vui lòng không đính kèm thông tin cá nhân nhạy cảm (số hộ chiếu, số thẻ ARC, tài khoản ngân hàng hoặc ảnh hợp đồng gốc).",
+        note3: "<strong>Không môi giới hay đại diện pháp lý</strong>: Là kho lưu trữ thông tin phi lợi nhuận, chúng tôi không cung cấp dịch vụ môi giới nhà ở hay tư vấn pháp lý cá nhân. Với tranh chấp khẩn cấp, vui lòng liên hệ Tổng đài Trợ giúp Pháp lý Hàn Quốc (132) hoặc Trung tâm Hỗ trợ Người nước ngoài (1345)."
+      },
+      th: {
+        title: "ติดต่อเรา | Korea Rent Wiki",
+        navHome: "หน้าแรก", navAbout: "เกี่ยวกับเรา", navContact: "ติดต่อเรา", navPrivacy: "นโยบายความเป็นส่วนตัว", navTerms: "ข้อกำหนดและข้อจำกัดความรับผิดชอบ",
+        badge: "ติดต่อเรา", heading: "ติดต่อเรา & แจ้งข้อเสนอแนะ", updated: "อัปเดตล่าสุด: 2026-11-30",
+        sec1Title: "1. ช่องทางติดต่ออย่างเป็นทางการ",
+        sec1Desc: "หากต้องการแจ้งแก้ไขข้อมูล แจ้งอัปเดตกฎหมาย ข้อเสนอแนะด้านการแปลภาษา หรือสอบถามเกี่ยวกับ Korea Rent Wiki สามารถติดต่อผ่านช่องทางด้านล่างนี้",
+        emailTitle: "อีเมลทีมผู้ดูแล", emailDesc: "สอบถามทั่วไป แจ้งข้อผิดพลาด นโยบายและลิขสิทธิ์",
+        ghTitle: "GitHub Issues", ghDesc: "แจ้งคำผิด เสนอแนะเครื่องคำนวณ เพิ่มเติมแหล่งอ้างอิง", ghLink: "ไปที่ GitHub Issues →",
+        sec2Title: "2. ข้อควรทราบก่อนติดต่อ",
+        note1: "<strong>ระยะเวลาตอบกลับ</strong>: ทีมงานจะตรวจสอบและทยอยตอบกลับภายใน 2–5 วันทำการ",
+        note2: "<strong>การคุ้มครองข้อมูลส่วนบุคคล</strong>: โปรดอย่าแนบข้อมูลส่วนบุคคลที่ละเอียดอ่อน (หมายเลขหนังสือเดินทาง เลขบัตร ARC บัญชีธนาคาร หรือภาพถ่ายสัญญาฉบับจริง)",
+        note3: "<strong>ไม่รับเป็นนายหน้าหรือให้คำปรึกษาทางกฎหมายรายบุคคล</strong>: เว็บไซต์นี้เป็นคลังข้อมูลไม่แสวงหาผลกำไร หากมีข้อพิพาทเร่งด่วน โปรดติดต่อศูนย์ช่วยเหลือทางกฎหมายเกาหลี (132) หรือศูนย์บริการชาวต่างชาติ (1345)"
+      }
+    };
+
+    function applyPageLang(lang) {
+      if (!CONTACT_I18N[lang]) lang = "en";
+      const t = CONTACT_I18N[lang];
+      document.documentElement.lang = lang;
+      document.title = t.title;
+      localStorage.setItem("living_korea_lang", lang);
+
+      const sel = document.getElementById("pageLangSelect");
+      if (sel) sel.value = lang;
+
+      const homeHref = lang === "en" ? "index.html" : `${lang}/index.html`;
+      const aboutHref = lang === "en" ? "about.html" : `about.html?lang=${lang}`;
+      ["brandHomeLink", "navHomeLink", "footHomeLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = homeHref;
+      });
+      ["navAboutLink", "footAboutLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = aboutHref;
+      });
+
+      document.querySelectorAll("[data-t]").forEach((el) => {
+        const key = el.getAttribute("data-t");
+        if (t[key]) el.innerHTML = t[key];
+      });
+    }
+
+    (function initContactLang() {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get("lang");
+      const saved = localStorage.getItem("living_korea_lang");
+      const initial = CONTACT_I18N[qLang] ? qLang : (CONTACT_I18N[saved] ? saved : "en");
+      applyPageLang(initial);
+
+      const sel = document.getElementById("pageLangSelect");
+      if (sel) {
+        sel.addEventListener("change", (e) => {
+          const next = e.target.value;
+          applyPageLang(next);
+          const url = new URL(window.location.href);
+          if (next === "en") url.searchParams.delete("lang");
+          else url.searchParams.set("lang", next);
+          window.history.replaceState({}, "", url.toString());
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

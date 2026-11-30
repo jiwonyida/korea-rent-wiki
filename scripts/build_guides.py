@@ -436,6 +436,7 @@ def render_index_html(
     extra = UI_EXTRA[code]
     depth = 1 if lang_cfg["dir"] else 0
     up = "../" * depth
+    lang_q = "" if code == "en" else f"?lang={code}"
     canonical = lang_url(code)
     hreflangs = build_hreflang_links()
 
@@ -583,7 +584,7 @@ def render_index_html(
         <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">{html.escape(t["navCalculator"])}</a>
         <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">{html.escape(t["navGuides"])}</a>
         <a href="#about" class="hover:text-emerald-700 transition-colors" data-i18n="navFaq">{html.escape(t["navFaq"])}</a>
-        <a href="{up}contact.html" class="hover:text-emerald-700 transition-colors" data-i18n="navContact">{html.escape(t["navContact"])}</a>
+        <a href="{up}contact.html{lang_q}" class="hover:text-emerald-700 transition-colors" data-i18n="navContact">{html.escape(t["navContact"])}</a>
       </nav>
 
       <!-- Desktop Language Switcher -->
@@ -638,7 +639,7 @@ def render_index_html(
           <a href="#calculator" class="mobile-nav-link hover:text-emerald-700" data-i18n="navCalculator">{html.escape(t["navCalculator"])}</a>
           <a href="#guides" class="mobile-nav-link hover:text-emerald-700" data-i18n="navGuides">{html.escape(t["navGuides"])}</a>
           <a href="#about" class="mobile-nav-link hover:text-emerald-700" data-i18n="navFaq">{html.escape(t["navFaq"])}</a>
-          <a href="{up}contact.html" class="mobile-nav-link hover:text-emerald-700" data-i18n="navContact">{html.escape(t["navContact"])}</a>
+          <a href="{up}contact.html{lang_q}" class="mobile-nav-link hover:text-emerald-700" data-i18n="navContact">{html.escape(t["navContact"])}</a>
         </div>
       </div>
       <div>
@@ -1167,8 +1168,8 @@ def render_index_html(
           <ul class="space-y-2">
             <li><a href="{up}privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">{html.escape(t["linkPrivacy"])}</a></li>
             <li><a href="{up}terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">{html.escape(t["linkTerms"])}</a></li>
-            <li><a href="{up}about.html" class="hover:text-white transition-colors" data-i18n="aboutHeading">{html.escape(t["aboutHeading"])}</a></li>
-            <li><a href="{up}contact.html" class="hover:text-white transition-colors" data-i18n="navContact">{html.escape(t["navContact"])}</a></li>
+            <li><a href="{up}about.html{lang_q}" class="hover:text-white transition-colors" data-i18n="aboutHeading">{html.escape(t["aboutHeading"])}</a></li>
+            <li><a href="{up}contact.html{lang_q}" class="hover:text-white transition-colors" data-i18n="navContact">{html.escape(t["navContact"])}</a></li>
           </ul>
         </div>
       </div>
@@ -1176,9 +1177,9 @@ def render_index_html(
       <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p data-i18n="footerCopyright">{html.escape(t["footerCopyright"])}</p>
         <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
-          <a href="{up}about.html" class="hover:text-white transition-colors">About</a>
+          <a href="{up}about.html{lang_q}" class="hover:text-white transition-colors">About</a>
           <span>·</span>
-          <a href="{up}contact.html" class="hover:text-white transition-colors" data-i18n="navContact">{html.escape(t["navContact"])}</a>
+          <a href="{up}contact.html{lang_q}" class="hover:text-white transition-colors" data-i18n="navContact">{html.escape(t["navContact"])}</a>
           <span>·</span>
           <a href="{up}privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">{html.escape(t["linkPrivacy"])}</a>
           <span>·</span>
@@ -1220,6 +1221,7 @@ def render_guide_html(
     subpath = f"guides/{art_id}.html"
     depth = 2 if lang_cfg["dir"] else 1
     up = "../" * depth
+    lang_q = "" if code == "en" else f"?lang={code}"
     home_rel = "../index.html"
 
     title_str = article["title"][code]
@@ -1293,7 +1295,7 @@ def render_guide_html(
         <a href="{home_rel}#calculator" class="hover:text-emerald-700 transition-colors">{html.escape(t["navCalculator"])}</a>
         <a href="{home_rel}#guides" class="text-emerald-700 font-bold">{html.escape(t["navGuides"])}</a>
         <a href="{home_rel}#about" class="hover:text-emerald-700 transition-colors">{html.escape(t["navFaq"])}</a>
-        <a href="{up}contact.html" class="hover:text-emerald-700 transition-colors">{html.escape(t["navContact"])}</a>
+        <a href="{up}contact.html{lang_q}" class="hover:text-emerald-700 transition-colors">{html.escape(t["navContact"])}</a>
       </nav>
 
       <div class="flex items-center space-x-2">
@@ -1392,8 +1394,8 @@ def render_guide_html(
       <p>{html.escape(t["footerCopyright"])}</p>
       <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
         <a href="{home_rel}" class="hover:text-white underline">{html.escape(t["navHome"])}</a>
-        <a href="{up}about.html" class="hover:text-white underline">About</a>
-        <a href="{up}contact.html" class="hover:text-white underline">{html.escape(t["navContact"])}</a>
+        <a href="{up}about.html{lang_q}" class="hover:text-white underline">About</a>
+        <a href="{up}contact.html{lang_q}" class="hover:text-white underline">{html.escape(t["navContact"])}</a>
         <a href="{up}privacy.html" class="hover:text-white underline">{html.escape(t["linkPrivacy"])}</a>
         <a href="{up}terms.html" class="hover:text-white underline">{html.escape(t["linkTerms"])}</a>
       </div>
