@@ -11,6 +11,7 @@ const translations = {
     navGuides: "Rental Guides",
     navConsultation: "Housing Consultation",
     navFaq: "About & FAQ",
+    navContact: "Contact",
     btnInquireNow: "Find My Home",
 
     // Hero Section
@@ -159,6 +160,7 @@ const translations = {
     navGuides: "租房攻略",
     navConsultation: "定制找房咨询",
     navFaq: "关于与常见问题",
+    navContact: "联系我们",
     btnInquireNow: "免费帮我找房",
 
     // Hero Section
@@ -307,6 +309,7 @@ const translations = {
     navGuides: "주거 가이드",
     navConsultation: "맞춤 상담 신청",
     navFaq: "소개 & FAQ",
+    navContact: "문의하기",
     btnInquireNow: "안심 집 구하기 신청",
 
     // Hero Section
@@ -455,6 +458,7 @@ const translations = {
     navGuides: "賃貸ガイド",
     navConsultation: "お部屋探し相談",
     navFaq: "紹介＆FAQ",
+    navContact: "お問い合わせ",
     btnInquireNow: "無料で相談する",
 
     // Hero Section
@@ -602,6 +606,7 @@ const translations = {
     navCalculator: "租屋費用計算機",
     navGuides: "租屋攻略",
     navFaq: "關於與常見問題",
+    navContact: "聯絡我們",
 
     // Hero Section
     heroBadge: "2026 在韓外國人租屋權威指南",
@@ -712,6 +717,7 @@ const translations = {
     navCalculator: "Tính chi phí thuê nhà",
     navGuides: "Cẩm nang thuê nhà",
     navFaq: "Giới thiệu & FAQ",
+    navContact: "Liên hệ",
 
     // Hero Section
     heroBadge: "Cẩm nang Thuê nhà Hàn Quốc 2026",
@@ -822,6 +828,7 @@ const translations = {
     navCalculator: "คำนวณค่าเช่า",
     navGuides: "คู่มือเช่าบ้าน",
     navFaq: "เกี่ยวกับเรา & FAQ",
+    navContact: "ติดต่อเรา",
 
     // Hero Section
     heroBadge: "คู่มือเช่าบ้านในเกาหลีใต้ 2026",
