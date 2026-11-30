@@ -2141,6 +2141,1050 @@ const articlesData = [
         </div>
       `
     }
+  },
+  {
+    id: "reading-property-registry-guide",
+    category: "safety",
+    tags: ["등기부등본", "Property Registry", "Mortgage", "IROS"],
+    readTime: 8,
+    publishDate: "2026-11-30",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Licensed Real Estate & Legal Research"
+    },
+    accentColor: "from-emerald-700 to-slate-800",
+    title: {
+      en: "How to Read a Korean Property Registry (등기부등본) & Calculate Mortgage Risk",
+      zh: "韩国《不动产登记簿（등기부등본）》图解指南：看懂表题部、甲区、乙区与抵押计算",
+      ko: "등기부등본(표제부·갑구·을구) 보는 법 & 근저당 안전 비율 계산하기",
+      ja: "韓国の登記簿謄本（등기부등본）の読み方と抵当権リスク計算ガイド",
+      "zh-tw": "韓國《不動產登記簿謄本（등기부등본）》看懂教學：表題部、甲區、乙區與抵押試算",
+      vi: "Cách đọc Sổ đăng ký bất động sản Hàn Quốc (등기부등본) & Tính tỷ lệ nợ thế chấp",
+      th: "วิธีอ่านเอกสารทะเบียนอสังหาริมทรัพย์เกาหลี (등기부등본) และคำนวณความเสี่ยงจำนอง"
+    },
+    excerpt: {
+      en: "Learn how to pull a Property Registry on IROS for 700 KRW, read Title/Gap-gu/Eul-gu sections, and compute whether a building's debt is safe.",
+      zh: "只需 700 韩元即可在法院官网查询房产“身份证”！详解表题部、甲区、乙区核心风险项与安全负债率公式。",
+      ko: "인터넷등기소(IROS)에서 700원으로 등기부등본을 직접 발급받아 표제부·갑구·을구와 근저당 비율을 계산하는 실무 방법을 정리했습니다.",
+      ja: "インターネット登記所（IROS）で700ウォンで発行できる登記簿謄本。表題部・甲区・乙区の見方と安全な負債比率の計算方法。",
+      "zh-tw": "只需 700 韓元即可於法院官網查詢房屋產權！詳解表題部、甲區、乙區必看重點與安全負債比公式。",
+      vi: "Hướng dẫn tự tra cứu Sổ đăng ký (등기부등본) trên IROS chỉ với 700 KRW, đọc hiểu các mục và tính tỷ lệ nợ an toàn.",
+      th: "วิธีขอคัดสำเนาทะเบียนอสังหาฯ บนเว็บ IROS เพียง 700 วอน พร้อมวิธีอ่านส่วนสำคัญและคำนวณเพดานหนี้ปลอดภัย"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">The <strong>Certified Real Estate Register (등기부등본)</strong> is the official birth certificate and debt ledger of any Korean property. Anyone—including foreigners without a Korean ID—can view or print it on the Supreme Court Internet Registry (<strong>IROS / 인터넷등기소</strong>) for 700 KRW (viewing) or 1,000 KRW (printing).</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Title Section (표제부): Does the Address &amp; Building Match?</h3>
+          <p>Check that the exact road-name address, unit number (호수), and exclusive floor area (전용면적) match the contract. Also check whether the building is registered as a single-owner multi-household building (다가구주택) or individually titled units (다세대주택/오피스텔).</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Gap-gu (갑구): Ownership &amp; Red-Flag Entries</h3>
+          <p>Lists who legally owns the property. Confirm the final active owner's name and birth date match the person signing your lease and receiving your deposit. Walk away immediately if you see unresolved entries such as <strong>Seizure (압류), Provisional Seizure (가압류), Auction Decision (경매개시결정), or Trust (신탁)</strong> without written trust-company approval.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Eul-gu (을구): Mortgages &amp; the 70% Safety Formula</h3>
+          <p>Lists loans secured against the property as <strong>Maximum Mortgage Claim Amount (채권최고액)</strong>—usually 110%–120% of the actual bank loan. Use this safety check before paying any deposit:</p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>Safety Rule:</strong> (Eul-gu Mortgage Claim + All Senior Tenant Deposits + Your Deposit) &le; <strong>70% of Market Value</strong>.<br>
+            Example: If a building is worth 1B KRW, has a 400M KRW mortgage, and 250M KRW in existing tenant deposits, total debt is 650M KRW (65%). Adding a 100M KRW deposit pushes it to 75%—too risky.
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. When Should You Pull It?</h3>
+          <p>Check it <strong>three times</strong>: before signing, on the morning of move-in/balance payment, and the day after your Fixed Date takes effect—to ensure no last-minute loans were added.</p>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>《不动产登记簿（등기부등본）》</strong>相当于韩国房产的官方“身份证与负债账本”。任何人均可登录大法院网上登记所（<strong>IROS / 인터넷등기소</strong>），花费 700 韩元在线查阅（打印 1,000 韩元）。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 表题部（표제부）：核对地址与房屋用途</h3>
+          <p>确认门牌号、房间号（호수）及专用面积与合同完全一致，并区分是整栋归同一房东的多户住宅（다가구주택）还是每户独立产权的多世代/商住公寓。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 甲区（갑구）：所有权与查封风险</h3>
+          <p>核实最后一位有效产权人的姓名与出生日期是否与房东身份证及收款账户一致。若看到尚未注销的<strong>查封（압류）、假扣押（가압류）、拍卖决定（경매개시결정）或信托登记（신탁）</strong>，应立即停止签约。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 乙区（을구）：抵押权与 70% 安全公式</h3>
+          <p>乙区记载了银行贷款的<strong>最高债权额（채권최고액，通常为实际贷款的 110%~120%）</strong>。签约前请按以下公式核算：</p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>安全线公式：</strong>（乙区抵押最高债权额 + 先顺位租客押金总和 + 我的押金）&le; <strong>房屋市场价的 70%</strong>。
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 必须查验的 3 个时间点</h3>
+          <p>建议在<strong>签约前、支付尾款当天早上、以及入住登记次日</strong>分别核查一次，防止房东在空窗期新增贷款。</p>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>등기부등본(등기사항전부증명서)</strong>은 집의 소유 관계와 빚(근저당)을 보여주는 가장 확실한 공적 장부입니다. 공인중개사가 출력해 주는 것만 믿지 말고, 대법원 인터넷등기소(<strong>IROS</strong>)에서 열람 700원(발급 1,000원)으로 누구나 직접 확인할 수 있습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 표제부: 건물 주소·호수·용도 확인</h3>
+          <p>계약하려는 집의 도로명 주소, 동·호수, 전용면적이 실제와 일치하는지 확인합니다. 또한 건물 전체가 한 사람 소유인 <strong>다가구주택</strong>인지, 호실마다 등기가 나뉘어 있는 <strong>다세대주택·오피스텔</strong>인지 구분해야 합니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 갑구: 진짜 집주인과 압류·가압류·신탁 확인</h3>
+          <p>가장 마지막 순위에 남아 있는 소유자가 실제 임대인(신분증·통장 예금주)과 같은지 확인합니다. 말소되지 않은 <strong>압류, 가압류, 경매개시결정, 가처분</strong>이 있거나, 소유자가 부동산신탁회사로 되어 있는 <strong>신탁(信託)</strong> 물건(신탁사 동의서 필수)이라면 각별히 주의해야 합니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 을구: 근저당권 채권최고액 70% 안전 공식</h3>
+          <p>을구에는 집을 담보로 빌린 대출이 <strong>채권최고액</strong>(보통 실제 원금의 110~120%)으로 적혀 있습니다. 아래 공식으로 안전 비율을 계산해 보세요.</p>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>안전 판단 공식:</strong> (을구 채권최고액 + 선순위 세입자 보증금 합계 + 내 보증금) &le; <strong>건물 시세의 70%</strong><br>
+            예시: 시세 10억 원 건물에 근저당 4억 원, 선순위 보증금 2억 5천만 원이 있다면 이미 65%입니다. 여기에 내 보증금 1억 원을 더하면 75%가 되어 위험 신호로 봅니다.
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 언제 발급받아야 할까?</h3>
+          <p>등기부등본은 <strong>계약 직전, 잔금 치르기 직전, 그리고 대항력이 생기는 입주 다음 날</strong> 총 세 번 확인해야 잔금일 당일 몰래 대출을 받는 사기를 완벽히 막을 수 있습니다.</p>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>登記簿謄本（등기부등본）</strong>は、物件の所有者と借金（抵当権）を示す公的証明書です。大法院インターネット登記所（<strong>IROS</strong>）で誰でも700ウォン（印刷1,000ウォン）で閲覧できます。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 表題部（표제부）：住所・部屋番号の一致確認</h3>
+          <p>契約予定の住所・号室・専有面積が一致しているか、また1棟一括所有（다가구）か区分所有（다세대・オフィステル）かを確認します。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 甲区（갑구）：真の所有者と差押えの有無</h3>
+          <p>最終所有者が家主の身分証・口座名義と一致しているか確認し、未抹消の<strong>差押え（압류）・仮差押え・競売開始決定・信託（신탁）</strong>があれば契約を見送りましょう。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 乙区（을구）：債権最高額70%ルール</h3>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>安全基準：</strong>（乙区の債権最高額 ＋ 先順位入居者の保証金合計 ＋ 自分の保証金）&le; <strong>物件相場の70%</strong>
+          </div>
+          <p>契約前・残金支払当日の朝・転居翌日の3回確認することで、当日の不正融資トラブルを防げます。</p>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>《不動產登記簿謄本（등기부등본）》</strong>是韓國房屋的產權與負債明細，任何人皆可至大法院網路登記所（<strong>IROS</strong>）付費 700 韓元線上查閱（列印 1,000 韓元）。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 表題部（표제부）：核對地址與門牌</h3>
+          <p>確認道路地址、房號與專用面積相符，並分辨整棟單一屋主（다가구）或分戶產權（다세대／商住大樓）。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 甲區（갑구）：所有權與查封／信託</h3>
+          <p>確認最新屋主與房東證件及收款戶名一致，若見未塗銷之<strong>查封（압류）、假扣押、拍賣決定或信託（신탁）</strong>登記，務必避開。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 乙區（을구）：抵押權 70% 安全線</h3>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>安全公式：</strong>（乙區最高抵押債權額 + 先順位房客押金總和 + 您的押金）&le; <strong>房屋市價 70%</strong>
+          </div>
+          <p>建議於簽約前、匯尾款當日早上及入住登記隔日共查驗三次。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>Sổ đăng ký bất động sản (등기부등본)</strong> là hồ sơ chính thức ghi rõ chủ sở hữu và các khoản nợ thế chấp của ngôi nhà. Bất kỳ ai cũng có thể tra cứu trên cổng Tòa án Tối cao (<strong>IROS</strong>) với 700 KRW (xem) hoặc 1.000 KRW (in).</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Phần Tiêu đề (표제부): Đối chiếu địa chỉ &amp; diện tích</h3>
+          <p>Kiểm tra địa chỉ, số phòng và diện tích khớp với hợp đồng, đồng thời phân biệt nhà một chủ (다가구) hay căn hộ tách sổ riêng (다세대/Officetel).</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Mục Gap-gu (갑구): Quyền sở hữu &amp; Kê biên</h3>
+          <p>Tên chủ sở hữu cuối cùng phải trùng khớp với CMND/tài khoản nhận tiền. Tránh ngay nếu có <strong>kê biên (압류/가압류), quyết định đấu giá hoặc ủy thác (신탁)</strong> chưa xóa.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Mục Eul-gu (을구): Công thức an toàn 70%</h3>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>Ngưỡng an toàn:</strong> (Nợ thế chấp tối đa ở Eul-gu + Tổng tiền cọc phòng khác + Tiền cọc của bạn) &le; <strong>70% giá thị trường</strong>.
+          </div>
+          <p>Nên kiểm tra 3 lần: trước khi ký, sáng ngày thanh toán số dư và ngày hôm sau khi đăng ký cư trú.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>เอกสารทะเบียนอสังหาริมทรัพย์ (등기부등본)</strong> คือทะเบียนประวัติเจ้าของและภาระหนี้สินของอาคาร ทุกคนสามารถเปิดดูบนเว็บไซต์ศาลฎีกาเกาหลี (<strong>IROS</strong>) ได้ในราคา 700 วอน (พิมพ์ 1,000 วอน)</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ส่วนหัว (표제부): ตรวจเลขที่ห้องและพื้นที่ใช้สอย</h3>
+          <p>ตรวจให้ตรงกับสัญญาและดูว่าเป็นตึกเจ้าของคนเดียว (다가구) หรือแยกโฉนดรายห้อง (다세대/ออฟฟิศเทล)</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. ส่วน Gap-gu (갑구): เจ้าของกรรมสิทธิ์และคำสั่งอายัด</h3>
+          <p>ชื่อเจ้าของล่าสุดต้องตรงกับบัตรประชาชนและบัญชีรับโอน หลีกเลี่ยงหากมีรายการ<strong>อายัดทรัพย์ (압류/가압류) คำสั่งขายทอดตลาด หรือทรัสต์ (신탁)</strong></p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ส่วน Eul-gu (을구): สูตรคำนวณความปลอดภัย 70%</h3>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>เกณฑ์ปลอดภัย:</strong> (ยอดจำนองสูงสุดใน Eul-gu + มัดจำผู้เช่าเดิมทั้งหมด + มัดจำของคุณ) &le; <strong>70% ของราคาตลาด</strong>
+          </div>
+          <p>ควรเช็ก 3 ครั้งคือ ก่อนเซ็นสัญญา เช้าวันจ่ายเงินงวดสุดท้าย และวันถัดจากวันแจ้งย้ายที่อยู่</p>
+        </div>
+      `
+    }
+  },
+  {
+    id: "jeonse-deposit-insurance-hug-sgi",
+    category: "safety",
+    tags: ["HUG", "SGI", "Deposit Insurance", "전세보증보험"],
+    readTime: 8,
+    publishDate: "2026-11-30",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Licensed Real Estate & Legal Research"
+    },
+    accentColor: "from-indigo-600 to-cyan-700",
+    title: {
+      en: "Jeonse Deposit Return Insurance (HUG / SGI / HF) Guide for Foreigners",
+      zh: "韩国全租押金返还保险（HUG / SGI / HF）外国人投保条件与办理全流程",
+      ko: "전세보증금반환보증(HUG·SGI·HF) 외국인 가입 조건과 절차 완벽 정리",
+      ja: "外国人向けチョンセ保証金返還保証保険（HUG・SGI・HF）加入条件と手順",
+      "zh-tw": "韓國全租押金返還保險（HUG / SGI / HF）外國人投保條件與申請流程",
+      vi: "Hướng dẫn Bảo hiểm Hoàn trả Tiền cọc (HUG / SGI / HF) cho người nước ngoài",
+      th: "คู่มือประกันคืนเงินมัดจำ Jeonse (HUG / SGI / HF) สำหรับชาวต่างชาติ"
+    },
+    excerpt: {
+      en: "Can foreigners enroll in HUG or SGI Jeonse deposit insurance? Learn the exact eligibility rules, 126% LTV limit, required documents, and timing.",
+      zh: "外国人也能投保全租押金返还保险吗？详解 HUG 与 SGI 的投保条件、126% 房价红线、所需材料及申请截止时间。",
+      ko: "외국인도 전세보증보험(HUG·SGI·HF)에 가입할 수 있을까요? 공시가 126% 기준, 체류자격 요건, 가입 시기와 필수 서류를 정리했습니다.",
+      ja: "外国人もチョンセ保証保険に加入できるのか？HUG・SGIの加入条件、126%基準、必要書類と申請期限をわかりやすく解説。",
+      "zh-tw": "外國人也能投保韓國全租押金返還保險嗎？詳解 HUG 與 SGI 投保條件、126% 房價上限與申請期限。",
+      vi: "Người nước ngoài có mua được bảo hiểm tiền cọc HUG hay SGI không? Xem ngay điều kiện, giới hạn 126% và hồ sơ cần thiết.",
+      th: "ชาวต่างชาติทำประกันคืนเงินมัดจำ HUG หรือ SGI ได้หรือไม่? เช็กเงื่อนไข เกณฑ์ 126% เอกสาร และกำหนดเวลายื่น"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">If you are signing a Jeonse or high-deposit Ban-jeonse lease in South Korea, <strong>Jeonse Deposit Return Insurance (전세보증금반환보증)</strong> is your ultimate safety net. Even if your landlord goes bankrupt or refuses to refund your deposit, the guarantee institution pays you back and recovers the debt from the landlord.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Can Foreigners Enroll in HUG, SGI, or HF?</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HUG (Korea Housing &amp; Urban Guarantee Corp.)</strong>: Available to foreigners who hold an <strong>Alien Registration Card (ARC)</strong> (or Domestic Residence Report card for F-4), have completed residence registration (체류지 변경신고), and hold a Fixed Date stamp.</li>
+            <li><strong>SGI (Seoul Guarantee Insurance)</strong>: Also supports foreign residents with an ARC and often covers higher-value properties where HUG caps out, though premiums are slightly higher.</li>
+            <li><strong>Important Exception</strong>: Foreigners without an ARC (e.g., short-term C-3 visas) or leases on illegal/unregistered buildings cannot enroll.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Key Property Eligibility Rules (The 126% Rule)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>126% Official Value Cap (HUG)</strong>: For villas/officetels, the deposit + senior mortgages generally cannot exceed <strong>126% of the government-assessed housing price (공시가격 × 126%)</strong>.</li>
+            <li><strong>Lease Term &amp; Application Window</strong>: Contract length must be at least 1 year, and you must apply <strong>before half of the lease period has passed</strong>.</li>
+            <li><strong>Clean Registry &amp; Licensed Realtor</strong>: No seizure/auction entries, and the contract must be stamped by a licensed realtor (공인중개사).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Essential Documents &amp; Best Practice</h3>
+          <p>Prepare your ARC, original lease contract with Fixed Date, deposit payment receipts (bank transfer slips), Certificate of Alien Registration (외국인등록사실증명서), and Property Registry. Always insert a special clause stating that <em>if insurance is rejected due to the property or landlord's fault, the contract is void with full deposit refund</em>.</p>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">在韩国签约全租或高额半全租时，<strong>全租押金返还保险（전세보증금반환보증）</strong>是保护大额押金最重要的兜底工具。即便房东破产或恶意拖欠，担保机构也会先行赔付您的押金。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 外国人可以投保 HUG 或 SGI 吗？</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HUG（韩国住宅城市保证公社）</strong>：持有<strong>外国人登录证（ARC）</strong>或 F-4 居所申告证、且已完成滞留地变更申报与确定日期（확정일자）的外籍租客均可申请。</li>
+            <li><strong>SGI（首尔保证保险）</strong>：同样支持持 ARC 的外籍人士，且对高价房产额度更宽松，但保费略高于 HUG。</li>
+            <li><strong>不可投保情况</strong>：无 ARC 的短期签证、违规建筑（위반건축물）或未取得确定日期的合同无法投保。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 核心投保门槛（126% 红线）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HUG 126% 上限</strong>：多世代住宅或商住公寓的“押金 + 先顺位抵押”通常不得超过<strong>政府公示价格的 126%</strong>。</li>
+            <li><strong>申请期限</strong>：租期须满 1 年以上，且必须在<strong>租期过半之前</strong>提交投保申请。</li>
+            <li><strong>需经持牌中介签约</strong>：由个人私下签约而未经持牌不动产中介盖章的合同可能被拒保。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 建议准备的材料与特约技巧</h3>
+          <p>提前备好 ARC、盖有确定日期的合同原件、银行转账凭证、外国人登录事实证明书及登记簿副本。签约时务必加上特约：“若因房屋或房东原因导致无法通过 HUG/SGI 保险审核，合同解除并全额退还押金”。</p>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">전세나 고액 반전세를 계약할 때 보증금을 100%에 가깝게 지키는 가장 확실한 방법은 <strong>전세보증금반환보증(HUG·SGI·HF)</strong>에 가입하는 것입니다. 집주인이 만기 시 보증금을 돌려주지 못하면 보증기관이 세입자에게 먼저 보증금을 지급해 줍니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 외국인도 가입할 수 있을까?</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HUG(주택도시보증공사)</strong>: 외국인등록증(ARC) 또는 외국국적동포 국내거소신고증(F-4 등)을 보유하고, 체류지 변경신고(전입신고 효력)와 확정일자를 갖춘 경우 가입할 수 있습니다.</li>
+            <li><strong>SGI(서울보증보험)</strong>: 역시 ARC 소지 외국인이 가입 가능하며, HUG의 보증 한도를 넘는 고가 주택도 취급하는 대신 보증료율이 다소 높습니다.</li>
+            <li><strong>가입 불가 사례</strong>: 단기 체류(ARC 미보유), 위반건축물, 압류·가압류·신탁(동의 없는 경우) 물건, 공인중개사를 통하지 않은 직거래는 거절될 수 있습니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 꼭 알아야 할 핵심 심사 기준 (126% 룰)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>공시가격 126% 기준(HUG)</strong>: 빌라·오피스텔 등은 선순위 채권과 내 보증금의 합이 <strong>주택 공시가격의 126% 이내</strong>여야 가입이 승인됩니다.</li>
+            <li><strong>가입 기한</strong>: 임대차 계약 기간이 1년 이상이어야 하며, <strong>전체 계약 기간의 절반(1/2)이 지나기 전</strong>에 신청해야 합니다.</li>
+            <li><strong>대항력·우선변제권 필수</strong>: 체류지 등록과 확정일자를 반드시 마쳐야 심사가 진행됩니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 준비 서류 및 안전 특약</h3>
+          <p>외국인등록증, 외국인등록사실증명서, 확정일자가 찍힌 임대차계약서, 보증금 이체확인증(영수증), 등기부등본이 필요합니다. 계약 전에는 반드시 <em>"임대인 또는 목적물 하자로 보증보험 가입이 거절될 경우 계약을 무효로 하고 보증금을 전액 반환한다"</em>는 특약을 넣어두세요.</p>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">チョンセや高額保証金の賃貸を契約する際、最も強力な安全網となるのが<strong>チョンセ保証金返還保証保険（HUG・SGI・HF）</strong>です。万一家主が破産しても保証機関が保証金を立て替えてくれます。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 外国人の加入条件</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HUG・SGIともに対応</strong>：外国人登録証（ARC）を保有し、滞留地変更申告と確定日付を取得した外国人であれば加入可能です。</li>
+            <li><strong>加入できないケース</strong>：ARC未保有、違反建築物、公認仲介士を通さない個人間直取引などは対象外となります。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 審査の重要基準（126%ルールと期限）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>公示価格126%以内（HUG）</strong>：ヴィラやオフィステルでは先順位融資＋保証金が公示価格の126%以内である必要があります。</li>
+            <li><strong>申請期限</strong>：契約期間が1年以上で、<strong>契約期間の半分が経過する前</strong>に申し込む必要があります。</li>
+          </ul>
+          <p>契約時には「物件・貸主側の理由で保険加入が拒否された場合、契約を白紙撤回し全額返金する」という特約を入れておくと安心です。</p>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">簽署全租或高額半全租合約時，<strong>全租押金返還保險（HUG / SGI / HF）</strong>是最重要的安全網，即使房東破產也能由保證機構先行賠付押金。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 外國人投保資格</h3>
+          <p>持有<strong>外國人登錄證（ARC）</strong>並完成滯留地變更申報與確定日期（확정일자）即可向 HUG 或 SGI 申請。未持 ARC、違規建築物或未經持牌房仲簽約之物件通常無法投保。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 審核核心門檻（126% 上限與期限）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>126% 上限（HUG）</strong>：別墅與商住大樓之先順位債權與押金總和不得超過政府公示價格之 126%。</li>
+            <li><strong>申請期限</strong>：租期須達 1 年以上，並於<strong>租期過半前</strong>提出申請。</li>
+          </ul>
+          <p>簽約時務必加註「若因屋況或房東原因遭拒保，合約解除並全額退押金」之特約。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Nếu thuê Jeonse hoặc đặt cọc lớn tại Hàn Quốc, <strong>Bảo hiểm hoàn trả tiền cọc (HUG / SGI / HF)</strong> là lớp bảo vệ tối quan trọng giúp bạn nhận lại tiền từ tổ chức bảo lãnh ngay cả khi chủ nhà vỡ nợ.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Người nước ngoài có tham gia được không?</h3>
+          <p>Có. Người nước ngoài có <strong>thẻ ARC</strong>, đã khai báo cư trú và có dấu Ngày Xác Định (확정일자) đều có thể đăng ký HUG hoặc SGI. Các trường hợp chưa có ARC, nhà xây dựng trái phép hoặc giao dịch trực tiếp không qua môi giới có phép sẽ bị từ chối.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Điều kiện xét duyệt quan trọng (Ngưỡng 126%)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Giới hạn 126% (HUG)</strong>: Tiền cọc + nợ thế chấp không vượt quá 126% giá nhà công bố của chính phủ.</li>
+            <li><strong>Thời hạn đăng ký</strong>: Hợp đồng từ 1 năm trở lên và phải nộp hồ sơ <strong>trước khi hết nửa thời hạn hợp đồng</strong>.</li>
+          </ul>
+          <p>Luôn thêm điều khoản hủy hợp đồng và hoàn 100% cọc nếu bảo hiểm bị từ chối do lỗi từ phía chủ nhà hoặc bất động sản.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">หากทำสัญญา Jeonse หรือวางมัดจำสูง <strong>ประกันคืนเงินมัดจำ (HUG / SGI / HF)</strong> คือเกราะป้องกันสำคัญที่จะช่วยจ่ายเงินมัดจำคืนให้คุณแม้เจ้าของบ้านล้มละลาย</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ชาวต่างชาติสมัครได้หรือไม่?</h3>
+          <p>ได้ หากถือ<strong>บัตร ARC</strong> และแจ้งย้ายที่อยู่พร้อมประทับตราวันที่แน่นอน (확정일자) เรียบร้อยแล้ว ยกเว้นผู้ที่ไม่มีบัตร ARC อาคารผิดกฎหมาย หรือสัญญาที่ทำกันเองโดยไม่ผ่านนายหน้า</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. เงื่อนไขสำคัญ (เกณฑ์ 126% และกำหนดเวลา)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>เพดาน 126% (HUG)</strong>: มัดจำรวมหนี้จำนองต้องไม่เกิน 126% ของราคาประเมินราชการ</li>
+            <li><strong>ระยะเวลาสมัคร</strong>: สัญญาต้องมีอายุอย่างน้อย 1 ปี และต้องยื่นสมัคร<strong>ก่อนผ่านไปครึ่งหนึ่งของระยะเวลาสัญญา</strong></li>
+          </ul>
+          <p>ควรระบุเงื่อนไขพิเศษในสัญญาว่าหากทำประกันไม่ผ่านเพราะเหตุจากตัวบ้านหรือเจ้าของบ้าน ให้ถือว่าสัญญาเป็นโมฆะและคืนมัดจำเต็มจำนวน</p>
+        </div>
+      `
+    }
+  },
+  {
+    id: "lease-termination-implicit-renewal-deposit-return",
+    category: "lease",
+    tags: ["Lease Renewal", "묵시적 갱신", "Deposit Return", "임차권등기명령"],
+    readTime: 8,
+    publishDate: "2026-11-30",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Licensed Real Estate & Legal Research"
+    },
+    accentColor: "from-violet-600 to-purple-800",
+    title: {
+      en: "Ending Your Lease, Implicit Renewal (묵시적 갱신) & Getting Your Deposit Back",
+      zh: "韩国租约到期、默示续约（묵시적 갱신）与退房追回押金全流程",
+      ko: "계약 만료·중도 해지·묵시적 갱신과 보증금 안전하게 돌려받는 법",
+      ja: "契約満了・中途解約・黙示的更新（自動延長）と保証金を確実に回収する方法",
+      "zh-tw": "韓國租約期滿、默示續約（묵시적 갱신）與退租取回押金全攻略",
+      vi: "Chấm dứt hợp đồng, Tự động gia hạn (묵시적 갱신) & Cách lấy lại đủ tiền cọc",
+      th: "การสิ้นสุดสัญญา การต่อสัญญาอัตโนมัติ (묵시적 갱신) และวิธีรับเงินมัดจำคืนอย่างปลอดภัย"
+    },
+    excerpt: {
+      en: "Understand the 2–6 month notice rule, how Implicit Renewal works, breaking a lease early, and what to do if your landlord delays returning your deposit.",
+      zh: "详述到期前 2~6 个月解约通知规则、自动默示续约后的 3 个月退租权，以及房东拖延退押金时的法律应对流程。",
+      ko: "만기 2~6개월 전 통지 기한, 묵시적 갱신 시 3개월 후 해지 효력, 중도 퇴실 시 중개보수 관행, 보증금 미반환 시 임차권등기명령까지 정리했습니다.",
+      ja: "満了2〜6ヶ月前の通知ルール、黙示的更新後の3ヶ月解約権、中途退去時の仲介手数料、返金遅延時の賃借権登記命令を解説。",
+      "zh-tw": "詳解到期前 2～6 個月解約通知、默示續約後的 3 個月退租權，以及房東延遲退押金的法律自保步驟。",
+      vi: "Hiểu rõ quy tắc báo trước 2–6 tháng, quyền hủy sau 3 tháng khi tự động gia hạn và cách xử lý khi chủ nhà chậm trả tiền cọc.",
+      th: "เข้าใจกฎแจ้งล่วงหน้า 2–6 เดือน สิทธิยกเลิกหลังต่อสัญญาอัตโนมัติ และขั้นตอนทางกฎหมายหากเจ้าของบ้านคืนมัดจำล่าช้า"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Knowing how to properly end a Korean lease is just as important as signing one safely. Missing a notice deadline can lock you into another term, while moving out before receiving your deposit can cost you your legal protection.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. The 2-to-6 Month Notice Rule</h3>
+          <p>Under the Housing Lease Protection Act, if you plan to move out when your lease expires, you must notify the landlord <strong>between 6 months and 2 months before the expiration date</strong>. Always send this via SMS or KakaoTalk so there is a timestamped written record—and confirm the landlord read or replied to it.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Implicit Renewal (묵시적 갱신): A Hidden Advantage</h3>
+          <p>If <strong>neither</strong> the landlord nor the tenant gives notice between 6 and 2 months before expiry, the lease automatically renews on the exact same terms for 2 years. Under Implicit Renewal, however, <strong>the tenant can notify the landlord of termination at any time</strong>, and the lease legally ends <strong>3 months after the landlord receives that notice</strong>—with the landlord responsible for finding the next tenant.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Breaking a Fixed-Term Lease Early (중도 해지)</h3>
+          <p>If you must leave before the fixed contract ends (and it is not under Implicit Renewal), the landlord is not obligated to release you early. In Korean practice, landlords usually agree if you <strong>find a replacement tenant</strong> and cover the realtor brokerage fee for the new contract.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. What If the Landlord Delays Your Deposit?</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Never lose Opposing Power</strong>: Do not move your address registration out or return all keys until the deposit is wired back.</li>
+            <li><strong>Leasehold Registration Order (임차권등기명령)</strong>: If you must leave Korea or move to a new home before getting paid, apply to the local district court for an <em>Imchagwon Deunggi Myeongryeong</em>. Once registered on the Property Registry, your Opposing Power and priority remain intact even after you move out.</li>
+            <li><strong>Legal Aid</strong>: Foreign residents can get free or low-cost consultation from the <strong>Korea Legal Aid Corporation (132)</strong> or Seoul Foreign Resident Center.</li>
+          </ul>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">在韩国租房，“安全退租”与“安全签约”同样关键。错过通知期限可能触发自动续约，而在押金到账前贸然迁出住址更会丧失法律优先受偿权。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 到期退租：提前 2~6 个月书面通知</h3>
+          <p>根据《住宅租赁保护法》，如到期不再续租，必须在<strong>合同到期前 6 个月至 2 个月之间</strong>通过短信或 KakaoTalk 书面通知房东，并确保留有房东已读或回复的记录。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 默示续约（묵시적 갱신）后的退租权</h3>
+          <p>若到期前 2 个月双方均未提出解约或变更条件，合同将按原条件自动延续。进入默示续约后，<strong>租客可随时通知解约，自房东收到通知之日起满 3 个月合同即告终止</strong>，房东届时必须退还押金，且不得要求租客承担新租客的中介费。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 固定租期内中途退租（중도 해지）</h3>
+          <p>若在正常合约期未满时提前退房，韩国实务中通常需由租客配合<strong>找到下一任接房租客</strong>，并承担新合同的房屋中介手续费，房东才会同意提前解约退押金。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 房东到期不退押金怎么办？</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>切勿提前迁出地址</strong>：在押金全额到账前，不要把滞留地登记迁走或交还全部钥匙。</li>
+            <li><strong>申请租赁权登记命令（임차권등기명령）</strong>：若因回国或搬家必须离开，务必向法院申请租赁权登记命令，待登记上房产登记簿后再搬走，即可保留押金优先受偿权并索赔延迟利息。</li>
+          </ul>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">한국에서 집을 구할 때만큼이나 중요한 것이 <strong>계약 종료와 보증금 반환 절차</strong>입니다. 해지 통보 시기를 놓치거나 보증금을 받기 전에 성급히 주소를 옮기면 보증금 회수가 어려워질 수 있습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 계약 만료 해지: ‘만기 6개월 ~ 2개월 전’ 통보 필수</h3>
+          <p>주택임대차보호법상 계약 만료 시 퇴거하려면 <strong>계약 종료 6개월 전부터 2개월 전까지</strong> 임대인에게 갱신 거절 의사를 명확히 알려야 합니다. 전화 통화만 하지 말고 반드시 문자·카카오톡으로 남겨 상대방이 확인(답장)한 기록을 보관하세요.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 묵시적 갱신(자동 연장)과 ‘3개월 해지권’</h3>
+          <p>만기 2개월 전까지 임대인과 임차인 모두 아무런 통지를 하지 않으면 기존과 동일한 조건으로 <strong>묵시적 갱신</strong>(2년 연장)이 됩니다. 이때 임차인에게는 유리한 법적 권리가 생기는데, <strong>임차인은 언제든지 계약 해지를 통보할 수 있으며, 임대인이 통지를 받은 날로부터 3개월이 지나면 해지 효력이 발생</strong>해 보증금을 돌려받을 수 있습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 계약 기간 중 중도 해지(조기 퇴실) 관행</h3>
+          <p>묵시적 갱신이 아닌 일반 계약 기간 중에 본인의 사정으로 먼저 나가야 할 때는 임대인의 동의가 필요합니다. 실무상 다음 세입자를 구할 때까지 월세를 부담하거나, 신규 계약에 따른 <strong>중개보수를 임차인이 부담하는 조건</strong>으로 합의 해지하는 것이 일반적입니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 집주인이 보증금을 제때 안 돌려줄 때 대처법</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>절대 먼저 전입(체류지)을 빼지 마세요</strong>: 보증금을 받기 전에 주소를 옮기거나 짐과 열쇠를 모두 넘기면 대항력이 사라집니다.</li>
+            <li><strong>임차권등기명령 신청</strong>: 비자 만료·귀국·이직 등으로 반드시 이사를 가야 한다면 관할 법원에 <strong>임차권등기명령</strong>을 신청해 등기부등본에 등재된 것을 확인한 뒤 퇴거해야 대항력과 우선변제권이 유지됩니다.</li>
+            <li><strong>공식 지원 기관</strong>: 내용증명 발송이나 법적 절차가 막막할 때는 <strong>대한법률구조공단(국번 없이 132)</strong>이나 주택임대차분쟁조정위원회에서 도움을 받을 수 있습니다.</li>
+          </ul>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓国では契約時だけでなく<strong>退去時の通知期限と保証金回収手順</strong>も同じくらい重要です。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 契約満了の2〜6ヶ月前通知ルール</h3>
+          <p>満期で退去する場合は、<strong>終了の6ヶ月前〜2ヶ月前まで</strong>に家主へSMSやカカオトークなど記録が残る形で更新しない旨を通知してください。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 黙示的更新（自動延長）後の「3ヶ月解約権」</h3>
+          <p>満了2ヶ月前までに双方から連絡がなければ同条件で自動延長されます。この状態では<strong>借主はいつでも解約を通知でき、通知到達から3ヶ月後に正式終了</strong>となります。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 中途解約と返金遅延時の対応</h3>
+          <p>契約期間途中で退去する場合は次の入居者を探し、新契約の仲介手数料を負担するのが一般的です。万一返金が遅れる場合は、保証金が戻る前に住所変更をせず、裁判所へ<strong>賃借権登記命令（임차권등기명령）</strong>を申請しましょう。</p>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">在韓國租屋，退租通知與取回押金同樣關鍵。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 到期前 2～6 個月書面通知</h3>
+          <p>不續約須於<strong>到期前 6 個月至 2 個月內</strong>以簡訊或 KakaoTalk 書面通知房東並保留已讀回覆紀錄。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 默示續約（묵시적 갱신）後的 3 個月退租權</h3>
+          <p>若雙方於到期前 2 個月均未通知，租約自動延續。此時<strong>房客可隨時通知解約，自房東收到通知日起滿 3 個月合約即終止</strong>。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 提前解約與押金延遲退還應對</h3>
+          <p>一般合約期內提前解約通常需協助找到新房客並負擔新約仲介費。若房東延遲退押金，收到全額前切勿遷出地址，必要時向法院申請<strong>租賃權登記命令（임차권등기명령）</strong>以保全優先受償權。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Kết thúc hợp đồng đúng luật quan trọng không kém lúc ký hợp đồng thuê nhà tại Hàn Quốc.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Quy tắc báo trước 2 đến 6 tháng</h3>
+          <p>Nếu muốn trả phòng khi hết hạn, bạn phải nhắn tin (SMS/KakaoTalk) cho chủ nhà trong khoảng <strong>6 tháng đến 2 tháng trước ngày hết hạn</strong> để lưu bằng chứng.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Tự động gia hạn (묵시적 갱신) &amp; Quyền báo trước 3 tháng</h3>
+          <p>Nếu cả hai bên không thông báo trước 2 tháng, hợp đồng tự động gia hạn. Khi đó, <strong>người thuê có quyền báo chấm dứt bất kỳ lúc nào và hợp đồng kết thúc sau 3 tháng</strong> kể từ khi chủ nhà nhận thông báo.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Trả phòng sớm &amp; Xử lý khi chủ nhà chậm trả cọc</h3>
+          <p>Nếu chuyển đi trước hạn hợp đồng cố định, thông lệ là bạn tự tìm người thuê thay thế và chịu phí môi giới cho hợp đồng mới. Nếu chủ nhà chậm trả cọc khi hết hạn, tuyệt đối không chuyển đăng ký cư trú ra khỏi nhà trước khi nhận tiền, hoặc nộp đơn xin <strong>Lệnh đăng ký quyền thuê (임차권등기명령)</strong> tại tòa án.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">การแจ้งย้ายออกให้ถูกจังหวะสำคัญพอๆ กับการเซ็นสัญญาอย่างปลอดภัย</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. กฎการแจ้งล่วงหน้า 2–6 เดือน</h3>
+          <p>หากต้องการย้ายออกเมื่อครบสัญญา ต้องแจ้งเจ้าของบ้านเป็นลายลักษณ์อักษร (SMS/KakaoTalk) <strong>ล่วงหน้า 6 เดือนถึง 2 เดือนก่อนหมดสัญญา</strong></p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. การต่อสัญญาอัตโนมัติ (묵시적 갱신)</h3>
+          <p>หากไม่มีฝ่ายใดแจ้งก่อนครบ 2 เดือน สัญญาจะต่ออายุอัตโนมัติ 2 ปี แต่<strong>ผู้เช่าสามารถแจ้งขอยกเลิกเมื่อใดก็ได้ และสัญญาจะสิ้นสุดลงหลังครบ 3 เดือน</strong>นับจากวันที่เจ้าของบ้านได้รับแจ้ง</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. การย้ายออกก่อนกำหนดและกรณีคืนมัดจำล่าช้า</h3>
+          <p>หากออกก่อนหมดสัญญาปกติ มักต้องช่วยหาผู้เช่าใหม่และจ่ายค่านายหน้าแทน ส่วนกรณีเจ้าของบ้านคืนมัดจำล่าช้า ห้ามย้ายทะเบียนที่อยู่ออกก่อนได้รับเงินครบ หรือยื่นขอ<strong>คำสั่งจดทะเบียนสิทธิการเช่า (임차권등기명령)</strong> ต่อศาล</p>
+        </div>
+      `
+    }
+  },
+  {
+    id: "move-in-defect-and-restoration-guide",
+    category: "lease",
+    tags: ["Move-in Checklist", "원상복구", "Repair Responsibility", "Mold"],
+    readTime: 7,
+    publishDate: "2026-11-30",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Licensed Real Estate & Legal Research"
+    },
+    accentColor: "from-orange-500 to-rose-700",
+    title: {
+      en: "Move-In Defect Checklist & Move-Out Repair / Restoration Rules in Korea",
+      zh: "韩国入住验房清单与退租“恢复原状（원상복구）”维修责任划分标准",
+      ko: "입주 당일 하자 체크리스트 & 퇴실 시 원상복구·수리비 분쟁 기준",
+      ja: "入居当日の不具合チェックリスト＆退去時の原状回復・修繕費基準",
+      "zh-tw": "韓國入住驗屋清單與退租「恢復原狀（원상복구）」修繕責任標準",
+      vi: "Danh sách kiểm tra lỗi ngày nhận nhà & Quy tắc bồi thường khi trả phòng",
+      th: "เช็กลิสต์ตรวจสภาพห้องวันย้ายเข้า & เกณฑ์ความรับผิดชอบค่าซ่อมวันย้ายออก"
+    },
+    excerpt: {
+      en: "What should you film on move-in day, and who pays for mold, boilers, wallpaper, or light bulbs? Master Korea's repair and restoration rules.",
+      zh: "入住第一天应该拍哪些地方？发霉、锅炉故障、墙纸变色和灯泡损坏分别由谁出钱？一文看懂韩国租赁维修分担原则。",
+      ko: "입주 첫날 꼭 찍어둘 사진 항목부터 곰팡이·보일러·벽지·소모품 수리비까지, 임대인과 임차인의 법적 책임 구분 기준을 정리했습니다.",
+      ja: "入居初日に撮るべき写真、カビ・ボイラー・壁紙・消耗品の修繕負担区分をわかりやすく整理しました。",
+      "zh-tw": "入住當天必拍哪些細節？發霉、鍋爐、壁紙與燈泡修繕費各自歸誰負擔？一次掌握韓國租屋修繕原則。",
+      vi: "Cần quay chụp những gì ngày dọn vào và ai chịu chi phí sửa nấm mốc, bình nóng lạnh, giấy dán tường hay bóng đèn?",
+      th: "วันย้ายเข้าต้องถ่ายรูปจุดไหนบ้าง และใครรับผิดชอบค่าซ่อมเชื้อรา บอยเลอร์ วอลเปเปอร์ หรือหลอดไฟ"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">One of the most common sources of deposit deductions for foreign tenants is a dispute over "restoration" (원상복구) and appliance repairs. Under Korean Civil Act Article 623, the landlord must maintain the property in a livable condition, while the tenant is only responsible for minor consumables and damage caused by negligence.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Day 1 Move-In Inspection Checklist</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Walls, Windows &amp; Mold</strong>: Check behind curtains, under windowsills, and inside closets for condensation (결로) or mold, plus any nail holes or torn wallpaper.</li>
+            <li><strong>Plumbing &amp; Water Pressure</strong>: Flush the toilet, run hot water in both kitchen and bathroom, and check under the sink for leaks.</li>
+            <li><strong>Built-In Appliances</strong>: Test the boiler/floor heating, air conditioner (cooling &amp; remote), washing machine spin cycle, fridge seal, induction stove, and door lock.</li>
+            <li><strong>Preserve Timestamped Proof</strong>: Send any existing defects via KakaoTalk or SMS to the landlord/agent on Day 1.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Who Pays for Repairs? (Landlord vs. Tenant)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Landlord's Responsibility (임대인 부담)</strong>: Boiler breakdowns, pipe leaks, structural condensation/mold, roof/window leaks, and aging failures of built-in AC, fridge, or washing machine.</li>
+            <li><strong>Tenant's Responsibility (임차인 부담)</strong>: Light bulbs, remote control batteries, shower heads/hoses, clogged drains caused by hair/food, and damage from pets, smoking indoors, or drilling walls without permission.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Normal Wear vs. Restoration at Move-Out</h3>
+          <p>Normal sunlight fading, minor furniture indentations, or slight wallpaper discoloration from everyday living do <strong>not</strong> require the tenant to pay for full re-wallpapering. Also check whether your contract includes a fixed move-out cleaning fee (퇴실 청소비, often 50,000–100,000 KRW) before signing.</p>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">外籍租客在退房时最常遇到的纠纷就是“恢复原状（원상복구）”扣款与家电维修责任归属。依据韩国《民法》第 623 条，房东有义务保持房屋适居状态，租客仅需承担日常易耗品及自身过失造成的损坏。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 入住当天必查验房清单</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>墙面、窗框与霉斑</strong>：检查窗台下方、衣柜内侧和墙角是否有冷凝水（결로）或发霉痕迹、墙纸破损与钉孔。</li>
+            <li><strong>水压与排水</strong>：测试马桶冲水、冷热水切换以及洗手池下方水管是否漏水。</li>
+            <li><strong>内置家电试运行</strong>：测试地暖锅炉、空调制冷与遥控器、洗衣机脱水、冰箱密封条、电磁炉及门锁密码。</li>
+            <li><strong>当日发送留证</strong>：发现原有瑕疵立即拍照，当天通过 KakaoTalk 或短信发给房东/中介留存时间记录。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 维修费用分担原则（房东 vs 租客）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>房东承担</strong>：锅炉故障、水管漏水、建筑结构性结露发霉、门窗渗水，以及内置空调、洗衣机、冰箱的自然老化损坏。</li>
+            <li><strong>租客承担</strong>：灯泡、遥控器电池、花洒软管、因毛发/食物残渣导致的下水道堵塞，以及养宠物、室内吸烟或擅自打孔造成的损坏。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 退房“恢复原状”与自然损耗</h3>
+          <p>正常居住造成的墙纸轻微变色或家具压痕属于自然损耗，房东无权要求租客承担全屋重新贴壁纸的费用。另外，签约前也要留意特约里是否写了固定的退房清洁费（通常 5 万~10 万韩元）。</p>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">퇴거 시 보증금에서 가장 자주 공제 분쟁이 생기는 부분이 바로 <strong>원상복구 범위</strong>와 <strong>수리비 부담 주체</strong>입니다. 대한민국 민법 제623조에 따라 임대인은 목적물을 사용·수익에 필요한 상태로 유지할 의무가 있으며, 임차인은 통상적인 소모품과 본인 과실로 인한 파손만 책임집니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 입주 당일 반드시 점검할 하자 체크리스트</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>벽지·창틀·결로 곰팡이</strong>: 커튼 뒤, 창문 아래 벽면, 붙박이장 안쪽에 결로나 곰팡이 흔적이 있는지, 기존 못 자국·벽지 찢어짐은 없는지 확인합니다.</li>
+            <li><strong>배수 및 수압</strong>: 세면대·싱크대·샤워기 온수 전환과 수압, 싱크대 하부 배수관 누수 여부를 확인합니다.</li>
+            <li><strong>옵션 가전 작동 테스트</strong>: 보일러 난방, 에어컨 냉방 및 리모컨, 세탁기 탈수, 냉장고 냉기, 인덕션, 디지털 도어락 작동 상태를 점검합니다.</li>
+            <li><strong>입주 당일 전송</strong>: 발견한 하자는 사진·영상으로 찍어 <strong>입주 당일</strong> 집주인이나 중개사에게 카카오톡·문자로 보내 날짜 기록을 남겨두세요.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 수리비 부담 기준 (임대인 vs 임차인)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>임대인(집주인) 부담</strong>: 보일러 고장, 배관 누수, 건물 외벽 결로·누수로 인한 곰팡이, 노후로 인한 에어컨·세탁기·냉장고 등 주요 옵션 가전 고장.</li>
+            <li><strong>임차인(세입자) 부담</strong>: 전구·도어락 건전지·리모컨 배터리 등 단순 소모품, 머리카락·음식물로 인한 배수구 막힘, 무단 못 박기·반려동물 훼손·실내 흡연으로 인한 벽지 오염.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 퇴실 시 원상복구 및 청소비 분쟁 예방법</h3>
+          <p>일상생활 중 자연스럽게 발생한 햇빛 바램이나 가구 자국 같은 <strong>통상 손모</strong>에 대해서는 도배비 전액을 물어줄 의무가 없습니다. 또한 일부 원룸·오피스텔은 특약으로 ‘퇴실 청소비(보통 5만~10만 원)’를 정해두는 경우가 많으므로 계약 전 미리 확인하세요.</p>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">退去時の敷金（保証金）トラブルで最も多いのが、<strong>原状回復と修繕費の負担区分</strong>です。韓国民法第623条により、基本的な設備維持は貸主の義務とされています。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 入居当日のチェックリスト</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>壁紙・結露・カビ</strong>：窓際やクローゼット内のカビ、既存の傷を撮影。</li>
+            <li><strong>水回り・家電</strong>：お湯・水圧・排水、ボイラー・エアコン・洗濯機・冷蔵庫の動作を確認し、不具合は当日にカカオトーク等で送って記録を残します。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 修繕費の負担区分（貸主 vs 借主）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>貸主負担</strong>：ボイラー故障、配管水漏れ、建物構造による結露・カビ、備え付け家電の経年故障。</li>
+            <li><strong>借主負担</strong>：電球・電池などの消耗品、排水口詰まり、ペットや喫煙・無断の穴あけによる汚損。</li>
+          </ul>
+          <p>通常の生活による日焼けや摩耗は借主に全額請求できません。契約書の特約に退去清掃費（5万〜10万ウォン程度）の記載があるかも事前確認しましょう。</p>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">退租時最常見的押金爭議就是「恢復原狀（원상복구）」與修繕費分擔。依韓國《民法》第 623 條，房東須維持房屋適居狀態，房客僅負責日常消耗品與人為過失損壞。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 入住當日驗屋清單</h3>
+          <p>檢查窗邊與衣櫃內有無發霉結露、水壓熱水與排水、以及鍋爐冷氣洗衣機運作狀況，發現原有瑕疵當日拍照傳給房東留存時間紀錄。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 修繕費分擔標準</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>房東負擔</strong>：鍋爐故障、管線漏水、建築結構性結露發霉、附設家電老化故障。</li>
+            <li><strong>房客負擔</strong>：燈泡與電池等消耗品、排水孔堵塞、寵物或室內吸菸造成的牆面損壞。</li>
+          </ul>
+          <p>正常居住造成的褪色與磨損無須賠償全屋壁紙費；簽約前也請確認是否有約定退租清潔費（常見 5萬～10萬韓元）。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Tranh chấp phổ biến nhất khi trả phòng là chi phí sửa chữa và "khôi phục nguyên trạng" (원상복구). Theo Điều 623 Bộ luật Dân sự Hàn Quốc, chủ nhà có trách nhiệm duy trì tình trạng ở được của căn nhà, còn người thuê chỉ chịu trách nhiệm với vật tư tiêu hao và hư hỏng do lỗi của mình.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Danh sách kiểm tra ngày dọn vào</h3>
+          <p>Kiểm tra tường/cửa sổ xem có ẩm mốc hay vết xước sẵn, thử nước nóng và độ thoát nước, chạy thử bình nóng lạnh, điều hòa, máy giặt, tủ lạnh rồi gửi ảnh/video qua KakaoTalk cho chủ nhà ngay trong ngày đầu tiên.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Ai trả tiền sửa chữa?</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Chủ nhà chịu</strong>: Hỏng bình nóng lạnh, rò rỉ đường ống, ẩm mốc do kết cấu nhà, và hỏng hóc tự nhiên của thiết bị có sẵn.</li>
+            <li><strong>Người thuê chịu</strong>: Bóng đèn, pin điều khiển, tắc cống do tóc/thức ăn, và hư hỏng do nuôi thú cưng, hút thuốc hoặc tự ý khoan tường.</li>
+          </ul>
+          <p>Hao mòn tự nhiên theo thời gian không bị trừ tiền cọc. Trước khi ký cũng nên kiểm tra xem hợp đồng có ghi phí dọn vệ sinh trả phòng cố định (50.000–100.000 KRW) hay không.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">ข้อพิพาทที่พบบ่อยที่สุดตอนย้ายออกคือเรื่องค่าซ่อมแซมและ "การคืนสภาพเดิม" (원상복구) ตามมาตรา 623 แห่งประมวลกฎหมายแพ่งเกาหลี เจ้าของบ้านมีหน้าที่ดูแลบ้านให้อยู่ในสภาพพร้อมอยู่อาศัย ส่วนผู้เช่ารับผิดชอบเฉพาะวัสดุสิ้นเปลืองและความเสียหายจากความประมาทของตน</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. เช็กลิสต์ตรวจสภาพห้องวันย้ายเข้า</h3>
+          <p>ตรวจคราบราและความชื้นตามขอบหน้าต่าง/ตู้เสื้อผ้า ทดสอบน้ำอุ่นและการระบายน้ำ รวมถึงทดลองเปิดบอยเลอร์ แอร์ เครื่องซักผ้า ตู้เย็น แล้วส่งภาพ/วิดีโอจุดที่ชำรุดอยู่แล้วให้เจ้าของบ้านทาง KakaoTalk ตั้งแต่วันแรก</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. เกณฑ์การแบ่งความรับผิดชอบค่าซ่อม</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>เจ้าของบ้านจ่าย</strong>: บอยเลอร์เสีย ท่อรั่ว เชื้อราจากโครงสร้างอาคาร และเครื่องใช้ไฟฟ้าในห้องที่เสียตามอายุการใช้งาน</li>
+            <li><strong>ผู้เช่าจ่าย</strong>: หลอดไฟ ถ่านรีโมต ท่อตันจากเส้นผม/เศษอาหาร และความเสียหายจากสัตว์เลี้ยง การสูบบุหรี่ในห้อง หรือการเจาะผนังโดยไม่ได้รับอนุญาต</li>
+          </ul>
+          <p>การซีดจางหรือสึกหรอตามปกติไม่สามารถหักจากเงินมัดจำได้ และควรเช็กก่อนเซ็นว่าสัญญามีค่าทำความสะอาดวันย้ายออก (มักอยู่ที่ 50,000–100,000 วอน) หรือไม่</p>
+        </div>
+      `
+    }
+  },
+  {
+    id: "cheonan-asan-regional-housing-guide",
+    category: "finding",
+    tags: ["Cheonan", "Asan", "Regional Korea", "University Housing"],
+    readTime: 8,
+    publishDate: "2026-11-30",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Licensed Real Estate & Regional Settlement Desk"
+    },
+    accentColor: "from-emerald-600 to-teal-800",
+    title: {
+      en: "Renting Outside Seoul: Cheonan, Asan & Regional University City Guide",
+      zh: "首尔以外地区租房指南：天安、牙山及地方大学城居住攻略",
+      ko: "천안·아산 및 수도권 외 대학가 외국인 주거 정착 가이드",
+      ja: "ソウル以外の住まい探し：天安・牙山など地方大学都市ガイド",
+      "zh-tw": "首爾以外地區租屋指南：天安、牙山及地方大學城生活攻略",
+      vi: "Thuê nhà ngoài Seoul: Cẩm nang khu vực Cheonan, Asan & Thành phố đại học",
+      th: "เช่าบ้านนอกโซล: คู่มือที่พักเมืองชอนัน อาซาน และเมืองมหาวิทยาลัยต่างจังหวัด"
+    },
+    excerpt: {
+      en: "How rental prices, deposit structures, transit (Line 1 & KTX), and housing conditions differ in major regional university hubs like Cheonan and Asan.",
+      zh: "对比首尔圈，解析天安、牙山等大学密集城市的租金行情、1号线与 KTX 通勤优势、低押金结构及选房注意事项。",
+      ko: "서울보다 훨씬 합리적인 천안·아산 지역의 보증금·월세 구조, 1호선·KTX 교통, 신축·구옥 원룸 선택 팁까지 현장 경험을 바탕으로 정리했습니다.",
+      ja: "ソウルよりリーズナブルな天安・牙山エリアの保証金・家賃相場、1号線・KTXアクセス、築浅と築古の選び方を解説。",
+      "zh-tw": "解析天安、牙山等大學城與首爾的租金差異、1 號線與 KTX 交通優勢，以及挑選新舊套房的實務重點。",
+      vi: "So sánh giá thuê, mức cọc thấp hơn Seoul, kết nối tàu Line 1 & KTX và kinh nghiệm chọn phòng tại Cheonan, Asan.",
+      th: "เปรียบเทียบค่าเช่า เงินมัดจำที่ถูกกว่าโซล การเดินทางสาย 1 & KTX และเคล็ดลับเลือกหอพักในชอนันและอาซาน"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Not every foreign student or worker in South Korea lives in Seoul. Major regional hubs such as <strong>Cheonan and Asan</strong> in Chungcheongnam-do—home to over a dozen universities (Dankook, Baekseok, Sangmyung, Hoseo, Soonchunhyang, Sun Moon, KoreaTech) and major tech/industrial complexes—offer dramatically lower housing costs while staying connected to Seoul via Subway Line 1 and KTX/SRT.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Deposit &amp; Monthly Rent Structure vs. Seoul</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Much Lower Deposits</strong>: While Seoul studios typically require 5M–10M+ KRW upfront, many university-area studios in Cheonan (Anseo-dong, Dujeong-dong, Shinbu-dong) and Asan (Baebang, Tangjeong, Sinchang) offer contracts with <strong>1M–5M KRW deposits</strong>, and some even offer semester-based payment options.</li>
+            <li><strong>Affordable Monthly Rent</strong>: Typical studios range from <strong>350,000 to 550,000 KRW/month</strong>, often with lower management fees (30,000–50,000 KRW) and larger floor space than similarly priced rooms in Seoul.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Transit &amp; Neighborhood Selection Tips</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Subway Line 1 &amp; KTX/SRT</strong>: Areas near <strong>Dujeong Station, Cheonan Station, Asan Station (Cheonan-Asan KTX), and Baebang Station</strong> allow easy commutes to both local campuses and Seoul (35–40 minutes by KTX, ~1.5–2 hours by Line 1).</li>
+            <li><strong>University Shuttle Routes</strong>: Many campuses in Cheonan and Asan sit slightly outside the train line; check campus shuttle bus stops (e.g., around Cheonan Terminal / Shinbu-dong or Dujeong) before picking a room so you aren't stranded in winter.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Older vs. Newer Buildings &amp; Local Contract Checks</h3>
+          <p>In regional university towns, older studio buildings sometimes use <strong>LPG gas or electric water heaters</strong> instead of city gas (도시가스), which can raise winter heating bills. Always ask whether heating is <em>city gas (도시가스)</em>, check window insulation, and follow the exact same Property Registry (등기부등본) and Fixed Date steps—regional multi-household buildings (다가구주택) carry the same senior-deposit rules as Seoul.</p>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">并非所有在韩留学生和职场人都住在首尔。以忠清南道<strong>天安市和牙山市</strong>为代表的地方大学与产业枢纽（聚集了檀国大学、白石大学、祥明大学、湖西大学、顺天乡大学、鲜文大学、韩国技术教育大学等十余所高校），不仅租房成本远低于首尔，还通过地铁 1 号线和 KTX/SRT 与首都圈紧密相连。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 押金与月租结构（对比首尔）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>押金门槛低</strong>：首尔单间动辄需要 500 万~1,000 万韩元押金，而天安（安栖洞、斗井洞、新部洞）及牙山（排芳、汤井、新昌）大学城周边大量房源仅需 <strong>100 万~500 万韩元押金</strong>，部分学生房还支持按学期或半年签约。</li>
+            <li><strong>性价比高</strong>：普通单间月租普遍在 <strong>35 万~55 万韩元</strong>左右，面积比首尔同价位房间更宽敞，管理费也多在 3 万~5 万韩元。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 交通与选址实用建议</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>地铁 1 号线与 KTX/SRT</strong>：选择<strong>斗井站、天安站、牙山站（天安牙山 KTX）或排芳站</strong>周边，既方便通勤，去首尔也仅需 KTX 35~40 分钟（1 号线约 1.5~2 小时）。</li>
+            <li><strong>先看校车路线</strong>：部分地方大学校区离地铁站有一定距离，选房前务必先查清学校通勤班车站点（如天安综合客运站/新部洞、斗井站周边），避免冬天等车不便。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 地方城市看房特别提醒</h3>
+          <p>部分地方老旧单间楼可能使用<strong>桶装液化气（LPG）或电热水器</strong>而非城市燃气（도시가스），冬季取暖费会明显更高。看房时务必确认是否为城市燃气、检查窗户密封保温性，并同样严格执行登记簿核查与确定日期手续。</p>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">한국에 거주하는 모든 외국인이 서울에만 사는 것은 아닙니다. 특히 단국대·백석대·상명대·호서대·순천향대·선문대·한국기술교육대 등 10여 개 대학과 산업단지가 밀집한 <strong>충남 천안·아산 지역</strong>은 서울보다 훨씬 부담 없는 주거비로 정착할 수 있으면서도 수도권 전철 1호선과 KTX·SRT로 서울 접근성까지 갖춘 대표적인 지역 거점입니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 서울 대비 보증금·월세 구조의 차이</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>낮은 초기 보증금</strong>: 서울 원룸은 보증금 500만~1,000만 원 이상이 기본이지만, 천안(안서동·두정동·신부동)이나 아산(배방·탕정·신창) 대학가 원룸은 <strong>보증금 100만~500만 원</strong> 매물이 매우 많으며, 학교 인근은 학기·연 단위로 유연하게 계약하는 곳도 있습니다.</li>
+            <li><strong>합리적인 월세와 넓은 면적</strong>: 월세는 보통 <strong>35만~55만 원 선</strong>(관리비 3만~5만 원)으로 서울 대비 훨씬 넓고 쾌적한 신축급 원룸을 구하기 쉽습니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 교통과 생활권 선택 팁 (전철 1호선 &amp; KTX)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>역세권 중심 선택</strong>: <strong>두정역, 천안역, 아산역(KTX 천안아산역), 배방역</strong> 인근은 생활 편의시설(대형마트·병원·식당)이 밀집해 있고, KTX 이용 시 서울(서울역·수서역)까지 35~40분대, 1호선 전철로도 수도권 이동이 가능합니다.</li>
+            <li><strong>학교 셔틀·시내버스 동선 확인</strong>: 대학 캠퍼스가 역에서 떨어진 경우가 많으므로, 천안종합터미널(신부동)이나 두정역 등 <strong>학교 셔틀버스 정류장</strong> 도보 거리를 기준으로 방을 고르는 것이 편리합니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 지방 대학가 원룸 계약 시 꼭 확인할 점</h3>
+          <p>지방 구옥 원룸 중에는 도시가스(도시가스 난방)가 아닌 <strong>LPG 가스나 심야전기·전기온수기</strong>를 쓰는 건물이 간혹 있어 겨울 난방비 차이가 큽니다. 반드시 <strong>도시가스(개별난방) 여부</strong>와 이중창 단열 상태를 확인하세요. 또한 지방 다가구주택 역시 서울과 똑같이 등기부등본(근저당+선순위 보증금) 확인과 체류지 변경신고·확정일자 절차를 반드시 거쳐야 합니다.</p>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓国の外国人留学生や駐在員はソウルだけでなく、地方の大学都市にも多く暮らしています。特に檀国大・白石大・祥明大・湖西大・順天郷大・鮮文大などが集まる<strong>忠清南道・天安（チョナン）および牙山（アサン）エリア</strong>は、ソウルより大幅に低い住居費で暮らせるのが魅力です。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 保証金・家賃相場（ソウルとの比較）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>低い保証金</strong>：天安（安棲洞・斗井洞・新部洞）や牙山（排芳・湯井・新昌）では<strong>保証金100万〜500万ウォン</strong>の物件が豊富です。</li>
+            <li><strong>家賃目安</strong>：月額<strong>35万〜55万ウォン前後</strong>でソウルより広い築浅ワンルームが見つかりやすく、管理費も3万〜5万ウォン台が主流です。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 交通・エリア選びのコツ</h3>
+          <p>地下鉄1号線（斗井駅・天安駅・牙山駅・排芳駅）やKTX天安牙山駅を使えばソウルへも35〜40分でアクセス可能です。キャンパスが駅から離れている場合は、必ず大学のシャトルバス乗り場周辺を基準に探しましょう。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 地方物件ならではのチェック点</h3>
+          <p>一部の築古物件では都市ガスではなく<strong>LPGガスや電気温水器</strong>の場合があり冬場の光熱費が高くなります。必ず都市ガスか確認し、登記簿謄本と確定日付の手続きもソウル同様に実施してください。</p>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">並非所有在韓留學生都住在首爾。以忠清南道<strong>天安市與牙山市</strong>為例（聚集檀國、白石、祥明、湖西、順天鄉、鮮文等十餘所大學），不僅租金遠低於首爾，還能搭乘地鐵 1 號線與 KTX/SRT 快速往返首都圈。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 押金與月租優勢</h3>
+          <p>天安（安棲洞、斗井洞、新部洞）與牙山（排芳、湯井、新昌）周邊多數套房僅需 <strong>100萬～500萬韓元押金</strong>、月租約 <strong>35萬～55萬韓元</strong>，空間比首爾同價位寬敞許多。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 交通與選房提醒</h3>
+          <p>建議優先考慮 1 號線車站（斗井站、天安站、牙山站、排芳站）或學校接駁車停靠點附近。看房時注意確認是否使用<strong>城市瓦斯（도시가스）</strong>而非桶裝瓦斯，並同樣落實登記簿查驗與確定日期手續。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Không phải mọi du học sinh và người lao động nước ngoài tại Hàn Quốc đều sống ở Seoul. Khu vực <strong>Cheonan và Asan</strong> (tỉnh Chungcheongnam-do) tập trung hơn chục trường đại học lớn và khu công nghệ, mang lại chi phí thuê nhà rẻ hơn đáng kể mà vẫn kết nối thuận tiện với Seoul qua tàu điện ngầm Line 1 và KTX/SRT.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Tiền cọc &amp; Tiền thuê rẻ hơn nhiều so với Seoul</h3>
+          <p>Nhiều phòng studio quanh khu đại học ở Cheonan (Anseo-dong, Dujeong-dong, Shinbu-dong) và Asan (Baebang, Tangjeong, Sinchang) chỉ yêu cầu <strong>tiền cọc 1–5 triệu KRW</strong> với giá thuê <strong>350.000–550.000 KRW/tháng</strong> và diện tích rộng rãi hơn.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Lưu ý giao thông &amp; tiện ích địa phương</h3>
+          <p>Nên chọn phòng gần ga Line 1 (Dujeong, Cheonan, Asan, Baebang) hoặc gần trạm xe buýt đưa đón của trường. Khi xem phòng ở các tòa nhà cũ, nhớ hỏi rõ có dùng <strong>gas thành phố (도시가스)</strong> thay vì bình gas LPG hay bình nước nóng điện tốn tiền mùa đông không, và vẫn kiểm tra Sổ đăng ký (등기부등본) cùng dấu Ngày Xác Định đầy đủ.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">นักศึกษาและชาวต่างชาติในเกาหลีจำนวนมากอาศัยอยู่นอกกรุงโซล โดยเฉพาะเมือง<strong>ชอนันและอาซาน (Cheonan &amp; Asan)</strong> ซึ่งมีมหาวิทยาลัยมากกว่า 10 แห่งและนิคมอุตสาหกรรมขนาดใหญ่ ค่าเช่าถูกกว่าโซลมากแต่ยังเดินทางเข้าโซลได้สะดวกด้วยรถไฟสาย 1 และ KTX/SRT</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. โครงสร้างเงินมัดจำและค่าเช่าที่ประหยัดกว่าโซล</h3>
+          <p>ห้องสตูดิโอรอบมหาวิทยาลัยในชอนัน (อันซอดง ทูจองดง ชินบูดง) และอาซาน (แพบัง ทังจอง ชินชัง) ส่วนใหญ่วาง<strong>มัดจำเพียง 1–5 ล้านวอน</strong> ค่าเช่าประมาณ <strong>350,000–550,000 วอน/เดือน</strong> และได้ห้องที่กว้างกว่าในงบเท่ากัน</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. เคล็ดลับการเลือกทำเลและตรวจห้อง</h3>
+          <p>ควรเลือกใกล้สถานีรถไฟสาย 1 (Dujeong, Cheonan, Asan, Baebang) หรือจุดจอดรถรับส่งของมหาวิทยาลัย ตรวจสอบว่าห้องใช้<strong>แก๊สเมือง (도시가스)</strong> ไม่ใช่แก๊สถัง LPG ที่ค่าใช้จ่ายหน้าหนาวสูง และอย่าลืมตรวจโฉนดกับทำเรื่องวันที่แน่นอนเช่นเดียวกับในโซล</p>
+        </div>
+      `
+    }
+  },
+  {
+    id: "goshiwon-sharehouse-short-term-comparison",
+    category: "finding",
+    tags: ["Goshiwon", "Sharehouse", "Short-Term", "Exchange Student"],
+    readTime: 7,
+    publishDate: "2026-11-30",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Licensed Real Estate & Legal Research"
+    },
+    accentColor: "from-amber-500 to-orange-700",
+    title: {
+      en: "Goshiwon, Sharehouse & Short-Term Rentals vs. One-Room: What Should You Pick?",
+      zh: "韩国考试院（Goshiwon）、合租屋（Sharehouse）与短租 vs 普通单间全对比",
+      ko: "고시원·쉐어하우스·단기임대 vs 일반 원룸 계약 비교 가이드",
+      ja: "コシウォン・シェアハウス・短期賃貸 vs 一般ワンルーム徹底比較",
+      "zh-tw": "韓國考試院（Goshiwon）、合租屋（Sharehouse）與短租 vs 一般套房比較",
+      vi: "So sánh Goshiwon, Sharehouse, Thuê ngắn hạn và One-Room tại Hàn Quốc",
+      th: "เปรียบเทียบ โคชีวอน แชร์เฮาส์ เช่าระยะสั้น vs ห้อง One-Room เลือกแบบไหนดี?"
+    },
+    excerpt: {
+      en: "Staying only 1 semester or arriving without a deposit? Compare Goshiwon, Sharehouses, short-term 3-month leases, and standard 1-year One-Rooms.",
+      zh: "只待一个学期或暂时没有大笔押金？全面对比考试院、合租公寓、三个月短租与一年期正规单间的优缺点与法律保障差异。",
+      ko: "1학기 교환학생·어학당 단기 체류자를 위해 고시원, 쉐어하우스, 무보증 단기임대, 일반 원룸의 보증금·임대차보호법 적용 차이를 비교했습니다.",
+      ja: "1学期の交換留学や保証金なしの短期滞在向けに、コシウォン・シェアハウス・短期賃貸・一般ワンルームのメリットと法的保護を比較。",
+      "zh-tw": "只待一學期或暫無大筆押金？完整比較考試院、合租屋、短租套房與一年期一般套房的費用與法律保障。",
+      vi: "So sánh chi phí, tiền cọc và quyền lợi pháp lý giữa Goshiwon, Sharehouse, thuê ngắn hạn và One-Room 1 năm cho sinh viên trao đổi.",
+      th: "เปรียบเทียบค่าใช้จ่าย เงินมัดจำ และความคุ้มครองทางกฎหมายระหว่างโคชีวอน แชร์เฮาส์ เช่าระยะสั้น และ One-Room"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">If you are arriving in Korea for a 1-semester exchange program, language school (어학당), or a short internship, signing a standard 1- or 2-year One-Room lease with a 5M–10M KRW deposit may not fit your timeline. Here is how your four main options compare.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Goshiwon / Goshitel (고시원 / 고시텔)</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>Cost &amp; Deposit:</strong> 0–300,000 KRW deposit / 350,000–650,000 KRW per month (utilities, Wi-Fi, rice, and kimchi often included).</li>
+            <li><strong>Pros &amp; Cons:</strong> Month-to-month flexibility and zero realtor fee. However, rooms are tiny (5–8㎡), walls are thin, and windows may face an inner corridor. Always check whether the goshiwon issues a <strong>Proof of Residence (거주숙소 확인서)</strong> if you need it for your ARC.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Sharehouse (쉐어하우스)</h3>
+          <p>You rent a private or shared bedroom inside a larger apartment or house and share the kitchen and living room. Deposits are usually 1–2 months' rent (500k–1.5M KRW) with 3- to 6-month minimum stays. Great for making friends and avoiding utility setup, though house rules (guests, cleaning) apply.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Short-Term No-Deposit Rentals (무보증 단기임대 / 삼삼엠투)</h3>
+          <p>Available for 1–6 months with a small deposit (1M–2M KRW). Monthly rent is 15%–30% higher than a 1-year lease, and you should verify whether <strong>address registration (전입신고)</strong> is permitted—note that under the Housing Lease Protection Act, purely temporary stays for short-term accommodation are excluded from statutory lease protection.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Standard 1-Year One-Room Lease</h3>
+          <p>Lowest monthly cost and full legal protection (Opposing Power + Fixed Date), making it the best choice if you are staying 10–12 months or longer.</p>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">如果您只来韩国交换一学期、读语学堂或短期实习，签 1 年期且需要大额押金的普通单间并不划算。以下是四种主流住宿选择的实战对比。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 考试院（고시원 / 고시텔）</h3>
+          <p>押金 0~30 万韩元、月租约 35 万~65 万韩元（通常全包水电网及米饭泡菜），可按月起租且免中介费。缺点是面积极小（5~8㎡）且隔音一般。需要办理 ARC 时，入住前务必确认老板是否提供<strong>居住确认书</strong>。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 合租屋（쉐어하우스 / Sharehouse）</h3>
+          <p>独立卧室 + 共享客厅与厨房，押金通常仅 1~2 个月房租，支持 3~6 个月短租，省去自己开水电网的麻烦，适合喜欢社交的留学生。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 短期免押金套房（단기임대）</h3>
+          <p>可按 1~6 个月短租，押金约 100 万~200 万韩元，但月租比年租贵 15%~30%。需注意确认是否允许办理地址登记，且纯短期临时住宿通常不适用《住宅租赁保护法》的 2 年保障期。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 1 年期正规单间（원룸）</h3>
+          <p>居住满 10~12 个月以上最省钱且法律保障最完整（具备对抗力与确定日期）。</p>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">어학당이나 1학기 교환학생, 단기 인턴십으로 한국에 체류하는 경우 보증금 500만~1,000만 원에 1~2년 약정인 일반 원룸을 계약하기가 부담스럽습니다. 체류 기간과 예산에 따른 4가지 주거 형태를 비교해 드립니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 고시원 / 고시텔 (초단기·무보증)</h3>
+          <ul class="list-disc pl-6 space-y-1 text-slate-600">
+            <li><strong>비용:</strong> 보증금 0~30만 원 / 월 35만~65만 원 (전기·수도·인터넷 포함, 중개보수 없음).</li>
+            <li><strong>장단점:</strong> 1개월 단위로 자유롭게 입·퇴실할 수 있지만 방이 매우 좁고(5~8㎡) 방음이 약합니다. 외국인등록증(ARC) 발급이 필요하다면 계약 전 <strong>고시원 입실확인서·사업자등록증 등 체류지 서류 발급 가능 여부</strong>를 꼭 확인하세요.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 쉐어하우스 (Sharehouse)</h3>
+          <p>아파트나 빌라의 개인 방을 쓰면서 거실·주방·화장실을 공유하는 방식입니다. 보증금이 월세 1~2개월 치(50만~150만 원)로 낮고 3~6개월 단위 계약이 가능하며 공과금 정산이 간편합니다. 다만 공동생활 규칙(청소·외부인 출입)을 지켜야 합니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 무보증 단기임대 (1~6개월 원룸)</h3>
+          <p>보증금 100만~200만 원(예치금)으로 1~6개월간 원룸을 빌릴 수 있지만, 1년 계약 대비 월세가 15~30% 비싸고 관리비·퇴실 청소비가 별도인 경우가 많습니다. 또한 주택임대차보호법상 ‘일시 사용을 위한 임대차’로 분류되면 대항력이나 계약갱신청구권 보호를 받지 못하므로, <strong>체류지 등록 가능 여부</strong>를 사전에 확인해야 합니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 일반 1년 원룸 계약</h3>
+          <p>10~12개월 이상 머문다면 월세 단가가 가장 저렴하고 주택임대차보호법의 보호(대항력·우선변제권)를 온전히 받을 수 있는 일반 원룸 계약이 가장 유리합니다.</p>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">1学期の交換留学や語学堂など短期滞在の場合、1年契約のワンルームはハードルが高いことがあります。代表的な4つの選択肢を比較します。</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>コシウォン / コシテル</strong>：保証金0〜30万ウォン、月35万〜65万ウォン（光熱費・ネット込み）。1ヶ月単位で借りられますが部屋が狭く防音は弱め。ARC用の居住証明が出せるか事前確認が必要です。</li>
+            <li><strong>シェアハウス</strong>：保証金が家賃1〜2ヶ月分と安く3〜6ヶ月契約も可能。光熱費手続きの手間がありません。</li>
+            <li><strong>短期賃貸（1〜6ヶ月）</strong>：敷金100万〜200万ウォンで借りられますが家賃は15〜30%割高。一時使用の賃貸は住宅賃貸借保護法の対象外になる点に注意が必要です。</li>
+            <li><strong>一般ワンルーム（1年契約）</strong>：10ヶ月以上の滞在なら月額が最も安く法的保護も万全です。</li>
+          </ul>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">若僅來韓交換一學期或讀語學堂，可依預算與停留長度比較以下四種住宿：</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>考試院（고시원）</strong>：押金 0～30 萬韓元、月租 35萬～65萬韓元（含水電網），可月租免仲介費，但空間小；申辦 ARC 須先確認能否開立居住證明。</li>
+            <li><strong>合租屋（쉐어하우스）</strong>：押金僅 1～2 個月租金，支援 3～6 個月短租，省去自行申辦水電的麻煩。</li>
+            <li><strong>短期套房（단기임대）</strong>：可租 1～6 個月，但月租比年租貴 15%～30%，且短期臨時住宿通常不適用 2 年租賃保護期。</li>
+            <li><strong>一般 1 年套房（원룸）</strong>：停留滿 10～12 個月以上最划算且法律保障最完整。</li>
+          </ul>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Nếu bạn chỉ ở Hàn Quốc 1 học kỳ hoặc học tiếng ngắn hạn, hãy so sánh 4 lựa chọn sau trước khi quyết định:</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Goshiwon / Goshitel</strong>: Cọc 0–300.000 KRW, thuê 350.000–650.000 KRW/tháng (đã gồm điện nước, Wi-Fi), ở theo tháng nhưng phòng rất nhỏ. Nhớ hỏi trước xem chủ có cấp giấy xác nhận cư trú làm thẻ ARC không.</li>
+            <li><strong>Sharehouse</strong>: Cọc bằng 1–2 tháng tiền nhà, hỗ trợ hợp đồng 3–6 tháng, tiện làm quen bạn mới.</li>
+            <li><strong>Thuê ngắn hạn (1–6 tháng)</strong>: Cọc thấp (1–2 triệu KRW) nhưng giá thuê cao hơn 15%–30% và hợp đồng tạm thời không được hưởng đầy đủ bảo vệ theo Luật Thuê nhà.</li>
+            <li><strong>One-Room 1 năm</strong>: Rẻ nhất và được pháp luật bảo vệ đầy đủ nếu ở từ 10–12 tháng trở lên.</li>
+          </ul>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">หากมาเรียนแลกเปลี่ยน 1 เทอมหรือเรียนภาษาช่วงสั้นๆ ลองเปรียบเทียบ 4 ตัวเลือกนี้ก่อนตัดสินใจ:</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>โคชีวอน (Goshiwon)</strong>: มัดจำ 0–300,000 วอน ค่าเช่า 350,000–650,000 วอน/เดือน (รวมน้ำไฟเน็ต) เช่ารายเดือนได้แต่ห้องเล็ก ต้องถามก่อนว่าออกเอกสารยืนยันที่อยู่ทำ ARC ได้หรือไม่</li>
+            <li><strong>แชร์เฮาส์ (Sharehouse)</strong>: มัดจำเท่ากับค่าเช่า 1–2 เดือน ทำสัญญา 3–6 เดือนได้ ไม่ต้องจัดการบิลเอง</li>
+            <li><strong>เช่าระยะสั้น (1–6 เดือน)</strong>: มัดจำน้อย (1–2 ล้านวอน) แต่ค่าเช่าแพงกว่าแบบปี 15%–30% และมักไม่ได้รับความคุ้มครองตามกฎหมายเช่าระยะยาว</li>
+            <li><strong>One-Room สัญญา 1 ปี</strong>: คุ้มค่าที่สุดและได้รับความคุ้มครองตามกฎหมายเต็มรูปแบบหากอยู่ 10–12 เดือนขึ้นไป</li>
+          </ul>
+        </div>
+      `
+    }
+  },
+  {
+    id: "wolse-tax-credit-and-cash-receipt-guide",
+    category: "living",
+    tags: ["월세 세액공제", "현금영수증", "Year-end Tax", "Hometax"],
+    readTime: 7,
+    publishDate: "2026-11-30",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Licensed Real Estate & Legal Research"
+    },
+    accentColor: "from-teal-600 to-blue-700",
+    title: {
+      en: "Monthly Rent Cash Receipts & Year-End Tax Credit Guide for Foreign Workers",
+      zh: "韩国外籍上班族省税指南：月租现金收据（현금영수증）与年终结算税额抵扣",
+      ko: "외국인 월세 현금영수증 발급 & 연말정산 월세 세액공제 가이드",
+      ja: "外国人会社員向け：月払い家賃（ウォルセ）の現金領収書・年末調整税額控除ガイド",
+      "zh-tw": "韓國外籍上班族節稅指南：月租現金收據（현금영수증）與年底報稅抵扣",
+      vi: "Hướng dẫn xuất hóa đơn tiền thuê nhà & Khấu trừ thuế cuối năm cho người lao động",
+      th: "คู่มือขอใบเสร็จเงินสดค่าเช่ารายเดือน & ลดหย่อนภาษีปลายปีสำหรับพนักงานต่างชาติ"
+    },
+    excerpt: {
+      en: "Working in Korea and paying Wolse? Learn whether foreigners can claim the 15%–17% Monthly Rent Tax Credit or claim Cash Receipt income deductions on Hometax.",
+      zh: "在韩国工作的外国职场人交月租也能退税！详解外国人申请月租税额抵扣（15%~17%）及现金收据所得扣除的条件与 Hometax 申请流程。",
+      ko: "한국에서 근로소득이 있는 외국인 직장인이 월세를 내고 있다면? 월세 세액공제(15~17%) 적용 요건과 홈택스 현금영수증 신청 방법을 정리했습니다.",
+      ja: "韓国で給与所得のある外国人も対象！ウォルセの現金領収書所得控除と年末調整の税額控除（15〜17%）の条件・申請方法を解説。",
+      "zh-tw": "在韓工作的受薪外國人也能節稅！詳解月租稅額抵扣（15%～17%）與現金收據所得扣除的資格及 Hometax 申請步驟。",
+      vi: "Người nước ngoài đi làm tại Hàn Quốc trả tiền thuê Wolse có được giảm thuế cuối năm không? Xem ngay điều kiện khấu trừ 15%–17% và cách đăng ký Hometax.",
+      th: "ทำงานในเกาหลีและจ่ายค่าเช่า Wolse ขอคืนภาษีปลายปีได้ไหม? เช็กเงื่อนไขลดหย่อน 15%–17% และวิธีขอใบเสร็จเงินสดบน Hometax"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">If you earn salary income in South Korea and pay monthly rent (Wolse), you may be leaving hundreds of thousands of KRW on the table during Year-End Tax Settlement (연말정산). Foreign residents who meet the legal requirements can claim either the <strong>Monthly Rent Tax Credit (월세 세액공제)</strong> or a <strong>Cash Receipt Income Deduction (현금영수증 소득공제)</strong>—without needing the landlord's permission.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Monthly Rent Tax Credit (월세 세액공제): 15% to 17% Back</h3>
+          <p>Foreigners who have registered as residents/ARC holders and meet the household requirements under the Restriction of Special Taxation Act can claim a direct tax credit of <strong>15% (or 17% if total annual salary &le; 55M KRW)</strong> on annual rent up to 10,000,000 KRW:</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Income &amp; Housing Limits</strong>: Total annual salary (총급여) of <strong>80,000,000 KRW or less</strong>, no home ownership in Korea, and the unit must be &le; 85㎡ (or official assessed value &le; 400M KRW).</li>
+            <li><strong>Address Match Required</strong>: The address on your ARC (체류지 등록) must match the address on the lease contract, and the lease must be in your (or your spouse's) name.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. What If Your Salary Exceeds 80M KRW? Use Cash Receipts!</h3>
+          <p>Even if you do not qualify for the Monthly Rent Tax Credit (e.g., income above 80M KRW or not registered at that address), you can still apply for <strong>Housing Rent Cash Receipts (주택임차료 현금영수증)</strong> on the National Tax Service <strong>Hometax</strong> portal to receive an income deduction (소득공제).</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. How to Apply Without Landlord Consent</h3>
+          <p>You do <strong>not</strong> need the landlord's approval to register monthly rent cash receipts or claim the tax credit. Simply prepare your signed lease contract and bank transfer receipts showing monthly payments to the landlord's account, then submit them via <strong>Hometax (홈택스 → 상담/제보 → 현금영수증 민원신고 → 주택임차료)</strong> or hand the documents to your company's HR/payroll team during Year-End Tax Settlement (January–February). Claims can even be filed retroactively for up to 3–5 years.</p>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">如果您在韩国有合法工资收入且正在租住月租房（월세），每年 1~2 月的“年末结算（연말정산）”千万别错过退税机会！符合条件的外籍职场人可申请<strong>月租税额抵扣（월세 세액공제）</strong>或<strong>现金收据所得扣除</strong>，且无需房东同意。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 月租税额抵扣（15%~17% 直接退税）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>收入与房产条件</strong>：年薪总收入（총급여）在 <strong>8,000 万韩元以下</strong>的无房劳动者；所租房屋面积不超过 85㎡（或基准市价 4 亿韩元以下）。</li>
+            <li><strong>抵扣比例与上限</strong>：年租金 1,000 万韩元以内，可按 <strong>15%</strong>（年薪 5,500 万韩元以下按 <strong>17%</strong>）直接抵扣应纳税额。</li>
+            <li><strong>前提要求</strong>：外籍人士须持有外国人登录证（ARC）并已将滞留地登记到该租房地址，且租房合同本人（或配偶）名义签署。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 不符合税额抵扣怎么办？申请“月租现金收据”</h3>
+          <p>如果年薪超过 8,000 万韩元或未能将地址登记到该房屋，也可登录韩国国税厅 <strong>Hometax（홈택스）</strong> 申报<strong>住宅租赁费现金收据（주택임차료 현금영수증）</strong>，享受所得税扣除优惠（二者不可重复，择优适用）。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 无需房东同意即可自行申报</h3>
+          <p>只需准备好<strong>租赁合同</strong>与<strong>每月向房东账户转账的银行流水凭证</strong>，即可通过 Hometax 菜单（상담/제보 → 현금영수증 민원신고 → 주택임차료）在线登记，或在年末结算时直接提交给公司人事财务部门。</p>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">한국에서 근로소득이 있는 외국인 직장인이 월세를 내고 있다면 매년 1~2월 연말정산에서 큰 절세 혜택을 받을 수 있습니다. 요건을 충족하면 집주인의 동의 없이도 <strong>월세 세액공제</strong> 또는 <strong>현금영수증 소득공제</strong>를 신청할 수 있습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 월세 세액공제 (연간 월세의 15% ~ 17% 세금 환급)</h3>
+          <p>조세특례제한법에 따라 일정 요건을 갖춘 외국인 거주자(외국인등록증 소지·체류지 등록 완료)도 내국인과 동일하게 월세 세액공제를 받을 수 있습니다.</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>소득 및 주택 요건:</strong> 총급여 <strong>8,000만 원 이하</strong> 무주택 근로자(종합소득금액 7,000만 원 이하), 국민주택규모(85㎡ 이하) 또는 기준시가 4억 원 이하 주택(주거용 오피스텔·고시원 포함).</li>
+            <li><strong>공제 한도 및 공제율:</strong> 연간 월세 납입액 <strong>1,000만 원 한도</strong> 내에서 <strong>15%</strong>(총급여 5,500만 원 이하인 경우 <strong>17%</strong>)를 세액에서 직접 공제합니다.</li>
+            <li><strong>주소 일치 필수:</strong> 임대차계약서상 주소와 외국인등록증상 체류지가 반드시 일치해야 합니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 세액공제 요건에 안 맞을 땐 ‘월세 현금영수증 소득공제’</h3>
+          <p>총급여가 8,000만 원을 초과하거나 전입(체류지 등록) 요건을 못 맞춘 경우에도, 국세청 <strong>홈택스(Hometax)</strong>에서 <strong>주택임차료 현금영수증</strong>을 신청하면 신용카드 등 사용금액 소득공제 혜택을 받을 수 있습니다(월세 세액공제와 중복 적용은 불가).</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 집주인 동의 없이 신청하는 방법</h3>
+          <p>월세 현금영수증과 세액공제는 임대인의 동의나 협조가 필요하지 않습니다. <strong>임대차계약서 사본</strong>과 <strong>계좌이체 내역(월세 납입 증빙)</strong>만 준비해 <strong>홈택스(상담/제보 → 현금영수증 민원신고 → 주택임차료)</strong>에 등록하거나 연말정산 시 회사 인사팀에 제출하면 되며, 놓친 연도분도 경정청구를 통해 소급 환급이 가능합니다.</p>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓国で給与所得を得ている外国人会社員がウォルセ（月払い家賃）を支払っている場合、1〜2月の年末調整で<strong>月税税額控除（15〜17%）</strong>または<strong>現金領収書所得控除</strong>を受けられます。家主の同意は不要です。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 月税税額控除の主な条件</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li>総給与<strong>8,000万ウォン以下</strong>の無住宅労働者（85㎡以下または基準時価4億ウォン以下の住居・オフィステル・コシウォン）。</li>
+            <li>年間家賃1,000万ウォンを上限に<strong>15%</strong>（総給与5,500万ウォン以下は<strong>17%</strong>）を税額から直接控除。</li>
+            <li>契約書の住所と外国人登録証（ARC）の滞留地が一致していること。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 対象外の場合は「現金領収書」を申請</h3>
+          <p>給与8,000万ウォン超などの場合は、国税庁<strong>Hometax</strong>から「住宅賃借料 現金領収書」を申請すれば所得控除を受けられます（契約書と振込明細を提出）。</p>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">在韓工作的受薪外國人若租住月租房（월세），每年 1～2 月年底結算可依條件申請<strong>月租稅額抵扣（15%～17%）</strong>或<strong>現金收據所得扣除</strong>，且無須取得房東同意。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 月租稅額抵扣條件</h3>
+          <p>總薪資 <strong>8,000 萬韓元以下</strong>且於韓國無自有住宅、承租 85㎡ 以下（或基準市價 4 億韓元以下）住宅且 ARC 登記地址與合約相符者，年租金 1,000 萬韓元內可享 <strong>15%～17%</strong> 稅額抵扣。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Hometax 現金收據申請</h3>
+          <p>若不符合稅額抵扣資格，可備妥合約與轉帳明細至國稅廳 <strong>Hometax</strong> 申報住宅租賃現金收據，享有所得扣除優惠。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Nếu bạn đi làm hưởng lương tại Hàn Quốc và trả tiền thuê nhà hàng tháng (Wolse), bạn có thể được hoàn thuế cuối năm thông qua <strong>Khấu trừ thuế tiền thuê nhà (15%–17%)</strong> hoặc <strong>Hóa đơn tiền mặt trên Hometax</strong> mà không cần chủ nhà đồng ý.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Điều kiện nhận Khấu trừ thuế tiền thuê (15%–17%)</h3>
+          <p>Tổng thu nhập năm <strong>từ 80 triệu KRW trở xuống</strong>, không sở hữu nhà tại Hàn Quốc, nhà thuê &le; 85㎡ (hoặc giá công bố &le; 400 triệu KRW), và địa chỉ trên thẻ ARC khớp với hợp đồng. Mức giảm trừ 15% (17% nếu thu nhập &le; 55 triệu KRW) trên tối đa 10 triệu KRW tiền thuê/năm.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Đăng ký Hóa đơn tiền mặt trên Hometax</h3>
+          <p>Nếu không đủ điều kiện trên, bạn vẫn có thể nộp bản sao hợp đồng và sao kê chuyển khoản lên cổng thuế <strong>Hometax</strong> để xin cấp hóa đơn tiền mặt tiền thuê nhà và hưởng giảm trừ thu nhập.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">หากคุณทำงานมีรายได้จากเงินเดือนในเกาหลีและจ่ายค่าเช่ารายเดือน (Wolse) สามารถยื่นขอ<strong>ลดหย่อนภาษีค่าเช่าบ้าน (15%–17%)</strong> หรือ<strong>ใบเสร็จเงินสดบน Hometax</strong> ได้โดยไม่ต้องขออนุญาตเจ้าของบ้าน</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. เงื่อนไขลดหย่อนภาษีค่าเช่า (15%–17%)</h3>
+          <p>รายได้รวมต่อปี<strong>ไม่เกิน 80 ล้านวอน</strong> ไม่มีบ้านเป็นของตนเองในเกาหลี ห้องเช่าขนาดไม่เกิน 85 ตร.ม. และที่อยู่บนบัตร ARC ตรงกับสัญญาเช่า สามารถลดหย่อนภาษีได้ 15% (หรือ 17% ถ้ารายได้ไม่เกิน 55 ล้านวอน) จากค่าเช่าสูงสุดปีละ 10 ล้านวอน</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. ขอใบเสร็จเงินสดผ่าน Hometax</h3>
+          <p>หากรายได้เกินเกณฑ์ข้างต้น สามารถยื่นสัญญาเช่าและสลิปโอนเงินค่าเช่าผ่านเว็บไซต์กรมสรรพากร <strong>Hometax</strong> เพื่อขอใบเสร็จเงินสดค่าเช่าบ้านใช้หักลดหย่อนรายได้แทนได้</p>
+        </div>
+      `
+    }
   }
 ];
 
