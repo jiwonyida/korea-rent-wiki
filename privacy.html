@@ -1,93 +1,104 @@
 <!DOCTYPE html>
-<html lang="ko" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>개인정보처리방침 (Privacy Policy) | Korea Rent Wiki</title>
-  <meta name="description" content="Korea Rent Wiki (코리아 렌트 위키) 비영리 정보 아카이브의 개인정보처리방침 및 Google AdSense 쿠키 안내 페이지입니다.">
+  <title>Privacy Policy | Korea Rent Wiki</title>
+  <meta name="description" content="Privacy Policy, localStorage usage, and Google AdSense cookie disclosure for Korea Rent Wiki.">
+  <link rel="canonical" href="https://korearentwiki.com/privacy.html">
+  <meta property="og:title" content="Privacy Policy | Korea Rent Wiki">
+  <meta property="og:description" content="Privacy Policy, localStorage usage, and Google AdSense cookie disclosure for Korea Rent Wiki.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://korearentwiki.com/privacy.html">
+  <meta property="og:image" content="https://korearentwiki.com/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="styles.css?v=20261129">
+  <link rel="stylesheet" href="styles.css?v=20261130">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
   <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a id="brandHomeLink" href="index.html" class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight shrink-0">
         Korea Rent Wiki
       </a>
-      <nav class="flex items-center space-x-4 sm:space-x-5 text-xs sm:text-sm font-semibold text-slate-600">
-        <a href="index.html" class="hover:text-emerald-700 transition-colors">홈 (Home)</a>
-        <a href="about.html" class="hover:text-emerald-700 transition-colors">소개 (About)</a>
-        <a href="contact.html" class="hover:text-emerald-700 transition-colors">문의 (Contact)</a>
-        <a href="terms.html" class="hover:text-emerald-700 transition-colors">이용약관 (Terms)</a>
+      <nav class="hidden sm:flex items-center space-x-5 text-xs sm:text-sm font-semibold text-slate-600">
+        <a id="navHomeLink" href="index.html" class="hover:text-emerald-700 transition-colors" data-t="navHome">Home</a>
+        <a id="navAboutLink" href="about.html" class="hover:text-emerald-700 transition-colors" data-t="navAbout">About</a>
+        <a id="navContactLink" href="contact.html" class="hover:text-emerald-700 transition-colors" data-t="navContact">Contact</a>
+        <a id="navTermsLink" href="terms.html" class="hover:text-emerald-700 transition-colors" data-t="navTerms">Terms</a>
       </nav>
+      <div class="flex items-center space-x-2">
+        <select
+          id="pageLangSelect"
+          aria-label="Language"
+          class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+        >
+          <option value="en">English</option>
+          <option value="ko">한국어</option>
+          <option value="zh">简体中文</option>
+          <option value="zh-tw">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="th">ภาษาไทย</option>
+        </select>
+      </div>
     </div>
   </header>
 
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 md:py-16 space-y-10">
     <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-8">
       <div class="border-b border-slate-100 pb-6">
-        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3" data-t="badge">
           Privacy Policy
         </span>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
-          개인정보처리방침 (Privacy Policy)
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900" data-t="heading">
+          Privacy Policy
         </h1>
-        <p class="text-xs text-slate-500 mt-2">시행일 / Effective Date: 2026-11-28</p>
+        <p class="text-xs text-slate-500 mt-2" data-t="updated">Effective Date: 2026-12-05</p>
       </div>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">1. 사이트 성격 및 개인정보 수집 여부</h2>
-        <p>
-          <strong>Korea Rent Wiki (코리아 렌트 위키)</strong>(이하 "본 사이트")는 한국 부동산 실무 지식을 바탕으로 외국인 거주자에게 정확한 임대차 정보와 정착 가이드를 제공하는 비영리 정보 아카이브입니다.
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec1Title">1. Nature of the Site &amp; Personal Data Collection</h2>
+        <p data-t="sec1P1">
+          <strong>Korea Rent Wiki</strong> is a non-profit informational archive providing Korean housing rental guides and settlement information for foreign residents.
         </p>
-        <p>
-          본 사이트는 별도의 회원가입, 로그인 또는 서버 기반의 개인정보 수집 데이터베이스를 운영하지 않습니다. 정착 비용 계산기 입력값은 사용자의 브라우저 내에서만 계산되며 외부 서버로 전송·저장되지 않습니다.
-        </p>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> Korea Rent Wiki is a non-profit informational archive. We do not require registration or operate a user account database. Calculator inputs are processed locally in your browser and are not transmitted to external servers.
+        <p data-t="sec1P2">
+          We do not require user registration, login, or operate a server-side personal data database. All inputs entered into our rental cost and brokerage fee calculators are processed strictly locally inside your browser and are never transmitted to or stored on external servers.
         </p>
       </section>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">2. 브라우저 로컬 스토리지(localStorage) 및 쿠키 사용</h2>
-        <p>
-          본 사이트는 사용자가 선택한 언어 설정(한국어, English, 简体中文, 繁體中文, 日本語, Tiếng Việt, ภาษาไทย)을 유지하기 위해 브라우저의 <code>localStorage</code>(<code>living_korea_lang</code>)를 사용합니다. 사용자는 브라우저 설정을 통해 언제든지 저장된 데이터를 삭제하거나 차단할 수 있습니다.
-        </p>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> We store your selected display language preference locally via browser <code>localStorage</code>. You may clear or disable browser storage at any time in your browser settings.
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec2Title">2. Browser Local Storage (localStorage)</h2>
+        <p data-t="sec2P1">
+          To remember your selected display language (English, 한국어, 简体中文, 繁體中文, 日本語, Tiếng Việt, ภาษาไทย), this site stores a preference key (<code>living_korea_lang</code>) in your browser's <code>localStorage</code>. You can clear or disable browser storage at any time through your browser settings.
         </p>
       </section>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">3. 제3자 광고 서비스(Google AdSense) 및 쿠키 고지</h2>
-        <p>
-          본 사이트는 향후 Google AdSense 등 제3자 광고 서비스를 게재할 수 있습니다. Google을 포함한 제3자 광고 사업자는 사용자의 본 사이트 및 타 사이트 방문 기록을 바탕으로 맞춤형 광고를 제공하기 위해 쿠키(Cookie)를 사용할 수 있습니다.
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec3Title">3. Third-Party Advertising (Google AdSense) &amp; Cookies</h2>
+        <p data-t="sec3P1">
+          This site may display third-party advertisements served by Google AdSense. Third-party vendors, including Google, use cookies or similar technologies to serve ads based on a user's prior visits to this website or other websites on the internet.
         </p>
         <ul class="list-disc pl-6 space-y-1.5 text-sm text-slate-600">
-          <li>Google의 광고 쿠키 사용으로 인해 Google 및 파트너는 사용자의 본 사이트 및 인터넷상의 다른 사이트 방문 기록을 기반으로 광고를 게재할 수 있습니다.</li>
-          <li>사용자는 <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-medium">Google 광고 설정(adssettings.google.com)</a>을 방문하여 맞춤형 광고를 사용 중지(Opt-out)할 수 있습니다.</li>
-          <li>또는 <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-medium">aboutads.info</a>를 통해 제3자 광고 사업자의 맞춤형 광고용 쿠키 사용을 거부할 수 있습니다.</li>
+          <li data-t="sec3L1">Google's use of advertising cookies enables it and its partners to serve ads to users based on their visit to this site and/or other sites on the Internet.</li>
+          <li data-t="sec3L2">Learn more about <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-medium">How Google uses information from sites or apps that use our services</a>.</li>
+          <li data-t="sec3L3">You may opt out of personalized advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-medium">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-medium">aboutads.info</a>.</li>
+          <li data-t="sec3L4">For visitors in the EEA, UK, Switzerland, and applicable jurisdictions, consent choices for personalized ads and cookies are managed via a Google-certified Consent Management Platform (CMP) when advertising is active.</li>
         </ul>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> Third-party vendors, including Google, may use cookies to serve ads based on a user's prior visits to this website or other websites. Users may opt out of personalized advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline">Google Ads Settings</a>.
+      </section>
+
+      <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec4Title">4. External Links &amp; Third-Party Websites</h2>
+        <p data-t="sec4P1">
+          Our guides reference official South Korean government portals such as the Korea Law Information Center, Gov24, Supreme Court Internet Registry (IROS), and HiKorea. When you follow an external link, the privacy policy of that destination website applies.
         </p>
       </section>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">4. 외부 링크 및 제3자 사이트</h2>
-        <p>
-          본 사이트의 가이드 콘텐츠는 정확한 행정 절차 안내를 위해 대한민국 법제처, 정부24, 국토교통부 등 공식 기관 정보를 참고합니다. 외부 사이트로 이동한 경우 해당 사이트의 개인정보처리방침이 적용됩니다.
-        </p>
-      </section>
-
-      <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">5. 개인정보처리방침의 변경 및 문의</h2>
-        <p>
-          관련 법령이나 서비스 정책 변경에 따라 본 방침 내용이 수정될 수 있으며, 변경 시 본 페이지를 통해 고지합니다. 콘텐츠 오류 제보, 법령 개정 반영 요청 및 정책 관련 문의는 운영자 이메일(<a href="mailto:imkateeee@naver.com" class="text-emerald-700 underline font-medium">imkateeee@naver.com</a>) 또는 <a href="contact.html" class="text-emerald-700 underline font-medium">문의 안내 페이지</a>를 통해 접수하실 수 있습니다.
-        </p>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> For content corrections, legal update reports, or policy inquiries, please email <a href="mailto:imkateeee@naver.com" class="text-emerald-700 underline">imkateeee@naver.com</a> or visit our <a href="contact.html" class="text-emerald-700 underline">Contact page</a>.
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec5Title">5. Policy Updates &amp; Contact</h2>
+        <p data-t="sec5P1">
+          This Privacy Policy may be updated to reflect legal or operational changes, with updates posted on this page. For privacy inquiries, content corrections, or legal update reports, please contact us at <a href="mailto:imkateeee@naver.com" class="text-emerald-700 underline font-medium">imkateeee@naver.com</a> or visit our <a href="contact.html" class="text-emerald-700 underline font-medium">Contact page</a>.
         </p>
       </section>
     </div>
@@ -97,14 +108,214 @@
     <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
       <span>© 2026 Korea Rent Wiki. Non-Profit Information Archive.</span>
       <div class="flex flex-wrap justify-center gap-x-4 gap-y-1">
-        <a href="index.html" class="hover:text-slate-800 underline">홈</a>
-        <a href="about.html" class="hover:text-slate-800 underline">소개</a>
-        <a href="contact.html" class="hover:text-slate-800 underline">문의하기</a>
-        <a href="privacy.html" class="font-bold text-slate-800 underline">개인정보처리방침</a>
-        <a href="terms.html" class="hover:text-slate-800 underline">이용약관 및 면책조항</a>
+        <a id="footHomeLink" href="index.html" class="hover:text-slate-800 underline" data-t="navHome">Home</a>
+        <a id="footAboutLink" href="about.html" class="hover:text-slate-800 underline" data-t="navAbout">About</a>
+        <a id="footContactLink" href="contact.html" class="hover:text-slate-800 underline" data-t="navContact">Contact</a>
+        <a href="privacy.html" class="font-bold text-slate-800 underline" data-t="navPrivacy">Privacy Policy</a>
+        <a id="footTermsLink" href="terms.html" class="hover:text-slate-800 underline" data-t="navTerms">Terms &amp; Disclaimer</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    const PRIVACY_I18N = {
+      en: {
+        title: "Privacy Policy | Korea Rent Wiki",
+        navHome: "Home", navAbout: "About", navContact: "Contact", navPrivacy: "Privacy Policy", navTerms: "Terms & Disclaimer",
+        badge: "Privacy Policy", heading: "Privacy Policy", updated: "Effective Date: 2026-12-05",
+        sec1Title: "1. Nature of the Site & Personal Data Collection",
+        sec1P1: "<strong>Korea Rent Wiki</strong> is a non-profit informational archive providing Korean housing rental guides and settlement information for foreign residents.",
+        sec1P2: "We do not require user registration, login, or operate a server-side personal data database. All inputs entered into our rental cost and brokerage fee calculators are processed strictly locally inside your browser and are never transmitted to or stored on external servers.",
+        sec2Title: "2. Browser Local Storage (localStorage)",
+        sec2P1: "To remember your selected display language (English, 한국어, 简体中文, 繁體中文, 日本語, Tiếng Việt, ภาษาไทย), this site stores a preference key (<code>living_korea_lang</code>) in your browser's <code>localStorage</code>. You can clear or disable browser storage at any time through your browser settings.",
+        sec3Title: "3. Third-Party Advertising (Google AdSense) & Cookies",
+        sec3P1: "This site may display third-party advertisements served by Google AdSense. Third-party vendors, including Google, use cookies or similar technologies to serve ads based on a user's prior visits to this website or other websites on the internet.",
+        sec3L1: "Google's use of advertising cookies enables it and its partners to serve ads to users based on their visit to this site and/or other sites on the Internet.",
+        sec3L2: "Learn more about <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">How Google uses information from sites or apps that use our services</a>.",
+        sec3L3: "You may opt out of personalized advertising by visiting <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Google Ads Settings</a> or <a href=\"https://www.aboutads.info/choices/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">aboutads.info</a>.",
+        sec3L4: "For visitors in the EEA, UK, Switzerland, and applicable jurisdictions, consent choices for personalized ads and cookies are managed via a Google-certified Consent Management Platform (CMP) when advertising is active.",
+        sec4Title: "4. External Links & Third-Party Websites",
+        sec4P1: "Our guides reference official South Korean government portals such as the Korea Law Information Center, Gov24, Supreme Court Internet Registry (IROS), and HiKorea. When you follow an external link, the privacy policy of that destination website applies.",
+        sec5Title: "5. Policy Updates & Contact",
+        sec5P1: "This Privacy Policy may be updated to reflect legal or operational changes, with updates posted on this page. For privacy inquiries, content corrections, or legal update reports, please contact us at <a href=\"mailto:imkateeee@naver.com\" class=\"text-emerald-700 underline font-medium\">imkateeee@naver.com</a> or visit our <a href=\"contact.html\" class=\"text-emerald-700 underline font-medium\">Contact page</a>."
+      },
+      ko: {
+        title: "개인정보처리방침 (Privacy Policy) | Korea Rent Wiki",
+        navHome: "홈", navAbout: "소개", navContact: "문의하기", navPrivacy: "개인정보처리방침", navTerms: "이용약관 및 면책조항",
+        badge: "Privacy Policy", heading: "개인정보처리방침 (Privacy Policy)", updated: "시행일: 2026-12-05",
+        sec1Title: "1. 사이트 성격 및 개인정보 수집 여부",
+        sec1P1: "<strong>Korea Rent Wiki (코리아 렌트 위키)</strong>는 한국 부동산 실무 지식을 바탕으로 외국인 거주자에게 정확한 임대차 정보와 정착 가이드를 제공하는 비영리 정보 아카이브입니다.",
+        sec1P2: "본 사이트는 별도의 회원가입, 로그인 또는 서버 기반의 개인정보 수집 데이터베이스를 운영하지 않습니다. 정착 비용 계산기 및 중개보수 계산기 입력값은 사용자의 브라우저 내에서만 계산되며 외부 서버로 전송·저장되지 않습니다.",
+        sec2Title: "2. 브라우저 로컬 스토리지(localStorage) 사용",
+        sec2P1: "본 사이트는 사용자가 선택한 언어 설정(한국어, English, 简体中文, 繁體中文, 日本語, Tiếng Việt, ภาษาไทย)을 유지하기 위해 브라우저의 <code>localStorage</code>(<code>living_korea_lang</code>)를 사용합니다. 사용자는 브라우저 설정을 통해 언제든지 저장된 데이터를 삭제하거나 차단할 수 있습니다.",
+        sec3Title: "3. 제3자 광고 서비스(Google AdSense) 및 쿠키 고지",
+        sec3P1: "본 사이트는 Google AdSense 등 제3자 광고 서비스를 게재할 수 있습니다. Google을 포함한 제3자 광고 사업자는 사용자의 본 사이트 및 타 사이트 방문 기록을 바탕으로 맞춤형 광고를 제공하기 위해 쿠키(Cookie)를 사용할 수 있습니다.",
+        sec3L1: "Google의 광고 쿠키 사용으로 인해 Google 및 파트너는 사용자의 본 사이트 및 인터넷상의 다른 사이트 방문 기록을 기반으로 광고를 게재할 수 있습니다.",
+        sec3L2: "Google의 데이터 처리 방식은 <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Google의 파트너 사이트 데이터 사용 안내</a>에서 확인할 수 있습니다.",
+        sec3L3: "사용자는 <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Google 광고 설정(adssettings.google.com)</a> 또는 <a href=\"https://www.aboutads.info/choices/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">aboutads.info</a>를 방문하여 맞춤형 광고를 거부(Opt-out)할 수 있습니다.",
+        sec3L4: "EEA(유럽경제지역), 영국, 스위스 등 동의가 필요한 지역 방문자에게는 광고 게재 시 Google 인증 동의 관리 플랫폼(CMP)을 통해 쿠키 및 맞춤형 광고 동의 선택권을 제공합니다.",
+        sec4Title: "4. 외부 링크 및 제3자 사이트",
+        sec4P1: "본 사이트의 가이드는 대한민국 법제처, 정부24, 대법원 인터넷등기소, 하이코리아 등 공식 기관 정보를 참고합니다. 외부 사이트로 이동한 경우 해당 사이트의 개인정보처리방침이 적용됩니다.",
+        sec5Title: "5. 방침의 변경 및 문의",
+        sec5P1: "관련 법령이나 서비스 정책 변경에 따라 본 방침 내용이 수정될 수 있으며, 변경 시 본 페이지를 통해 고지합니다. 개인정보 관련 문의 및 오류 제보는 <a href=\"mailto:imkateeee@naver.com\" class=\"text-emerald-700 underline font-medium\">imkateeee@naver.com</a> 또는 <a href=\"contact.html?lang=ko\" class=\"text-emerald-700 underline font-medium\">문의 안내 페이지</a>로 접수해 주세요."
+      },
+      zh: {
+        title: "隐私政策 | Korea Rent Wiki",
+        navHome: "首页", navAbout: "关于我们", navContact: "联系我们", navPrivacy: "隐私政策", navTerms: "使用条款与免责声明",
+        badge: "隐私政策", heading: "隐私政策 (Privacy Policy)", updated: "生效日期: 2026-12-05",
+        sec1Title: "1. 网站性质与个人信息收集",
+        sec1P1: "<strong>Korea Rent Wiki</strong> 是一个非营利信息档案库，致力于为在韩外籍居民提供准确的租房与定居指南。",
+        sec1P2: "本网站不设会员注册或登录系统，也不运营服务器端个人信息数据库。费用计算器中的所有输入仅在您的浏览器本地计算，不会传输或保存至外部服务器。",
+        sec2Title: "2. 浏览器本地存储 (localStorage)",
+        sec2P1: "为记住您选择的语言偏好，本网站会在浏览器 <code>localStorage</code> 中保存 <code>living_korea_lang</code> 键值。您可随时通过浏览器设置清除或禁用。",
+        sec3Title: "3. 第三方广告服务 (Google AdSense) 与 Cookie 告知",
+        sec3P1: "本网站可能展示 Google AdSense 提供的第三方广告。包括 Google 在内的第三方供应商会使用 Cookie，根据用户此前对本网站或其他网站的访问记录投放广告。",
+        sec3L1: "Google 使用广告 Cookie 使其及合作伙伴能够根据您对本网站和互联网上其他网站的访问向您展示广告。",
+        sec3L2: "详情请参阅 <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Google 如何使用来自使用我们服务的网站或应用的数据</a>。",
+        sec3L3: "您可以访问 <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Google 广告设置</a> 或 <a href=\"https://www.aboutads.info/choices/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">aboutads.info</a> 选择退出个性化广告。",
+        sec3L4: "对于欧洲经济区、英国、瑞士等适用地区的访客，广告启用时将通过经 Google 认证的同意管理平台 (CMP) 管理 Cookie 同意选项。",
+        sec4Title: "4. 外部链接与第三方网站",
+        sec4P1: "本网站内容参考韩国法制处、政府24、大法院网络登记所及 HiKorea 等官方机构。跳转至外部网站后，适用该网站的隐私政策。",
+        sec5Title: "5. 政策更新与联系方式",
+        sec5P1: "如政策发生变更，将在本页面公布。如有隐私咨询或内容纠错，请发送邮件至 <a href=\"mailto:imkateeee@naver.com\" class=\"text-emerald-700 underline font-medium\">imkateeee@naver.com</a> 或访问 <a href=\"contact.html?lang=zh\" class=\"text-emerald-700 underline font-medium\">联系我们</a> 页面。"
+      },
+      "zh-tw": {
+        title: "隱私權政策 | Korea Rent Wiki",
+        navHome: "首頁", navAbout: "關於我們", navContact: "聯絡我們", navPrivacy: "隱私權政策", navTerms: "使用條款與免責聲明",
+        badge: "隱私權政策", heading: "隱私權政策 (Privacy Policy)", updated: "生效日期: 2026-12-05",
+        sec1Title: "1. 網站性質與個人資料收集",
+        sec1P1: "<strong>Korea Rent Wiki</strong> 是一個非營利資訊檔案庫，致力於為在韓外籍居民提供準確的租屋與定居指南。",
+        sec1P2: "本網站無需註冊或登入，亦不營運伺服器端個人資料資料庫。費用試算機的所有輸入僅於您的瀏覽器本機端運算，不會傳送或儲存至外部伺服器。",
+        sec2Title: "2. 瀏覽器本機儲存 (localStorage)",
+        sec2P1: "為記住您選擇的顯示語言，本網站會在瀏覽器 <code>localStorage</code> 中儲存 <code>living_korea_lang</code>。您可隨時透過瀏覽器設定清除或停用。",
+        sec3Title: "3. 第三方廣告服務 (Google AdSense) 與 Cookie 聲明",
+        sec3P1: "本網站可能顯示由 Google AdSense 提供的第三方廣告。包含 Google 在內的第三方廠商會使用 Cookie，依據使用者先前造訪本網站或其他網站的紀錄提供廣告。",
+        sec3L1: "Google 使用廣告 Cookie，讓 Google 及其合作夥伴能根據您造訪本網站及網路上其他網站的紀錄向您顯示廣告。",
+        sec3L2: "請參閱 <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Google 如何使用來自使用我們服務的網站或應用程式的資訊</a>。",
+        sec3L3: "您可造訪 <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Google 廣告設定</a> 或 <a href=\"https://www.aboutads.info/choices/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">aboutads.info</a> 選擇停用個人化廣告。",
+        sec3L4: "針對歐洲經濟區、英國、瑞士等適用地區之訪客，廣告啟用時將透過經 Google 認證的同意管理平台 (CMP) 提供同意管理選項。",
+        sec4Title: "4. 外部連結與第三方網站",
+        sec4P1: "本網站指南參考韓國法制處、政府24、大法院網路登記所及 HiKorea 等官方機構。點擊外部連結後，將適用該外部網站之隱私權政策。",
+        sec5Title: "5. 政策更新與聯絡方式",
+        sec5P1: "本政策若有修訂將公告於本頁。如有隱私相關疑問，請來信至 <a href=\"mailto:imkateeee@naver.com\" class=\"text-emerald-700 underline font-medium\">imkateeee@naver.com</a> 或前往 <a href=\"contact.html?lang=zh-tw\" class=\"text-emerald-700 underline font-medium\">聯絡我們</a> 頁面。"
+      },
+      ja: {
+        title: "プライバシーポリシー | Korea Rent Wiki",
+        navHome: "ホーム", navAbout: "サイト紹介", navContact: "お問い合わせ", navPrivacy: "プライバシーポリシー", navTerms: "利用規約・免責事項",
+        badge: "Privacy Policy", heading: "プライバシーポリシー", updated: "施行日: 2026-12-05",
+        sec1Title: "1. サイトの性質および個人情報の収集について",
+        sec1P1: "<strong>Korea Rent Wiki</strong> は、在韓外国人向けに韓国の賃貸住宅情報および定着ガイドを提供する非営利情報アーカイブです。",
+        sec1P2: "当サイトは会員登録やログイン機能を持たず、サーバー側での個人情報データベースを運用していません。初期費用計算機などの入力値はすべてブラウザ内で処理され、外部サーバーへ送信・保存されることはありません。",
+        sec2Title: "2. ブラウザのローカルストレージ (localStorage)",
+        sec2P1: "選択された表示言語を保持するため、ブラウザの <code>localStorage</code>（<code>living_korea_lang</code>）を使用します。ブラウザ設定からいつでも削除・無効化できます。",
+        sec3Title: "3. 第三者配信の広告サービス (Google AdSense) と Cookie",
+        sec3P1: "当サイトでは Google AdSense 等の第三者配信広告を掲載する場合があります。Google を含む第三者配信事業者は、ユーザーの過去のアクセス情報に基づいて広告を配信するため Cookie を使用します。",
+        sec3L1: "Google が広告 Cookie を使用することにより、当サイトや他のサイトへのアクセス情報に基づいた広告がユーザーに表示されます。",
+        sec3L2: "詳細は <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a> をご確認ください。",
+        sec3L3: "パーソナライズ広告は <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Google 広告設定</a> または <a href=\"https://www.aboutads.info/choices/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">aboutads.info</a> から無効化できます。",
+        sec3L4: "EEA・英国・スイス等の対象地域の訪問者には、広告配信時に Google 認定の同意管理プラットフォーム (CMP) を通じて Cookie 同意の選択肢を提供します。",
+        sec4Title: "4. 外部リンクについて",
+        sec4P1: "当サイトのガイドは韓国法制処、政府24、大法院インターネット登記所、HiKorea 等の公的機関を参照しています。外部サイトへ移動した後は、移動先サイトのプライバシーポリシーが適用されます。",
+        sec5Title: "5. ポリシーの変更およびお問い合わせ",
+        sec5P1: "法令や運営方針の変更に伴い本ポリシーを改定する場合があります。お問い合わせは <a href=\"mailto:imkateeee@naver.com\" class=\"text-emerald-700 underline font-medium\">imkateeee@naver.com</a> または <a href=\"contact.html?lang=ja\" class=\"text-emerald-700 underline font-medium\">お問い合わせページ</a> までご連絡ください。"
+      },
+      vi: {
+        title: "Chính sách Bảo mật | Korea Rent Wiki",
+        navHome: "Trang chủ", navAbout: "Giới thiệu", navContact: "Liên hệ", navPrivacy: "Chính sách bảo mật", navTerms: "Điều khoản & Miễn trừ",
+        badge: "Privacy Policy", heading: "Chính sách Bảo mật", updated: "Ngày hiệu lực: 2026-12-05",
+        sec1Title: "1. Tính chất trang web & Thu thập dữ liệu",
+        sec1P1: "<strong>Korea Rent Wiki</strong> là kho thông tin phi lợi nhuận cung cấp cẩm nang thuê nhà và định cư tại Hàn Quốc cho người nước ngoài.",
+        sec1P2: "Chúng tôi không yêu cầu đăng ký tài khoản hay vận hành cơ sở dữ liệu cá nhân trên máy chủ. Mọi dữ liệu nhập vào công cụ tính chi phí chỉ được xử lý cục bộ trên trình duyệt của bạn.",
+        sec2Title: "2. Lưu trữ cục bộ (localStorage)",
+        sec2P1: "Trang web lưu khóa tùy chọn ngôn ngữ (<code>living_korea_lang</code>) trong <code>localStorage</code> của trình duyệt. Bạn có thể xóa hoặc tắt bất cứ lúc nào trong phần cài đặt trình duyệt.",
+        sec3Title: "3. Quảng cáo bên thứ ba (Google AdSense) & Cookie",
+        sec3P1: "Trang web có thể hiển thị quảng cáo từ Google AdSense. Google và các đối tác sử dụng cookie để phân phối quảng cáo dựa trên lượt truy cập trước đây của người dùng.",
+        sec3L1: "Việc sử dụng cookie quảng cáo cho phép Google và đối tác hiển thị quảng cáo phù hợp dựa trên lịch sử truy cập của bạn.",
+        sec3L2: "Tìm hiểu thêm tại <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của chúng tôi</a>.",
+        sec3L3: "Bạn có thể tắt quảng cáo cá nhân hóa tại <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">Cài đặt quảng cáo Google</a> hoặc <a href=\"https://www.aboutads.info/choices/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">aboutads.info</a>.",
+        sec3L4: "Đối với người dùng tại EEA, Anh, Thụy Sĩ và các khu vực áp dụng, lựa chọn đồng ý cookie được quản lý thông qua nền tảng CMP được Google chứng nhận khi quảng cáo hoạt động.",
+        sec4Title: "4. Liên kết ngoài",
+        sec4P1: "Cẩm nang tham khảo các cổng thông tin chính thức của Chính phủ Hàn Quốc như Gov24, IROS và HiKorea. Khi truy cập liên kết ngoài, chính sách bảo mật của trang đích sẽ được áp dụng.",
+        sec5Title: "5. Cập nhật & Liên hệ",
+        sec5P1: "Mọi thắc mắc về bảo mật xin gửi về <a href=\"mailto:imkateeee@naver.com\" class=\"text-emerald-700 underline font-medium\">imkateeee@naver.com</a> hoặc trang <a href=\"contact.html?lang=vi\" class=\"text-emerald-700 underline font-medium\">Liên hệ</a>."
+      },
+      th: {
+        title: "นโยบายความเป็นส่วนตัว | Korea Rent Wiki",
+        navHome: "หน้าแรก", navAbout: "เกี่ยวกับเรา", navContact: "ติดต่อ", navPrivacy: "นโยบายความเป็นส่วนตัว", navTerms: "ข้อกำหนดและคำสงวนสิทธิ์",
+        badge: "Privacy Policy", heading: "นโยบายความเป็นส่วนตัว", updated: "วันที่มีผลบังคับใช้: 2026-12-05",
+        sec1Title: "1. ลักษณะเว็บไซต์และการเก็บข้อมูลส่วนบุคคล",
+        sec1P1: "<strong>Korea Rent Wiki</strong> เป็นคลังข้อมูลไม่แสวงหาผลกำไรที่ให้คำแนะนำการเช่าบ้านในเกาหลีใต้สำหรับชาวต่างชาติ",
+        sec1P2: "เว็บไซต์นี้ไม่มีระบบสมัครสมาชิกหรือฐานข้อมูลส่วนบุคคลบนเซิร์ฟเวอร์ ข้อมูลที่กรอกในเครื่องคำนวณค่าใช้จ่ายจะประมวลผลภายในเบราว์เซอร์ของคุณเท่านั้น",
+        sec2Title: "2. การจัดเก็บข้อมูลในเบราว์เซอร์ (localStorage)",
+        sec2P1: "เว็บไซต์ใช้ <code>localStorage</code> (<code>living_korea_lang</code>) เพื่อจดจำภาษาที่คุณเลือก คุณสามารถลบหรือปิดการใช้งานได้ตลอดเวลาในการตั้งค่าเบราว์เซอร์",
+        sec3Title: "3. โฆษณาจากบุคคลที่สาม (Google AdSense) และคุกกี้",
+        sec3P1: "เว็บไซต์อาจแสดงโฆษณาผ่าน Google AdSense โดย Google และพันธมิตรใช้คุกกี้เพื่อแสดงโฆษณาตามประวัติการเข้าชมเว็บไซต์ของคุณ",
+        sec3L1: "การใช้คุกกี้โฆษณาช่วยให้ Google และพันธมิตรแสดงโฆษณาตามการเข้าชมเว็บไซต์นี้และเว็บไซต์อื่น ๆ",
+        sec3L2: "ดูรายละเอียดเพิ่มเติมได้ที่ <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">วิธีที่ Google ใช้ข้อมูลจากเว็บไซต์หรือแอปที่ใช้บริการของเรา</a>",
+        sec3L3: "คุณสามารถปิดโฆษณาที่ปรับตามความสนใจได้ที่ <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">การตั้งค่าโฆษณา Google</a> หรือ <a href=\"https://www.aboutads.info/choices/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-emerald-700 underline font-medium\">aboutads.info</a>",
+        sec3L4: "สำหรับผู้เยี่ยมชมในเขต EEA สหราชอาณาจักร และสวิตเซอร์แลนด์ การจัดการความยินยอมคุกกี้จะดำเนินการผ่านแพลตฟอร์ม CMP ที่ได้รับการรับรองจาก Google เมื่อเปิดใช้งานโฆษณา",
+        sec4Title: "4. ลิงก์ภายนอก",
+        sec4P1: "คู่มืออ้างอิงข้อมูลจากหน่วยงานทางการของเกาหลีใต้ เช่น Gov24, IROS และ HiKorea เมื่อคุณคลิกไปยังเว็บไซต์ภายนอก นโยบายความเป็นส่วนตัวของเว็บไซต์นั้นจะมีผลบังคับใช้",
+        sec5Title: "5. การปรับปรุงนโยบายและติดต่อ",
+        sec5P1: "หากมีข้อสงสัยเกี่ยวกับความเป็นส่วนตัว กรุณาติดต่อ <a href=\"mailto:imkateeee@naver.com\" class=\"text-emerald-700 underline font-medium\">imkateeee@naver.com</a> หรือหน้า <a href=\"contact.html?lang=th\" class=\"text-emerald-700 underline font-medium\">ติดต่อเรา</a>"
+      }
+    };
+
+    function applyPageLang(lang) {
+      if (!PRIVACY_I18N[lang]) lang = "en";
+      const t = PRIVACY_I18N[lang];
+      document.documentElement.lang = lang;
+      document.title = t.title;
+      localStorage.setItem("living_korea_lang", lang);
+
+      const sel = document.getElementById("pageLangSelect");
+      if (sel) sel.value = lang;
+
+      const homeHref = lang === "en" ? "index.html" : `${lang}/index.html`;
+      const suffix = lang === "en" ? "" : `?lang=${lang}`;
+      ["brandHomeLink", "navHomeLink", "footHomeLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = homeHref;
+      });
+      ["navAboutLink", "footAboutLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `about.html${suffix}`;
+      });
+      ["navContactLink", "footContactLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `contact.html${suffix}`;
+      });
+      ["navTermsLink", "footTermsLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `terms.html${suffix}`;
+      });
+
+      document.querySelectorAll("[data-t]").forEach((el) => {
+        const key = el.getAttribute("data-t");
+        if (t[key]) el.innerHTML = t[key];
+      });
+    }
+
+    (function initPrivacyLang() {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get("lang");
+      const saved = localStorage.getItem("living_korea_lang");
+      const initial = PRIVACY_I18N[qLang] ? qLang : (PRIVACY_I18N[saved] ? saved : "en");
+      applyPageLang(initial);
+
+      const sel = document.getElementById("pageLangSelect");
+      if (sel) {
+        sel.addEventListener("change", (e) => {
+          const next = e.target.value;
+          applyPageLang(next);
+          const url = new URL(window.location.href);
+          if (next === "en") url.searchParams.delete("lang");
+          else url.searchParams.set("lang", next);
+          window.history.replaceState({}, "", url.toString());
+        });
+      }
+    })();
+  </script>
 
 </body>
 </html>

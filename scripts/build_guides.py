@@ -85,7 +85,7 @@ UI_EXTRA = {
         "bar_deposit": "보증금",
         "bar_rent": "첫 달 월세",
         "bar_other": "관리비·수수료 등",
-        "dir_heading": "전체 주거 가이드 아카이브 목차 (10 Guides)",
+        "dir_heading": "전체 주거 가이드 아카이브 목차",
         "written_label": "작성일",
         "verified_label": "법령·행정 기준 검증",
         "ref_heading": "검증 기준 및 공식 참고 기관 (Official References)",
@@ -106,7 +106,7 @@ UI_EXTRA = {
         "bar_deposit": "Deposit",
         "bar_rent": "1st Rent",
         "bar_other": "Maint. & Fees",
-        "dir_heading": "Complete Rental Guide Directory (10 Guides)",
+        "dir_heading": "Complete Rental Guide Directory",
         "written_label": "Published",
         "verified_label": "Law & Admin Verified",
         "ref_heading": "Verification Standard & Official Sources",
@@ -127,7 +127,7 @@ UI_EXTRA = {
         "bar_deposit": "押金",
         "bar_rent": "首月月租",
         "bar_other": "管理费与中介费",
-        "dir_heading": "租房指南完整目录 (10 Guides)",
+        "dir_heading": "租房指南完整目录",
         "written_label": "发布日期",
         "verified_label": "法规流程核实",
         "ref_heading": "核实标准与韩国官方机构参考",
@@ -148,7 +148,7 @@ UI_EXTRA = {
         "bar_deposit": "押金",
         "bar_rent": "首月月租",
         "bar_other": "管理費與仲介費",
-        "dir_heading": "租屋指南完整目錄 (10 Guides)",
+        "dir_heading": "租屋指南完整目錄",
         "written_label": "發佈日期",
         "verified_label": "法規流程核實",
         "ref_heading": "核實標準與韓國官方機構參考",
@@ -169,7 +169,7 @@ UI_EXTRA = {
         "bar_deposit": "保証金",
         "bar_rent": "初月家賃",
         "bar_other": "管理費・手数料",
-        "dir_heading": "賃貸ガイド全アーカイブ目次 (10 Guides)",
+        "dir_heading": "賃貸ガイド全アーカイブ目次",
         "written_label": "公開日",
         "verified_label": "法令・行政確認",
         "ref_heading": "検証基準および公式機関リファレンス",
@@ -190,7 +190,7 @@ UI_EXTRA = {
         "bar_deposit": "Tiền cọc",
         "bar_rent": "Thuê tháng đầu",
         "bar_other": "Phí quản lý & môi giới",
-        "dir_heading": "Danh mục Toàn bộ Cẩm nang (10 Guides)",
+        "dir_heading": "Danh mục Toàn bộ Cẩm nang",
         "written_label": "Ngày đăng",
         "verified_label": "Kiểm chứng pháp lý",
         "ref_heading": "Tiêu chuẩn Kiểm chứng & Nguồn Chính thức",
@@ -211,7 +211,7 @@ UI_EXTRA = {
         "bar_deposit": "เงินมัดจำ",
         "bar_rent": "ค่าเช่าเดือนแรก",
         "bar_other": "ค่าส่วนกลางและค่านายหน้า",
-        "dir_heading": "สารบัญคู่มือทั้งหมด (10 Guides)",
+        "dir_heading": "สารบัญคู่มือทั้งหมด",
         "written_label": "วันที่เผยแพร่",
         "verified_label": "ตรวจสอบตามกฎหมาย",
         "ref_heading": "มาตรฐานการตรวจสอบและแหล่งอ้างอิงทางการ",
@@ -557,7 +557,9 @@ def render_index_html(
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- Custom Stylesheet -->
+  <!-- Custom Stylesheet & Icons -->
+  <link rel="icon" type="image/svg+xml" href="{up}favicon.svg">
+  <meta property="og:image" content="{BASE_URL}/assets/og-image.png">
   <link rel="stylesheet" href="{up}styles.css?v={ASSET_VERSION}">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
@@ -704,7 +706,7 @@ def render_index_html(
             <i data-lucide="file-check" class="w-5 h-5 text-emerald-700"></i>
           </div>
           <div>
-            <p class="text-lg font-extrabold text-slate-900 leading-none">10 Guides</p>
+            <p class="text-lg font-extrabold text-slate-900 leading-none">All Guides</p>
             <p class="text-xs text-slate-500 font-medium mt-1" data-i18n="statGuides">{html.escape(t["statGuides"])}</p>
           </div>
         </div>
@@ -1272,6 +1274,8 @@ def render_guide_html(
   <meta property="og:description" content="{excerpt_esc}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="{canonical}">
+  <meta property="og:image" content="{BASE_URL}/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="{up}favicon.svg">
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>

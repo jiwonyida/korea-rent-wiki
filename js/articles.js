@@ -9,8 +9,8 @@ const articlesData = [
     readTime: 5,
     publishDate: "2026-11-26",
     author: {
-      name: "Min-jun Kim",
-      role: "Licensed Real Estate & Expat Housing Advisor"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-emerald-600 to-cyan-800",
     title: {
@@ -188,8 +188,8 @@ const articlesData = [
     readTime: 6,
     publishDate: "2026-03-15",
     author: {
-      name: "Min-jun Kim & Sarah Jenkins",
-      role: "Seoul Housing Relocation Specialist"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-blue-600 to-indigo-800",
     title: {
@@ -374,8 +374,8 @@ const articlesData = [
     readTime: 7,
     publishDate: "2026-03-10",
     author: {
-      name: "Eun-ji Park",
-      role: "Urban Geographer & Rental Consultant"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-emerald-600 to-teal-800",
     title: {
@@ -619,8 +619,8 @@ const articlesData = [
     readTime: 8,
     publishDate: "2026-11-30",
     author: {
-      name: "Daniel Cho, Esq.",
-      role: "Certified Real Estate Broker & Legal Advisor"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-amber-600 to-rose-700",
     title: {
@@ -847,8 +847,8 @@ const articlesData = [
     readTime: 8,
     publishDate: "2026-11-30",
     author: {
-      name: "Korea Rent Wiki Team",
-      role: "Immigration & Legal Documentation Desk"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-cyan-600 to-blue-800",
     title: {
@@ -1136,8 +1136,8 @@ const articlesData = [
     readTime: 9,
     publishDate: "2026-03-01",
     author: {
-      name: "SafeRent Korea Taskforce",
-      role: "Legal & Consumer Defense"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-red-600 to-rose-800",
     title: {
@@ -1308,8 +1308,8 @@ const articlesData = [
     readTime: 8,
     publishDate: "2026-11-30",
     author: {
-      name: "Min-jun Kim",
-      role: "Housing Rights Advocate"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-teal-600 to-emerald-800",
     title: {
@@ -1490,8 +1490,8 @@ const articlesData = [
     readTime: 7,
     publishDate: "2026-11-30",
     author: {
-      name: "Hannah Lee",
-      role: "Expat Life & Logistics Specialist"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-sky-600 to-indigo-800",
     title: {
@@ -1689,8 +1689,8 @@ const articlesData = [
     readTime: 10,
     publishDate: "2026-11-30",
     author: {
-      name: "在韩留学生法律互助组",
-      role: "华人学生生活权益守护"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-rose-600 to-amber-700",
     title: {
@@ -1910,8 +1910,8 @@ const articlesData = [
     readTime: 7,
     publishDate: "2026-11-30",
     author: {
-      name: "Daniel Cho, Esq.",
-      role: "Certified Real Estate Broker & Legal Advisor"
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-purple-600 to-indigo-800",
     title: {
@@ -2150,7 +2150,7 @@ const articlesData = [
     publishDate: "2026-11-30",
     author: {
       name: "Korea Rent Wiki Editorial Team",
-      role: "Licensed Real Estate & Legal Research"
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-emerald-700 to-slate-800",
     title: {
@@ -2191,6 +2191,14 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. When Should You Pull It?</h3>
           <p>Check it <strong>three times</strong>: before signing, on the morning of move-in/balance payment, and the day after your Fixed Date takes effect—to ensure no last-minute loans were added.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Red-Flag Keywords to Reject Immediately</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>압류 / 가압류 (Seizure / Provisional Seizure):</strong> The landlord has unpaid taxes or debts under court attachment.</li>
+            <li><strong>경매개시결정 (Auction Commencement):</strong> The property is already entering foreclosure auction.</li>
+            <li><strong>신탁 (Trust Ownership):</strong> A trust company—not the person meeting you—holds legal title; signing without the trust company's written consent can void your lease protection.</li>
+            <li><strong>위반건축물 (Illegal Structure):</strong> Checked on the Building Register (건축물대장); disqualifies Jeonse loans and deposit insurance.</li>
+          </ul>
         </div>
       `,
       zh: `
@@ -2211,6 +2219,14 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 必须查验的 3 个时间点</h3>
           <p>建议在<strong>签约前、支付尾款当天早上、以及入住登记次日</strong>分别核查一次，防止房东在空窗期新增贷款。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 看到以下 4 个关键词请立即放弃签约</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>압류 / 가압류（查封/假扣押）：</strong>房东存在欠税或债务纠纷。</li>
+            <li><strong>경매개시결정（拍卖开始决定）：</strong>房产已进入法拍程序。</li>
+            <li><strong>신탁（信托登记）：</strong>产权归信托公司所有，未经信托公司书面同意签约极易丧失对抗力。</li>
+            <li><strong>위반건축물（违规建筑）：</strong>需配合《建筑物台账（건축물대장）》核查，违规建筑无法投保返还保险。</li>
+          </ul>
         </div>
       `,
       ko: `
@@ -2232,6 +2248,14 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 언제 발급받아야 할까?</h3>
           <p>등기부등본은 <strong>계약 직전, 잔금 치르기 직전, 그리고 대항력이 생기는 입주 다음 날</strong> 총 세 번 확인해야 잔금일 당일 몰래 대출을 받는 사기를 완벽히 막을 수 있습니다.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 등기부등본에서 보이면 즉시 피해야 할 위험 단어 4가지</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>압류 · 가압류:</strong> 집주인이 세금 체납이나 채무 불이행으로 재산이 묶여 있는 상태입니다.</li>
+            <li><strong>경매개시결정:</strong> 이미 경매 절차가 시작된 매물로 보증금을 돌려받기 매우 어렵습니다.</li>
+            <li><strong>신탁 (부동산신탁회사 소유):</strong> 실제 법적 소유자가 신탁회사인 경우로, 신탁회사의 서면 동의와 신탁원부 확인 없이 계약하면 대항력을 인정받지 못할 수 있습니다.</li>
+            <li><strong>위반건축물 (건축물대장 확인):</strong> 등기부등본과 함께 반드시 <strong>건축물대장</strong>을 열어 ‘위반건축물’ 표기가 없는지 확인해야 전세대출·보증보험 거절을 피할 수 있습니다.</li>
+          </ul>
         </div>
       `,
       ja: `
@@ -2249,6 +2273,14 @@ const articlesData = [
             <strong>安全基準：</strong>（乙区の債権最高額 ＋ 先順位入居者の保証金合計 ＋ 自分の保証金）&le; <strong>物件相場の70%</strong>
           </div>
           <p>契約前・残金支払当日の朝・転居翌日の3回確認することで、当日の不正融資トラブルを防げます。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 見つけたら即NGの危険キーワード4選</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>압류 / 가압류（差押え・仮差押え）：</strong>税金滞納や債務トラブルがある物件です。</li>
+            <li><strong>경매개시결정（競売開始決定）：</strong>すでに競売手続きに入っている危険物件です。</li>
+            <li><strong>신탁（信託登記）：</strong>信託会社の書面同意なしに契約すると法的保護を受けられません。</li>
+            <li><strong>위반건축물（違反建築物）：</strong>建築物台帳もあわせて確認し、違反建築物でないかチェックしましょう。</li>
+          </ul>
         </div>
       `,
       "zh-tw": `
@@ -2266,6 +2298,14 @@ const articlesData = [
             <strong>安全公式：</strong>（乙區最高抵押債權額 + 先順位房客押金總和 + 您的押金）&le; <strong>房屋市價 70%</strong>
           </div>
           <p>建議於簽約前、匯尾款當日早上及入住登記隔日共查驗三次。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 見到以下 4 個危險關鍵字請立即避開</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>압류 / 가압류（查封/假扣押）：</strong>代表屋主有欠稅或債務訴訟紀錄。</li>
+            <li><strong>경매개시결정（拍賣開始決定）：</strong>房屋已進入法拍程序，押金風險極高。</li>
+            <li><strong>신탁（信託登記）：</strong>產權屬於信託公司，未取得信託公司書面同意切勿簽約。</li>
+            <li><strong>위반건축물（違規建築）：</strong>請同步查驗《建築物台帳》，違規建築無法辦理全租返還保險。</li>
+          </ul>
         </div>
       `,
       vi: `
@@ -2283,6 +2323,14 @@ const articlesData = [
             <strong>Ngưỡng an toàn:</strong> (Nợ thế chấp tối đa ở Eul-gu + Tổng tiền cọc phòng khác + Tiền cọc của bạn) &le; <strong>70% giá thị trường</strong>.
           </div>
           <p>Nên kiểm tra 3 lần: trước khi ký, sáng ngày thanh toán số dư và ngày hôm sau khi đăng ký cư trú.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 4 từ khóa nguy hiểm cần tránh ngay lập tức</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>압류 / 가압류 (Kê biên / Tạm giữ):</strong> Chủ nhà đang nợ thuế hoặc vướng tranh chấp tài sản.</li>
+            <li><strong>경매개시결정 (Quyết định đấu giá):</strong> Bất động sản đã bước vào quy trình phát mãi.</li>
+            <li><strong>신탁 (Ủy thác):</strong> Quyền sở hữu thuộc công ty ủy thác; không ký nếu thiếu văn bản đồng ý của công ty đó.</li>
+            <li><strong>위반건축물 (Công trình vi phạm):</strong> Kiểm tra thêm Sổ đăng ký kiến trúc (건축물대장) để tránh bị từ chối bảo hiểm tiền cọc.</li>
+          </ul>
         </div>
       `,
       th: `
@@ -2300,6 +2348,14 @@ const articlesData = [
             <strong>เกณฑ์ปลอดภัย:</strong> (ยอดจำนองสูงสุดใน Eul-gu + มัดจำผู้เช่าเดิมทั้งหมด + มัดจำของคุณ) &le; <strong>70% ของราคาตลาด</strong>
           </div>
           <p>ควรเช็ก 3 ครั้งคือ ก่อนเซ็นสัญญา เช้าวันจ่ายเงินงวดสุดท้าย และวันถัดจากวันแจ้งย้ายที่อยู่</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 4 คำอันตรายที่เจอแล้วต้องปฏิเสธทันที</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>압류 / 가압류 (อายัดทรัพย์):</strong> เจ้าของบ้านค้างภาษีหรือมีคดีหนี้สิน</li>
+            <li><strong>경매개시결정 (คำสั่งเปิดประมูลขายทอดตลาด):</strong> บ้านกำลังเข้าสู่กระบวนการถูกยึดขายทอดตลาด</li>
+            <li><strong>신탁 (ทรัสต์):</strong> กรรมสิทธิ์อยู่กับบริษัททรัสต์ ห้ามทำสัญญาหากไม่มีหนังสือยินยอมจากบริษัททรัสต์</li>
+            <li><strong>위반건축물 (อาคารผิดกฎหมาย):</strong> ควรตรวจทะเบียนอาคาร (건축물대장) ควบคู่กันเพื่อไม่ให้ถูกปฏิเสธประกันเงินมัดจำ</li>
+          </ul>
         </div>
       `
     }
@@ -2312,7 +2368,7 @@ const articlesData = [
     publishDate: "2026-11-30",
     author: {
       name: "Korea Rent Wiki Editorial Team",
-      role: "Licensed Real Estate & Legal Research"
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-indigo-600 to-cyan-700",
     title: {
@@ -2354,6 +2410,20 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Essential Documents &amp; Best Practice</h3>
           <p>Prepare your ARC, original lease contract with Fixed Date, deposit payment receipts (bank transfer slips), Certificate of Alien Registration (외국인등록사실증명서), and Property Registry. Always insert a special clause stating that <em>if insurance is rejected due to the property or landlord's fault, the contract is void with full deposit refund</em>.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. HUG vs. SGI Comparison at a Glance</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr><th class="p-3 text-left">Criteria</th><th class="p-3 text-left">HUG (Korea Housing &amp; Urban Guarantee)</th><th class="p-3 text-left">SGI (Seoul Guarantee Insurance)</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr><td class="p-3 font-semibold">Deposit Cap (Metro)</td><td class="p-3">Up to 700M KRW</td><td class="p-3">No cap for apartments (1B KRW for others)</td></tr>
+                <tr><td class="p-3 font-semibold">Premium Rate</td><td class="p-3">Lower (approx. 0.115%–0.154%/yr)</td><td class="p-3">Slightly higher (approx. 0.183%–0.208%/yr)</td></tr>
+                <tr><td class="p-3 font-semibold">Price Standard</td><td class="p-3">126% of official assessed value</td><td class="p-3">KB Market Price / appraisal based</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       `,
       zh: `
@@ -2376,6 +2446,9 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 建议准备的材料与特约技巧</h3>
           <p>提前备好 ARC、盖有确定日期的合同原件、银行转账凭证、外国人登录事实证明书及登记簿副本。签约时务必加上特约：“若因房屋或房东原因导致无法通过 HUG/SGI 保险审核，合同解除并全额退还押金”。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. HUG 与 SGI 核心差异对比</h3>
+          <p><strong>HUG（住宅城市保证公社）</strong>保费较低（年约 0.115%~0.154%），但首都圈押金上限为 7 亿韩元且严格执行“公示价 126%”上限；<strong>SGI（首尔保证保险）</strong>保费略高（年约 0.183%~0.208%），但对公寓无押金上限且估值标准更灵活。签约前可先请持牌中介协助测算是否符合 HUG 126% 标准。</p>
         </div>
       `,
       ko: `
@@ -2398,6 +2471,20 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 준비 서류 및 안전 특약</h3>
           <p>외국인등록증, 외국인등록사실증명서, 확정일자가 찍힌 임대차계약서, 보증금 이체확인증(영수증), 등기부등본이 필요합니다. 계약 전에는 반드시 <em>"임대인 또는 목적물 하자로 보증보험 가입이 거절될 경우 계약을 무효로 하고 보증금을 전액 반환한다"</em>는 특약을 넣어두세요.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. HUG vs SGI 전세보증보험 한눈에 비교</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr><th class="p-3 text-left">비교 항목</th><th class="p-3 text-left">HUG (주택도시보증공사)</th><th class="p-3 text-left">SGI (서울보증보험)</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr><td class="p-3 font-semibold">보증 한도(수도권)</td><td class="p-3">7억 원 이하 (지방 5억 원)</td><td class="p-3">아파트 제한 없음 (기타 10억 원)</td></tr>
+                <tr><td class="p-3 font-semibold">보증료율</td><td class="p-3">상대적으로 저렴 (연 0.115~0.154% 수준)</td><td class="p-3">다소 높음 (연 0.183~0.208% 수준)</td></tr>
+                <tr><td class="p-3 font-semibold">집값 산정 기준</td><td class="p-3">공시가격 × 126% 기준 중심</td><td class="p-3">KB시세·감정평가액 중심</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       `,
       ja: `
@@ -2416,6 +2503,13 @@ const articlesData = [
             <li><strong>申請期限</strong>：契約期間が1年以上で、<strong>契約期間の半分が経過する前</strong>に申し込む必要があります。</li>
           </ul>
           <p>契約時には「物件・貸主側の理由で保険加入が拒否された場合、契約を白紙撤回し全額返金する」という特約を入れておくと安心です。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. HUGとSGIの違い・必要書類チェックリスト</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HUG vs SGI：</strong>HUGは保証料が割安（年0.115〜0.154%程度）ですが公示価格126%基準が厳格です。SGIは保証料がやや高いものの高額物件にも対応しています。</li>
+            <li><strong>必要書類：</strong>ARC、外国人登録事実証明書、確定日付付きの契約書、振込明細書、登記簿謄本。</li>
+            <li><strong>特約の必須記載：</strong>「物件または家主側の事由で保証保険に加入できない場合、契約は無効とし保証金を全額返還する」と明記しましょう。</li>
+          </ul>
         </div>
       `,
       "zh-tw": `
@@ -2431,6 +2525,13 @@ const articlesData = [
             <li><strong>申請期限</strong>：租期須達 1 年以上，並於<strong>租期過半前</strong>提出申請。</li>
           </ul>
           <p>簽約時務必加註「若因屋況或房東原因遭拒保，合約解除並全額退押金」之特約。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. HUG 與 SGI 投保差異與重點</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>保費與額度：</strong>HUG 保費較低（首都圈押金上限 7 億韓元，嚴格適用公定價格 126% 門檻）；SGI 保費略高但高價公寓較易核保。</li>
+            <li><strong>必備文件：</strong>ARC、外國人登錄事實證明書、蓋有確定日期之合約、匯款收據、登記簿謄本。</li>
+            <li><strong>安全特約：</strong>簽約時務必加註「若因房屋或屋主因素導致無法投保返還保險，合約無效並全額退還押金」。</li>
+          </ul>
         </div>
       `,
       vi: `
@@ -2446,6 +2547,13 @@ const articlesData = [
             <li><strong>Thời hạn đăng ký</strong>: Hợp đồng từ 1 năm trở lên và phải nộp hồ sơ <strong>trước khi hết nửa thời hạn hợp đồng</strong>.</li>
           </ul>
           <p>Luôn thêm điều khoản hủy hợp đồng và hoàn 100% cọc nếu bảo hiểm bị từ chối do lỗi từ phía chủ nhà hoặc bất động sản.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. So sánh HUG vs SGI &amp; Hồ sơ cần chuẩn bị</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HUG và SGI:</strong> HUG có phí bảo hiểm thấp hơn nhưng áp dụng nghiêm ngặt mức trần 126% giá công bố; SGI phí cao hơn một chút nhưng linh hoạt hơn với căn hộ giá trị lớn.</li>
+            <li><strong>Hồ sơ cần thiết:</strong> Thẻ ARC, Giấy xác nhận đăng ký người nước ngoài, hợp đồng có Ngày cố định, biên lai chuyển khoản tiền cọc và Sổ đăng ký nhà đất.</li>
+            <li><strong>Điều khoản đặc biệt:</strong> Luôn ghi rõ hợp đồng vô hiệu và hoàn trả 100% tiền cọc nếu bảo hiểm bị từ chối do lỗi của chủ nhà hoặc bất động sản.</li>
+          </ul>
         </div>
       `,
       th: `
@@ -2461,6 +2569,13 @@ const articlesData = [
             <li><strong>ระยะเวลาสมัคร</strong>: สัญญาต้องมีอายุอย่างน้อย 1 ปี และต้องยื่นสมัคร<strong>ก่อนผ่านไปครึ่งหนึ่งของระยะเวลาสัญญา</strong></li>
           </ul>
           <p>ควรระบุเงื่อนไขพิเศษในสัญญาว่าหากทำประกันไม่ผ่านเพราะเหตุจากตัวบ้านหรือเจ้าของบ้าน ให้ถือว่าสัญญาเป็นโมฆะและคืนมัดจำเต็มจำนวน</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. เปรียบเทียบ HUG vs SGI และเอกสารที่ต้องเตรียม</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HUG vs SGI:</strong> HUG ค่าเบี้ยถูกกว่าแต่คุมเข้มเพดาน 126% ของราคาประเมินราชการ ส่วน SGI เบี้ยสูงกว่าเล็กน้อยแต่รองรับคอนโดมูลค่าสูงได้ดีกว่า</li>
+            <li><strong>เอกสารที่ต้องใช้:</strong> บัตร ARC หนังสือรับรองการลงทะเบียนคนต่างด้าว สัญญาเช่าที่มีวันแน่นอน (확정일자) สลิปโอนเงินมัดจำ และสำเนาโฉนดที่ดิน</li>
+            <li><strong>ข้อสัญญาพิเศษ:</strong> ควรระบุไว้ในสัญญาว่าหากไม่สามารถทำประกันได้เนื่องจากปัญหาของบ้านหรือผู้ให้เช่า สัญญาจะเป็นโมฆะและต้องคืนเงินมัดจำเต็มจำนวน</li>
+          </ul>
         </div>
       `
     }
@@ -2473,7 +2588,7 @@ const articlesData = [
     publishDate: "2026-11-30",
     author: {
       name: "Korea Rent Wiki Editorial Team",
-      role: "Licensed Real Estate & Legal Research"
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-violet-600 to-purple-800",
     title: {
@@ -2623,7 +2738,7 @@ const articlesData = [
     publishDate: "2026-11-30",
     author: {
       name: "Korea Rent Wiki Editorial Team",
-      role: "Licensed Real Estate & Legal Research"
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-orange-500 to-rose-700",
     title: {
@@ -2665,6 +2780,13 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Normal Wear vs. Restoration at Move-Out</h3>
           <p>Normal sunlight fading, minor furniture indentations, or slight wallpaper discoloration from everyday living do <strong>not</strong> require the tenant to pay for full re-wallpapering. Also check whether your contract includes a fixed move-out cleaning fee (퇴실 청소비, often 50,000–100,000 KRW) before signing.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Move-Out Deposit Protection Timeline</h3>
+          <ol class="list-decimal pl-6 space-y-1.5 text-slate-600">
+            <li><strong>2–3 Months Before End:</strong> Notify the landlord in writing via KakaoTalk/SMS if you are not renewing.</li>
+            <li><strong>2 Weeks Before Move-Out:</strong> Schedule a joint walk-through and compare the unit against your Day-1 defect photos.</li>
+            <li><strong>Move-Out Day:</strong> Take final photos of gas/electric/water meters, settle utility bills (공과금 정산), and confirm deposit transfer before returning keys/door-lock code.</li>
+          </ol>
         </div>
       `,
       zh: `
@@ -2687,6 +2809,13 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 退房“恢复原状”与自然损耗</h3>
           <p>正常居住造成的墙纸轻微变色或家具压痕属于自然损耗，房东无权要求租客承担全屋重新贴壁纸的费用。另外，签约前也要留意特约里是否写了固定的退房清洁费（通常 5 万~10 万韩元）。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 退房防止乱扣押金 3 步时间线</h3>
+          <ol class="list-decimal pl-6 space-y-1.5 text-slate-600">
+            <li><strong>到期前 2~3 个月：</strong>通过 KakaoTalk 或短信书面通知房东不再续约。</li>
+            <li><strong>退房前 1~2 周：</strong>对照入住当天拍摄的瑕疵照片，提前与房东确认退房检查标准。</li>
+            <li><strong>搬离当天：</strong>拍摄水电燃气表读数结清费用，确认全额押金到账后再交还钥匙与门锁密码。</li>
+          </ol>
         </div>
       `,
       ko: `
@@ -2709,6 +2838,13 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 퇴실 시 원상복구 및 청소비 분쟁 예방법</h3>
           <p>일상생활 중 자연스럽게 발생한 햇빛 바램이나 가구 자국 같은 <strong>통상 손모</strong>에 대해서는 도배비 전액을 물어줄 의무가 없습니다. 또한 일부 원룸·오피스텔은 특약으로 ‘퇴실 청소비(보통 5만~10만 원)’를 정해두는 경우가 많으므로 계약 전 미리 확인하세요.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 퇴실 시 보증금 감액 분쟁을 막는 3단계 타임라인</h3>
+          <ol class="list-decimal pl-6 space-y-1.5 text-slate-600">
+            <li><strong>만기 2~3개월 전:</strong> 재계약 의사가 없다면 반드시 카카오톡·문자 등 기록이 남는 수단으로 퇴실 의사를 통보합니다.</li>
+            <li><strong>퇴실 1~2주 전:</strong> 입주 당일 찍어둔 하자 사진과 현재 상태를 비교하고, 수리가 필요한 부분이 있다면 미리 협의합니다.</li>
+            <li><strong>이사 당일:</strong> 전기·수도·도시가스 계량기 수치를 사진으로 찍어 공과금을 정산하고, 보증금 입금을 확인한 뒤 비밀번호·열쇠를 인계합니다.</li>
+          </ol>
         </div>
       `,
       ja: `
@@ -2727,6 +2863,14 @@ const articlesData = [
             <li><strong>借主負担</strong>：電球・電池などの消耗品、排水口詰まり、ペットや喫煙・無断の穴あけによる汚損。</li>
           </ul>
           <p>通常の生活による日焼けや摩耗は借主に全額請求できません。契約書の特約に退去清掃費（5万〜10万ウォン程度）の記載があるかも事前確認しましょう。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 入居・退去時のトラブル防止チェックリスト</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>入居当日の証拠保存：</strong>壁紙の傷・カビ・家電の不具合は入居当日に撮影し、カカオトーク等で大家・仲介士へ送信して日付記録を残しましょう。</li>
+            <li><strong>通常損耗は借主負担外：</strong>日焼けや家具の跡など通常の生活による経年劣化は、原則として退去時の原状回復費用の対象外です。</li>
+            <li><strong>退去清掃費の確認：</strong>契約書の特約に退去時清掃費（5万〜10万ウォン）が記載されていないか事前に確認してください。</li>
+            <li><strong>退去当日の精算：</strong>電気・ガス・水道のメーターを撮影して精算し、保証金の返金を確認してから鍵や暗証番号を引き渡します。</li>
+          </ul>
         </div>
       `,
       "zh-tw": `
@@ -2742,6 +2886,14 @@ const articlesData = [
             <li><strong>房客負擔</strong>：燈泡與電池等消耗品、排水孔堵塞、寵物或室內吸菸造成的牆面損壞。</li>
           </ul>
           <p>正常居住造成的褪色與磨損無須賠償全屋壁紙費；簽約前也請確認是否有約定退租清潔費（常見 5萬～10萬韓元）。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 入住與退房防扣押金 4 大關鍵</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>入住當天拍照存證：</strong>拍攝牆面、地板、窗框發霉與內建家電狀況，當天傳給房東或仲介留存紀錄。</li>
+            <li><strong>自然損耗免賠：</strong>正常居住產生的日曬褪色或家具壓痕屬於自然損耗，無須負擔全屋重貼壁紙費用。</li>
+            <li><strong>退房清潔費確認：</strong>簽約前確認特約是否載明固定退房清潔費（通常 5～10 萬韓元）。</li>
+            <li><strong>結清與點交：</strong>退房當日拍攝水電瓦斯錶讀數結清帳單，確認押金全額入帳後再交還鑰匙。</li>
+          </ul>
         </div>
       `,
       vi: `
@@ -2757,6 +2909,14 @@ const articlesData = [
             <li><strong>Người thuê chịu</strong>: Bóng đèn, pin điều khiển, tắc cống do tóc/thức ăn, và hư hỏng do nuôi thú cưng, hút thuốc hoặc tự ý khoan tường.</li>
           </ul>
           <p>Hao mòn tự nhiên theo thời gian không bị trừ tiền cọc. Trước khi ký cũng nên kiểm tra xem hợp đồng có ghi phí dọn vệ sinh trả phòng cố định (50.000–100.000 KRW) hay không.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Quy trình 4 bước bảo vệ tiền cọc khi nhận và trả phòng</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Chụp ảnh ngay ngày đầu:</strong> Ghi lại mọi vết nứt, ẩm mốc hoặc lỗi thiết bị và gửi qua KakaoTalk/SMS cho chủ nhà ngay trong ngày dọn vào.</li>
+            <li><strong>Hao mòn tự nhiên không phải đền:</strong> Phai màu tường hay vết hằn nội thất do sinh hoạt bình thường không thuộc trách nhiệm bồi thường của người thuê.</li>
+            <li><strong>Kiểm tra phí dọn phòng:</strong> Xem kỹ điều khoản đặc biệt về phí vệ sinh khi trả phòng (thường 50.000–100.000 KRW) trước khi ký.</li>
+            <li><strong>Chốt công tơ điện nước:</strong> Ngày chuyển đi, chụp ảnh chỉ số đồng hồ điện, nước, gas, thanh toán xong và nhận đủ tiền cọc trước khi bàn giao chìa khóa.</li>
+          </ul>
         </div>
       `,
       th: `
@@ -2772,6 +2932,14 @@ const articlesData = [
             <li><strong>ผู้เช่าจ่าย</strong>: หลอดไฟ ถ่านรีโมต ท่อตันจากเส้นผม/เศษอาหาร และความเสียหายจากสัตว์เลี้ยง การสูบบุหรี่ในห้อง หรือการเจาะผนังโดยไม่ได้รับอนุญาต</li>
           </ul>
           <p>การซีดจางหรือสึกหรอตามปกติไม่สามารถหักจากเงินมัดจำได้ และควรเช็กก่อนเซ็นว่าสัญญามีค่าทำความสะอาดวันย้ายออก (มักอยู่ที่ 50,000–100,000 วอน) หรือไม่</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 4 ขั้นตอนป้องกันการถูกหักเงินมัดจำวันย้ายออก</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ถ่ายรูปหลักฐานวันเข้าอยู่:</strong> ถ่ายภาพรอยตำหนิ เชื้อรา หรืออุปกรณ์ที่ชำรุดแล้วส่งให้เจ้าของบ้านทาง KakaoTalk หรือ SMS ตั้งแต่วันแรก</li>
+            <li><strong>การเสื่อมสภาพตามปกติไม่ต้องชดใช้:</strong> สีผนังซีดจางหรือรอยกดทับของเฟอร์นิเจอร์จากการอยู่อาศัยปกติ ผู้เช่าไม่ต้องรับผิดชอบค่าทาสีหรือติดวอลเปเปอร์ใหม่</li>
+            <li><strong>เช็กค่าทำความสะอาดวันย้ายออก:</strong> ตรวจสอบเงื่อนไขค่าทำความสะอาด (มักอยู่ที่ 50,000–100,000 วอน) ในสัญญาก่อนลงนาม</li>
+            <li><strong>เคลียร์มิเตอร์และรับเงินมัดจำ:</strong> วันย้ายออกควรถ่ายรูปมิเตอร์น้ำ ไฟ แก๊ส เคลียร์บิลให้เรียบร้อย และตรวจสอบว่าได้รับเงินมัดจำคืนครบถ้วนก่อนคืนกุญแจ</li>
+          </ul>
         </div>
       `
     }
@@ -2784,7 +2952,7 @@ const articlesData = [
     publishDate: "2026-11-30",
     author: {
       name: "Korea Rent Wiki Editorial Team",
-      role: "Licensed Real Estate & Regional Settlement Desk"
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-emerald-600 to-teal-800",
     title: {
@@ -2926,7 +3094,7 @@ const articlesData = [
     publishDate: "2026-11-30",
     author: {
       name: "Korea Rent Wiki Editorial Team",
-      role: "Licensed Real Estate & Legal Research"
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-amber-500 to-orange-700",
     title: {
@@ -2966,6 +3134,27 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Standard 1-Year One-Room Lease</h3>
           <p>Lowest monthly cost and full legal protection (Opposing Power + Fixed Date), making it the best choice if you are staying 10–12 months or longer.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Side-by-Side Comparison Table</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr><th class="p-3 text-left">Type</th><th class="p-3 text-left">Typical Deposit</th><th class="p-3 text-left">ARC Address Proof</th><th class="p-3 text-left">Lease Law Protection</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr><td class="p-3 font-semibold">Goshiwon</td><td class="p-3">0–300k KRW</td><td class="p-3">Ask before moving in</td><td class="p-3">Limited (varies by facility)</td></tr>
+                <tr><td class="p-3 font-semibold">Sharehouse</td><td class="p-3">500k–1.5M KRW</td><td class="p-3">Usually available</td><td class="p-3">Depends on contract type</td></tr>
+                <tr><td class="p-3 font-semibold">Short-Term (1–6m)</td><td class="p-3">1M–2M KRW</td><td class="p-3">Often restricted</td><td class="p-3">Excluded if temporary stay</td></tr>
+                <tr><td class="p-3 font-semibold">1-Year One-Room</td><td class="p-3">5M–10M KRW</td><td class="p-3">Yes (Standard)</td><td class="p-3">Full (Opposing Power + Fixed Date)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. Pre-Booking Checklist for Short-Term Stays</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li>Confirm in writing whether the operator issues a <strong>Confirmation of Residence/Accommodation (거주숙소제공확인서)</strong> for ARC registration.</li>
+            <li>Ask about hidden move-out cleaning fees (퇴실 청소비), utility caps, and notice periods (usually 2–4 weeks before leaving).</li>
+            <li>For goshiwons, check window orientation (outer window vs. corridor window) and whether a private bathroom/shower is included.</li>
+          </ul>
         </div>
       `,
       zh: `
@@ -2983,6 +3172,9 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 1 年期正规单间（원룸）</h3>
           <p>居住满 10~12 个月以上最省钱且法律保障最完整（具备对抗力与确定日期）。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 四类住宿核心指标对比与签约前核查</h3>
+          <p><strong>选房建议：</strong>若需办理外国人登录证（ARC），签约前务必向房东或管理员确认可开具《居住/住宿提供确认书（거주숙소제공확인서）》，并提前问清退房清洁费、水电上限及提前退租通知天数（通常需提前 2~4 周告知）。仅停留 1~2 学期推荐考试院（选外窗带独卫）或正规 Sharehouse；停留满 10 个月以上则强烈建议签 1 年期正规单间以降低月均成本并获得完整法律保护。</p>
         </div>
       `,
       ko: `
@@ -3003,6 +3195,27 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 일반 1년 원룸 계약</h3>
           <p>10~12개월 이상 머문다면 월세 단가가 가장 저렴하고 주택임대차보호법의 보호(대항력·우선변제권)를 온전히 받을 수 있는 일반 원룸 계약이 가장 유리합니다.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 한눈에 보는 주거 형태별 비교표</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr><th class="p-3 text-left">유형</th><th class="p-3 text-left">보증금 수준</th><th class="p-3 text-left">ARC 체류지 등록</th><th class="p-3 text-left">임대차보호법 적용</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr><td class="p-3 font-semibold">고시원·고시텔</td><td class="p-3">0~30만 원</td><td class="p-3">입실 전 발급 여부 확인 필수</td><td class="p-3">시설·계약 형태에 따라 제한적</td></tr>
+                <tr><td class="p-3 font-semibold">쉐어하우스</td><td class="p-3">50만~150만 원</td><td class="p-3">대부분 가능(사전 확인)</td><td class="p-3">계약 구조에 따라 상이</td></tr>
+                <tr><td class="p-3 font-semibold">무보증 단기임대</td><td class="p-3">100만~200만 원</td><td class="p-3">불가인 매물 다수</td><td class="p-3">일시 사용 임대는 보호 제외</td></tr>
+                <tr><td class="p-3 font-semibold">일반 1년 원룸</td><td class="p-3">500만~1,000만 원</td><td class="p-3">가능 (표준)</td><td class="p-3">전면 적용 (대항력·우선변제권)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. 단기 숙소 예약 전 실전 체크리스트</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li>외국인등록증(ARC) 신청이 필요하다면 <strong>거주숙소제공확인서</strong>와 운영자 신분증·사업자등록증 사본 제공 여부를 반드시 문자로 확인하세요.</li>
+            <li>퇴실 청소비(5만~10만 원), 공과금 상한 초과분 정산, 퇴실 통보 기한(보통 2~4주 전)을 미리 확인하세요.</li>
+            <li>고시원은 외창(바깥 창문) 여부와 개인 화장실·샤워실 포함 여부에 따라 생활 만족도 차이가 매우 큽니다.</li>
+          </ul>
         </div>
       `,
       ja: `
@@ -3013,6 +3226,14 @@ const articlesData = [
             <li><strong>シェアハウス</strong>：保証金が家賃1〜2ヶ月分と安く3〜6ヶ月契約も可能。光熱費手続きの手間がありません。</li>
             <li><strong>短期賃貸（1〜6ヶ月）</strong>：敷金100万〜200万ウォンで借りられますが家賃は15〜30%割高。一時使用の賃貸は住宅賃貸借保護法の対象外になる点に注意が必要です。</li>
             <li><strong>一般ワンルーム（1年契約）</strong>：10ヶ月以上の滞在なら月額が最も安く法的保護も万全です。</li>
+          </ul>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 契約前に必ず確認すべきチェックリスト</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ARC用の居住確認書：</strong>外国人登録証（ARC）を申請する場合、居住宿泊提供確認書を発行してもらえるか事前確認が必須です。</li>
+            <li><strong>退去清掃費と通知期限：</strong>退去時清掃費（5万〜10万ウォン程度）の有無や、何週間前までに退去連絡が必要かを確認してください。</li>
+            <li><strong>窓と専用シャワー：</strong>コシウォンは外窓（외창）か廊下窓か、専用バスルーム付きかで快適さが大きく変わります。</li>
+            <li><strong>法的保護の違い：</strong>短期の一時賃貸は住宅賃貸借保護法の対象外となるケースが多いため、10ヶ月以上滞在するなら通常の1年契約が安全です。</li>
           </ul>
         </div>
       `,
@@ -3025,6 +3246,14 @@ const articlesData = [
             <li><strong>短期套房（단기임대）</strong>：可租 1～6 個月，但月租比年租貴 15%～30%，且短期臨時住宿通常不適用 2 年租賃保護期。</li>
             <li><strong>一般 1 年套房（원룸）</strong>：停留滿 10～12 個月以上最划算且法律保障最完整。</li>
           </ul>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 訂房前必問 4 項檢查清單</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ARC 居住證明：</strong>若需申辦外國人登錄證，務必確認業者能否提供《居住住宿提供確認書》及相關證件影本。</li>
+            <li><strong>隱藏費用：</strong>確認退房清潔費（約 5～10 萬韓元）、水電超額計費及退租預告期（通常需提前 2～4 週通知）。</li>
+            <li><strong>採光與衛浴：</strong>考試院務必確認是否為對外窗（외창）及獨立衛浴，避免潮濕與隔音困擾。</li>
+            <li><strong>法律適用：</strong>純短期臨時租約不適用韓國《住宅租賃保護法》2 年保障期，大額押金建議選擇正規 1 年合約。</li>
+          </ul>
         </div>
       `,
       vi: `
@@ -3036,6 +3265,14 @@ const articlesData = [
             <li><strong>Thuê ngắn hạn (1–6 tháng)</strong>: Cọc thấp (1–2 triệu KRW) nhưng giá thuê cao hơn 15%–30% và hợp đồng tạm thời không được hưởng đầy đủ bảo vệ theo Luật Thuê nhà.</li>
             <li><strong>One-Room 1 năm</strong>: Rẻ nhất và được pháp luật bảo vệ đầy đủ nếu ở từ 10–12 tháng trở lên.</li>
           </ul>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Danh sách kiểm tra trước khi đặt phòng ngắn hạn</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Giấy xác nhận cư trú làm thẻ ARC:</strong> Hỏi rõ chủ nhà/quản lý có cấp Giấy xác nhận cung cấp chỗ ở (거주숙소제공확인서) hay không.</li>
+            <li><strong>Chi phí ẩn:</strong> Kiểm tra phí dọn dẹp khi trả phòng (50.000–100.000 KRW), giới hạn điện nước và thời hạn báo trước khi chuyển đi (thường 2–4 tuần).</li>
+            <li><strong>Cửa sổ và nhà vệ sinh riêng:</strong> Với Goshiwon, nên ưu tiên phòng có cửa sổ hướng ra ngoài (외창) và vệ sinh khép kín để tránh ẩm mốc.</li>
+            <li><strong>Bảo vệ pháp lý:</strong> Hợp đồng ngắn hạn tạm thời thường không được hưởng quyền bảo vệ 2 năm theo Luật Thuê nhà Hàn Quốc.</li>
+          </ul>
         </div>
       `,
       th: `
@@ -3046,6 +3283,14 @@ const articlesData = [
             <li><strong>แชร์เฮาส์ (Sharehouse)</strong>: มัดจำเท่ากับค่าเช่า 1–2 เดือน ทำสัญญา 3–6 เดือนได้ ไม่ต้องจัดการบิลเอง</li>
             <li><strong>เช่าระยะสั้น (1–6 เดือน)</strong>: มัดจำน้อย (1–2 ล้านวอน) แต่ค่าเช่าแพงกว่าแบบปี 15%–30% และมักไม่ได้รับความคุ้มครองตามกฎหมายเช่าระยะยาว</li>
             <li><strong>One-Room สัญญา 1 ปี</strong>: คุ้มค่าที่สุดและได้รับความคุ้มครองตามกฎหมายเต็มรูปแบบหากอยู่ 10–12 เดือนขึ้นไป</li>
+          </ul>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. เช็กลิสต์ที่ต้องถามก่อนจองที่พักระยะสั้น</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>เอกสารทำบัตร ARC:</strong> ตรวจสอบล่วงหน้าว่าผู้ให้เช่าออกหนังสือรับรองที่พัก (거주숙소제공확인서) สำหรับยื่นตม. ให้ได้หรือไม่</li>
+            <li><strong>ค่าใช้จ่ายแฝง:</strong> ถามเรื่องค่าทำความสะอาดวันย้ายออก (ประมาณ 50,000–100,000 วอน) เพดานค่าน้ำไฟ และระยะเวลาแจ้งย้ายออกล่วงหน้า (มักต้องแจ้ง 2–4 สัปดาห์)</li>
+            <li><strong>หน้าต่างและห้องน้ำส่วนตัว:</strong> หากเลือกโคชีวอน ควรเลือกห้องที่มีหน้าต่างด้านนอก (외창) และห้องน้ำในตัวเพื่อความสะดวกในการอยู่อาศัย</li>
+            <li><strong>ความคุ้มครองตามกฎหมาย:</strong> สัญญาเช่าชั่วคราวระยะสั้นมักไม่ได้รับความคุ้มครองตามกฎหมายคุ้มครองผู้เช่าเหมือนสัญญา One-Room 1 ปี</li>
           </ul>
         </div>
       `
@@ -3059,7 +3304,7 @@ const articlesData = [
     publishDate: "2026-11-30",
     author: {
       name: "Korea Rent Wiki Editorial Team",
-      role: "Licensed Real Estate & Legal Research"
+      role: "Non-Profit Korean Housing & Lease Information Archive"
     },
     accentColor: "from-teal-600 to-blue-700",
     title: {
@@ -3097,6 +3342,27 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. How to Apply Without Landlord Consent</h3>
           <p>You do <strong>not</strong> need the landlord's approval to register monthly rent cash receipts or claim the tax credit. Simply prepare your signed lease contract and bank transfer receipts showing monthly payments to the landlord's account, then submit them via <strong>Hometax (홈택스 → 상담/제보 → 현금영수증 민원신고 → 주택임차료)</strong> or hand the documents to your company's HR/payroll team during Year-End Tax Settlement (January–February). Claims can even be filed retroactively for up to 3–5 years.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Tax Credit vs. Cash Receipt: Which Saves More?</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr><th class="p-3 text-left">Feature</th><th class="p-3 text-left">Monthly Rent Tax Credit (세액공제)</th><th class="p-3 text-left">Cash Receipt Deduction (소득공제)</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr><td class="p-3 font-semibold">Salary Cap</td><td class="p-3">80M KRW or less</td><td class="p-3">No income cap</td></tr>
+                <tr><td class="p-3 font-semibold">Homeownership</td><td class="p-3">Must own 0 homes in Korea</td><td class="p-3">Allowed even if ineligible for tax credit</td></tr>
+                <tr><td class="p-3 font-semibold">ARC Address Match</td><td class="p-3">Strictly required</td><td class="p-3">Not required</td></tr>
+                <tr><td class="p-3 font-semibold">Tax Benefit</td><td class="p-3">Direct 15%–17% tax refund (up to 10M KRW/yr)</td><td class="p-3">30% income deduction (combined with card spending)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Required Documents Checklist</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li>Copy of your Alien Registration Card (ARC) and Certificate of Alien Registration showing your registered address.</li>
+            <li>Copy of your signed Lease Contract (임대차계약서).</li>
+            <li>Bank transfer receipts (이체확인증) proving monthly rent payments to the landlord's account.</li>
+          </ul>
         </div>
       `,
       zh: `
@@ -3115,6 +3381,13 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 无需房东同意即可自行申报</h3>
           <p>只需准备好<strong>租赁合同</strong>与<strong>每月向房东账户转账的银行流水凭证</strong>，即可通过 Hometax 菜单（상담/제보 → 현금영수증 민원신고 → 주택임차료）在线登记，或在年末结算时直接提交给公司人事财务部门。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 实操注意事项与材料清单</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>必备材料 3 件套：</strong>外国人登录证（或登录事实证明书）、租房合同复印件、每月向房东账户转账的银行流水凭证（이체확인증）。</li>
+            <li><strong>不可重复享受：</strong>同一笔月租不能同时享受“税额抵扣”和“现金收据所得扣除”，符合条件时优先选择退税比例更高的<strong>月租税额抵扣（15%~17%）</strong>。</li>
+            <li><strong>往年漏报可追溯：</strong>若往年忘记申报，可在法定期限内通过 Hometax“更正请求（경정청구）”补领退税。</li>
+          </ul>
         </div>
       `,
       ko: `
@@ -3134,6 +3407,27 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 집주인 동의 없이 신청하는 방법</h3>
           <p>월세 현금영수증과 세액공제는 임대인의 동의나 협조가 필요하지 않습니다. <strong>임대차계약서 사본</strong>과 <strong>계좌이체 내역(월세 납입 증빙)</strong>만 준비해 <strong>홈택스(상담/제보 → 현금영수증 민원신고 → 주택임차료)</strong>에 등록하거나 연말정산 시 회사 인사팀에 제출하면 되며, 놓친 연도분도 경정청구를 통해 소급 환급이 가능합니다.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 월세 세액공제 vs 현금영수증 소득공제 비교</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr><th class="p-3 text-left">구분</th><th class="p-3 text-left">월세 세액공제</th><th class="p-3 text-left">현금영수증 소득공제</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr><td class="p-3 font-semibold">소득 기준</td><td class="p-3">총급여 8,000만 원 이하</td><td class="p-3">소득 제한 없음</td></tr>
+                <tr><td class="p-3 font-semibold">주택·세대 요건</td><td class="p-3">무주택자 + 85㎡(또는 4억) 이하</td><td class="p-3">주택 규모·소유 제한 없음</td></tr>
+                <tr><td class="p-3 font-semibold">체류지 등록 일치</td><td class="p-3">계약서와 ARC 주소 일치 필수</td><td class="p-3">주소 미일치 시에도 신청 가능</td></tr>
+                <tr><td class="p-3 font-semibold">절세 효과</td><td class="p-3">납입액의 15~17% 세금 직접 공제 (한도 1,000만 원)</td><td class="p-3">신용카드 등 소득공제 30% 반영</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 연말정산 제출 서류 및 소급 신청 팁</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>필수 3종 서류:</strong> 외국인등록증(또는 외국인등록사실증명서), 임대차계약서 사본, 월세 계좌이체 내역서(이체확인증).</li>
+            <li><strong>중복 공제 불가:</strong> 같은 기간의 월세에 대해 세액공제와 현금영수증 소득공제를 동시에 받을 수는 없으므로, 요건이 된다면 환급액이 훨씬 큰 <strong>월세 세액공제</strong>를 우선 선택하세요.</li>
+            <li><strong>경정청구(소급 환급):</strong> 퇴사나 서류 누락으로 못 받은 지난 연도 월세 공제도 법정 기한 내(통상 5년 이내) 홈택스 경정청구로 돌려받을 수 있습니다.</li>
+          </ul>
         </div>
       `,
       ja: `
@@ -3149,6 +3443,13 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 対象外の場合は「現金領収書」を申請</h3>
           <p>給与8,000万ウォン超などの場合は、国税庁<strong>Hometax</strong>から「住宅賃借料 現金領収書」を申請すれば所得控除を受けられます（契約書と振込明細を提出）。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 税額控除 vs 現金領収書の比較と必要書類</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>必要書類3点：</strong>外国人登録証（ARC）および登録事実証明書、賃貸借契約書の写し、家賃の銀行振込明細（이체확인증）。</li>
+            <li><strong>重複適用不可：</strong>同じ家賃に対して「税額控除」と「現金領収書所得控除」を同時に受けることはできないため、条件を満たす場合は還付額が大きい税額控除を優先してください。</li>
+            <li><strong>過去の遡及請求：</strong>申請し忘れた過年度分も、法定期間内であれば Hometax の更正請求（경정청구）により還付を受けることが可能です。</li>
+          </ul>
         </div>
       `,
       "zh-tw": `
@@ -3160,6 +3461,13 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Hometax 現金收據申請</h3>
           <p>若不符合稅額抵扣資格，可備妥合約與轉帳明細至國稅廳 <strong>Hometax</strong> 申報住宅租賃現金收據，享有所得扣除優惠。</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 稅額抵扣 vs 現金收據比較與必備文件</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>必備 3 項文件：</strong>外國人登錄證（ARC）、租賃合約影本、每月匯款給房東的銀行轉帳證明（이체확인증）。</li>
+            <li><strong>擇優適用原則：</strong>「月租稅額抵扣（15%～17%）」與「現金收據所得扣除」不可重複計算，符合條件者優先選擇稅額抵扣最划算。</li>
+            <li><strong>無須房東同意：</strong>即使房東未主動開立，租客仍可憑合約與轉帳紀錄直接在 Hometax 線上申請補登，往年漏報亦可於法定期間內申請更正退稅。</li>
+          </ul>
         </div>
       `,
       vi: `
@@ -3171,6 +3479,13 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Đăng ký Hóa đơn tiền mặt trên Hometax</h3>
           <p>Nếu không đủ điều kiện trên, bạn vẫn có thể nộp bản sao hợp đồng và sao kê chuyển khoản lên cổng thuế <strong>Hometax</strong> để xin cấp hóa đơn tiền mặt tiền thuê nhà và hưởng giảm trừ thu nhập.</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. So sánh &amp; Hồ sơ cần chuẩn bị</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>3 giấy tờ bắt buộc:</strong> Thẻ cư trú người nước ngoài (ARC), bản sao hợp đồng thuê nhà và sao kê chuyển khoản tiền thuê hàng tháng cho chủ nhà.</li>
+            <li><strong>Không áp dụng đồng thời:</strong> Không thể hưởng cả hai hình thức cho cùng một khoản tiền thuê; nếu đủ điều kiện, hãy ưu tiên <strong>Khấu trừ thuế 15%–17%</strong> vì mức hoàn thuế cao hơn.</li>
+            <li><strong>Truy lĩnh các năm trước:</strong> Nếu bỏ lỡ kỳ quyết toán trước, bạn vẫn có thể nộp yêu cầu điều chỉnh (경정청구) trên Hometax trong thời hạn luật định.</li>
+          </ul>
         </div>
       `,
       th: `
@@ -3182,6 +3497,13 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. ขอใบเสร็จเงินสดผ่าน Hometax</h3>
           <p>หากรายได้เกินเกณฑ์ข้างต้น สามารถยื่นสัญญาเช่าและสลิปโอนเงินค่าเช่าผ่านเว็บไซต์กรมสรรพากร <strong>Hometax</strong> เพื่อขอใบเสร็จเงินสดค่าเช่าบ้านใช้หักลดหย่อนรายได้แทนได้</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. เอกสารที่ต้องเตรียมและข้อควรรู้สำคัญ</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>เอกสารสำคัญ 3 อย่าง:</strong> บัตรประจำตัวคนต่างด้าว (ARC) สำเนาสัญญาเช่า และหลักฐานการโอนเงินค่าเช่ารายเดือนเข้าบัญชีเจ้าของบ้าน</li>
+            <li><strong>เลือกใช้ได้เพียงอย่างเดียว:</strong> ไม่สามารถใช้สิทธิลดหย่อนภาษีค่าเช่า (15%–17%) ร่วมกับใบเสร็จเงินสดสำหรับยอดเงินเดียวกันได้ หากเข้าเกณฑ์ควรเลือกลดหย่อนภาษี 15%–17% เพราะได้คืนมากกว่า</li>
+            <li><strong>ยื่นย้อนหลังได้:</strong> หากลืมยื่นในปีภาษีที่ผ่านมา สามารถยื่นคำร้องขอปรับปรุงภาษี (경정청구) ผ่านระบบ Hometax ย้อนหลังได้ภายในระยะเวลาที่กฎหมายกำหนด</li>
+          </ul>
         </div>
       `
     }

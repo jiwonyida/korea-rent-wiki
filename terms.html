@@ -1,74 +1,90 @@
 <!DOCTYPE html>
-<html lang="ko" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>이용약관 및 면책조항 (Terms & Disclaimer) | Korea Rent Wiki</title>
-  <meta name="description" content="Korea Rent Wiki (코리아 렌트 위키) 비영리 정보 아카이브의 이용약관, 편집 검증 기준 및 법적 면책조항 안내입니다.">
+  <title>Terms of Use &amp; Disclaimer | Korea Rent Wiki</title>
+  <meta name="description" content="Terms of use, editorial verification standards, and legal disclaimer for Korea Rent Wiki.">
+  <link rel="canonical" href="https://korearentwiki.com/terms.html">
+  <meta property="og:title" content="Terms of Use &amp; Disclaimer | Korea Rent Wiki">
+  <meta property="og:description" content="Terms of use, editorial verification standards, and legal disclaimer for Korea Rent Wiki.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://korearentwiki.com/terms.html">
+  <meta property="og:image" content="https://korearentwiki.com/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="styles.css?v=20261129">
+  <link rel="stylesheet" href="styles.css?v=20261130">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
   <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a id="brandHomeLink" href="index.html" class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight shrink-0">
         Korea Rent Wiki
       </a>
-      <nav class="flex items-center space-x-4 sm:space-x-5 text-xs sm:text-sm font-semibold text-slate-600">
-        <a href="index.html" class="hover:text-emerald-700 transition-colors">홈 (Home)</a>
-        <a href="about.html" class="hover:text-emerald-700 transition-colors">소개 (About)</a>
-        <a href="contact.html" class="hover:text-emerald-700 transition-colors">문의 (Contact)</a>
-        <a href="privacy.html" class="hover:text-emerald-700 transition-colors">개인정보처리방침 (Privacy)</a>
+      <nav class="hidden sm:flex items-center space-x-5 text-xs sm:text-sm font-semibold text-slate-600">
+        <a id="navHomeLink" href="index.html" class="hover:text-emerald-700 transition-colors" data-t="navHome">Home</a>
+        <a id="navAboutLink" href="about.html" class="hover:text-emerald-700 transition-colors" data-t="navAbout">About</a>
+        <a id="navContactLink" href="contact.html" class="hover:text-emerald-700 transition-colors" data-t="navContact">Contact</a>
+        <a id="navPrivacyLink" href="privacy.html" class="hover:text-emerald-700 transition-colors" data-t="navPrivacy">Privacy</a>
       </nav>
+      <div class="flex items-center space-x-2">
+        <select
+          id="pageLangSelect"
+          aria-label="Language"
+          class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+        >
+          <option value="en">English</option>
+          <option value="ko">한국어</option>
+          <option value="zh">简体中文</option>
+          <option value="zh-tw">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="th">ภาษาไทย</option>
+        </select>
+      </div>
     </div>
   </header>
 
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 md:py-16 space-y-10">
     <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-8">
       <div class="border-b border-slate-100 pb-6">
-        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3">
-          Terms & Disclaimer
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3" data-t="badge">
+          Terms &amp; Disclaimer
         </span>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
-          이용약관 및 면책조항 (Terms of Use & Disclaimer)
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900" data-t="heading">
+          Terms of Use &amp; Disclaimer
         </h1>
-        <p class="text-xs text-slate-500 mt-2">시행일 / Effective Date: 2026-11-28</p>
+        <p class="text-xs text-slate-500 mt-2" data-t="updated">Effective Date: 2026-12-05</p>
       </div>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">1. 목적 및 사이트 성격</h2>
-        <p>
-          본 사이트는 한국 부동산 실무 지식을 바탕으로 외국인 거주자에게 정확한 임대차 정보와 정착 가이드를 제공하는 비영리 정보 아카이브입니다. 모든 콘텐츠는 대한민국 주택임대차보호법, 공인중개사법 및 공식 행정 절차를 기준으로 검증하여 작성됩니다.
-        </p>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> Korea Rent Wiki is a non-profit educational information archive designed to help foreign residents understand Korean housing rental regulations and administrative procedures.
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec1Title">1. Purpose &amp; Scope</h2>
+        <p data-t="sec1P1">
+          <strong>Korea Rent Wiki</strong> is a non-profit educational information archive designed to help foreign residents in South Korea understand Korean housing rental regulations, lease structures, and administrative procedures.
         </p>
       </section>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">2. 법률·중개 자문 부인(면책조항)</h2>
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec2Title">2. No Legal or Real Estate Brokerage Advice (Disclaimer)</h2>
         <ul class="list-disc pl-6 space-y-2 text-sm text-slate-700">
-          <li>본 사이트에 게재된 가이드, 체크리스트 및 정착 비용 계산기 결과는 일반적인 정보 제공을 목적으로 하며, 개별 사안에 대한 공식적인 법률 자문이나 부동산 중개 행위를 대체하지 않습니다.</li>
-          <li>외국인 환산 참고 금액(USD, CNY, JPY) 및 예상 공과금은 입력 시점의 참고용 추정치이며, 실제 환율·계량기 사용량·계약 조건에 따라 달라질 수 있습니다.</li>
-          <li>실제 임대차 계약 체결, 등기부등본 권리 분석 및 체류지 변경 신고 등은 반드시 관할 주민센터·출입국외국인청 및 국가 공인 자격을 갖춘 공인중개사 또는 법률 전문가의 최신 안내를 확인하시기 바랍니다.</li>
+          <li data-t="sec2L1">All guides, checklists, and cost calculator results are provided for general informational purposes only and do not constitute formal legal advice or licensed real estate brokerage services.</li>
+          <li data-t="sec2L2">Foreign currency estimates (USD, CNY, JPY) and utility cost ranges are reference approximations and may differ from actual exchange rates, meter usage, or contract terms.</li>
+          <li data-t="sec2L3">Before signing a lease, analyzing property registry records, or filing residency reports, always confirm the latest rules with your local Community Center, Immigration Office (1345), Korea Legal Aid Corporation (132), or a licensed real estate agent.</li>
         </ul>
-        <p class="text-slate-600 text-sm">
-          <strong>EN:</strong> All guides and cost calculator results are provided for informational purposes only and do not constitute formal legal advice or real estate brokerage services. Please verify specific contract terms and current regulations with licensed professionals or official Korean government offices.
+      </section>
+
+      <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec3Title">3. Copyright &amp; Permitted Use</h2>
+        <p data-t="sec3P1">
+          All text, structured guides, and calculator documentation on this site belong to Korea Rent Wiki. Personal and non-commercial reference is permitted, while unauthorized commercial redistribution, automated scraping, or republishing without attribution is prohibited.
         </p>
       </section>
 
       <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">3. 콘텐츠 저작권 및 인용</h2>
-        <p>
-          본 사이트에 게시된 텍스트, 구조화된 가이드 및 계산 도구 설명 자료의 저작권은 Korea Rent Wiki에 있습니다. 비상업적·개인적 학습 목적의 참고는 허용되나, 출처 표기 없는 무단 복제·자동 스크래핑·상업적 재배포는 금지됩니다.
-        </p>
-      </section>
-
-      <section class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-        <h2 class="text-lg font-bold text-slate-900">4. 약관의 개정</h2>
-        <p>
-          본 이용약관 및 면책조항은 법령 개정 또는 아카이브 운영 기준 변경에 따라 업데이트될 수 있으며, 변경 내용은 본 페이지에 게시함으로써 효력이 발생합니다.
+        <h2 class="text-lg font-bold text-slate-900" data-t="sec4Title">4. Changes to Terms</h2>
+        <p data-t="sec4P1">
+          These Terms of Use and Disclaimer may be updated in response to statutory revisions or operational updates, and take effect upon posting on this page.
         </p>
       </section>
     </div>
@@ -78,14 +94,179 @@
     <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
       <span>© 2026 Korea Rent Wiki. Non-Profit Information Archive.</span>
       <div class="flex flex-wrap justify-center gap-x-4 gap-y-1">
-        <a href="index.html" class="hover:text-slate-800 underline">홈</a>
-        <a href="about.html" class="hover:text-slate-800 underline">소개</a>
-        <a href="contact.html" class="hover:text-slate-800 underline">문의하기</a>
-        <a href="privacy.html" class="hover:text-slate-800 underline">개인정보처리방침</a>
-        <a href="terms.html" class="font-bold text-slate-800 underline">이용약관 및 면책조항</a>
+        <a id="footHomeLink" href="index.html" class="hover:text-slate-800 underline" data-t="navHome">Home</a>
+        <a id="footAboutLink" href="about.html" class="hover:text-slate-800 underline" data-t="navAbout">About</a>
+        <a id="footContactLink" href="contact.html" class="hover:text-slate-800 underline" data-t="navContact">Contact</a>
+        <a id="footPrivacyLink" href="privacy.html" class="hover:text-slate-800 underline" data-t="navPrivacy">Privacy Policy</a>
+        <a href="terms.html" class="font-bold text-slate-800 underline" data-t="navTerms">Terms &amp; Disclaimer</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    const TERMS_I18N = {
+      en: {
+        title: "Terms of Use & Disclaimer | Korea Rent Wiki",
+        navHome: "Home", navAbout: "About", navContact: "Contact", navPrivacy: "Privacy Policy", navTerms: "Terms & Disclaimer",
+        badge: "Terms & Disclaimer", heading: "Terms of Use & Disclaimer", updated: "Effective Date: 2026-12-05",
+        sec1Title: "1. Purpose & Scope",
+        sec1P1: "<strong>Korea Rent Wiki</strong> is a non-profit educational information archive designed to help foreign residents in South Korea understand Korean housing rental regulations, lease structures, and administrative procedures.",
+        sec2Title: "2. No Legal or Real Estate Brokerage Advice (Disclaimer)",
+        sec2L1: "All guides, checklists, and cost calculator results are provided for general informational purposes only and do not constitute formal legal advice or licensed real estate brokerage services.",
+        sec2L2: "Foreign currency estimates (USD, CNY, JPY) and utility cost ranges are reference approximations and may differ from actual exchange rates, meter usage, or contract terms.",
+        sec2L3: "Before signing a lease, analyzing property registry records, or filing residency reports, always confirm the latest rules with your local Community Center, Immigration Office (1345), Korea Legal Aid Corporation (132), or a licensed real estate agent.",
+        sec3Title: "3. Copyright & Permitted Use",
+        sec3P1: "All text, structured guides, and calculator documentation on this site belong to Korea Rent Wiki. Personal and non-commercial reference is permitted, while unauthorized commercial redistribution, automated scraping, or republishing without attribution is prohibited.",
+        sec4Title: "4. Changes to Terms",
+        sec4P1: "These Terms of Use and Disclaimer may be updated in response to statutory revisions or operational updates, and take effect upon posting on this page."
+      },
+      ko: {
+        title: "이용약관 및 면책조항 (Terms & Disclaimer) | Korea Rent Wiki",
+        navHome: "홈", navAbout: "소개", navContact: "문의하기", navPrivacy: "개인정보처리방침", navTerms: "이용약관 및 면책조항",
+        badge: "Terms & Disclaimer", heading: "이용약관 및 면책조항 (Terms of Use & Disclaimer)", updated: "시행일: 2026-12-05",
+        sec1Title: "1. 목적 및 사이트 성격",
+        sec1P1: "<strong>Korea Rent Wiki</strong>는 한국 부동산 실무 지식을 바탕으로 외국인 거주자에게 정확한 임대차 정보와 정착 가이드를 제공하는 비영리 정보 아카이브입니다. 모든 콘텐츠는 대한민국 주택임대차보호법, 공인중개사법 및 공식 행정 절차를 기준으로 작성됩니다.",
+        sec2Title: "2. 법률·중개 자문 부인(면책조항)",
+        sec2L1: "본 사이트에 게재된 가이드, 체크리스트 및 정착 비용 계산기 결과는 일반적인 정보 제공을 목적으로 하며, 개별 사안에 대한 공식적인 법률 자문이나 부동산 중개 행위를 대체하지 않습니다.",
+        sec2L2: "외국인 환산 참고 금액(USD, CNY, JPY) 및 예상 공과금은 입력 시점의 참고용 추정치이며, 실제 환율·계량기 사용량·계약 조건에 따라 달라질 수 있습니다.",
+        sec2L3: "실제 임대차 계약 체결, 등기부등본 권리 분석 및 체류지 변경 신고 등은 반드시 관할 주민센터·출입국외국인청(1345)·대한법률구조공단(132) 및 개업공인중개사의 최신 안내를 확인하시기 바랍니다.",
+        sec3Title: "3. 콘텐츠 저작권 및 인용",
+        sec3P1: "본 사이트에 게시된 텍스트, 구조화된 가이드 및 계산 도구 설명 자료의 저작권은 Korea Rent Wiki에 있습니다. 비상업적·개인적 학습 목적의 참고는 허용되나, 출처 표기 없는 무단 복제·자동 스크래핑·상업적 재배포는 금지됩니다.",
+        sec4Title: "4. 약관의 개정",
+        sec4P1: "본 이용약관 및 면책조항은 법령 개정 또는 아카이브 운영 기준 변경에 따라 업데이트될 수 있으며, 변경 내용은 본 페이지에 게시함으로써 효력이 발생합니다."
+      },
+      zh: {
+        title: "使用条款与免责声明 | Korea Rent Wiki",
+        navHome: "首页", navAbout: "关于我们", navContact: "联系我们", navPrivacy: "隐私政策", navTerms: "使用条款与免责声明",
+        badge: "使用条款与免责声明", heading: "使用条款与免责声明", updated: "生效日期: 2026-12-05",
+        sec1Title: "1. 建站目的与性质",
+        sec1P1: "<strong>Korea Rent Wiki</strong> 是一个非营利信息档案库，旨在帮助在韩外籍居民了解韩国住宅租赁法规、合同结构与行政申报流程。",
+        sec2Title: "2. 法律与中介服务免责声明",
+        sec2L1: "本网站发布的指南、清单与费用计算器结果仅供一般信息参考，不构成正式法律建议或持牌房产中介服务。",
+        sec2L2: "外币换算估算值（USD、CNY、JPY）及水电煤气参考范围仅为估算，实际金额以签约时汇率、实际用量及合同条款为准。",
+        sec2L3: "签署租房合同、核查不动产登记簿或办理滞留地变更申报前，请务必向辖区居民中心、出入境外国人厅（1345）、大韩法律救助公团（132）或持牌公认中介士确认最新规定。",
+        sec3Title: "3. 版权与合理使用",
+        sec3P1: "本网站所有文字、结构化指南及计算工具说明之版权归 Korea Rent Wiki 所有。允许个人非商业学习参考，禁止未经授权的商业转载、自动化抓取或未标明出处的复制。",
+        sec4Title: "4. 条款修订",
+        sec4P1: "本使用条款与免责声明将随韩国法律法规或运营标准调整而更新，自本页面公布之日起生效。"
+      },
+      "zh-tw": {
+        title: "使用條款與免責聲明 | Korea Rent Wiki",
+        navHome: "首頁", navAbout: "關於我們", navContact: "聯絡我們", navPrivacy: "隱私權政策", navTerms: "使用條款與免責聲明",
+        badge: "使用條款與免責聲明", heading: "使用條款與免責聲明", updated: "生效日期: 2026-12-05",
+        sec1Title: "1. 網站目的與性質",
+        sec1P1: "<strong>Korea Rent Wiki</strong> 是一個非營利教育資訊檔案庫，旨在協助在韓外籍居民了解韓國住宅租賃法規、合約架構與行政程序。",
+        sec2Title: "2. 法律與仲介服務免責聲明",
+        sec2L1: "本網站所載指南、檢核清單與費用試算結果僅供一般資訊參考，不構成正式法律諮詢或合法不動產仲介服務。",
+        sec2L2: "外幣換算參考金額（USD、CNY、JPY）及預估水電瓦斯費僅供參考，實際金額將依匯率、實際用量及合約條件而異。",
+        sec2L3: "簽訂租約、查驗不動產登記簿或辦理居住地變更申報前，請務必向轄區居民中心、出入境外國人廳（1345）、大韓法律救助公團（132）或持牌公認仲介士確認最新規定。",
+        sec3Title: "3. 著作權與使用規範",
+        sec3P1: "本網站發布之文字、指南內容與試算工具說明著作權歸 Korea Rent Wiki 所有。允許個人非商業學習參考，禁止未經授權之商業轉載、自動爬蟲擷取或未標註出處之複製。",
+        sec4Title: "4. 條款修訂",
+        sec4P1: "本使用條款與免責聲明得依韓國法令修訂或營運調整而更新，並於本頁面公告後生效。"
+      },
+      ja: {
+        title: "利用規約・免責事項 | Korea Rent Wiki",
+        navHome: "ホーム", navAbout: "サイト紹介", navContact: "お問い合わせ", navPrivacy: "プライバシーポリシー", navTerms: "利用規約・免責事項",
+        badge: "Terms & Disclaimer", heading: "利用規約および免責事項", updated: "施行日: 2026-12-05",
+        sec1Title: "1. 目的およびサイトの性質",
+        sec1P1: "<strong>Korea Rent Wiki</strong> は、在韓外国人が韓国の住宅賃貸関連法規や契約形態、行政手続きを正しく理解できるよう支援する非営利情報アーカイブです。",
+        sec2Title: "2. 法律・不動産仲介に関する免責事項",
+        sec2L1: "当サイトに掲載されたガイド、チェックリスト、費用計算機の結果は一般的な情報提供を目的としており、個別の法的助言や不動産仲介業務に代わるものではありません。",
+        sec2L2: "外貨換算参考額（USD、CNY、JPY）および光熱費の目安は参考値であり、実際の為替レート・使用量・契約条件により異なります。",
+        sec2L3: "実際の契約締結、登記簿謄本の権利分析、在留地変更申告を行う際は、必ず管轄の住民センター、出入国・外国人庁（1345）、大韓法律救助公団（132）、または公認仲介士に最新情報をご確認ください。",
+        sec3Title: "3. 著作権および引用について",
+        sec3P1: "当サイトのテキストおよび構成ガイドの著作権は Korea Rent Wiki に帰属します。個人的な非営利目的の参照は可能ですが、無断での商業利用・自動スクレイピング・出典表記のない転載は禁止します。",
+        sec4Title: "4. 規約の改定",
+        sec4P1: "本規約および免責事項は法改正や運営方針の変更に応じて更新される場合があり、本ページへの掲載をもって効力を生じます。"
+      },
+      vi: {
+        title: "Điều khoản & Miễn trừ | Korea Rent Wiki",
+        navHome: "Trang chủ", navAbout: "Giới thiệu", navContact: "Liên hệ", navPrivacy: "Chính sách bảo mật", navTerms: "Điều khoản & Miễn trừ",
+        badge: "Terms & Disclaimer", heading: "Điều khoản Sử dụng & Miễn trừ Trách nhiệm", updated: "Ngày hiệu lực: 2026-12-05",
+        sec1Title: "1. Mục đích & Tính chất trang web",
+        sec1P1: "<strong>Korea Rent Wiki</strong> là kho thông tin giáo dục phi lợi nhuận giúp người nước ngoài tại Hàn Quốc hiểu rõ quy định thuê nhà, cấu trúc hợp đồng và thủ tục hành chính.",
+        sec2Title: "2. Tuyên bố miễn trừ tư vấn pháp lý & môi giới",
+        sec2L1: "Mọi cẩm nang, danh sách kiểm tra và kết quả công cụ tính chi phí chỉ nhằm mục đích cung cấp thông tin chung, không thay thế tư vấn pháp lý chính thức hay dịch vụ môi giới bất động sản được cấp phép.",
+        sec2L2: "Số tiền quy đổi ngoại tệ (USD, CNY, JPY) và chi phí sinh hoạt ước tính chỉ mang tính tham khảo và có thể thay đổi theo tỷ giá hoặc điều khoản hợp đồng thực tế.",
+        sec2L3: "Trước khi ký hợp đồng hoặc làm thủ tục cư trú, vui lòng xác nhận quy định mới nhất với Trung tâm Dân cư địa phương, Tổng đài Xuất nhập cảnh (1345), Tổng công ty Trợ giúp Pháp lý (132) hoặc môi giới có giấy phép.",
+        sec3Title: "3. Bản quyền & Phạm vi sử dụng",
+        sec3P1: "Toàn bộ nội dung trên trang thuộc bản quyền của Korea Rent Wiki. Cho phép tham khảo cá nhân phi thương mại; nghiêm cấm sao chép thương mại, thu thập dữ liệu tự động hoặc đăng lại không ghi nguồn.",
+        sec4Title: "4. Thay đổi điều khoản",
+        sec4P1: "Điều khoản này có thể được cập nhật theo sửa đổi pháp luật hoặc chính sách vận hành và có hiệu lực ngay khi đăng tải trên trang này."
+      },
+      th: {
+        title: "ข้อกำหนดและคำสงวนสิทธิ์ | Korea Rent Wiki",
+        navHome: "หน้าแรก", navAbout: "เกี่ยวกับเรา", navContact: "ติดต่อ", navPrivacy: "นโยบายความเป็นส่วนตัว", navTerms: "ข้อกำหนดและคำสงวนสิทธิ์",
+        badge: "Terms & Disclaimer", heading: "ข้อกำหนดการใช้งานและคำสงวนสิทธิ์", updated: "วันที่มีผลบังคับใช้: 2026-12-05",
+        sec1Title: "1. วัตถุประสงค์และลักษณะเว็บไซต์",
+        sec1P1: "<strong>Korea Rent Wiki</strong> เป็นคลังข้อมูลเพื่อการศึกษาที่ไม่แสวงหาผลกำไร เพื่อช่วยให้ชาวต่างชาติในเกาหลีใต้เข้าใจกฎหมายการเช่าที่อยู่อาศัย โครงสร้างสัญญา และขั้นตอนราชการ",
+        sec2Title: "2. คำสงวนสิทธิ์ด้านกฎหมายและนายหน้าอสังหาริมทรัพย์",
+        sec2L1: "คู่มือ เช็กลิสต์ และผลลัพธ์จากเครื่องคำนวณค่าใช้จ่ายทั้งหมดจัดทำขึ้นเพื่อให้ข้อมูลทั่วไปเท่านั้น ไม่ถือเป็นคำปรึกษาทางกฎหมายอย่างเป็นทางการหรือบริการนายหน้าอสังหาริมทรัพย์ที่มีใบอนุญาต",
+        sec2L2: "ตัวเลขประมาณการสกุลเงินต่างประเทศ (USD, CNY, JPY) และค่าสาธารณูปโภคเป็นเพียงค่าอ้างอิงเบื้องต้น และอาจแตกต่างจากอัตราแลกเปลี่ยนหรือเงื่อนไขสัญญาจริง",
+        sec2L3: "ก่อนลงนามในสัญญาหรือแจ้งย้ายที่อยู่ กรุณาตรวจสอบข้อมูลล่าสุดกับสำนักงานเขต ศูนย์บริการชาวต่างชาติ (1345) สำนักงานช่วยเหลือทางกฎหมาย (132) หรือนายหน้าอสังหาริมทรัพย์ที่ได้รับอนุญาต",
+        sec3Title: "3. ลิขสิทธิ์และการใช้งาน",
+        sec3P1: "เนื้อหาและคู่มือทั้งหมดบนเว็บไซต์นี้เป็นลิขสิทธิ์ของ Korea Rent Wiki อนุญาตให้อ้างอิงเพื่อการศึกษาส่วนบุคคลที่ไม่ใช่เชิงพาณิชย์ ห้ามทำซ้ำเพื่อการค้าหรือดึงข้อมูลอัตโนมัติโดยไม่ได้รับอนุญาต",
+        sec4Title: "4. การเปลี่ยนแปลงข้อกำหนด",
+        sec4P1: "ข้อกำหนดและคำสงวนสิทธิ์นี้อาจมีการปรับปรุงตามการแก้ไขกฎหมายหรือแนวทางการดำเนินงาน โดยจะมีผลบังคับใช้ทันทีเมื่อเผยแพร่บนหน้านี้"
+      }
+    };
+
+    function applyPageLang(lang) {
+      if (!TERMS_I18N[lang]) lang = "en";
+      const t = TERMS_I18N[lang];
+      document.documentElement.lang = lang;
+      document.title = t.title;
+      localStorage.setItem("living_korea_lang", lang);
+
+      const sel = document.getElementById("pageLangSelect");
+      if (sel) sel.value = lang;
+
+      const homeHref = lang === "en" ? "index.html" : `${lang}/index.html`;
+      const suffix = lang === "en" ? "" : `?lang=${lang}`;
+      ["brandHomeLink", "navHomeLink", "footHomeLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = homeHref;
+      });
+      ["navAboutLink", "footAboutLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `about.html${suffix}`;
+      });
+      ["navContactLink", "footContactLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `contact.html${suffix}`;
+      });
+      ["navPrivacyLink", "footPrivacyLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `privacy.html${suffix}`;
+      });
+
+      document.querySelectorAll("[data-t]").forEach((el) => {
+        const key = el.getAttribute("data-t");
+        if (t[key]) el.innerHTML = t[key];
+      });
+    }
+
+    (function initTermsLang() {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get("lang");
+      const saved = localStorage.getItem("living_korea_lang");
+      const initial = TERMS_I18N[qLang] ? qLang : (TERMS_I18N[saved] ? saved : "en");
+      applyPageLang(initial);
+
+      const sel = document.getElementById("pageLangSelect");
+      if (sel) {
+        sel.addEventListener("change", (e) => {
+          const next = e.target.value;
+          applyPageLang(next);
+          const url = new URL(window.location.href);
+          if (next === "en") url.searchParams.delete("lang");
+          else url.searchParams.set("lang", next);
+          window.history.replaceState({}, "", url.toString());
+        });
+      }
+    })();
+  </script>
 
 </body>
 </html>
