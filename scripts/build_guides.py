@@ -560,6 +560,8 @@ def render_index_html(
   <!-- Custom Stylesheet & Icons -->
   <link rel="icon" type="image/svg+xml" href="{up}favicon.svg">
   <meta property="og:image" content="{BASE_URL}/assets/og-image.png">
+  <meta name="google-adsense-account" content="ca-pub-9178467904391459">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9178467904391459" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="{up}styles.css?v={ASSET_VERSION}">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
@@ -1276,6 +1278,8 @@ def render_guide_html(
   <meta property="og:url" content="{canonical}">
   <meta property="og:image" content="{BASE_URL}/assets/og-image.png">
   <link rel="icon" type="image/svg+xml" href="{up}favicon.svg">
+  <meta name="google-adsense-account" content="ca-pub-9178467904391459">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9178467904391459" crossorigin="anonymous"></script>
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
