@@ -185,13 +185,13 @@ window.GLOSSARY_TERMS = [
       th: "ชอนอิบซินโก (전입신고 / การแจ้งย้ายที่อยู่)"
     },
     short: {
-      en: "Mandatory reporting of your new residential address within 14 days of moving in (at your Community Center, Immigration Office, or HiKorea).",
-      ko: "이사 후 14일 이내에 새 주소를 관할 주민센터·출입국외국인청 또는 하이코리아에 신고하는 절차로, 대항력 확보와 과태료 예방에 필수입니다.",
-      zh: "搬家后 14 天内向居民中心、出入境厅或 HiKorea 申报新住址的法定义务，逾期可能面临罚款并影响押金保护。",
-      "zh-tw": "搬家後 14 天內向居民中心、出入境廳或 HiKorea 申報新住址的法定義務，逾期恐面臨罰款並影響押金保護。",
-      ja: "引越し後14日以内に新しい住所を住民センター・出入国庁・HiKoreaへ申告する義務手続きで、対抗力確保と過怠料防止に必須です。",
-      vi: "Thủ tục bắt buộc khai báo địa chỉ mới trong vòng 14 ngày kể từ khi chuyển vào (tại trung tâm dân cư, xuất nhập cảnh hoặc HiKorea).",
-      th: "การแจ้งย้ายที่อยู่ใหม่ภายใน 14 วันหลังย้ายเข้า (ที่สำนักงานเขต ตม. หรือ HiKorea) เพื่อป้องกันค่าปรับและสร้างสิทธิคุ้มครองเงินมัดจำ"
+      en: "Mandatory reporting of your new residential address within 15 days of moving in (14 days for F-4 Overseas Koreans) at your Community Center, Immigration Office, or HiKorea.",
+      ko: "이사 후 15일 이내(재외동포 F-4 거소신고자는 14일 이내)에 새 주소를 관할 주민센터·출입국외국인청 또는 하이코리아에 신고하는 절차로, 대항력 확보와 과태료 예방에 필수입니다.",
+      zh: "搬家后 15 天内（F-4 签证为 14 天内）向居民中心、出入境厅或 HiKorea 申报新住址的法定义务，逾期可能面临罚款并影响押金保护。",
+      "zh-tw": "搬家後 15 天內（F-4 為 14 天內）向居民中心、出入境廳或 HiKorea 申報新住址的法定義務，逾期恐面臨罰款並影響押金保護。",
+      ja: "引越し後15日以内（F-4在外同胞は14日以内）に新しい住所を住民センター・出入国庁・HiKoreaへ申告する義務手続きで、対抗力確保と過怠料防止に必須です。",
+      vi: "Thủ tục bắt buộc khai báo địa chỉ mới trong vòng 15 ngày kể từ khi chuyển vào (14 ngày với visa F-4) tại trung tâm dân cư, xuất nhập cảnh hoặc HiKorea.",
+      th: "การแจ้งย้ายที่อยู่ใหม่ภายใน 15 วันหลังย้ายเข้า (14 วันสำหรับวีซ่า F-4) ที่สำนักงานเขต ตม. หรือ HiKorea เพื่อป้องกันค่าปรับและสร้างสิทธิคุ้มครองเงินมัดจำ"
     },
     tip: {
       en: "ARC holders have 15 days under the Immigration Act to report an address change (14 days for F-4), or risk fines.",

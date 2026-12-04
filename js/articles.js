@@ -896,13 +896,13 @@ const articlesData = [
             <li><strong>Week 1 (Signing &amp; Move-in)</strong>: Sign the contract with your passport, verify the Property Registry (등기부등본) for mortgages, pay the remaining deposit on move-in day, and receive the keys.</li>
             <li><strong>Weeks 1–2 (ARC Application)</strong>: Book an appointment on HiKorea and submit your ARC application using your signed passport lease as proof of address.</li>
             <li><strong>Weeks 3–5 (ARC Pickup)</strong>: Collect your physical ARC card from the Immigration Office or via registered mail.</li>
-            <li><strong>Within 14 Days of Moving or Receiving ARC</strong>: Visit your local Community Center (주민센터) with your passport, ARC, and original lease contract to complete <strong>Residence Registration</strong> and obtain your <strong>Fixed Date stamp (확정일자)</strong>. If your deposit exceeds 60M KRW or monthly rent exceeds 300,000 KRW, also complete the mandatory Housing Lease Report (주택임대차 계약신고) within 30 days of signing.</li>
+            <li><strong>Within 15 Days of Moving (14 Days for F-4) or Promptly After Receiving ARC</strong>: Visit your local Community Center (주민센터) with your passport, ARC, and original lease contract to complete <strong>Residence Registration / Change of Residence</strong> and obtain your <strong>Fixed Date stamp (확정일자)</strong>. If your deposit exceeds 60M KRW or monthly rent exceeds 300,000 KRW, also complete the mandatory Housing Lease Report (주택임대차 계약신고) within 30 days of signing.</li>
           </ol>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Common Mistakes to Avoid</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>Signing under a friend's name</strong>: Never put someone else's name on your lease to "make things easier." You lose legal protection for your own deposit and cannot use that contract for your ARC.</li>
-            <li><strong>Missing the 14-day reporting deadline</strong>: Failing to report your address or change of residence within 14 days under the Immigration Control Act can result in administrative fines starting from 100,000 KRW.</li>
+            <li><strong>Missing the 15-day (14-day for F-4) reporting deadline</strong>: Failing to report a change of residence within 15 days under the Immigration Control Act (14 days for F-4 under the Overseas Koreans Act) can result in administrative fines starting from 100,000 KRW.</li>
             <li><strong>Forgetting the Fixed Date stamp</strong>: Even with a valid passport contract, your deposit does not gain preferential repayment priority (우선변제권) until you complete both residence registration and the Fixed Date stamp.</li>
           </ul>
         </div>
@@ -933,13 +933,13 @@ const articlesData = [
             <li><strong>第 1 周（签约与入住）</strong>：凭护照签约，核查房产登记簿副本（등기부등본）确认无高额抵押，入住当天结清剩余押金并领取钥匙。</li>
             <li><strong>第 1~2 周（申请 ARC）</strong>：在 HiKorea 预约出入境窗口，携带护照签署的租房合同作为住址证明提交 ARC 申请。</li>
             <li><strong>第 3~5 周（领取实体卡）</strong>：到出入境管理局领取或通过挂号邮寄接收实体 ARC。</li>
-            <li><strong>入住或领卡后 14 天内（补登与确权）</strong>：携带护照、ARC 和合同原件前往辖区居民中心（주민센터），办理<strong>滞留地变更申报</strong>并加盖<strong>确定日期（확정일자）</strong>。若押金超过 6,000 万韩元或月租超过 30 万韩元，还需在签约后 30 天内完成住宅租赁合同申报。</li>
+            <li><strong>搬家后 15 天内（F-4 签证为 14 天内）或领卡后及时办理确权</strong>：携带护照、ARC 和合同原件前往辖区居民中心（주민센터），办理<strong>滞留地变更申报</strong>（首次申请 ARC 时已登记住址，搬家时须重新申报）并加盖<strong>确定日期（확정일자）</strong>。若押金超过 6,000 万韩元或月租超过 30 万韩元，还需在签约后 30 天内完成住宅租赁合同申报。</li>
           </ol>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 新手最常踩的 3 个误区</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>借用朋友名义签约</strong>：千万不要为了图方便用他人名字签约，否则不仅无法用该合同办理自己的 ARC，押金也无法受到法律保护。</li>
-            <li><strong>超过 14 天未申报住址</strong>：根据《出入境管理法》，搬家或领卡后未在 14 天内申报滞留地变更，可能面临 10 万韩元起的行政罚款。</li>
+            <li><strong>超过 15 天（F-4 为 14 天）未申报住址变更</strong>：根据《出入境管理法》，搬家后未在 15 天内（F-4 在外同胞依《在外同胞法》为 14 天内）申报滞留地变更，可能面临 10 万韩元起的行政罚款。</li>
             <li><strong>忘记盖“确定日期”</strong>：只签合同不去盖确定日期，一旦房屋被拍卖，您的押金将无法获得优先受偿权（우선변제권）。</li>
           </ul>
         </div>
@@ -970,13 +970,13 @@ const articlesData = [
             <li><strong>1주차 (여권 계약 및 입주)</strong>: 등기부등본상 근저당·압류 여부를 확인한 뒤 여권 번호로 계약하고, 입주일에 잔금(보증금의 90%)을 치른 후 열쇠·도어락 비밀번호를 인계받습니다.</li>
             <li><strong>1~2주차 (ARC 신청)</strong>: 하이코리아(HiKorea) 방문 예약 후, 여권으로 작성한 임대차계약서를 체류지 입증서류로 제출해 외국인등록을 신청합니다.</li>
             <li><strong>3~5주차 (실물 ARC 수령)</strong>: 출입국청 방문 또는 등기우편으로 실물 외국인등록증을 수령합니다.</li>
-            <li><strong>이사 또는 수령 후 14일 이내 (확정일자 및 체류지 신고)</strong>: 관할 주민센터에 여권, ARC, 계약서 원본을 가지고 방문해 <strong>체류지 변경신고</strong>와 <strong>확정일자</strong>를 받습니다. 보증금 6,000만 원 초과 또는 월세 30만 원 초과 계약이라면 계약일로부터 30일 이내에 주택임대차 계약신고도 함께 진행해야 합니다.</li>
+            <li><strong>이사 후 15일 이내 (F-4는 14일 이내) 및 ARC 수령 직후 확정일자 받기</strong>: 최초 ARC 발급 시에는 체류지가 함께 등록되며, 이후 이사할 때는 관할 주민센터에 여권, ARC, 계약서 원본을 가지고 방문해 <strong>체류지 변경신고</strong>와 <strong>확정일자</strong>를 받아야 합니다. 보증금 6,000만 원 초과 또는 월세 30만 원 초과 계약이라면 계약일로부터 30일 이내에 주택임대차 계약신고도 함께 진행해야 합니다.</li>
           </ol>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 가장 많이 하는 실수 3가지</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>지인 명의로 대신 계약하기</strong>: 절차가 번거롭다는 이유로 친구 이름으로 계약하면 본인의 체류지 입증에 쓸 수 없을 뿐만 아니라 보증금에 대한 대항력·우선변제권도 인정받지 못합니다.</li>
-            <li><strong>14일 신고 기한 넘기기</strong>: 출입국관리법상 체류지 변경신고 기한(14일)을 넘기면 10만 원 이상의 과태료가 부과될 수 있습니다.</li>
+            <li><strong>신고 기한 넘기기 (15일 / F-4 14일)</strong>: 이사 후 일반 등록외국인은 출입국관리법상 15일 이내(외국국적동포 거소신고자 F-4는 재외동포법상 14일 이내)에 체류지 변경신고를 하지 않으면 10만 원 이상의 과태료·범칙금이 부과될 수 있습니다.</li>
             <li><strong>확정일자 누락하기</strong>: 여권 계약 자체는 유효하지만, 보증금을 경매 등에서 우선 돌려받으려면 반드시 전입(체류지 등록)과 확정일자를 모두 갖춰야 합니다.</li>
           </ul>
         </div>
@@ -1007,13 +1007,13 @@ const articlesData = [
             <li><strong>1週目（契約・入居）</strong>：登記簿謄本で抵当権の有無を確認したうえでパスポート契約を結び、入居日に残金（保証金の90%）を支払って鍵を受け取ります。</li>
             <li><strong>1〜2週目（ARC申請）</strong>：HiKoreaで訪問予約を取り、パスポートで結んだ契約書を居住証明として提出しARCを申請します。</li>
             <li><strong>3〜5週目（ARC受取）</strong>：窓口または書留郵便で実物のARCカードを受け取ります。</li>
-            <li><strong>転居・受取から14日以内（確定日付と住所届）</strong>：管轄の住民センター（주민센터）へパスポート・ARC・契約書原本を持参し、<strong>滞留地変更申告</strong>と<strong>確定日付（확정일자）</strong>を取得します。保証金6,000万ウォン超または月額家賃30万ウォン超の場合は、契約日から30日以内に賃貸借契約申告も必要です。</li>
+            <li><strong>転居から15日以内（F-4は14日以内）・ARC受取後の確定日付取得</strong>：初回ARC申請時に住所も登録されますが、引っ越し時は管轄の住民センター（주민센터）へパスポート・ARC・契約書原本を持参し、<strong>滞留地変更申告</strong>と<strong>確定日付（확정일자）</strong>を取得します。保証金6,000万ウォン超または月額家賃30万ウォン超の場合は、契約日から30日以内に賃貸借契約申告も必要です。</li>
           </ol>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. よくある3つの失敗</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>友人名義で契約すること</strong>：手続きを省くために他人の名義を使うと、自分のARC申請に使えないだけでなく、保証金の法的保護も受けられなくなります。</li>
-            <li><strong>14日以内の届出期限を過ぎること</strong>：出入国管理法上、期限を過ぎると10万ウォン以上の過料が科される場合があります。</li>
+            <li><strong>届出期限（15日／F-4は14日）を過ぎること</strong>：一般の登録外国人は出入国管理法上15日以内（F-4在外同胞は14日以内）に申告しないと、10万ウォン以上の過料が科される場合があります。</li>
             <li><strong>確定日付を取り忘れること</strong>：競売時などに保証金を優先回収するには、住所登録と確定日付の両方が必須です。</li>
           </ul>
         </div>
@@ -1044,13 +1044,13 @@ const articlesData = [
             <li><strong>第 1 週（簽約與入住）</strong>：查驗不動產登記簿謄本（등기부등본）確認無高額抵押後以護照簽約，入住日結清尾款並領取鑰匙。</li>
             <li><strong>第 1～2 週（申請 ARC）</strong>：於 HiKorea 預約辦理，持護照簽署的租約作為住址證明申請 ARC。</li>
             <li><strong>第 3～5 週（領取實體卡）</strong>：親領或透過掛號郵寄收到實體 ARC。</li>
-            <li><strong>搬遷或領卡後 14 天內（補登與確權）</strong>：攜帶護照、ARC 與合約正本至轄區居民中心（주민센터），辦理<strong>滯留地變更申報</strong>並加蓋<strong>確定日期（확정일자）</strong>。若押金逾 6,000 萬韓元或月租逾 30 萬韓元，須於簽約後 30 天內完成租賃合約申報。</li>
+            <li><strong>搬遷後 15 天內（F-4 簽證為 14 天內）或領卡後及時辦理確權</strong>：攜帶護照、ARC 與合約正本至轄區居民中心（주민센터），辦理<strong>滯留地變更申報</strong>並加蓋<strong>確定日期（확정일자）</strong>。若押金逾 6,000 萬韓元或月租逾 30 萬韓元，須於簽約後 30 天內完成租賃合約申報。</li>
           </ol>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 常見 3 大錯誤</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>借用親友名義簽約</strong>：不僅無法用於申請自己的 ARC，押金也無法獲得法律優先受償保護。</li>
-            <li><strong>超過 14 天未申報住址</strong>：依《出入境管理法》逾期申報可能面臨 10 萬韓元起跳的罰鍰。</li>
+            <li><strong>超過 15 天（F-4 為 14 天）未申報住址變更</strong>：依《出入境管理法》一般外國人須於 15 天內（F-4 在外同胞為 14 天內）申報，逾期可能面臨 10 萬韓元起跳的罰鍰。</li>
             <li><strong>忘記蓋確定日期</strong>：沒有辦理居住登記與確定日期，房屋遭法拍時押金將失去優先受償權。</li>
           </ul>
         </div>
@@ -1080,13 +1080,13 @@ const articlesData = [
             <li><strong>Tuần 1 (Ký hợp đồng &amp; dọn vào)</strong>: Kiểm tra Sổ đăng ký bất động sản (등기부등본), ký hợp đồng bằng hộ chiếu và thanh toán phần tiền cọc còn lại (90%) khi nhận chìa khóa.</li>
             <li><strong>Tuần 1–2 (Nộp hồ sơ ARC)</strong>: Đặt lịch trên HiKorea và dùng hợp đồng thuê nhà để làm thủ tục xin cấp thẻ ARC.</li>
             <li><strong>Tuần 3–5 (Nhận thẻ ARC)</strong>: Nhận thẻ cứng trực tiếp hoặc qua bưu điện.</li>
-            <li><strong>Trong vòng 14 ngày sau khi chuyển vào hoặc nhận thẻ ARC</strong>: Mang hộ chiếu, thẻ ARC và hợp đồng gốc ra Trung tâm Dân cư (주민센터) để <strong>khai báo nơi cư trú</strong> và xin dấu <strong>Ngày Xác Định (확정일자)</strong>. Nếu tiền cọc trên 60 triệu KRW hoặc tiền thuê trên 300.000 KRW/tháng, cần khai báo hợp đồng thuê nhà trong vòng 30 ngày kể từ ngày ký.</li>
+            <li><strong>Trong vòng 15 ngày sau khi chuyển nhà (14 ngày với visa F-4) hoặc ngay sau khi nhận thẻ ARC</strong>: Mang hộ chiếu, thẻ ARC và hợp đồng gốc ra Trung tâm Dân cư (주민센터) để <strong>khai báo nơi cư trú</strong> và xin dấu <strong>Ngày Xác Định (확정일자)</strong>. Nếu tiền cọc trên 60 triệu KRW hoặc tiền thuê trên 300.000 KRW/tháng, cần khai báo hợp đồng thuê nhà trong vòng 30 ngày kể từ ngày ký.</li>
           </ol>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 3 sai lầm cần tránh</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>Nhờ người khác đứng tên hợp đồng</strong>: Bạn sẽ không dùng được hợp đồng đó để làm thẻ ARC và cũng mất quyền bảo vệ pháp lý đối với tiền cọc của mình.</li>
-            <li><strong>Quá hạn khai báo 14 ngày</strong>: Theo Luật Quản lý Xuất nhập cảnh, chậm khai báo nơi ở quá 14 ngày có thể bị phạt hành chính từ 100.000 KRW trở lên.</li>
+            <li><strong>Quá hạn khai báo (15 ngày / F-4 là 14 ngày)</strong>: Theo Luật Quản lý Xuất nhập cảnh, chậm khai báo quá 15 ngày (14 ngày với F-4) có thể bị phạt hành chính từ 100.000 KRW trở lên.</li>
             <li><strong>Quên đóng dấu Ngày Xác Định</strong>: Nếu thiếu bước này, tiền cọc của bạn sẽ không được ưu tiên hoàn trả khi nhà bị phát mãi.</li>
           </ul>
         </div>
@@ -1116,13 +1116,13 @@ const articlesData = [
             <li><strong>สัปดาห์ที่ 1 (เซ็นสัญญาและย้ายเข้า)</strong>: ตรวจสอบโฉนดทะเบียนบ้าน (등기부등본) เซ็นสัญญาด้วยพาสปอร์ต และจ่ายเงินมัดจำส่วนที่เหลือ 90% ในวันรับกุญแจ</li>
             <li><strong>สัปดาห์ที่ 1–2 (ยื่นขอ ARC)</strong>: จองคิวผ่าน HiKorea และนำสัญญาเช่าไปยื่นประกอบการขอบัตร ARC</li>
             <li><strong>สัปดาห์ที่ 3–5 (รับบัตร ARC)</strong>: รับบัตรตัวจริงที่สำนักงาน ตม. หรือทางไปรษณีย์</li>
-            <li><strong>ภายใน 14 วันหลังย้ายเข้าหรือรับบัตร ARC</strong>: นำพาสปอร์ต บัตร ARC และสัญญาเช่าตัวจริงไปที่สำนักงานเขต (주민센터) เพื่อ<strong>แจ้งย้ายที่อยู่</strong>และขอรับ<strong>ตราประทับวันที่แน่นอน (확정일자)</strong> หากเงินมัดจำเกิน 60 ล้านวอนหรือค่าเช่าเกิน 300,000 วอน/เดือน ต้องแจ้งสัญญาเช่าภายใน 30 วันนับจากวันเซ็นสัญญาด้วย</li>
+            <li><strong>ภายใน 15 วันหลังย้ายบ้าน (14 วันสำหรับวีซ่า F-4) หรือทันทีหลังรับบัตร ARC</strong>: นำพาสปอร์ต บัตร ARC และสัญญาเช่าตัวจริงไปที่สำนักงานเขต (주민센터) เพื่อ<strong>แจ้งย้ายที่อยู่</strong>และขอรับ<strong>ตราประทับวันที่แน่นอน (확정일자)</strong> หากเงินมัดจำเกิน 60 ล้านวอนหรือค่าเช่าเกิน 300,000 วอน/เดือน ต้องแจ้งสัญญาเช่าภายใน 30 วันนับจากวันเซ็นสัญญาด้วย</li>
           </ol>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 3 ข้อผิดพลาดที่ควรหลีกเลี่ยง</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>ใช้ชื่อเพื่อนเซ็นสัญญาแทน</strong>: นอกจากจะใช้ยื่นขอ ARC ของตัวเองไม่ได้แล้ว ยังเสียสิทธิความคุ้มครองเงินมัดจำตามกฎหมายด้วย</li>
-            <li><strong>ปล่อยให้เกินกำหนดแจ้งที่อยู่ 14 วัน</strong>: ตามกฎหมายคนเข้าเมือง อาจถูกปรับทางปกครองเริ่มต้น 100,000 วอน</li>
+            <li><strong>ปล่อยให้เกินกำหนดแจ้งที่อยู่ (15 วัน / F-4 ภายใน 14 วัน)</strong>: ตามกฎหมายคนเข้าเมือง หากไม่แจ้งภายใน 15 วัน (14 วันสำหรับ F-4) อาจถูกปรับทางปกครองเริ่มต้น 100,000 วอน</li>
             <li><strong>ลืมประทับตราวันที่แน่นอน</strong>: หากไม่มีการแจ้งที่อยู่และตราประทับวันที่แน่นอน เงินมัดจำจะไม่ได้รับสิทธิคืนเป็นลำดับต้นๆ หากบ้านถูกขายทอดตลาด</li>
           </ul>
         </div>
@@ -1344,7 +1344,7 @@ const articlesData = [
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. How Foreigners Register (체류지 변경신고 &amp; 확정일자)</h3>
           <p>While Korean citizens file <em>Jeonip Singo (전입신고)</em>, foreign ARC holders file a <strong>Change of Residence (체류지 변경신고)</strong>—which legally carries the exact same Opposing Power under the Housing Lease Protection Act.</p>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>Deadline:</strong> Must be completed within <strong>14 days</strong> of moving in (late reporting triggers fines under the Immigration Control Act). Ideally, do it on <strong>move-in day</strong>.</li>
+            <li><strong>Deadline:</strong> Must be completed within <strong>15 days</strong> of moving in under the Immigration Control Act (<strong>14 days</strong> for F-4 Overseas Koreans under the Overseas Koreans Act; late reporting triggers fines). Ideally, do it on <strong>move-in day</strong>.</li>
             <li><strong>Where to Go:</strong> Your new neighborhood Community Center (주민센터 / 행정복지센터) or City/District Office (시·군·구청). You can also file Change of Residence online via HiKorea and apply for Fixed Date online via the Supreme Court Registry (IROS), or handle both in one visit at the Community Center.</li>
             <li><strong>Required Items:</strong> Original signed lease contract, Passport, ARC (if already issued), and ~600 KRW stamp fee.</li>
             <li><strong>Lease Transaction Report Note:</strong> If your deposit exceeds 60M KRW or monthly rent exceeds 300,000 KRW, filing the mandatory Housing Lease Report (주택임대차 계약신고) within 30 days of signing automatically grants a Fixed Date as well.</li>
@@ -1367,7 +1367,7 @@ const articlesData = [
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 外国人办理滞留地变更与确定日期步骤</h3>
           <p>韩国公民办理“转入申报（전입신고）”，而持外国人登录证（ARC）的外籍人士则办理<strong>“滞留地变更申报（체류지 변경신고）”</strong>——二者在《住宅租赁保护法》上具有完全同等的对抗力效力。</p>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>法定截止期限：</strong> 搬家入住后 <strong>14 天内</strong>必须申报（逾期将依《出入境管理法》处以罚款），但最安全的是在<strong>领取钥匙入住当天</strong>立即办理。</li>
+            <li><strong>法定截止期限：</strong> 搬家入住后一般外国人须在 <strong>15 天内</strong>申报（F-4 在外同胞居所申报为 <strong>14 天内</strong>，逾期将处以罚款），但最安全的是在<strong>领取钥匙入住当天</strong>立即办理。</li>
             <li><strong>办理地点：</strong> 新住址管辖居民中心（주민센터）或市·郡·区厅窗口；也可在 HiKorea 网上申报滞留地，并通过大法院网上登记所（IROS）申请电子确定日期。</li>
             <li><strong>携带材料：</strong> 租赁合同原件、护照、外国人登录证（ARC）及约 600 韩元盖章手续费。</li>
             <li><strong>高额租约申报提醒：</strong> 若押金超过 6,000 万韩元或月租超过 30 万韩元，签约后 30 天内办理住宅租赁合同申报时会自动获发确定日期。</li>
@@ -1390,7 +1390,7 @@ const articlesData = [
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 외국인 체류지 변경신고 및 확정일자 받는 법</h3>
           <p>내국인은 ‘전입신고’를 하지만, 외국인등록증(ARC) 소지자는 출입국관리법에 따른 <strong>‘체류지 변경신고’</strong>를 하며 이는 주택임대차보호법상 전입신고와 동일한 대항력 효력을 가집니다.</p>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>신고 기한:</strong> 이사한 날로부터 <strong>14일 이내</strong> (기한 초과 시 출입국관리법상 과태료 부과). 보증금 보호를 위해서는 <strong>입주 당일</strong> 바로 처리하는 것이 가장 안전합니다.</li>
+            <li><strong>신고 기한:</strong> 이사한 날로부터 일반 등록외국인은 <strong>15일 이내</strong>, 외국국적동포 국내거소신고자(F-4 등)는 <strong>14일 이내</strong> (기한 초과 시 과태료·범칙금 부과). 보증금 보호를 위해서는 <strong>입주 당일</strong> 바로 처리하는 것이 가장 안전합니다.</li>
             <li><strong>방문 장소:</strong> 새 주소지 관할 주민센터(행정복지센터) 또는 시·군·구청. 온라인으로는 하이코리아(HiKorea)에서 체류지 변경신고를, 대법원 인터넷등기소(IROS)에서 확정일자를 신청할 수 있습니다.</li>
             <li><strong>준비 서류:</strong> 여권, 외국인등록증(ARC), 임대차계약서 원본, 수수료(확정일자 약 600원).</li>
             <li><strong>주택임대차 계약신고 참고:</strong> 보증금 6,000만 원 초과 또는 월세 30만 원 초과 계약은 계약일로부터 30일 이내에 임대차 신고를 해야 하며, 신고 시 확정일자가 자동으로 부여됩니다.</li>
@@ -1412,7 +1412,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 外国人の滞留地変更申告・確定日付の手順</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>期限：</strong> 転居から<strong>14日以内</strong>（遅れると過料対象）。安全のため<strong>入居当日</strong>に行うのがベストです。</li>
+            <li><strong>期限：</strong> 一般の登録外国人は転居から<strong>15日以内</strong>、F-4在外同胞は<strong>14日以内</strong>（遅れると過料対象）。安全のため<strong>入居当日</strong>に行うのがベストです。</li>
             <li><strong>場所：</strong> 新住所管轄の住民センター（주민센터）または市・区役所（HiKoreaでのオンライン申告やIROSでの確定日付も可能）。</li>
             <li><strong>持ち物：</strong> パスポート、ARC、賃貸契約書原本、手数料（確定日付約600ウォン）。</li>
           </ul>
@@ -1433,7 +1433,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 外國人申辦步驟與期限</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>期限：</strong> 搬遷後 <strong>14 天內</strong>須完成滯留地變更申報（逾期將罰鍰），建議於<strong>入住當日</strong>一次辦妥。</li>
+            <li><strong>期限：</strong> 搬遷後一般外國人須於 <strong>15 天內</strong>申報（F-4 在外同胞為 <strong>14 天內</strong>，逾期將罰鍰），建議於<strong>入住當日</strong>一次辦妥。</li>
             <li><strong>地點與文件：</strong> 攜帶護照、ARC、合約正本與約 600 韓元手續費至轄區居民中心（주민센터）或區廳辦理；押金逾 6,000 萬或月租逾 30 萬韓元須於簽約 30 天內完成租賃申報。</li>
           </ul>
 
@@ -1453,7 +1453,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Thủ tục dành cho người nước ngoài</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>Thời hạn:</strong> Phải khai báo thay đổi nơi cư trú (체류지 변경신고) trong vòng <strong>14 ngày</strong> kể từ khi chuyển đến (quá hạn sẽ bị phạt). Tốt nhất nên làm ngay trong <strong>ngày nhận chìa khóa</strong>.</li>
+            <li><strong>Thời hạn:</strong> Phải khai báo thay đổi nơi cư trú (체류지 변경신고) trong vòng <strong>15 ngày</strong> kể từ khi chuyển đến (<strong>14 ngày</strong> đối với visa F-4; quá hạn sẽ bị phạt). Tốt nhất nên làm ngay trong <strong>ngày nhận chìa khóa</strong>.</li>
             <li><strong>Địa điểm &amp; Giấy tờ:</strong> Mang hợp đồng gốc, hộ chiếu, thẻ ARC và lệ phí khoảng 600 KRW tới Trung tâm Dân cư (주민센터) hoặc Ủy ban quận; nếu tiền cọc trên 60 triệu hoặc tiền thuê trên 300.000 KRW/tháng, cần khai báo hợp đồng trong 30 ngày kể từ ngày ký.</li>
           </ul>
 
@@ -1473,7 +1473,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. ขั้นตอนสำหรับชาวต่างชาติ</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>กำหนดเวลา:</strong> ต้องแจ้งเปลี่ยนที่อยู่ (체류지 변경신고) ภายใน <strong>14 วัน</strong> หลังย้ายเข้า (เกินกำหนดมีค่าปรับ) และควรทำทันทีใน<strong>วันรับกุญแจ</strong></li>
+            <li><strong>กำหนดเวลา:</strong> ต้องแจ้งเปลี่ยนที่อยู่ (체류지 변경신고) ภายใน <strong>15 วัน</strong> หลังย้ายเข้า (<strong>14 วัน</strong> สำหรับวีซ่า F-4; เกินกำหนดมีค่าปรับ) และควรทำทันทีใน<strong>วันรับกุญแจ</strong></li>
             <li><strong>สถานที่และเอกสาร:</strong> นำสัญญาเช่าฉบับจริง พาสปอร์ต บัตร ARC และค่าธรรมเนียมประมาณ 600 วอนไปที่สำนักงานเขต (주민센터) หากมัดจำเกิน 60 ล้านวอนหรือค่าเช่าเกิน 300,000 วอน/เดือน ต้องแจ้งข้อมูลสัญญาเช่าภายใน 30 วันด้วย</li>
           </ul>
 
