@@ -86,6 +86,7 @@ UI_EXTRA = {
         "bar_rent": "첫 달 월세",
         "bar_other": "관리비·수수료 등",
         "dir_heading": "전체 주거 가이드 아카이브 목차",
+        "glossary_label": "용어사전",
         "written_label": "작성일",
         "verified_label": "법령·행정 기준 검증",
         "ref_heading": "검증 기준 및 공식 참고 기관 (Official References)",
@@ -107,6 +108,7 @@ UI_EXTRA = {
         "bar_rent": "1st Rent",
         "bar_other": "Maint. & Fees",
         "dir_heading": "Complete Rental Guide Directory",
+        "glossary_label": "Glossary",
         "written_label": "Published",
         "verified_label": "Law & Admin Verified",
         "ref_heading": "Verification Standard & Official Sources",
@@ -128,6 +130,7 @@ UI_EXTRA = {
         "bar_rent": "首月月租",
         "bar_other": "管理费与中介费",
         "dir_heading": "租房指南完整目录",
+        "glossary_label": "术语词典",
         "written_label": "发布日期",
         "verified_label": "法规流程核实",
         "ref_heading": "核实标准与韩国官方机构参考",
@@ -149,6 +152,7 @@ UI_EXTRA = {
         "bar_rent": "首月月租",
         "bar_other": "管理費與仲介費",
         "dir_heading": "租屋指南完整目錄",
+        "glossary_label": "術語詞典",
         "written_label": "發佈日期",
         "verified_label": "法規流程核實",
         "ref_heading": "核實標準與韓國官方機構參考",
@@ -170,6 +174,7 @@ UI_EXTRA = {
         "bar_rent": "初月家賃",
         "bar_other": "管理費・手数料",
         "dir_heading": "賃貸ガイド全アーカイブ目次",
+        "glossary_label": "用語辞典",
         "written_label": "公開日",
         "verified_label": "法令・行政確認",
         "ref_heading": "検証基準および公式機関リファレンス",
@@ -191,6 +196,7 @@ UI_EXTRA = {
         "bar_rent": "Thuê tháng đầu",
         "bar_other": "Phí quản lý & môi giới",
         "dir_heading": "Danh mục Toàn bộ Cẩm nang",
+        "glossary_label": "Từ điển",
         "written_label": "Ngày đăng",
         "verified_label": "Kiểm chứng pháp lý",
         "ref_heading": "Tiêu chuẩn Kiểm chứng & Nguồn Chính thức",
@@ -212,6 +218,7 @@ UI_EXTRA = {
         "bar_rent": "ค่าเช่าเดือนแรก",
         "bar_other": "ค่าส่วนกลางและค่านายหน้า",
         "dir_heading": "สารบัญคู่มือทั้งหมด",
+        "glossary_label": "คำศัพท์",
         "written_label": "วันที่เผยแพร่",
         "verified_label": "ตรวจสอบตามกฎหมาย",
         "ref_heading": "มาตรฐานการตรวจสอบและแหล่งอ้างอิงทางการ",
@@ -587,6 +594,7 @@ def render_index_html(
         <a href="#hero" class="hover:text-emerald-700 transition-colors" data-i18n="navHome">{html.escape(t["navHome"])}</a>
         <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">{html.escape(t["navCalculator"])}</a>
         <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">{html.escape(t["navGuides"])}</a>
+        <a href="{up}glossary.html{lang_q}" class="hover:text-emerald-700 transition-colors">{html.escape(extra["glossary_label"])}</a>
         <a href="#about" class="hover:text-emerald-700 transition-colors" data-i18n="navFaq">{html.escape(t["navFaq"])}</a>
         <a href="{up}contact.html{lang_q}" class="hover:text-emerald-700 transition-colors" data-i18n="navContact">{html.escape(t["navContact"])}</a>
       </nav>
@@ -642,6 +650,7 @@ def render_index_html(
           <a href="#hero" class="mobile-nav-link hover:text-emerald-700" data-i18n="navHome">{html.escape(t["navHome"])}</a>
           <a href="#calculator" class="mobile-nav-link hover:text-emerald-700" data-i18n="navCalculator">{html.escape(t["navCalculator"])}</a>
           <a href="#guides" class="mobile-nav-link hover:text-emerald-700" data-i18n="navGuides">{html.escape(t["navGuides"])}</a>
+          <a href="{up}glossary.html{lang_q}" class="mobile-nav-link hover:text-emerald-700">{html.escape(extra["glossary_label"])}</a>
           <a href="#about" class="mobile-nav-link hover:text-emerald-700" data-i18n="navFaq">{html.escape(t["navFaq"])}</a>
           <a href="{up}contact.html{lang_q}" class="mobile-nav-link hover:text-emerald-700" data-i18n="navContact">{html.escape(t["navContact"])}</a>
         </div>
@@ -1170,8 +1179,9 @@ def render_index_html(
         <div class="space-y-3">
           <h5 class="text-white font-bold uppercase tracking-wider text-xs" data-i18n="footerPolicies">{html.escape(t["footerPolicies"])}</h5>
           <ul class="space-y-2">
-            <li><a href="{up}privacy.html" class="hover:text-white transition-colors" data-i18n="linkPrivacy">{html.escape(t["linkPrivacy"])}</a></li>
-            <li><a href="{up}terms.html" class="hover:text-white transition-colors" data-i18n="linkTerms">{html.escape(t["linkTerms"])}</a></li>
+            <li><a href="{up}glossary.html{lang_q}" class="hover:text-white transition-colors">{html.escape(extra["glossary_label"])}</a></li>
+            <li><a href="{up}privacy.html{lang_q}" class="hover:text-white transition-colors" data-i18n="linkPrivacy">{html.escape(t["linkPrivacy"])}</a></li>
+            <li><a href="{up}terms.html{lang_q}" class="hover:text-white transition-colors" data-i18n="linkTerms">{html.escape(t["linkTerms"])}</a></li>
             <li><a href="{up}about.html{lang_q}" class="hover:text-white transition-colors" data-i18n="aboutHeading">{html.escape(t["aboutHeading"])}</a></li>
             <li><a href="{up}contact.html{lang_q}" class="hover:text-white transition-colors" data-i18n="navContact">{html.escape(t["navContact"])}</a></li>
           </ul>
@@ -1302,6 +1312,7 @@ def render_guide_html(
         <a href="{home_rel}" class="hover:text-emerald-700 transition-colors">{html.escape(t["navHome"])}</a>
         <a href="{home_rel}#calculator" class="hover:text-emerald-700 transition-colors">{html.escape(t["navCalculator"])}</a>
         <a href="{home_rel}#guides" class="text-emerald-700 font-bold">{html.escape(t["navGuides"])}</a>
+        <a href="{up}glossary.html{lang_q}" class="hover:text-emerald-700 transition-colors">{html.escape(extra["glossary_label"])}</a>
         <a href="{home_rel}#about" class="hover:text-emerald-700 transition-colors">{html.escape(t["navFaq"])}</a>
         <a href="{up}contact.html{lang_q}" class="hover:text-emerald-700 transition-colors">{html.escape(t["navContact"])}</a>
       </nav>
@@ -1402,14 +1413,17 @@ def render_guide_html(
       <p>{html.escape(t["footerCopyright"])}</p>
       <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
         <a href="{home_rel}" class="hover:text-white underline">{html.escape(t["navHome"])}</a>
+        <a href="{up}glossary.html{lang_q}" class="hover:text-white underline">{html.escape(extra["glossary_label"])}</a>
         <a href="{up}about.html{lang_q}" class="hover:text-white underline">About</a>
         <a href="{up}contact.html{lang_q}" class="hover:text-white underline">{html.escape(t["navContact"])}</a>
-        <a href="{up}privacy.html" class="hover:text-white underline">{html.escape(t["linkPrivacy"])}</a>
-        <a href="{up}terms.html" class="hover:text-white underline">{html.escape(t["linkTerms"])}</a>
+        <a href="{up}privacy.html{lang_q}" class="hover:text-white underline">{html.escape(t["linkPrivacy"])}</a>
+        <a href="{up}terms.html{lang_q}" class="hover:text-white underline">{html.escape(t["linkTerms"])}</a>
       </div>
     </div>
   </footer>
 
+  <script src="{up}js/glossary-data.js?v={ASSET_VERSION}"></script>
+  <script src="{up}js/glossary-linker.js?v={ASSET_VERSION}" data-base="{up}"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {{
       if (window.lucide) lucide.createIcons();
@@ -1443,7 +1457,7 @@ def build_sitemap(articles: list[dict]) -> str:
         )
 
     # Trust & Legal pages
-    for legal in ("about.html", "contact.html", "privacy.html", "terms.html"):
+    for legal in ("glossary.html", "about.html", "contact.html", "privacy.html", "terms.html"):
         url_blocks.append(
             f"""  <url>
     <loc>{BASE_URL}/{legal}</loc>

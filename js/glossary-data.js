@@ -1,0 +1,682 @@
+window.GLOSSARY_TERMS = [
+  {
+    id: "jeonse",
+    koTerm: "전세",
+    romanization: "Jeonse",
+    category: "lease",
+    keywords: ["Jeonse", "전세", "全租", "チョンセ", "ค่าเช่าแบบ Jeonse"],
+    title: {
+      en: "Jeonse (전세 / Key-Money Lump-Sum Lease)",
+      ko: "전세 (Jeonse)",
+      zh: "全租 (전세 / Jeonse)",
+      "zh-tw": "全租 (전세 / Jeonse)",
+      ja: "チョンセ (전세 / Jeonse)",
+      vi: "Jeonse (전세 / Thuê đặt cọc lớn)",
+      th: "ชอนเซ (전세 / Jeonse)"
+    },
+    short: {
+      en: "A Korean lease where the tenant pays a large refundable lump-sum deposit (often 50%–80% of property value) with zero monthly rent for a 2-year term.",
+      ko: "월세 없이 집값의 50~80% 수준의 목돈(보증금)을 임대인에게 맡기고 계약 기간(보통 2년) 동안 거주한 뒤 만기 시 전액 돌려받는 한국 고유의 임대차 방식입니다.",
+      zh: "无需支付月租，只需向房东缴纳相当于房价 50%~80% 的大额可退还押金即可居住（通常 2 年），期满后全额退还的韩国特有租房制度。",
+      "zh-tw": "無須支付月租，只需向房東繳交相當於房價 50%～80% 的大額可退還押金即可居住（通常 2 年），期滿後全額退還的韓國特有租屋制度。",
+      ja: "毎月の家賃を払わず、物件価格の50〜80%程度の大額保証金を預けて住み（通常2年）、退去時に全額返還される韓国独自の賃貸制度です。",
+      vi: "Hình thức thuê nhà đặc trưng tại Hàn Quốc: người thuê đặt một khoản tiền cọc lớn (50%–80% giá nhà), không phải trả tiền thuê hàng tháng và được hoàn cọc 100% khi hết hạn.",
+      th: "ระบบการเช่าบ้านเฉพาะของเกาหลีใต้ที่ผู้เช่าวางเงินมัดจำก้อนใหญ่ (50%–80% ของราคาบ้าน) โดยไม่ต้องจ่ายค่าเช่ารายเดือน และจะได้รับเงินมัดจำคืนเต็มจำนวนเมื่อครบสัญญา"
+    },
+    tip: {
+      en: "Always check Property Registry debts and enroll in HUG/SGI deposit insurance before signing a Jeonse lease.",
+      ko: "전세 계약 시에는 등기부등본 근저당 비율 확인과 전세보증금반환보증(HUG·SGI) 가입 가능 여부 확인이 필수입니다.",
+      zh: "签全租合同时，务必核查不动产登记簿负债比例并确认能否投保 HUG/SGI 返还保险。",
+      "zh-tw": "簽訂全租合約前，務必查驗登記簿負債比例並確認能否投保 HUG/SGI 返還保險。",
+      ja: "チョンセ契約時は登記簿謄本の抵当権確認と返還保証保険（HUG・SGI）への加入確認が必須です。",
+      vi: "Luôn kiểm tra sổ đăng ký nhà đất và khả năng mua bảo hiểm hoàn cọc HUG/SGI trước khi ký hợp đồng Jeonse.",
+      th: "ควรตรวจสอบหนี้สินในโฉนดที่ดินและเงื่อนไขการทำประกันคืนเงินมัดจำ HUG/SGI ทุกครั้งก่อนทำสัญญา Jeonse"
+    }
+  },
+  {
+    id: "wolse",
+    koTerm: "월세",
+    romanization: "Wolse",
+    category: "lease",
+    keywords: ["Wolse", "월세", "月租", "ウォルセ", "วอลเซ"],
+    title: {
+      en: "Wolse (월세 / Deposit + Monthly Rent)",
+      ko: "월세 (보증부 월세)",
+      zh: "月租 (월세 / Wolse)",
+      "zh-tw": "月租 (월세 / Wolse)",
+      ja: "ウォルセ (월세 / 保証金付き月払い家賃)",
+      vi: "Wolse (월세 / Đặt cọc + Thuê hàng tháng)",
+      th: "วอลเซ (월세 / มัดจำ + ค่าเช่ารายเดือน)"
+    },
+    short: {
+      en: "Standard Korean monthly rental consisting of a refundable security deposit (typically 5M–20M KRW for studios) plus fixed monthly rent.",
+      ko: "일정 금액의 보증금(원룸 기준 보통 500만~2,000만 원)을 맡기고 매월 정해진 월세를 납부하는 임대차 계약 형태입니다.",
+      zh: "向房东缴纳一定押金（单间通常为 500 万~2,000 万韩元）并按月支付固定房租的租赁形式。",
+      "zh-tw": "向房東繳交一定押金（套房通常為 500 萬～2,000 萬韓元）並按月支付固定房租的租賃形式。",
+      ja: "一定の保証金（ワンルームで500万〜2,000万ウォン程度）を預け、毎月決まった家賃を支払う韓国の一般的な賃貸契約です。",
+      vi: "Hình thức thuê trả tiền hàng tháng kèm một khoản tiền cọc hoàn lại (thường 5–20 triệu KRW đối với phòng One-Room).",
+      th: "สัญญาเช่ารายเดือนมาตรฐานในเกาหลีใต้ที่ต้องวางเงินมัดจำ (ปกติ 5–20 ล้านวอนสำหรับ One-Room) ควบคู่กับการจ่ายค่าเช่าทุกเดือน"
+    },
+    tip: {
+      en: "Salaried foreign workers earning ≤80M KRW/year may claim a 15%–17% Monthly Rent Tax Credit on Year-End Tax Settlement.",
+      ko: "근로소득이 있는 외국인 직장인(총급여 8,000만 원 이하 무주택 등 요건 충족 시)은 연말정산 월세 세액공제를 받을 수 있습니다.",
+      zh: "在韩有工资收入且符合条件的外籍职场人，可在年末结算时申请 15%~17% 的月租税额抵扣。",
+      "zh-tw": "在韓有薪資所得且符合條件的外籍上班族，可於年底結算申請 15%～17% 月租稅額抵扣。",
+      ja: "給与所得があり条件を満たす外国人会社員は、年末調整で月税税額控除（15〜17%）を申請できます。",
+      vi: "Người lao động nước ngoài có thu nhập ≤ 80 triệu KRW/năm có thể được giảm 15%–17% thuế tiền thuê nhà cuối năm.",
+      th: "พนักงานต่างชาติที่มีรายได้ไม่เกิน 80 ล้านวอนต่อปีสามารถยื่นขอลดหย่อนภาษีค่าเช่าบ้าน 15%–17% ได้"
+    }
+  },
+  {
+    id: "ban-jeonse",
+    koTerm: "반전세",
+    romanization: "Ban-jeonse",
+    category: "lease",
+    keywords: ["Ban-jeonse", "반전세", "半全租", "半チョンセ"],
+    title: {
+      en: "Ban-jeonse (반전세 / Hybrid High-Deposit Lease)",
+      ko: "반전세 (보증부 월세의 고보증금 형태)",
+      zh: "半全租 (반전세)",
+      "zh-tw": "半全租 (반전세)",
+      ja: "半チョンセ (반전세)",
+      vi: "Ban-jeonse (반전세 / Thuê lai giữa Jeonse và Wolse)",
+      th: "พันชอนเซ (반전세 / สัญญาเช่าแบบกึ่งชอนเซ)"
+    },
+    short: {
+      en: "A hybrid lease with a much higher deposit than Wolse (e.g., 50M–150M KRW) in exchange for significantly lower monthly rent.",
+      ko: "일반 월세보다 높은 보증금을 내는 대신 월세 부담을 크게 낮춘 절충형 임대차 방식입니다.",
+      zh: "介于全租与月租之间的混合形式：缴纳较高押金以大幅降低每月房租。",
+      "zh-tw": "介於全租與月租之間的混合形式：繳交較高押金以大幅降低每月房租。",
+      ja: "一般のウォルセより高額な保証金を預ける代わりに、毎月の家賃を大幅に抑えた折衷型の契約です。",
+      vi: "Hình thức kết hợp: đặt cọc cao hơn nhiều so với Wolse để giảm đáng kể tiền thuê hàng tháng.",
+      th: "รูปแบบกึ่งกลางระหว่างชอนเซและวอลเซ โดยวางเงินมัดจำสูงกว่าปกติเพื่อแลกกับค่าเช่ารายเดือนที่ถูกลงมาก"
+    },
+    tip: {
+      en: "When converting part of a Jeonse deposit into monthly rent, check the statutory conversion rate cap.",
+      ko: "전세에서 반전세로 전환할 때는 법정 전월세전환율 상한을 초과하지 않는지 꼭 계산해 보세요.",
+      zh: "将全租转为半全租时，请核对是否超出韩国法定全月租转换率上限。",
+      "zh-tw": "全租轉半全租時，請確認是否超過韓國法定全月租轉換率上限。",
+      ja: "チョンセから半チョンセへ切り替える際は、法定の転換率上限を超えていないか確認しましょう。",
+      vi: "Khi chuyển từ Jeonse sang Ban-jeonse, hãy kiểm tra trần tỷ lệ chuyển đổi theo luật.",
+      th: "หากแปลงสัญญาจาก Jeonse เป็น Ban-jeonse ควรตรวจสอบเพดานอัตราการแปลงตามกฎหมาย"
+    }
+  },
+  {
+    id: "bojeunggeum",
+    koTerm: "보증금",
+    romanization: "Bojeunggeum",
+    category: "lease",
+    keywords: ["Key Money Deposit", "보증금", "保证金", "保證金", "保証金", "Tiền cọc", "เงินมัดจำ"],
+    title: {
+      en: "Bojeunggeum (보증금 / Security Deposit)",
+      ko: "보증금 (임대차 보증금)",
+      zh: "保证金 / 押金 (보증금)",
+      "zh-tw": "保證金 / 押金 (보증금)",
+      ja: "保証金 (보증금)",
+      vi: "Bojeunggeum (보증금 / Tiền đặt cọc)",
+      th: "โพจึงกึม (보증금 / เงินมัดจำ)"
+    },
+    short: {
+      en: "A refundable security deposit held by the landlord during the lease and returned at move-out unless there is unpaid rent or tenant-caused damage.",
+      ko: "임대차 기간 동안 집주인에게 맡기는 담보 성격의 돈으로, 연체나 과실 파손이 없으면 퇴실 시 전액 돌려받습니다.",
+      zh: "租赁期间交由房东保管的担保金，若无欠租或人为损坏，退房时全额退还。",
+      "zh-tw": "租賃期間交由房東保管的擔保金，若無欠租或人為損壞，退房時全額退還。",
+      ja: "賃貸期間中に大家へ預ける担保金で、家賃滞納や借主過失の破損がなければ退去時に全額返還されます。",
+      vi: "Khoản tiền đảm bảo do chủ nhà giữ trong thời gian thuê và hoàn trả toàn bộ khi trả phòng nếu không nợ tiền hay làm hư hại.",
+      th: "เงินประกันความเสียหายที่ผู้เช่าฝากไว้กับผู้ให้เช่า และจะได้รับคืนเต็มจำนวนเมื่อย้ายออกหากไม่มีค่าเช่าค้างจ่ายหรือความเสียหาย"
+    },
+    tip: {
+      en: "Always transfer the deposit to a bank account in the exact legal owner's name shown on the Property Registry.",
+      ko: "보증금은 반드시 등기부등본상 소유자 본인 명의 계좌로만 이체하고 이체확인증을 보관하세요.",
+      zh: "押金务必直接转账至不动产登记簿上产权人本人名下账户，并保留转账凭证。",
+      "zh-tw": "押金務必直接匯入登記簿上產權人本人名下帳戶，並保留轉帳憑證。",
+      ja: "保証金は必ず登記簿上の所有者本人名義の口座に振り込み、振込明細を保管してください。",
+      vi: "Luôn chuyển tiền cọc vào tài khoản ngân hàng đúng tên chủ sở hữu trên sổ đăng ký nhà đất.",
+      th: "ควรโอนเงินมัดจำเข้าบัญชีธนาคารที่เป็นชื่อเจ้าของบ้านตามโฉนดเท่านั้น และเก็บสลิปไว้เป็นหลักฐาน"
+    }
+  },
+  {
+    id: "hwakjeong-ilja",
+    koTerm: "확정일자",
+    romanization: "Hwakjeong-ilja",
+    category: "safety",
+    keywords: ["Fixed Date", "확정일자", "确定日期", "確定日期", "確定日付", "Ngày cố định", "วันแน่นอน"],
+    title: {
+      en: "Hwakjeong-ilja (확정일자 / Fixed Date Stamp)",
+      ko: "확정일자 (임대차계약서 확정일자)",
+      zh: "确定日期 (확정일자)",
+      "zh-tw": "確定日期 (확정일자)",
+      ja: "確定日付 (확정일자)",
+      vi: "Hwakjeong-ilja (확정일자 / Xác nhận ngày cố định)",
+      th: "ฮวักจองอิลจา (확정일자 / การประทับตราวันที่แน่นอน)"
+    },
+    short: {
+      en: "An official government date stamp on your lease contract (600 KRW at a Community Center or online) that gives you Priority Repayment rights in an auction.",
+      ko: "주민센터나 인터넷등기소에서 계약서에 공적 날짜 도장(수수료 600원)을 받아, 경매 시 후순위 채권자보다 보증금을 먼저 배당받을 수 있게 하는 절차입니다.",
+      zh: "在居民中心或网上登记所为租房合同加盖官方日期印章（手续费 600 韩元），赋予租客在房产拍卖时优先受偿的权利。",
+      "zh-tw": "在居民中心或網路登記所為租約加蓋官方日期章（手續費 600 韓元），賦予租客於房屋拍賣時優先受償的權利。",
+      ja: "住民センターやインターネット登記所で契約書に公的日付印（600ウォン）をもらい、競売時に後順位債権者より優先して配当を受ける手続きです。",
+      vi: "Dấu xác nhận ngày chính thức trên hợp đồng (lệ phí 600 KRW tại trung tâm dân cư hoặc online) giúp bạn được ưu tiên hoàn cọc khi nhà bị phát mãi.",
+      th: "การประทับตราวันที่อย่างเป็นทางการบนสัญญาเช่า (ค่าธรรมเนียม 600 วอน) เพื่อให้ผู้เช่ามีสิทธิได้รับเงินมัดจำคืนก่อนเจ้าหนี้รายหลังหากบ้านถูกขายทอดตลาด"
+    },
+    tip: {
+      en: "Priority Repayment requires BOTH Address Registration (전입신고/체류지 변경) AND Fixed Date—do both on move-in day.",
+      ko: "우선변제권은 전입신고(외국인은 체류지 변경신고) + 확정일자를 모두 마쳐야 효력이 생깁니다.",
+      zh: "优先受偿权须同时满足“地址登记/滞留地变更”与“确定日期”两项条件，请务必在入住当天办理。",
+      "zh-tw": "優先受償權須同時完成「地址登記/滯留地變更」與「確定日期」，請於入住當日辦理。",
+      ja: "優先弁済権は「転入届（在留地変更申告）＋確定日付」の両方を完了して初めて効力が生じます。",
+      vi: "Quyền ưu tiên hoàn cọc chỉ có hiệu lực khi bạn làm đủ cả Đăng ký địa chỉ lẫn Ngày cố định.",
+      th: "สิทธิได้รับชำระหนี้ก่อนจะเกิดขึ้นเมื่อดำเนินการครบทั้งการแจ้งย้ายที่อยู่และการขอประทับตราวันแน่นอนแล้วเท่านั้น"
+    }
+  },
+  {
+    id: "jeonip-singo",
+    koTerm: "전입신고 / 체류지 변경신고",
+    romanization: "Jeonip-singo",
+    category: "admin",
+    keywords: ["Address Registration", "전입신고", "체류지 변경신고", "迁入申报", "遷入申報", "転入届", "Đăng ký địa chỉ", "แจ้งย้ายที่อยู่"],
+    title: {
+      en: "Jeonip-singo (전입신고 / Address Registration)",
+      ko: "전입신고 (외국인은 체류지 변경신고)",
+      zh: "迁入申报 / 滞留地变更申报 (전입신고)",
+      "zh-tw": "遷入申報 / 滯留地變更申報 (전입신고)",
+      ja: "転入届 / 在留地変更申告 (전입신고)",
+      vi: "Jeonip-singo (전입신고 / Đăng ký địa chỉ cư trú)",
+      th: "ชอนอิบซินโก (전입신고 / การแจ้งย้ายที่อยู่)"
+    },
+    short: {
+      en: "Mandatory reporting of your new residential address within 14 days of moving in (at your Community Center, Immigration Office, or HiKorea).",
+      ko: "이사 후 14일 이내에 새 주소를 관할 주민센터·출입국외국인청 또는 하이코리아에 신고하는 절차로, 대항력 확보와 과태료 예방에 필수입니다.",
+      zh: "搬家后 14 天内向居民中心、出入境厅或 HiKorea 申报新住址的法定义务，逾期可能面临罚款并影响押金保护。",
+      "zh-tw": "搬家後 14 天內向居民中心、出入境廳或 HiKorea 申報新住址的法定義務，逾期恐面臨罰款並影響押金保護。",
+      ja: "引越し後14日以内に新しい住所を住民センター・出入国庁・HiKoreaへ申告する義務手続きで、対抗力確保と過怠料防止に必須です。",
+      vi: "Thủ tục bắt buộc khai báo địa chỉ mới trong vòng 14 ngày kể từ khi chuyển vào (tại trung tâm dân cư, xuất nhập cảnh hoặc HiKorea).",
+      th: "การแจ้งย้ายที่อยู่ใหม่ภายใน 14 วันหลังย้ายเข้า (ที่สำนักงานเขต ตม. หรือ HiKorea) เพื่อป้องกันค่าปรับและสร้างสิทธิคุ้มครองเงินมัดจำ"
+    },
+    tip: {
+      en: "ARC holders have 15 days under the Immigration Act to report an address change (14 days for F-4), or risk fines.",
+      ko: "외국인등록증 소지자는 이사 후 15일 이내(재외동포 F-4는 14일 이내) 체류지 변경신고를 하지 않으면 범칙금이 부과됩니다.",
+      zh: "持 ARC 者须在搬家后 15 天内（F-4 签证为 14 天内）完成滞留地变更申报，逾期将被处以罚款。",
+      "zh-tw": "持 ARC 者須於搬家後 15 天內（F-4 為 14 天內）完成滯留地變更申報，逾期將被罰款。",
+      ja: "ARC保有者は転居後15日以内（F-4は14日以内）に在留地変更申告をしないと過怠料が科されます。",
+      vi: "Người có thẻ ARC phải khai báo đổi địa chỉ trong vòng 15 ngày (14 ngày với F-4) để tránh bị phạt.",
+      th: "ผู้ถือบัตร ARC ต้องแจ้งเปลี่ยนที่อยู่ภายใน 15 วัน (14 วันสำหรับวีซ่า F-4) มิฉะนั้นอาจถูกปรับ"
+    }
+  },
+  {
+    id: "daehangryeok",
+    koTerm: "대항력",
+    romanization: "Daehangryeok",
+    category: "safety",
+    keywords: ["Opposing Power", "대항력", "对抗力", "對抗力", "対抗力", "Quyền đối kháng", "สิทธิต่อต้านบุคคลภายนอก"],
+    title: {
+      en: "Daehangryeok (대항력 / Opposing Power)",
+      ko: "대항력 (임차인 대항력)",
+      zh: "对抗力 (대항력)",
+      "zh-tw": "對抗力 (대항력)",
+      ja: "対抗力 (대항력)",
+      vi: "Daehangryeok (대항력 / Quyền đối kháng)",
+      th: "แทฮังรยอก (대항력 / สิทธิการอยู่อาศัยต่อต้านผู้ซื้อรายใหม่)"
+    },
+    short: {
+      en: "The legal right to stay until your lease ends and demand your deposit even if the property is sold to a new owner. Takes effect at 00:00 the day AFTER move-in + address registration.",
+      ko: "집주인이 바뀌더라도 계약 기간 동안 계속 살고 보증금을 돌려받을 수 있는 권리입니다. 실제 입주(점유) + 전입신고(체류지 변경) 다음 날 0시부터 효력이 발생합니다.",
+      zh: "即使房屋在租期内易主，租客仍有权继续居住并向新房东要求退还押金的法定权利。自入住并完成地址申报次日 0 时起生效。",
+      "zh-tw": "即使房屋在租期內易主，租客仍有權繼續居住並向新屋主請求退還押金的法定權利。自入住並完成地址申報次日 0 時起生效。",
+      ja: "契約期間中に大家が変わっても住み続けられ、新オーナーに保証金返還を主張できる権利です。入居＋転入届の翌日0時から効力が発生します。",
+      vi: "Quyền hợp pháp được tiếp tục ở đến hết hợp đồng và đòi tiền cọc ngay cả khi nhà bị bán cho chủ mới. Có hiệu lực từ 00:00 ngày hôm sau khi dọn vào và đăng ký địa chỉ.",
+      th: "สิทธิตามกฎหมายที่จะอยู่ต่อจนครบสัญญาและเรียกคืนเงินมัดจำได้แม้บ้านจะถูกขายเปลี่ยนเจ้าของ มีผลตั้งแต่ 00:00 น. ของวันถัดไปหลังเข้าอยู่และแจ้งย้ายที่อยู่"
+    },
+    tip: {
+      en: "Insert a special clause forbidding the landlord from taking out new loans until the day after your Opposing Power takes effect.",
+      ko: "계약서에 ‘임차인의 대항력 발생일(입주 다음 날)까지 임대인은 추가 근저당을 설정하지 않는다’는 특약을 꼭 넣으세요.",
+      zh: "签约时务必加入特约：在租客对抗力生效次日前，房东不得新增任何抵押贷款。",
+      "zh-tw": "簽約時務必加註特約：在租客對抗力生效次日前，房東不得新增任何抵押貸款。",
+      ja: "「対抗力発生日の翌日までは家主が新たな抵当権を設定しない」という特約を必ず入れましょう。",
+      vi: "Hãy thêm điều khoản cấm chủ nhà vay thế chấp mới cho đến hết ngày quyền đối kháng có hiệu lực.",
+      th: "ควรใส่ข้อสัญญาพิเศษห้ามเจ้าของบ้านนำบ้านไปจำนองเพิ่มจนกว่าสิทธิการคุ้มครองของคุณจะมีผลในวันถัดไป"
+    }
+  },
+  {
+    id: "useon-byeonjegwon",
+    koTerm: "우선변제권 / 최우선변제권",
+    romanization: "Useon-byeonjegwon",
+    category: "safety",
+    keywords: ["Priority Repayment", "우선변제권", "최우선변제권", "优先受偿权", "優先受償權", "優先弁済権", "Quyền ưu tiên thanh toán"],
+    title: {
+      en: "Priority Repayment (우선변제권 · 최우선변제권)",
+      ko: "우선변제권 · 소액임차인 최우선변제권",
+      zh: "优先受偿权 / 小额租客最优先受偿权",
+      "zh-tw": "優先受償權 / 小額租客最優先受償權",
+      ja: "優先弁済権 / 少額賃借人最優先弁済権",
+      vi: "Quyền ưu tiên thanh toán (우선변제권)",
+      th: "สิทธิได้รับชำระหนี้ก่อน (우선변제권)"
+    },
+    short: {
+      en: "The right to be paid back before junior creditors if the home goes to auction (requires Opposing Power + Fixed Date). Small deposits within regional thresholds may receive top priority.",
+      ko: "대항력과 확정일자를 갖추면 경매 배당에서 후순위 권리자보다 먼저 보증금을 받는 권리입니다. 지역별 소액임차인 기준 이하 보증금은 일정 금액을 최우선으로 보호받습니다.",
+      zh: "具备对抗力与确定日期后，在房产拍卖时先于后顺位债权人收回押金的权利；符合各地区小额租客标准的押金还可享有最优先受偿额度。",
+      "zh-tw": "具備對抗力與確定日期後，於房屋拍賣時先於後順位債權人收回押金的權利；符合各地區小額租客標準之押金並享有最優先受償額度。",
+      ja: "対抗力と確定日付を備えると競売配当で後順位債権者より先に保証金を回収できます。地域別の少額基準以下なら一定額が最優先保護されます。",
+      vi: "Quyền được hoàn tiền cọc trước các chủ nợ sau nếu nhà bị đấu giá (cần có Quyền đối kháng + Ngày cố định).",
+      th: "สิทธิได้รับเงินมัดจำคืนก่อนเจ้าหนี้รายหลังเมื่อบ้านถูกขายทอดตลาด (ต้องมีทั้งสิทธิต่อต้านบุคคลภายนอกและวันแน่นอน)"
+    },
+    tip: {
+      en: "Check the small-tenant deposit threshold for your city (e.g., Seoul vs. Cheonan/Asan have different caps).",
+      ko: "소액임차인 최우선변제 기준 금액은 서울, 수도권, 지방(예: 천안·아산)마다 다르고 선순위 근저당 설정일 기준을 따릅니다.",
+      zh: "小额租客最优先受偿上限因地区（如首尔与天安·牙山）及先顺位抵押设立日期而异。",
+      "zh-tw": "小額租客最優先受償上限依地區（如首爾與天安·牙山）及先順位抵押設立日而異。",
+      ja: "少額賃借人の保護上限額は地域（ソウル・地方など）や先順位抵当権の設定日によって異なります。",
+      vi: "Mức trần bảo vệ tiền cọc nhỏ khác nhau tùy khu vực (Seoul, vùng thủ đô hay tỉnh lẻ).",
+      th: "เพดานเงินมัดจำรายย่อยที่ได้รับการคุ้มครองสูงสุดจะแตกต่างกันไปตามแต่ละภูมิภาคและวันที่จดจำนองก่อนหน้า"
+    }
+  },
+  {
+    id: "deunggibu-deungbon",
+    koTerm: "등기부등본",
+    romanization: "Deunggibu-deungbon",
+    category: "safety",
+    keywords: ["Property Registry", "Real Estate Register", "등기부등본", "등기사항전부증명서", "不动产登记簿", "不動產登記簿", "登記簿謄本", "Sổ đăng ký nhà đất", "โฉนดที่ดิน"],
+    title: {
+      en: "Deunggibu-deungbon (등기부등본 / Property Registry)",
+      ko: "등기부등본 (등기사항전부증명서)",
+      zh: "不动产登记簿 (등기부등본)",
+      "zh-tw": "不動產登記簿 (등기부등본)",
+      ja: "不動産登記簿謄本 (등기부등본)",
+      vi: "Deunggibu-deungbon (등기부등본 / Sổ đăng ký BĐS)",
+      th: "ทึงกีบูทึงบน (등기부등본 / เอกสารทะเบียนอสังหาริมทรัพย์)"
+    },
+    short: {
+      en: "The official Korean Supreme Court record (available on IROS for 700 KRW) showing the property's legal owner, seizures, and mortgage debts.",
+      ko: "대법원 인터넷등기소(IROS)에서 열람 700원에 누구나 떼어볼 수 있는 공적 장부로, 실제 소유자(갑구)와 근저당·대출(을구)을 확인할 수 있습니다.",
+      zh: "可在大法院网上登记所（IROS，700 韩元）公开查阅的官方房产档案，显示产权人、查封情况与银行抵押贷款。",
+      "zh-tw": "可於大法院網路登記所（IROS，700 韓元）公開查閱的官方房產檔案，顯示產權人、查封狀況與銀行抵押貸款。",
+      ja: "大法院インターネット登記所（IROS）で700ウォンで閲覧できる公的証明書で、所有者（甲区）や抵当権（乙区）を確認できます。",
+      vi: "Hồ sơ chính thức của Tòa án Tối cao Hàn Quốc (tra cứu trên IROS giá 700 KRW) cho biết chủ sở hữu hợp pháp và các khoản thế chấp.",
+      th: "เอกสารราชการจากศาลฎีกาเกาหลี (ตรวจออนไลน์บน IROS ค่าบริการ 700 วอน) แสดงชื่อเจ้าของที่แท้จริง ภาระจำนอง และการอายัด"
+    },
+    tip: {
+      en: "Pull a fresh copy three times: before signing, on move-in/balance morning, and the day after move-in.",
+      ko: "등기부등본은 계약 직전, 잔금 치르기 직전, 입주 다음 날 총 3번 확인하는 것이 가장 안전합니다.",
+      zh: "建议在签约前、付尾款当天早上、入住次日分别核查三次。",
+      "zh-tw": "建議於簽約前、付尾款當日早上及入住隔日分別查驗三次。",
+      ja: "契約前・残金支払い当日の朝・入居翌日の計3回確認するのが最も安全です。",
+      vi: "Hãy kiểm tra 3 lần: trước khi ký, sáng ngày giao tiền cọc cuối, và ngày hôm sau khi dọn vào.",
+      th: "ควรตรวจเอกสารใหม่ 3 ครั้ง: ก่อนเซ็นสัญญา เช้าวันจ่ายเงินส่วนที่เหลือ และวันถัดไปหลังเข้าอยู่"
+    }
+  },
+  {
+    id: "geunjeodanggwon",
+    koTerm: "근저당권 / 채권최고액",
+    romanization: "Geunjeodanggwon",
+    category: "safety",
+    keywords: ["Maximum Mortgage", "Mortgage Claim", "근저당권", "채권최고액", "근저당", "最高债权额", "抵押权", "最高債權額", "根抵当権", "債権最高額", "Thế chấp tối đa"],
+    title: {
+      en: "Geunjeodanggwon (근저당권 / Maximum Mortgage Claim)",
+      ko: "근저당권 및 채권최고액",
+      zh: "抵押权与最高债权额 (근저당권 / 채권최고액)",
+      "zh-tw": "抵押權與最高債權額 (근저당권 / 채권최고액)",
+      ja: "根抵当権・債権最高額 (근저당권 / 채권최고액)",
+      vi: "Thế chấp & Mức đòi nợ tối đa (근저당권)",
+      th: "สิทธิจำนองและวงเงินเรียกร้องสูงสุด (근저당권)"
+    },
+    short: {
+      en: "A bank's mortgage lien listed in Eul-gu (을구) of the Property Registry, recorded at 110%–120% of the actual loan amount.",
+      ko: "등기부등본 을구에 적히는 은행 담보 대출 권리로, 연체 이자 등을 고려해 실제 대출 원금의 110~120% 수준인 ‘채권최고액’으로 표시됩니다.",
+      zh: "登记簿乙区记载的银行抵押贷款担保额，通常按实际贷款本金的 110%~120% 记为“最高债权额”。",
+      "zh-tw": "登記簿乙區記載的銀行抵押貸款擔保額，通常按實際貸款本金的 110%～120% 記為「最高債權額」。",
+      ja: "登記簿乙区に記載される銀行の担保権で、実際の借入額の110〜120%に相当する「債権最高額」で表示されます。",
+      vi: "Khoản thế chấp ngân hàng ghi tại mục Eul-gu trên sổ đăng ký nhà đất, thường ghi ở mức 110%–120% số tiền vay thực tế.",
+      th: "ภาระจำนองของธนาคารที่ระบุในส่วน Eul-gu ของโฉนด โดยมักบันทึกยอดสูงกว่าเงินกู้จริง 110%–120%"
+    },
+    tip: {
+      en: "Check that (Mortgage Claim + Senior Tenant Deposits + Your Deposit) ≤ 70% of the building's market value.",
+      ko: "(을구 채권최고액 + 선순위 보증금 합계 + 내 보증금)이 건물 시세의 70% 이하인지 꼭 따져보세요.",
+      zh: "请核算：（最高债权额 + 先顺位押金总和 + 我的押金）是否 ≤ 房屋市场价的 70%。",
+      "zh-tw": "請核算：（最高債權額 + 先順位押金總和 + 我的押金）是否 ≤ 房屋市場價的 70%。",
+      ja: "（債権最高額＋先順位保証金合計＋自分の保証金）が物件相場の70%以下か必ず確認しましょう。",
+      vi: "Kiểm tra để (Nợ thế chấp + Tổng cọc trước + Cọc của bạn) ≤ 70% giá trị thị trường của tòa nhà.",
+      th: "ตรวจสอบว่า (ยอดจำนอง + เงินมัดจำผู้เช่ารายก่อน + เงินมัดจำของคุณ) ≤ 70% ของราคาตลาด"
+    }
+  },
+  {
+    id: "gapgu-eulgu",
+    koTerm: "갑구 / 을구",
+    romanization: "Gap-gu / Eul-gu",
+    category: "safety",
+    keywords: ["Gap-gu", "Eul-gu", "갑구", "을구", "甲区", "乙区", "甲區", "乙區", "甲区・乙区"],
+    title: {
+      en: "Gap-gu & Eul-gu (갑구·을구 / Registry Sections)",
+      ko: "갑구 · 을구 (등기부등본 핵심 구역)",
+      zh: "甲区与乙区 (갑구 · 을구)",
+      "zh-tw": "甲區與乙區 (갑구 · 을구)",
+      ja: "甲区・乙区 (갑구 · 을구)",
+      vi: "Mục Gap-gu & Eul-gu trên sổ đăng ký",
+      th: "ส่วน Gap-gu และ Eul-gu ในเอกสารทะเบียน"
+    },
+    short: {
+      en: "Gap-gu lists ownership history, seizures, and auctions; Eul-gu lists mortgages and other financial claims against the property.",
+      ko: "갑구는 소유권과 압류·가압류·경매·신탁 등 소유권 관련 분쟁을, 을구는 근저당권·전세권 등 돈(담보)과 관련된 권리를 보여줍니다.",
+      zh: "甲区记载所有权归属及查封、拍卖、信托等；乙区记载抵押权、全租权等债权债务关系。",
+      "zh-tw": "甲區記載所有權歸屬及查封、拍賣、信託等；乙區記載抵押權、全租權等債權債務關係。",
+      ja: "甲区は所有権と差押え・競売・信託など、乙区は抵当権やチョンセ権など金銭的担保権を記載します。",
+      vi: "Gap-gu ghi lịch sử sở hữu và kê biên/đấu giá; Eul-gu ghi các khoản thế chấp và quyền tài chính trên bất động sản.",
+      th: "Gap-gu แสดงประวัติความเป็นเจ้าของและการอายัด/ขายทอดตลาด ส่วน Eul-gu แสดงภาระจำนองและสิทธิทางการเงิน"
+    },
+    tip: {
+      en: "Items crossed out with red/horizontal lines (말소사항) are already cleared; focus on active entries.",
+      ko: "줄이 그어져 지워진 항목(말소사항)은 이미 끝난 내역이므로, 줄이 안 그어진 현재 유효한 내역만 보시면 됩니다.",
+      zh: "画有横线注销的项目（말소사항）代表已结清，重点查看未注销的现行有效条目。",
+      "zh-tw": "畫有橫線註銷的項目（말소사항）代表已結清，重點查看未註銷的現行有效條目。",
+      ja: "横線で抹消されている項目はすでに解消済みですので、抹消されていない有効な記載のみを確認します。",
+      vi: "Các mục bị gạch ngang là đã giải chấp/xóa bỏ; chỉ cần chú ý các mục còn hiệu lực.",
+      th: "รายการที่ถูกขีดฆ่าหมายถึงปลดภาระแล้ว ให้ดูเฉพาะรายการที่ยังไม่มีการขีดฆ่า"
+    }
+  },
+  {
+    id: "geonchukmul-daejang",
+    koTerm: "건축물대장 / 위반건축물",
+    romanization: "Geonchukmul-daejang",
+    category: "safety",
+    keywords: ["Building Register", "Illegal Structure", "건축물대장", "위반건축물", "建筑物台账", "违规建筑", "建築物台帳", "違規建築", "建築物台帳", "違反建築物", "Sổ đăng ký kiến trúc"],
+    title: {
+      en: "Building Register & Illegal Structures (건축물대장·위반건축물)",
+      ko: "건축물대장 및 위반건축물",
+      zh: "建筑物台账与违规建筑 (건축물대장 · 위반건축물)",
+      "zh-tw": "建築物台帳與違規建築 (건축물대장 · 위반건축물)",
+      ja: "建築物台帳と違反建築物 (건축물대장 · 위반건축물)",
+      vi: "Sổ đăng ký kiến trúc & Công trình vi phạm",
+      th: "ทะเบียนอาคารและอาคารผิดกฎหมาย (건축물대장)"
+    },
+    short: {
+      en: "A government record (free on Gov24) showing legal building usage (residential vs. commercial) and whether the unit is flagged as an Illegal Structure (위반건축물).",
+      ko: "정부24 등에서 무료로 확인할 수 있는 장부로, 실제 주거용(단독·공동주택·오피스텔)인지, 불법 증축·쪼개기 등으로 ‘위반건축물’ 딱지가 붙어 있는지 확인합니다.",
+      zh: "可在政府24免费查阅的档案，用于核实房屋是否为合法住宅用途及是否存在违建（위반건축물）。",
+      "zh-tw": "可於政府24免費查閱的檔案，用於核實房屋是否為合法住宅用途及是否標註為違規建築（위반건축물）。",
+      ja: "政府24等で無料閲覧できる台帳で、適法な住居用途か、違法増築などの「違反建築物」指定がないかを確認します。",
+      vi: "Hồ sơ miễn phí trên Gov24 cho biết công năng hợp pháp của tòa nhà và có bị đánh dấu vi phạm xây dựng hay không.",
+      th: "ทะเบียนอาคาร (ตรวจฟรีบน Gov24) แสดงประเภทการใช้งานตามกฎหมายและตรวจสอบว่าเป็นอาคารที่ต่อเติมผิดกฎหมายหรือไม่"
+    },
+    tip: {
+      en: "Units marked as 위반건축물 (Illegal Structure) cannot get Jeonse loans or HUG/SGI deposit insurance.",
+      ko: "위반건축물로 등재된 집은 전세대출과 전세보증보험 가입이 거절되므로 계약 전 반드시 확인하세요.",
+      zh: "被标注为违规建筑的房屋无法办理全租贷款和返还保险，签约前务必核查。",
+      "zh-tw": "被標註為違規建築的房屋無法辦理全租貸款與返還保險，簽約前務必查驗。",
+      ja: "違反建築物に指定された物件はチョンセ融資や返還保証保険が通らないため、契約前に必ず確認してください。",
+      vi: "Nhà bị đánh dấu công trình vi phạm sẽ không vay được gói Jeonse và không mua được bảo hiểm tiền cọc.",
+      th: "ห้องที่ติดสถานะอาคารผิดกฎหมายจะไม่สามารถกู้สินเชื่อ Jeonse หรือทำประกันเงินมัดจำได้"
+    }
+  },
+  {
+    id: "sintak",
+    koTerm: "신탁",
+    romanization: "Sintak",
+    category: "safety",
+    keywords: ["Trust Ownership", "신탁", "信托登记", "信託登記", "信託"],
+    title: {
+      en: "Sintak (신탁 / Trust Ownership)",
+      ko: "신탁 (부동산 신탁 물건)",
+      zh: "信托房产 (신탁)",
+      "zh-tw": "信託房產 (신탁)",
+      ja: "信託物件 (신탁)",
+      vi: "Sintak (신탁 / Tài sản ủy thác)",
+      th: "ซินทัก (신탁 / กรรมสิทธิ์แบบทรัสต์)"
+    },
+    short: {
+      en: "When a property's legal title is held by a real estate trust company rather than the person you meet. Signing without the trust company's written consent risks losing your deposit.",
+      ko: "등기부등본 갑구 소유자가 개인이 아닌 ‘부동산신탁회사’로 되어 있는 경우입니다. 신탁사의 사전 서면 동의 없이 원래 집주인(위탁자)과만 계약하면 법적 보호를 못 받을 수 있습니다.",
+      zh: "登记簿甲区的所有权人为信托公司而非自然人。若未经信托公司书面同意仅与原房东签约，可能无法获得对抗力保护。",
+      "zh-tw": "登記簿甲區的所有權人為信託公司而非自然人。若未經信託公司書面同意僅與原屋主簽約，恐無法獲得對抗力保護。",
+      ja: "登記簿の所有者が不動産信託会社になっている物件です。信託会社の書面同意なしに元の所有者だけと契約すると法的保護を受けられない恐れがあります。",
+      vi: "Khi quyền sở hữu đứng tên công ty ủy thác thay vì người gặp mặt trực tiếp. Ký hợp đồng không có văn bản đồng ý của công ty ủy thác có thể mất quyền bảo vệ.",
+      th: "กรณีที่ชื่อเจ้าของในโฉนดเป็นบริษัททรัสต์ ไม่ใช่บุคคลที่เจรจาด้วย การเซ็นสัญญาโดยไม่มีหนังสือยินยอมจากบริษัททรัสต์อาจทำให้เสียสิทธิคุ้มครอง"
+    },
+    tip: {
+      en: "Unless you are experienced or verify the Trust Ledger (신탁원부) with trust-company approval, avoid trust properties.",
+      ko: "외국인 임차인의 경우 신탁원부 확인과 신탁회사 동의 절차가 복잡하므로, 가급적 신탁 등기가 말소된 일반 매물을 선택하는 것이 안전합니다.",
+      zh: "信托原簿核查流程复杂，建议外籍租客优先避开存在有效信托登记的房源。",
+      "zh-tw": "信託原簿查驗程序繁瑣，建議外籍租客優先避開仍有有效信託登記的物件。",
+      ja: "信託原簿の確認は複雑なため、外国人の方は信託登記のない通常物件を選ぶのが安全です。",
+      vi: "Nếu chưa có kinh nghiệm kiểm tra Sổ ủy thác, người thuê nước ngoài nên tránh các căn hộ đang ủy thác.",
+      th: "ผู้เช่าชาวต่างชาติควรหลีกเลี่ยงทรัพย์สินที่ติดสถานะทรัสต์หากไม่มั่นใจเรื่องเอกสารยินยอมจากบริษัททรัสต์"
+    }
+  },
+  {
+    id: "hug-guarantee",
+    koTerm: "전세보증금반환보증",
+    romanization: "Jeonse-bojeunggeum-banhwan-bojeung",
+    category: "safety",
+    keywords: ["Deposit Return Insurance", "전세보증금반환보증", "전세보증보험", "보증보험", "返还保险", "返還保險", "返還保証保険", "Bảo hiểm hoàn tiền cọc"],
+    title: {
+      en: "Jeonse Deposit Return Insurance (HUG / SGI / HF)",
+      ko: "전세보증금반환보증 (HUG·SGI·HF)",
+      zh: "全租押金返还保险 (HUG / SGI)",
+      "zh-tw": "全租押金返還保險 (HUG / SGI)",
+      ja: "チョンセ保証金返還保証保険 (HUG・SGI)",
+      vi: "Bảo hiểm hoàn tiền cọc Jeonse (HUG / SGI)",
+      th: "ประกันคืนเงินมัดจำชอนเซ (HUG / SGI)"
+    },
+    short: {
+      en: "Government-backed or insurer guarantee (HUG, SGI, HF) that repays your deposit if the landlord fails to return it at lease end.",
+      ko: "계약 만기 후 임대인이 보증금을 돌려주지 않을 때 보증기관(HUG·SGI·HF)이 세입자에게 먼저 보증금을 반환해 주는 안전장치입니다.",
+      zh: "若房东在租期届满后无法退还押金，由韩国住宅城市保证公社（HUG）或 SGI 等机构先行赔付给租客的保险。",
+      "zh-tw": "若房東於租期屆滿後無法退還押金，由韓國住宅城市保證公社（HUG）或 SGI 等機構先行賠付給租客的保險。",
+      ja: "契約満了時に大家が保証金を返還できない場合、HUGやSGIなどの保証機関が借主へ立て替え払いをしてくれる制度です。",
+      vi: "Bảo hiểm (HUG, SGI) đứng ra hoàn trả tiền cọc cho người thuê nếu chủ nhà không trả được khi hết hạn hợp đồng.",
+      th: "ประกันที่หน่วยงานรัฐหรือเอกชน (HUG, SGI) จะจ่ายเงินมัดจำคืนให้ผู้เช่าแทนหากเจ้าของบ้านไม่ยอมคืนเมื่อครบสัญญา"
+    },
+    tip: {
+      en: "Must be applied before half of the lease term passes, and requires ARC + Address Registration + Fixed Date.",
+      ko: "전체 임대차 계약 기간의 1/2이 지나기 전에 신청해야 하며, 외국인등록증·체류지 등록·확정일자가 모두 필요합니다.",
+      zh: "必须在租期过半前申请，且须具备 ARC、滞留地登记与确定日期。",
+      "zh-tw": "須於租期過半前申請，並備齊 ARC、滯留地登記與確定日期。",
+      ja: "契約期間の半分が過ぎる前に申し込む必要があり、ARC・在留地申告・確定日付が必須です。",
+      vi: "Phải đăng ký trước khi qua nửa thời hạn hợp đồng và cần có thẻ ARC, đăng ký địa chỉ, ngày cố định.",
+      th: "ต้องสมัครก่อนผ่านพ้นครึ่งหนึ่งของอายุสัญญา และต้องมีบัตร ARC การแจ้งย้ายที่อยู่ และวันแน่นอนครบถ้วน"
+    }
+  },
+  {
+    id: "jeonwolse-conversion-rate",
+    koTerm: "전월세전환율",
+    romanization: "Jeonwolse-jeonhwanyul",
+    category: "lease",
+    keywords: ["Conversion Rate", "전월세전환율", "转换率", "轉換率", "転換率", "Tỷ lệ chuyển đổi"],
+    title: {
+      en: "Jeonwolse Conversion Rate (전월세전환율)",
+      ko: "전월세전환율 (법정 상한)",
+      zh: "全月租转换率 (전월세전환율)",
+      "zh-tw": "全月租轉換率 (전월세전환율)",
+      ja: "チョンウォルセ転換率 (전월세전환율)",
+      vi: "Tỷ lệ chuyển đổi Jeonse–Wolse",
+      th: "อัตราการแปลง Jeonse เป็น Wolse"
+    },
+    short: {
+      en: "The statutory ceiling rate (Bank of Korea base rate + 2.0%) used when converting part of a Jeonse deposit into monthly rent.",
+      ko: "보증금의 일부 또는 전부를 월세로 바꿀 때 적용하는 법정 상한 비율로, ‘한국은행 기준금리 + 2.0%’를 초과할 수 없습니다.",
+      zh: "将全租押金部分转为月租时适用韩国法定上限利率（韩国央行基准利率 + 2.0%）。",
+      "zh-tw": "將全租押金部分轉為月租時適用之韓國法定上限利率（韓國央行基準利率 + 2.0%）。",
+      ja: "保証金の一部を家賃へ換算する際の法定上限利率（韓国銀行基準金利＋2.0%）です。",
+      vi: "Mức trần tỷ lệ theo luật (Lãi suất cơ bản BoK + 2.0%) khi quy đổi một phần tiền cọc Jeonse sang tiền thuê hàng tháng.",
+      th: "เพดานอัตราตามกฎหมาย (อัตราดอกเบี้ยนโยบายธนาคารกลางเกาหลี + 2.0%) เมื่อแปลงเงินมัดจำบางส่วนเป็นค่าเช่ารายเดือน"
+    },
+    tip: {
+      en: "Use the Cost Calculator on our home page to compare whether lowering deposit vs. paying monthly rent makes sense.",
+      ko: "보증금을 낮추고 월세를 높일 때는 메인 페이지의 정착 비용 계산기로 연간 총비용을 비교해 보세요.",
+      zh: "可使用首页的费用计算器对比减少押金与增加月租的总支出。",
+      "zh-tw": "可使用首頁的費用試算機比較減少押金與增加月租的總支出。",
+      ja: "トップページの費用計算機で、保証金と家賃のバランスを比較できます。",
+      vi: "Dùng Công cụ tính chi phí ở trang chủ để so sánh mức cọc và tiền thuê hợp lý.",
+      th: "ใช้เครื่องคำนวณค่าใช้จ่ายที่หน้าแรกเพื่อเปรียบเทียบความคุ้มค่าระหว่างเงินมัดจำกับค่าเช่ารายเดือน"
+    }
+  },
+  {
+    id: "muksijeok-gaengsin",
+    koTerm: "묵시적 갱신",
+    romanization: "Muksijeok Gaengsin",
+    category: "lease",
+    keywords: ["Implicit Renewal", "묵시적 갱신", "默示续约", "默示續約", "黙示的更新", "Gia hạn mặc nhiên", "การต่อสัญญาโดยปริยาย"],
+    title: {
+      en: "Muksijeok Gaengsin (묵시적 갱신 / Implicit Renewal)",
+      ko: "묵시적 갱신 (자동 연장)",
+      zh: "默示续约 / 自动续期 (묵시적 갱신)",
+      "zh-tw": "默示續約 / 自動續期 (묵시적 갱신)",
+      ja: "黙示的更新 (묵시적 갱신)",
+      vi: "Muksijeok Gaengsin (묵시적 갱신 / Gia hạn mặc nhiên)",
+      th: "มุกชีจอก แคงชิน (묵시적 갱신 / การต่อสัญญาอัตโนมัติ)"
+    },
+    short: {
+      en: "If neither landlord nor tenant gives notice 6 to 2 months before lease end, the contract automatically renews on the same terms. The tenant can then leave anytime with 3 months' notice.",
+      ko: "만기 6개월~2개월 전까지 양측이 별다른 통보를 하지 않으면 기존 조건 그대로 자동 연장되며, 이후 세입자는 언제든 해지를 통보하고 3개월 뒤 보증금을 돌려받을 수 있습니다.",
+      zh: "合同到期前 6~2 个月内双方均未提出异议时，合同按原条件自动续期；此后租客可随时通知解约，房东须在 3 个月后退还押金。",
+      "zh-tw": "合約到期前 6～2 個月內雙方均未通知不續約時，合約依原條件自動續期；此後租客可隨時通知解約，房東須於 3 個月後退還押金。",
+      ja: "満了6〜2ヶ月前までに双方から通知がない場合、同一条件で自動更新されます。その後は借主からいつでも解約通知でき、3ヶ月後に終了します。",
+      vi: "Nếu không bên nào báo trước 6–2 tháng trước khi hết hạn, hợp đồng tự động gia hạn với điều kiện cũ; sau đó người thuê có thể báo hủy bất cứ lúc nào và chuyển đi sau 3 tháng.",
+      th: "หากไม่มีฝ่ายใดแจ้งล่วงหน้า 6–2 เดือนก่อนหมดสัญญา สัญญาจะต่ออัตโนมัติในเงื่อนไขเดิม และผู้เช่าสามารถแจ้งเลิกสัญญาเมื่อใดก็ได้โดยมีผลใน 3 เดือน"
+    },
+    tip: {
+      en: "Always send non-renewal notices via KakaoTalk/SMS so you have timestamped proof.",
+      ko: "이사 계획이 있다면 만기 6~2개월 전에 반드시 카카오톡·문자 등 기록이 남는 방식으로 통보하세요.",
+      zh: "若不打算续约，请在到期前 6~2 个月内通过 KakaoTalk 或短信留下书面通知记录。",
+      "zh-tw": "若不續約，請於到期前 6～2 個月內透過 KakaoTalk 或簡訊留下書面通知紀錄。",
+      ja: "更新しない場合は満了6〜2ヶ月前に必ずカカオトークやSMSで記録に残る通知を送りましょう。",
+      vi: "Luôn nhắn tin qua KakaoTalk/SMS để lưu bằng chứng thời gian nếu bạn không muốn gia hạn.",
+      th: "ควรส่งข้อความแจ้งไม่ต่อสัญญาผ่าน KakaoTalk หรือ SMS เพื่อเก็บหลักฐานวันที่แจ้งไว้เสมอ"
+    }
+  },
+  {
+    id: "gyeyak-gaengsin-cheonggugwon",
+    koTerm: "계약갱신청구권",
+    romanization: "Gyeyak-gaengsin-cheonggugwon",
+    category: "lease",
+    keywords: ["Right to Request Renewal", "계약갱신청구권", "合同续约请求权", "合約續約請求權", "契約更新請求権"],
+    title: {
+      en: "Right to Request Renewal (계약갱신청구권)",
+      ko: "계약갱신청구권 (2+2년 거주 & 5% 상한)",
+      zh: "合同续约请求权 (계약갱신청구권)",
+      "zh-tw": "合約續約請求權 (계약갱신청구권)",
+      ja: "契約更新請求権 (계약갱신청구권)",
+      vi: "Quyền yêu cầu gia hạn hợp đồng",
+      th: "สิทธิขอต่ออายุสัญญาเช่า (계약갱신청구권)"
+    },
+    short: {
+      en: "A tenant's one-time statutory right (6 to 2 months before lease end) to extend for 2 more years with rent/deposit increases capped at 5%.",
+      ko: "세입자가 만기 6~2개월 전 1회에 한해 계약 연장을 요구할 수 있는 권리로, 임대료 증액은 직전 금액의 5% 이내로 제한됩니다.",
+      zh: "租客在到期前 6~2 个月内享有一次法定续约权，房东无正当理由不得拒绝，且涨幅不得超过 5%。",
+      "zh-tw": "租客於到期前 6～2 個月內享有一次法定續約權，房東無正當理由不得拒絕，且漲幅不得超過 5%。",
+      ja: "満了6〜2ヶ月前に借主が1回行使できる更新請求権で、賃料・保証金の値上げ上限は5%に制限されます。",
+      vi: "Quyền của người thuê được yêu cầu gia hạn 1 lần (trước 6–2 tháng) thêm 2 năm với mức tăng giá trần 5%.",
+      th: "สิทธิของผู้เช่าในการขอต่อสัญญาได้ 1 ครั้ง (แจ้งล่วงหน้า 6–2 เดือน) อีก 2 ปี โดยจำกัดการขึ้นค่าเช่า/มัดจำไม่เกิน 5%"
+    },
+    tip: {
+      en: "Landlords can only refuse in specific legal cases, such as when the owner or direct family plans to live there.",
+      ko: "집주인 본인 또는 직계존비속의 실거주 등 법정 사유가 없다면 거절할 수 없습니다.",
+      zh: "除非房东本人或直系亲属实际自住等法定事由，否则房东不得拒绝续约。",
+      "zh-tw": "除非房東本人或直系親屬實際自住等法定事由，否則房東不得拒絕續約。",
+      ja: "大家本人や直系家族の実居住など法定事由がない限り、更新を拒否できません。",
+      vi: "Chủ nhà chỉ được từ chối trong các trường hợp luật định như chủ nhà hoặc người thân trực hệ dọn vào ở.",
+      th: "เจ้าของบ้านสามารถปฏิเสธได้เฉพาะเหตุผลตามกฎหมาย เช่น เจ้าของหรือครอบครัวสายตรงจะเข้าอยู่อาศัยเอง"
+    }
+  },
+  {
+    id: "wonsang-bokgu",
+    koTerm: "원상복구",
+    romanization: "Wonsang-bokgu",
+    category: "housing",
+    keywords: ["Restoration", "Normal Wear", "원상복구", "통상 손모", "恢复原状", "恢復原狀", "原状回復", "Khôi phục hiện trạng", "การซ่อมแซมคืนสภาพเดิม"],
+    title: {
+      en: "Wonsang-bokgu (원상복구 / Move-Out Restoration)",
+      ko: "원상복구 (퇴실 시 원상회복)",
+      zh: "恢复原状 (원상복구)",
+      "zh-tw": "恢復原狀 (원상복구)",
+      ja: "原状回復 (원상복구)",
+      vi: "Wonsang-bokgu (원상복구 / Khôi phục hiện trạng)",
+      th: "วอนซังบกคู (원상복구 / การคืนสภาพเดิม)"
+    },
+    short: {
+      en: "Returning the unit in its move-in condition at move-out. Normal wear and tear (sunlight fading, minor furniture marks) is excluded from tenant liability.",
+      ko: "퇴실 시 집을 입주 당시 상태로 돌려주는 의무이나, 햇빛 바램·가구 자국 같은 자연스러운 ‘통상 손모’는 세입자가 물어줄 필요가 없습니다.",
+      zh: "退房时将房屋恢复至入住状态，但正常居住产生的自然损耗（墙纸褪色、家具压痕）无需租客赔偿。",
+      "zh-tw": "退房時將房屋恢復至入住狀態，但正常居住產生的自然損耗（壁紙褪色、家具壓痕）無須租客賠償。",
+      ja: "退去時に入居時の状態へ戻す義務ですが、日焼けや家具跡などの通常損耗は借主の負担対象外です。",
+      vi: "Nghĩa vụ bàn giao nhà như lúc nhận phòng; hao mòn tự nhiên (bạc màu sơn, vết hằn nội thất) không thuộc trách nhiệm đền bù.",
+      th: "หน้าที่คืนห้องในสภาพเดิมเมื่อย้ายออก แต่การเสื่อมสภาพตามการใช้งานปกติ (สีซีดจาง รอยเฟอร์นิเจอร์) ผู้เช่าไม่ต้องรับผิดชอบ"
+    },
+    tip: {
+      en: "Photograph all existing scratches, mold, and appliance issues on Day 1 and send them to your landlord via KakaoTalk.",
+      ko: "입주 당일 기존 흠집·곰팡이·가전 상태를 사진/영상으로 찍어 당일 집주인에게 메시지로 보내두면 분쟁을 막을 수 있습니다.",
+      zh: "入住当天请对原有瑕疵拍照并通过 KakaoTalk 发给房东留证。",
+      "zh-tw": "入住當天請對原有瑕疵拍照並透過 KakaoTalk 傳給房東留存紀錄。",
+      ja: "入居当日に既存の傷や汚れを撮影し、大家へメッセージで送って日付記録を残しましょう。",
+      vi: "Chụp ảnh mọi vết trầy xước, ẩm mốc ngay ngày dọn vào và gửi cho chủ nhà qua KakaoTalk.",
+      th: "ถ่ายภาพรอยตำหนิหรือเชื้อราที่มีอยู่ตั้งแต่วันแรกที่เข้าอยู่แล้วส่งให้เจ้าของบ้านทาง KakaoTalk เพื่อเป็นหลักฐาน"
+    }
+  },
+  {
+    id: "gwallibi",
+    koTerm: "관리비",
+    romanization: "Gwallibi",
+    category: "housing",
+    keywords: ["Maintenance Fee", "관리비", "管理费", "管理費", "Phí quản lý", "ค่าส่วนกลาง"],
+    title: {
+      en: "Gwallibi (관리비 / Building Maintenance Fee)",
+      ko: "관리비 (공동관리비)",
+      zh: "管理费 / 物业费 (관리비)",
+      "zh-tw": "管理費 / 物業費 (관리비)",
+      ja: "管理費 (관리비)",
+      vi: "Gwallibi (관리비 / Phí quản lý)",
+      th: "ควัลลีบี (관리비 / ค่าส่วนกลาง)"
+    },
+    short: {
+      en: "Monthly building fee covering common cleaning, elevator, security, and sometimes water or internet. Always ask what is included vs. billed separately.",
+      ko: "공용부 청소·엘리베이터·보안 비용 등으로 매달 내는 비용입니다. 원룸은 수도·인터넷 포함인 경우가 많지만 전기·가스는 별도인 경우가 대부분입니다.",
+      zh: "包含公共区域保洁、电梯与安保等的月度费用。单间常含水费或网络，但电费与燃气通常另算。",
+      "zh-tw": "包含公共區域清潔、電梯與保全等之月度費用。套房常含水費或網路，但電費與瓦斯通常另計。",
+      ja: "共用部の清掃やエレベーター・管理費などの月額費用です。ワンルームは水道・ネット込みの場合もありますが電気・ガスは別請求が多いです。",
+      vi: "Phí tòa nhà hàng tháng cho vệ sinh chung, thang máy, bảo vệ và đôi khi gồm nước hoặc internet.",
+      th: "ค่าส่วนกลางรายเดือนสำหรับทำความสะอาด ลิฟต์ รปภ. และอาจรวมค่าน้ำหรืออินเทอร์เน็ตในบางแห่ง (ควรสอบถามให้ชัดเจน)"
+    },
+    tip: {
+      en: "Under Korean rules, fixed management fees ≥100,000 KRW in listings must itemize what each portion covers.",
+      ko: "정액 관리비가 10만 원 이상인 매물은 세부 항목(청소비·인터넷·수도 등)을 구분해 안내해야 합니다.",
+      zh: "若固定管理费达到 10 万韩元以上，房源通常需列明具体包含项目。",
+      "zh-tw": "若固定管理費達 10 萬韓元以上，通常須列明具體包含項目。",
+      ja: "定額管理費が10万ウォン以上の物件は内訳の明記が求められます。",
+      vi: "Nếu phí quản lý cố định từ 100.000 KRW trở lên, tin đăng phải liệt kê rõ từng khoản.",
+      th: "หากค่าส่วนกลางแบบเหมาจ่ายตั้งแต่ 100,000 วอนขึ้นไป กฎหมายกำหนดให้ต้องระบุรายละเอียดค่าใช้จ่ายแต่ละส่วน"
+    }
+  },
+  {
+    id: "arc",
+    koTerm: "외국인등록증 (ARC)",
+    romanization: "Oegugin-deungnokjeung",
+    category: "admin",
+    keywords: ["Alien Registration Card", "ARC", "외국인등록증", "外国人登录证", "外國人登錄證", "外国人登録証", "Thẻ cư trú", "บัตร ARC"],
+    title: {
+      en: "ARC (외국인등록증 / Alien Registration Card)",
+      ko: "외국인등록증 (ARC)",
+      zh: "外国人登录证 (ARC / 외국인등록증)",
+      "zh-tw": "外國人登錄證 (ARC / 외국인등록증)",
+      ja: "外国人登録証 (ARC / 외국인등록증)",
+      vi: "Thẻ cư trú người nước ngoài (ARC)",
+      th: "บัตรประจำตัวคนต่างด้าว (ARC)"
+    },
+    short: {
+      en: "The official Korean ID card required for stays over 90 days—needed for banking, mobile verification, Fixed Date, and deposit insurance.",
+      ko: "90일 초과 장기 체류 외국인에게 발급되는 공식 신분증으로, 한국 계좌 개설·휴대폰 본인인증·보증보험·월세 세액공제에 필수입니다.",
+      zh: "在韩停留超过 90 天的外籍人士必备的官方身份证件，用于银行开户、手机实名认证、返还保险及退税。",
+      "zh-tw": "在韓停留超過 90 天的外籍人士必備之官方身分證件，用於銀行開戶、手機實名認證、返還保險與節稅。",
+      ja: "90日超の長期滞在外国人に発行される公的身分証で、銀行口座開設・携帯本人確認・保証保険・年末調整に必須です。",
+      vi: "Thẻ căn cước chính thức cho người nước ngoài ở trên 90 ngày, cần thiết để mở tài khoản ngân hàng, xác thực số điện thoại và mua bảo hiểm cọc.",
+      th: "บัตรประจำตัวทางการสำหรับชาวต่างชาติที่พำนักเกิน 90 วัน จำเป็นสำหรับการเปิดบัญชีธนาคาร ยืนยันตัวตนมือถือ และทำประกันเงินมัดจำ"
+    },
+    tip: {
+      en: "You need a valid Proof of Residence (lease contract or Confirmation of Residence) to apply for your ARC.",
+      ko: "ARC 신규 발급 및 연장 시에도 임대차계약서나 거주숙소제공확인서 등 체류지 입증 서류가 반드시 필요합니다.",
+      zh: "首次申办或续签 ARC 时，均须提交租房合同或居住提供确认书作为住址证明。",
+      "zh-tw": "首次申辦或續簽 ARC 時，均須提交租約或居住提供確認書作為住址證明。",
+      ja: "ARCの新規申請・更新時にも賃貸契約書や居住確認書などの住居証明書類が必須です。",
+      vi: "Khi xin cấp mới hoặc gia hạn ARC, bạn bắt buộc phải nộp hợp đồng thuê nhà hoặc giấy xác nhận chỗ ở.",
+      th: "ในการยื่นขอหรือต่ออายุบัตร ARC จำเป็นต้องใช้สัญญาเช่าหรือหนังสือรับรองที่พักอาศัยทุกครั้ง"
+    }
+  }
+];

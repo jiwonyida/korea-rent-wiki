@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korean Rental Glossary (용어사전) | Korea Rent Wiki</title>
+  <meta name="description" content="Essential Korean housing, lease, and legal terms explained in 7 languages: Jeonse, Wolse, Fixed Date, Opposing Power, Property Registry, and more.">
+  <link rel="canonical" href="https://korearentwiki.com/glossary.html">
+  <meta property="og:title" content="Korean Rental Glossary | Korea Rent Wiki">
+  <meta property="og:description" content="Essential Korean housing, lease, and legal terms explained in 7 languages.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://korearentwiki.com/glossary.html">
+  <meta property="og:image" content="https://korearentwiki.com/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="google-adsense-account" content="ca-pub-9178467904391459">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9178467904391459" crossorigin="anonymous"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css?v=20261130">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a id="brandHomeLink" href="index.html" class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight shrink-0">
+        Korea Rent Wiki
+      </a>
+      <nav class="hidden sm:flex items-center space-x-5 text-xs sm:text-sm font-semibold text-slate-600">
+        <a id="navHomeLink" href="index.html" class="hover:text-emerald-700 transition-colors" data-t="navHome">Home</a>
+        <a href="glossary.html" class="text-emerald-700 font-bold" data-t="navGlossary">Glossary</a>
+        <a id="navAboutLink" href="about.html" class="hover:text-emerald-700 transition-colors" data-t="navAbout">About</a>
+        <a id="navContactLink" href="contact.html" class="hover:text-emerald-700 transition-colors" data-t="navContact">Contact</a>
+      </nav>
+      <div class="flex items-center space-x-2">
+        <select
+          id="pageLangSelect"
+          aria-label="Language"
+          class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+        >
+          <option value="en">English</option>
+          <option value="ko">한국어</option>
+          <option value="zh">简体中文</option>
+          <option value="zh-tw">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="th">ภาษาไทย</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 md:py-14 space-y-8">
+    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-6">
+      <div class="border-b border-slate-100 pb-6">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3" data-t="badge">
+          Rental Glossary
+        </span>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900" data-t="heading">
+          Korean Housing &amp; Lease Glossary
+        </h1>
+        <p class="text-sm sm:text-base text-slate-600 mt-2 leading-relaxed" data-t="subtitle">
+          Plain-language explanations of Korean real estate, lease contract, and administrative terms—with practical tips to protect your deposit.
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
+        <input
+          id="glossarySearch"
+          type="search"
+          placeholder="Search term (e.g., 전세, Fixed Date, 등기부등본)..."
+          class="w-full sm:w-80 px-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
+        />
+        <div id="categoryTabs" class="flex flex-wrap gap-2 text-xs font-bold">
+          <button type="button" data-cat="all" class="cat-btn px-3.5 py-2 rounded-xl bg-emerald-700 text-white" data-t="catAll">All</button>
+          <button type="button" data-cat="lease" class="cat-btn px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200" data-t="catLease">Lease</button>
+          <button type="button" data-cat="safety" class="cat-btn px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200" data-t="catSafety">Safety &amp; Law</button>
+          <button type="button" data-cat="housing" class="cat-btn px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200" data-t="catHousing">Housing</button>
+          <button type="button" data-cat="admin" class="cat-btn px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200" data-t="catAdmin">Admin &amp; Visa</button>
+        </div>
+      </div>
+
+      <div id="glossaryList" class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2"></div>
+      <p id="glossaryEmpty" class="hidden text-center text-sm text-slate-500 py-8" data-t="empty">
+        No matching terms found.
+      </p>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-8 text-center text-xs text-slate-500">
+    <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <span>© 2026 Korea Rent Wiki. Non-Profit Information Archive.</span>
+      <div class="flex flex-wrap justify-center gap-x-4 gap-y-1">
+        <a id="footHomeLink" href="index.html" class="hover:text-slate-800 underline" data-t="navHome">Home</a>
+        <a href="glossary.html" class="font-bold text-slate-800 underline" data-t="navGlossary">Glossary</a>
+        <a id="footAboutLink" href="about.html" class="hover:text-slate-800 underline" data-t="navAbout">About</a>
+        <a id="footContactLink" href="contact.html" class="hover:text-slate-800 underline" data-t="navContact">Contact</a>
+        <a id="footPrivacyLink" href="privacy.html" class="hover:text-slate-800 underline" data-t="navPrivacy">Privacy Policy</a>
+        <a id="footTermsLink" href="terms.html" class="hover:text-slate-800 underline" data-t="navTerms">Terms &amp; Disclaimer</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/glossary-data.js?v=20261205"></script>
+  <script>
+    const GLOSSARY_I18N = {
+      en: {
+        title: "Korean Rental Glossary | Korea Rent Wiki",
+        navHome: "Home", navGlossary: "Glossary", navAbout: "About", navContact: "Contact", navPrivacy: "Privacy Policy", navTerms: "Terms & Disclaimer",
+        badge: "Rental Glossary", heading: "Korean Housing & Lease Glossary",
+        subtitle: "Plain-language explanations of Korean real estate, lease contract, and administrative terms—with practical tips to protect your deposit.",
+        searchPh: "Search term (e.g., Jeonse, Fixed Date, 확정일자)...",
+        catAll: "All", catLease: "Lease", catSafety: "Safety & Law", catHousing: "Housing", catAdmin: "Admin & Visa",
+        tipLabel: "Practical Tip", empty: "No matching terms found."
+      },
+      ko: {
+        title: "한국 임대차 용어사전 (Glossary) | Korea Rent Wiki",
+        navHome: "홈", navGlossary: "용어사전", navAbout: "소개", navContact: "문의하기", navPrivacy: "개인정보처리방침", navTerms: "이용약관 및 면책조항",
+        badge: "Rental Glossary", heading: "한국 주거·임대차 핵심 용어사전",
+        subtitle: "외국인 거주자가 집을 구할 때 가장 헷갈리는 전세·월세·확정일자·등기부등본·대항력 등 핵심 용어를 실무 기준으로 알기 쉽게 정리했습니다.",
+        searchPh: "용어 검색 (예: 확정일자, 근저당, 묵시적 갱신)...",
+        catAll: "전체", catLease: "계약·임대", catSafety: "안전·법률", catHousing: "주거·생활", catAdmin: "행정·체류",
+        tipLabel: "실무 체크포인트", empty: "일치하는 용어가 없습니다."
+      },
+      zh: {
+        title: "韩国租房术语词典 | Korea Rent Wiki",
+        navHome: "首页", navGlossary: "术语词典", navAbout: "关于我们", navContact: "联系我们", navPrivacy: "隐私政策", navTerms: "使用条款与免责声明",
+        badge: "术语词典", heading: "韩国租房与法律核心术语词典",
+        subtitle: "用通俗语言解析全租、月租、确定日期、对抗力、不动产登记簿等韩国租房高频术语与避坑要点。",
+        searchPh: "搜索术语（如：全租、确定日期、확정일자）...",
+        catAll: "全部", catLease: "合同类型", catSafety: "安全与法律", catHousing: "居住生活", catAdmin: "行政与签证",
+        tipLabel: "实操提示", empty: "未找到匹配的术语。"
+      },
+      "zh-tw": {
+        title: "韓國租屋術語詞典 | Korea Rent Wiki",
+        navHome: "首頁", navGlossary: "術語詞典", navAbout: "關於我們", navContact: "聯絡我們", navPrivacy: "隱私權政策", navTerms: "使用條款與免責聲明",
+        badge: "術語詞典", heading: "韓國租屋與法律核心術語詞典",
+        subtitle: "白話解析全租、月租、確定日期、對抗力、不動產登記簿等韓國租屋常見術語與防詐重點。",
+        searchPh: "搜尋術語（如：全租、確定日期、확정일자）...",
+        catAll: "全部", catLease: "合約類型", catSafety: "安全與法律", catHousing: "居住生活", catAdmin: "行政與簽證",
+        tipLabel: "實務提示", empty: "找不到符合的術語。"
+      },
+      ja: {
+        title: "韓国賃貸用語辞典 | Korea Rent Wiki",
+        navHome: "ホーム", navGlossary: "用語辞典", navAbout: "サイト紹介", navContact: "お問い合わせ", navPrivacy: "プライバシーポリシー", navTerms: "利用規約・免責事項",
+        badge: "用語辞典", heading: "韓国の住まい・賃貸借 用語辞典",
+        subtitle: "チョンセ、ウォルセ、確定日付、対抗力、登記簿謄本など韓国の部屋探しで迷いやすい重要用語をわかりやすく解説します。",
+        searchPh: "用語を検索（例：チョンセ、確定日付、확정일자）...",
+        catAll: "すべて", catLease: "契約・制度", catSafety: "安全・法律", catHousing: "住まい・生活", catAdmin: "行政・ビザ",
+        tipLabel: "実務ポイント", empty: "該当する用語が見つかりません。"
+      },
+      vi: {
+        title: "Từ điển Thuật ngữ Thuê nhà Hàn Quốc | Korea Rent Wiki",
+        navHome: "Trang chủ", navGlossary: "Từ điển", navAbout: "Giới thiệu", navContact: "Liên hệ", navPrivacy: "Chính sách bảo mật", navTerms: "Điều khoản & Miễn trừ",
+        badge: "Từ điển Thuật ngữ", heading: "Từ điển Thuật ngữ Thuê nhà & Pháp lý Hàn Quốc",
+        subtitle: "Giải thích dễ hiểu các thuật ngữ quan trọng như Jeonse, Wolse, Ngày cố định, Quyền đối kháng và Sổ đăng ký nhà đất.",
+        searchPh: "Tìm thuật ngữ (vd: Jeonse, 확정일자)...",
+        catAll: "Tất cả", catLease: "Hợp đồng", catSafety: "An toàn & Luật", catHousing: "Sinh hoạt", catAdmin: "Hành chính",
+        tipLabel: "Lưu ý thực tế", empty: "Không tìm thấy thuật ngữ phù hợp."
+      },
+      th: {
+        title: "พจนานุกรมคำศัพท์เช่าบ้านเกาหลี | Korea Rent Wiki",
+        navHome: "หน้าแรก", navGlossary: "คำศัพท์", navAbout: "เกี่ยวกับเรา", navContact: "ติดต่อ", navPrivacy: "นโยบายความเป็นส่วนตัว", navTerms: "ข้อกำหนดและคำสงวนสิทธิ์",
+        badge: "พจนานุกรมคำศัพท์", heading: "พจนานุกรมคำศัพท์การเช่าบ้านและกฎหมายเกาหลี",
+        subtitle: "อธิบายคำศัพท์สำคัญเข้าใจง่าย เช่น Jeonse, Wolse, วันแน่นอน, สิทธิต่อต้าน และเอกสารทะเบียนอสังหาริมทรัพย์",
+        searchPh: "ค้นหาคำศัพท์ (เช่น Jeonse, 확정일자)...",
+        catAll: "ทั้งหมด", catLease: "สัญญาเช่า", catSafety: "กฎหมายและความปลอดภัย", catHousing: "การอยู่อาศัย", catAdmin: "เอกสารราชการ",
+        tipLabel: "คำแนะนำสำคัญ", empty: "ไม่พบคำศัพท์ที่ตรงกัน"
+      }
+    };
+
+    let currentLang = "en";
+    let currentCat = "all";
+
+    function renderGlossary() {
+      const list = document.getElementById("glossaryList");
+      const empty = document.getElementById("glossaryEmpty");
+      const q = (document.getElementById("glossarySearch").value || "").trim().toLowerCase();
+      const t = GLOSSARY_I18N[currentLang] || GLOSSARY_I18N.en;
+      const catNames = { lease: t.catLease, safety: t.catSafety, housing: t.catHousing, admin: t.catAdmin };
+
+      const filtered = (window.GLOSSARY_TERMS || []).filter((item) => {
+        if (currentCat !== "all" && item.category !== currentCat) return false;
+        if (!q) return true;
+        const hay = [
+          item.koTerm,
+          item.romanization,
+          item.title[currentLang] || item.title.en,
+          item.short[currentLang] || item.short.en,
+          ...(item.keywords || [])
+        ].join(" ").toLowerCase();
+        return hay.includes(q);
+      });
+
+      list.innerHTML = "";
+      empty.classList.toggle("hidden", filtered.length > 0);
+
+      const hashId = window.location.hash ? window.location.hash.slice(1) : "";
+
+      filtered.forEach((item) => {
+        const isTarget = hashId && item.id === hashId;
+        const card = document.createElement("article");
+        card.id = item.id;
+        card.className = `scroll-mt-24 rounded-2xl border p-5 sm:p-6 transition-all ${
+          isTarget
+            ? "border-emerald-500 bg-emerald-50/40 ring-2 ring-emerald-500/30"
+            : "border-slate-200 bg-white hover:border-emerald-300"
+        }`;
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-2.5">
+            <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
+              ${catNames[item.category] || item.category}
+            </span>
+            <span class="text-xs font-mono text-slate-500">${item.koTerm} · ${item.romanization}</span>
+          </div>
+          <h2 class="text-lg font-extrabold text-slate-900 mb-2">${item.title[currentLang] || item.title.en}</h2>
+          <p class="text-sm text-slate-700 leading-relaxed mb-3">${item.short[currentLang] || item.short.en}</p>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
+            <span class="font-bold text-emerald-800">${t.tipLabel}:</span> ${item.tip[currentLang] || item.tip.en}
+          </div>
+        `;
+        list.appendChild(card);
+      });
+    }
+
+    function applyPageLang(lang) {
+      if (!GLOSSARY_I18N[lang]) lang = "en";
+      currentLang = lang;
+      const t = GLOSSARY_I18N[lang];
+      document.documentElement.lang = lang;
+      document.title = t.title;
+      localStorage.setItem("living_korea_lang", lang);
+
+      const sel = document.getElementById("pageLangSelect");
+      if (sel) sel.value = lang;
+
+      const search = document.getElementById("glossarySearch");
+      if (search) search.placeholder = t.searchPh;
+
+      const homeHref = lang === "en" ? "index.html" : `${lang}/index.html`;
+      const suffix = lang === "en" ? "" : `?lang=${lang}`;
+      ["brandHomeLink", "navHomeLink", "footHomeLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = homeHref;
+      });
+      ["navAboutLink", "footAboutLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `about.html${suffix}`;
+      });
+      ["navContactLink", "footContactLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `contact.html${suffix}`;
+      });
+      ["footPrivacyLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `privacy.html${suffix}`;
+      });
+      ["footTermsLink"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = `terms.html${suffix}`;
+      });
+
+      document.querySelectorAll("[data-t]").forEach((el) => {
+        const key = el.getAttribute("data-t");
+        if (t[key]) el.innerHTML = t[key];
+      });
+
+      renderGlossary();
+    }
+
+    (function initGlossary() {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get("lang");
+      const saved = localStorage.getItem("living_korea_lang");
+      const initial = GLOSSARY_I18N[qLang] ? qLang : (GLOSSARY_I18N[saved] ? saved : "en");
+      applyPageLang(initial);
+
+      if (window.location.hash) {
+        const target = document.getElementById(window.location.hash.slice(1));
+        if (target) setTimeout(() => target.scrollIntoView({ behavior: "smooth", block: "center" }), 120);
+      }
+
+      document.getElementById("pageLangSelect").addEventListener("change", (e) => {
+        const next = e.target.value;
+        applyPageLang(next);
+        const url = new URL(window.location.href);
+        if (next === "en") url.searchParams.delete("lang");
+        else url.searchParams.set("lang", next);
+        window.history.replaceState({}, "", url.toString());
+      });
+
+      document.getElementById("glossarySearch").addEventListener("input", renderGlossary);
+
+      document.querySelectorAll(".cat-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentCat = btn.getAttribute("data-cat");
+          document.querySelectorAll(".cat-btn").forEach((b) => {
+            const active = b === btn;
+            b.className = `cat-btn px-3.5 py-2 rounded-xl ${
+              active ? "bg-emerald-700 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+            }`;
+          });
+          renderGlossary();
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
