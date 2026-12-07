@@ -314,7 +314,7 @@ const translations = {
 
     // Hero Section
     heroBadge: "2026 외국인 한국 주거 안심 나침반",
-    heroTitle: "복잡한 한국 부동산, 쉽고 안전하게 시작하세요.",
+    heroTitle: "복잡한 한국 부동산,<br>쉽고 안전하게 시작하세요.",
     heroSubtitle: "복잡한 전월세 제도와 보증금, 실제 총비용을 알기 쉽게 비교하고 대비하세요.",
     heroDescription: "한국 임대차보호법과 공식 행정 절차를 기준으로 검증한 외국인 맞춤형 비영리 주거 정보 아카이브입니다. 유학생·연구원·직장인을 위해 실무 기준의 정착 가이드를 제공합니다.",
     btnHeroGuides: "주거 가이드 둘러보기",
