@@ -27,7 +27,7 @@ const translations = {
 
     // 3 Differentiators
     diffTitle: "Why Korean Rentals Confuse Foreigners — And How We Help",
-    diffSubtitle: "Korea's unique housing system requires more than basic translation. We break down the real rules.",
+    diffSubtitle: "From calculating deposits and maintenance fees to preventing scams and securing legal rights, we break it all down step by step.",
     diff1Title: "True Cost Breakdown",
     diff1Desc: "Key money deposits (보증금) are significantly higher in Korea. We calculate total upfront cash needed, maintenance fee traps, and hidden utility costs before you sign.",
     diff1Tag: "Transparent Budgeting",
@@ -176,7 +176,7 @@ const translations = {
 
     // 3 Differentiators
     diffTitle: "为什么外国人在韩国租房总踩坑？我们如何为你护航",
-    diffSubtitle: "韩国独有的高额押金与租赁法规极其复杂。我们为你梳理最真实的租房规则与法定防护。",
+    diffSubtitle: "从复杂的押金与管理费计算，到防诈骗核查与法定权利保障，为您整理了可一步步直接套用的实用指南。",
     diff1Title: "真实费用穿透计算 (True Cost)",
     diff1Desc: "韩国押金动辄数千万韩元！我们帮你提前精准核算：签约初期需准备的全部现金、虚高管理费陷阱，以及未包含的水电燃气隐藏支出。",
     diff1Tag: "告别预算超支",
@@ -325,7 +325,7 @@ const translations = {
 
     // 3 Differentiators
     diffTitle: "외국인이 한국 집 구할 때 가장 혼란스러운 점, 저희가 해결합니다",
-    diffSubtitle: "단순 기계 번역이 아닌 한국의 독특한 임대차 제도와 법률 보호 장치를 명쾌하게 정리했습니다.",
+    diffSubtitle: "복잡한 보증금·관리비 계산부터 사기 예방과 법적 권리 확보까지, 단계별로 바로 적용할 수 있게 정리했습니다.",
     diff1Title: "실질 비용 투명 분석 (True Cost)",
     diff1Desc: "한국의 보증금은 수백~수천만 원 단위로 큽니다. 계약 시 당장 필요한 총 현금과 관리비에 숨겨진 공과금까지 입주 전 정확하게 시뮬레이션합니다.",
     diff1Tag: "투명한 예산 설계",
@@ -474,7 +474,7 @@ const translations = {
 
     // 3 Differentiators
     diffTitle: "韓国の賃貸が外国人にとって難しい理由と、私たちのサポート",
-    diffSubtitle: "機械翻訳だけでは分からない、韓国特有の高額保証金制度や法的保護手続きを分かりやすく解説。",
+    diffSubtitle: "保証金・管理費の試算から詐欺予防、法的権利の確保まで、そのまま実践できるよう段階別にまとめました。",
     diff1Title: "真の費用を徹底シミュレーション (True Cost)",
     diff1Desc: "韓国の保証金（ポジュングム）は数百万円単位と高額です。契約時に今すぐ必要な総現金、管理費の罠、光熱費の隠れた負担まで入居前に明確にします。",
     diff1Tag: "透明な予算設計",
@@ -621,7 +621,7 @@ const translations = {
 
     // 3 Differentiators
     diffTitle: "為什麼外國人在韓國租屋容易踩雷？我們如何協助您",
-    diffSubtitle: "韓國獨有的高額保證金與租賃法規相當複雜，我們為您拆解最真實的規則與法律保障。",
+    diffSubtitle: "從複雜的押金與管理費試算，到防詐查驗與法律權益保障，為您整理成可逐步照做的實用指南。",
     diff1Title: "真實成本透明試算 (True Cost)",
     diff1Desc: "韓國保證金動輒數百萬至數千萬韓元！我們幫您精算簽約當下所需的全部現金、管理費灌水陷阱，以及未含在管理費中的水電瓦斯支出。",
     diff1Tag: "透明預算規劃",
@@ -732,7 +732,7 @@ const translations = {
 
     // 3 Differentiators
     diffTitle: "Vì sao người nước ngoài dễ gặp rủi ro khi thuê nhà ở Hàn Quốc?",
-    diffSubtitle: "Hệ thống thuê nhà Hàn Quốc phức tạp hơn dịch thuật thông thường. Chúng tôi giải thích rõ quy tắc thực tế.",
+    diffSubtitle: "Từ tính toán tiền cọc và phí quản lý đến phòng tránh lừa đảo và bảo vệ quyền lợi pháp lý—tất cả được hướng dẫn từng bước dễ áp dụng.",
     diff1Title: "Tính toán chi phí thực tế (True Cost)",
     diff1Desc: "Tiền đặt cọc (보증금) tại Hàn Quốc rất lớn. Công cụ giúp tính tổng tiền mặt cần chuẩn bị ngay khi ký hợp đồng, bẫy phí quản lý và hóa đơn điện nước ẩn.",
     diff1Tag: "Ngân sách minh bạch",
@@ -843,7 +843,7 @@ const translations = {
 
     // 3 Differentiators
     diffTitle: "ทำไมชาวต่างชาติจึงสับสนเมื่อเช่าบ้านในเกาหลี — และเราช่วยอย่างไร",
-    diffSubtitle: "ระบบเช่าบ้านในเกาหลีมีความซับซ้อนกว่าการแปลภาษาทั่วไป เราสรุปกติกาจริงให้เข้าใจง่าย",
+    diffSubtitle: "ตั้งแต่การคำนวณเงินมัดจำและค่าส่วนกลาง ไปจนถึงการป้องกันการโกงและรักษาสิทธิตามกฎหมาย สรุปเป็นขั้นตอนที่นำไปใช้ได้จริง",
     diff1Title: "คำนวณค่าใช้จ่ายจริงอย่างโปร่งใส",
     diff1Desc: "เงินมัดจำ (보증금) ในเกาหลีสูงมาก เครื่องมือนี้ช่วยคำนวณเงินสดที่ต้องเตรียมวันทำสัญญา กับดักค่าส่วนกลาง และค่าน้ำค่าไฟที่ซ่อนอยู่",
     diff1Tag: "วางแผนงบโปร่งใส",
