@@ -815,5 +815,47 @@ window.GLOSSARY_TERMS = [
       vi: "Mang theo ARC và hộ chiếu đến chi nhánh ngân hàng Hàn Quốc để mở internet banking và cấp miễn phí; nhớ kiểm tra tên tiếng Anh trên ARC và tài khoản ngân hàng khớp nhau.",
       th: "นำบัตร ARC และหนังสือเดินทางไปเปิดใช้งานอินเทอร์เน็ตแบงก์กิ้งที่สาขาธนาคารเกาหลีเพื่อขอรับใบรับรองได้ฟรี โดยควรตรวจสอบให้ตัวสะกดชื่อภาษาอังกฤษตรงกับบัตร ARC ทุกตัวอักษร"
     }
+  },
+  {
+    id: "oegugin-deungnok-sasil-jeungmyeongseo",
+    koTerm: "외국인등록사실증명서",
+    romanization: "Oegugin-deungnok-sasil-jeungmyeongseo",
+    category: "admin",
+    keywords: [
+      "Certificate of Alien Registration",
+      "외국인등록사실증명서",
+      "外国人登录事实证明书",
+      "外國人登錄事實證明書",
+      "外国人登録事実証明書",
+      "Giấy xác nhận đăng ký người nước ngoài",
+      "หนังสือรับรองการลงทะเบียนคนต่างด้าว"
+    ],
+    title: {
+      en: "Oegugin-deungnok-sasil-jeungmyeongseo (외국인등록사실증명서 / Certificate of Alien Registration)",
+      ko: "외국인등록사실증명서 (체류지 이력 증명서)",
+      zh: "外国人登录事实证明书 (외국인등록사실증명서)",
+      "zh-tw": "外國人登錄事實證明書 (외국인등록사실증명서)",
+      ja: "外国人登録事実証明書 (외국인등록사실증명서)",
+      vi: "Giấy xác nhận đăng ký người nước ngoài (외국인등록사실증명서)",
+      th: "หนังสือรับรองการลงทะเบียนคนต่างด้าว (외국인등록사실증명서)"
+    },
+    short: {
+      en: "An official Korean immigration record—equivalent to a Korean citizen's Resident Registration Abstract (주민등록초본)—showing your alien registration status and full address history (체류지 변동 이력).",
+      ko: "한국인의 주민등록등·초본에 해당하는 외국인 공식 서류로, 외국인등록 여부와 역대 체류지(주소) 변동 이력이 기재되어 임차권등기명령·대항력 입증·은행 제출 등에 필수입니다.",
+      zh: "相当于韩国人“居民登录抄本”的官方身份证明文件，记载了外籍人士的登录状态及历次住址变更记录，是申请租赁权登记命令与证明对抗力的核心材料。",
+      "zh-tw": "相當於韓國人「居民登錄抄本」之官方證明文件，記載外國人登錄狀態與歷次居留地變更紀錄，為聲請租賃權登記命令及證明對抗力之必備文件。",
+      ja: "韓国人の住民登録抄本に相当する公的書類で、外国人登録の有無と過去の滞在地（住所）変更履歴が記載されており、賃借権登記命令や対抗力の証明に必須です。",
+      vi: "Giấy tờ hành chính chính thức tương đương Bản trích lục đăng ký cư trú (주민등록초본) của công dân Hàn Quốc, ghi nhận tình trạng cư trú và lịch sử đổi địa chỉ để chứng minh quyền đối kháng hoặc làm Lệnh đăng ký quyền thuê.",
+      th: "เอกสารราชการเทียบเท่าทะเบียนราษฎร (주민등록초본) ของชาวเกาหลี ซึ่งแสดงสถานะการลงทะเบียนคนต่างด้าวและประวัติการย้ายที่อยู่ทั้งหมด ใช้ยืนยันสิทธิการต่อต้านและขอคำสั่งจดทะเบียนสิทธิการเช่า"
+    },
+    tip: {
+      en: "Issue it for free online via Gov24 (gov.kr) using a Joint/Financial Certificate, or in person at any community center (주민센터) for 2,000 KRW; be sure to include past address history if proving Opposing Power.",
+      ko: "정부24(gov.kr)에서 공동·금융인증서로 무료 발급하거나 주민센터에서 2,000원에 발급받을 수 있으며, 대항력 입증 시 '과거 체류지 변동사항 포함'으로 발급하세요.",
+      zh: "可通过政府24（gov.kr）使用共同/金融认证书免费在线开具，或持 ARC 到居民中心现场办理（2,000 韩元）；用于证明对抗力时请勾选“包含过往住址变更记录”。",
+      "zh-tw": "可於政府24（gov.kr）使用共同/金融憑證免費線上申請，或持 ARC 至居民中心臨櫃辦理（2,000 韓元）；證明對抗力時請勾選「包含過往居留地變更紀錄」。",
+      ja: "政府24（gov.kr）で共同・金融認証書を使い無料発行するか、住民センターで2,000ウォンにて発行できます。対抗力証明時は「過去の滞在地履歴を含む」で発行してください。",
+      vi: "Có thể cấp miễn phí qua Gov24 (gov.kr) bằng chứng thư số hoặc tại trung tâm dân cư (2.000 KRW); nhớ chọn hiển thị lịch sử địa chỉ cũ khi dùng để chứng minh quyền đối kháng.",
+      th: "ขอรับได้ฟรีทางออนไลน์ผ่าน Gov24 (gov.kr) ด้วยใบรับรองดิจิทัล หรือที่ศูนย์ชุมชน (2,000 วอน) และควรเลือกแสดงประวัติที่อยู่ย้อนหลังเมื่อใช้ยืนยันสิทธิการต่อต้าน"
+    }
   }
 ];
