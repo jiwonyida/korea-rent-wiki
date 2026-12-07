@@ -12,8 +12,8 @@ I18N_JS = ROOT / "js" / "i18n.js"
 ARTICLES_JS = ROOT / "js" / "articles.js"
 APP_JS = ROOT / "js" / "app.js"
 BASE_URL = "https://korearentwiki.com"
-ASSET_VERSION = "20261129d"
-LAST_VERIFIED = "2026-11-29"
+ASSET_VERSION = "20261207a"
+LAST_VERIFIED = "2026-12-07"
 
 LANGS = [
     {"code": "en", "html_lang": "en", "hreflang": "en", "dir": "", "label": "English", "short": "EN", "flag": "🇺🇸"},

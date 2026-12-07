@@ -75,40 +75,47 @@
     while (walker.nextNode()) textNodes.push(walker.currentNode);
 
     textNodes.forEach((node) => {
-      let text = node.nodeValue;
-      let matched = null;
+      let remaining = node.nodeValue;
+      const frag = document.createDocumentFragment();
+      let replaced = false;
 
-      for (let i = 0; i < keywordEntries.length; i++) {
-        const { kw, term } = keywordEntries[i];
-        if (seenIds.has(term.id)) continue;
+      while (remaining) {
+        let earliest = null;
 
-        const pattern = isAsciiWord(kw)
-          ? new RegExp(`\\b${escapeRegex(kw)}\\b`, "i")
-          : new RegExp(escapeRegex(kw));
-        const m = pattern.exec(text);
-        if (m) {
-          matched = { index: m.index, length: m[0].length, matchText: m[0], term };
-          break;
+        for (let i = 0; i < keywordEntries.length; i++) {
+          const { kw, term } = keywordEntries[i];
+          if (seenIds.has(term.id)) continue;
+
+          const pattern = isAsciiWord(kw)
+            ? new RegExp(`\\b${escapeRegex(kw)}\\b`, "i")
+            : new RegExp(escapeRegex(kw));
+          const m = pattern.exec(remaining);
+          if (m && (!earliest || m.index < earliest.index || (m.index === earliest.index && m[0].length > earliest.length))) {
+            earliest = { index: m.index, length: m[0].length, matchText: m[0], term };
+          }
         }
+
+        if (!earliest) break;
+
+        replaced = true;
+        seenIds.add(earliest.term.id);
+
+        const before = remaining.slice(0, earliest.index);
+        if (before) frag.appendChild(document.createTextNode(before));
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "glossary-term inline border-b border-dotted border-emerald-600 text-emerald-900 font-semibold hover:bg-emerald-50 rounded px-0.5 transition-colors cursor-pointer";
+        btn.setAttribute("data-glossary-id", earliest.term.id);
+        btn.setAttribute("title", earliest.term.koTerm);
+        btn.textContent = earliest.matchText;
+        frag.appendChild(btn);
+
+        remaining = remaining.slice(earliest.index + earliest.length);
       }
 
-      if (!matched) return;
-      seenIds.add(matched.term.id);
-
-      const before = text.slice(0, matched.index);
-      const after = text.slice(matched.index + matched.length);
-      const frag = document.createDocumentFragment();
-      if (before) frag.appendChild(document.createTextNode(before));
-
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "glossary-term inline border-b border-dotted border-emerald-600 text-emerald-900 font-semibold hover:bg-emerald-50 rounded px-0.5 transition-colors cursor-pointer";
-      btn.setAttribute("data-glossary-id", matched.term.id);
-      btn.setAttribute("title", matched.term.koTerm);
-      btn.textContent = matched.matchText;
-      frag.appendChild(btn);
-
-      if (after) frag.appendChild(document.createTextNode(after));
+      if (!replaced) return;
+      if (remaining) frag.appendChild(document.createTextNode(remaining));
       node.parentNode.replaceChild(frag, node);
     });
   }
