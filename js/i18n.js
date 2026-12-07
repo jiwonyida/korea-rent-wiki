@@ -721,7 +721,7 @@ const translations = {
 
     // Hero Section
     heroBadge: "Cẩm nang Thuê nhà Hàn Quốc 2026",
-    heroTitle: "Thuê nhà tại Hàn Quốc<br>an toàn, minh bạch mọi chi phí.",
+    heroTitle: "Thuê nhà tại Hàn Quốc an toàn,<br>minh bạch mọi chi phí.",
     heroSubtitle: "Hiểu rõ tiền cọc Jeonse/Wolse, so sánh chi phí thực tế và chuẩn bị hợp đồng vững vàng.",
     heroDescription: "Kho lưu trữ thông tin nhà ở phi lợi nhuận được kiểm chứng theo Luật Bảo vệ Thuê nhà Hàn Quốc và thủ tục hành chính chính thức, dành cho du học sinh và người nước ngoài tại Hàn Quốc.",
     btnHeroGuides: "Xem cẩm nang thuê nhà",

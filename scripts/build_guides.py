@@ -13,7 +13,7 @@ I18N_JS = ROOT / "js" / "i18n.js"
 ARTICLES_JS = ROOT / "js" / "articles.js"
 APP_JS = ROOT / "js" / "app.js"
 BASE_URL = "https://korearentwiki.com"
-ASSET_VERSION = "20261207j"
+ASSET_VERSION = "20261207k"
 LAST_VERIFIED = "2026-12-07"
 
 LANGS = [
@@ -785,7 +785,7 @@ def render_index_html(
         <span data-i18n="heroBadge">{html.escape(t["heroBadge"])}</span>
       </div>
 
-      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-[1.3] sm:leading-[1.28] max-w-4xl mx-auto break-keep text-balance" data-i18n="heroTitle">
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-[1.3] sm:leading-[1.28] max-w-5xl mx-auto break-keep text-balance" data-i18n="heroTitle">
         {t["heroTitle"]}
       </h1>
 
