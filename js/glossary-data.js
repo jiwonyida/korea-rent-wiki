@@ -857,5 +857,50 @@ window.GLOSSARY_TERMS = [
       vi: "Có thể cấp miễn phí qua Gov24 (gov.kr) bằng chứng thư số hoặc tại trung tâm dân cư (2.000 KRW); nhớ chọn hiển thị lịch sử địa chỉ cũ khi dùng để chứng minh quyền đối kháng.",
       th: "ขอรับได้ฟรีทางออนไลน์ผ่าน Gov24 (gov.kr) ด้วยใบรับรองดิจิทัล หรือที่ศูนย์ชุมชน (2,000 วอน) และควรเลือกแสดงประวัติที่อยู่ย้อนหลังเมื่อใช้ยืนยันสิทธิการต่อต้าน"
     }
+  },
+  {
+    id: "malso-sahang",
+    koTerm: "말소사항 (말소사항 포함)",
+    romanization: "Malso-sahang",
+    category: "safety",
+    keywords: [
+      "cancelled entries",
+      "말소사항 포함",
+      "말소사항",
+      "包含注销事项",
+      "含註銷事項",
+      "抹消事項を含む",
+      "抹消事項",
+      "các mục đã xóa",
+      "mục đã xóa",
+      "รายการที่ถูกยกเลิกแล้ว"
+    ],
+    title: {
+      en: "Malso-sahang (말소사항 / Cancelled Historical Entries on Property Registry)",
+      ko: "말소사항 (등기부등본 말소사항 포함 발급)",
+      zh: "注销事项 / 历史记录 (말소사항 / 包含注销事项)",
+      "zh-tw": "註銷事項 / 歷史紀錄 (말소사항 / 含註銷事項)",
+      ja: "抹消事項 (말소사항 / 登記簿謄本の履歴表示)",
+      vi: "Các mục đã xóa / Lịch sử biến động (말소사항)",
+      th: "รายการที่ถูกยกเลิกแล้ว (말소사항 / ประวัติย้อนหลังในโฉนด)"
+    },
+    short: {
+      en: "Past Property Registry records (paid-off mortgages, lifted seizures, prior leasehold registrations) struck through with a red line. Selecting 'Include Cancelled Entries (말소사항 포함)' reveals the landlord's full past risk history.",
+      ko: "등기부등본에서 이미 갚았거나 해제되어 빨간 줄로 지워진 과거 기록(근저당, 압류·가압류, 경매, 과거 임차권등기 등)을 말합니다. '말소사항 포함'으로 발급해야 집주인의 과거 체납·분쟁 이력을 확인할 수 있습니다.",
+      zh: "指不动产登记簿上因还清贷款或解除查封而被红线划掉的历史记录（如过往抵押、查封、拍卖、前租客的租赁权登记等）。办理租房或租赁权登记命令时，务必选择“包含注销事项（말소사항 포함）”以排查房东历史风险。",
+      "zh-tw": "指不動產登記簿上因清償或解除而被紅線劃掉的歷史紀錄（如過往抵押、查封、拍賣、前房客租賃權登記等）。簽約查驗或聲請租賃權登記命令時，務必選擇「含註銷事項（말소사항 포함）」以掌握房東過往風險。",
+      ja: "登記簿謄本上で完済や解除により赤線で消された過去の記録（過去の抵当権、差押え、競売、前借主の賃借権登記など）を指します。「抹消事項を含む」で発行することで家主の過去の滞納・トラブル履歴を確認できます。",
+      vi: "Các ghi chú trong quá khứ trên Sổ đăng ký nhà đất (như thế chấp đã trả, kê biên đã gỡ, đăng ký quyền thuê cũ) bị gạch ngang bằng đường đỏ. Chọn 'Bao gồm các mục đã xóa' giúp bạn kiểm tra lịch sử rủi ro của chủ nhà.",
+      th: "ประวัติรายการในอดีตบนโฉนดที่ดินที่ถูกขีดฆ่าด้วยเส้นสีแดงหลังชำระหนี้หรือเพิกถอนแล้ว (เช่น จำนองเดิม การอายัด การขายทอดตลาด หรือสิทธิการเช่าเดิม) การเลือก 'รวมรายการที่ถูกยกเลิกแล้ว' ช่วยให้เห็นประวัติความเสี่ยงในอดีตของเจ้าของบ้าน"
+    },
+    tip: {
+      en: "Always choose 'Include Cancelled Entries (말소사항 포함)' on iros.go.kr—frequent past seizures (압류) or prior Imchagwon Deunggi entries are major red flags even if currently cleared.",
+      ko: "인터넷등기소(iros.go.kr)에서 발급 시 '현재 유효사항' 대신 반드시 '말소사항 포함'을 선택하세요. 현재는 지워졌더라도 과거 압류·임차권등기 이력이 많다면 보증금 미반환 위험 신호입니다.",
+      zh: "在韩国互联网登记所（iros.go.kr）打印登记簿时，请勿仅选“当前有效事项”，务必勾选“包含注销事项”；若过去频繁出现查封（압류）或租赁权登记记录，即便目前已被划掉也是高风险信号。",
+      "zh-tw": "於韓國網路登記所（iros.go.kr）申請時，請務必勾選「含註銷事項」而非僅看「目前有效事項」；若過去曾多次出現查封（압류）或租賃權登記，即使目前已被劃掉仍是高風險警訊。",
+      ja: "インターネット登記所（iros.go.kr）で発行する際は「現在有効事項」ではなく必ず「抹消事項を含む」を選択してください。過去に差押えや賃借権登記の履歴が多い物件は要注意です。",
+      vi: "Luôn chọn 'Bao gồm các mục đã xóa' trên iros.go.kr—nếu từng có nhiều lần bị kê biên (압류) hoặc đăng ký quyền thuê cũ thì đó là dấu hiệu cảnh báo rủi ro lớn.",
+      th: "ควรเลือก 'รวมรายการที่ถูกยกเลิกแล้ว' บน iros.go.kr เสมอ หากพบประวัติการถูกอายัด (압류) หรือคำสั่งจดทะเบียนสิทธิการเช่าในอดีตหลายครั้ง ถือเป็นสัญญาณเตือนความเสี่ยงสำคัญ"
+    }
   }
 ];
