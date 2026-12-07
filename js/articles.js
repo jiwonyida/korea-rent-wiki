@@ -3553,7 +3553,7 @@ const articlesData = [
           </ul>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Required Documents &amp; the Multi-Family House (다가구주택) Trap</h3>
-          <p>You can apply in person at the district court governing the property or online via Supreme Court Electronic Litigation (전자소송) if you hold a Korean digital certificate. Prepare the following:</p>
+          <p>You can apply in person at the district court governing the property or online via Supreme Court Electronic Litigation (ecfs.scourt.go.kr) if you hold a Korean digital certificate. Prepare the following:</p>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>Application Form (임차권등기명령 신청서):</strong> States the lease dates, deposit amount, unpaid balance, and reason for filing.</li>
             <li><strong>Lease Contract Copy with Fixed Date Stamp:</strong> Proof of your original contract and 확정일자.</li>
@@ -3624,7 +3624,7 @@ const articlesData = [
           </ul>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 准备材料清单与“多户住宅（다가구주택）”图纸陷阱</h3>
-          <p>您可前往房屋所在地管辖地方法院窗口提交，或使用韩国共同证书登录大法院电子诉讼网站（전자소송）在线办理，需准备以下材料：</p>
+          <p>您可前往房屋所在地管辖地方法院窗口提交，或使用韩国共同证书登录大法院电子诉讼网站（ecfs.scourt.go.kr）在线办理，需准备以下材料：</p>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>租赁权登记命令申请书（임차권등기명령 신청서）：</strong>写明租期、押金总额、未退金额及申请事由。</li>
             <li><strong>盖有确定日期（확정일자）的租房合同复印件。</strong></li>
@@ -3766,7 +3766,7 @@ const articlesData = [
           </ul>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 必要書類と「多世帯住宅（다가구주택）」図面の注意点</h3>
-          <p>管轄地方裁判所への窓口提出、または韓国の電子証明書があれば<strong>大法院電子訴訟（전자소송）</strong>でオンライン申請が可能です。</p>
+          <p>管轄地方裁判所への窓口提出、または韓国の電子証明書があれば<strong>大法院電子訴訟（ecfs.scourt.go.kr）</strong>でオンライン申請が可能です。</p>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>賃借権登記命令申請書</strong>および<strong>確定日付印のある賃貸契約書の写し</strong>。</li>
             <li><strong>外国人登録事実証明書（외국인등록사실증명서）：</strong>住民センターやGov24で発行し、当該住所への登録日を証明します。</li>
@@ -3808,7 +3808,7 @@ const articlesData = [
           </ul>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 應備文件與「多戶住宅（다가구주택）」圖面提醒</h3>
-          <p>可至房屋所在地之地方法院遞件，或持韓國電子憑證透過<strong>大法院電子訴訟平台（전자소송）</strong>線上聲請：</p>
+          <p>可至房屋所在地之地方法院遞件，或持韓國電子憑證透過<strong>大法院電子訴訟平台（ecfs.scourt.go.kr）</strong>線上聲請：</p>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>租賃權登記命令聲請書</strong>與<strong>蓋有確定日期（확정일자）之租約影本</strong>。</li>
             <li><strong>外國人登錄事實證明書（외국인등록사실증명서）：</strong>於居民中心或政府24申請，用以證明居留地登記起始日。</li>
@@ -3850,7 +3850,7 @@ const articlesData = [
           </ul>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Hồ sơ cần chuẩn bị &amp; Lưu ý sơ đồ nhà nhiều hộ (다가구주택)</h3>
-          <p>Bạn có thể nộp trực tiếp tại Tòa án địa phương nơi có nhà thuê hoặc nộp online qua cổng Tố tụng điện tử (전자소송) nếu có chứng thư số:</p>
+          <p>Bạn có thể nộp trực tiếp tại Tòa án địa phương nơi có nhà thuê hoặc nộp online qua cổng Tố tụng điện tử (ecfs.scourt.go.kr) nếu có chứng thư số:</p>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>Đơn xin Lệnh đăng ký quyền thuê</strong> và <strong>Bản sao hợp đồng có dấu Ngày xác định (확정일자)</strong>.</li>
             <li><strong>Giấy xác nhận đăng ký người nước ngoài (외국인등록사실증명서):</strong> Xin tại trung tâm dân cư hoặc Gov24 để chứng minh ngày đăng ký địa chỉ.</li>
@@ -3892,7 +3892,7 @@ const articlesData = [
           </ul>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. เอกสารที่ต้องเตรียมและข้อควรระวังสำหรับบ้านหลายยูนิต (다가구주택)</h3>
-          <p>ยื่นด้วยตนเองที่ศาลแขวงในเขตที่ตั้งบ้านเช่า หรือยื่นออนไลน์ผ่านระบบศาลอิเล็กทรอนิกส์ (전자소송) หากมีใบรับรองดิจิทัลเกาหลี:</p>
+          <p>ยื่นด้วยตนเองที่ศาลแขวงในเขตที่ตั้งบ้านเช่า หรือยื่นออนไลน์ผ่านระบบศาลอิเล็กทรอนิกส์ (ecfs.scourt.go.kr) หากมีใบรับรองดิจิทัลเกาหลี:</p>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>คำร้องขอคำสั่งจดทะเบียนสิทธิการเช่า</strong> และ<strong>สำเนาสัญญาเช่าที่มีตราประทับวันที่แน่นอน (확정일자)</strong></li>
             <li><strong>หนังสือรับรองการลงทะเบียนคนต่างด้าว (외국인등록사실증명서):</strong> ขอได้ที่ศูนย์ชุมชนหรือ Gov24 เพื่อยืนยันวันที่แจ้งเข้าพัก</li>
