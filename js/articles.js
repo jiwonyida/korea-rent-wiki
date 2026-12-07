@@ -4407,6 +4407,451 @@ const articlesData = [
         </div>
       `
     }
+  },
+  {
+    id: "foreigner-korea-settlement-registration-roadmap",
+    category: "living",
+    tags: ["ARC", "Settlement Roadmap", "외국인등록", "Gov24", "NHIS"],
+    readTime: 9,
+    publishDate: "2026-12-07",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
+    },
+    accentColor: "from-teal-600 to-emerald-800",
+    title: {
+      en: "Korea Settlement Roadmap: Step-by-Step Registration & Essential Certificates for Foreigners",
+      zh: "韩国定居全流程指南：外国人入境后必办 4 阶段登记与常用证明书清单",
+      ko: "외국인 한국 입국 후 필수 등록 순서 & 상황별 주요 증명서 총정리 (4단계 로드맵)",
+      ja: "韓国定着ロードマップ：外国人の入国後必須手続き4ステップ＆主要証明書まとめ",
+      "zh-tw": "韓國定居全流程指南：外國人入境後必辦 4 階段登記與常用證明書清單",
+      vi: "Lộ trình định cư Hàn Quốc: 4 bước đăng ký bắt buộc & Các giấy tờ cần thiết sau nhập cảnh",
+      th: "คู่มือเริ่มต้นชีวิตในเกาหลี: ลำดับการลงทะเบียน 4 ขั้นตอนและเอกสารสำคัญสำหรับชาวต่างชาติ"
+    },
+    excerpt: {
+      en: "From ARC & address registration to mobile verification, banking, NHIS, tax setup, and Gov24 certificates—follow this exact 4-stage order after arriving in Korea.",
+      zh: "从外国人登录证（ARC）与住址申报，到实名手机、银行开户与认证书、国民健康保险、税务登记及政府24常用证明书，一文掌握最顺畅的办理顺序。",
+      ko: "외국인등록(ARC)·체류지 등록부터 본인 명의 휴대폰, 은행·인증서 발급, 건강보험·연말정산 등록, 그리고 정부24에서 자주 떼는 4대 필수 증명서까지 순서대로 정리했습니다.",
+      ja: "外国人登録（ARC）・滞在地届から本人名義スマホ、銀行口座・認証書、健康保険・年末調整、政府24で発行する主要証明書まで正しい順番で解説します。",
+      "zh-tw": "從外國人登錄證（ARC）與居留地申報，到實名門號、銀行開戶與憑證、國民健保、稅務登記及政府24常用證明書，一次掌握最順暢的辦理順序。",
+      vi: "Từ đăng ký thẻ ARC và địa chỉ cư trú đến sim chính chủ, mở tài khoản ngân hàng, bảo hiểm y tế, thuế và các giấy tờ trên Gov24—xem lộ trình 4 bước chuẩn nhất.",
+      th: "ตั้งแต่การทำบัตร ARC แจ้งที่อยู่ เปิดเบอร์มือถือ บัญชีธนาคาร ใบรับรองดิจิทัล ประกันสุขภาพ ภาษี ไปจนถึงเอกสารสำคัญบน Gov24 เรียงตามลำดับที่ถูกต้อง"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">When moving to South Korea for study or work, paperwork works like a chain reaction: you cannot open full mobile banking or pass Korean identity checks until your 13-digit registration number is issued. Below is the exact <strong>4-stage sequential roadmap</strong> for legal residency, telecom, banking, healthcare, tax, and the official certificates you will need most often.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Stage 1: Legal Status &amp; Address Registration (Do This First)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Alien Registration (or F-4 Domestic Residence Report):</strong> Required within <strong>90 days</strong> of arrival if staying over 90 days. Book an appointment on <strong>HiKorea (hikorea.go.kr)</strong> and visit your jurisdictional immigration office to receive your <strong>Alien Registration Card (ARC)</strong> or Overseas Korean Domestic Residence Card (F-4). Once your 13-digit registration number is assigned, every other system opens up. <em>Tip:</em> If you need urgent proof of registration before your physical card arrives, issue a <strong>Certificate of Alien Registration (외국인등록사실증명서)</strong>.</li>
+            <li><strong>Proof of Residence &amp; Fixed Date:</strong> Instead of a Korean citizen's move-in report (전입신고), foreigners register their address using Proof of Residence (lease contract, dorm confirmation, or Confirmation of Residence) during ARC filing. For Jeonse/Wolse leases, also get a <strong>Fixed Date (확정일자)</strong> at the community center or Internet Registry to protect your deposit. Whenever you move, report your address change within <strong>15 days</strong> (14 days for F-4) at the community center, gu office, or HiKorea to avoid fines.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Stage 2: Telecom &amp; Banking (Unlock Digital Identity Verification)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ARC-Registered Mobile Phone:</strong> After receiving your ARC, switch any passport-based prepaid SIM to a postpaid/prepaid plan registered under your <strong>ARC number</strong>. This is mandatory to use Korean mobile identity verification (PASS, SMS auth) across apps and websites.</li>
+            <li><strong>Bank Account &amp; Digital Certificates:</strong> Visit a bank branch with your ARC, passport, and proof of financial purpose (Employment Certificate or Enrollment Certificate). Activate mobile banking on the spot and issue a <strong>Financial Certificate (금융인증서)</strong> or <strong>Joint Certificate (공동인증서)</strong>—required to download official certificates for free on Gov24 and Hometax.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Stage 3: Healthcare, Driving &amp; Tax Registration</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>National Health Insurance (NHIS):</strong> Foreigners staying <strong>6+ months</strong> are automatically enrolled as regional subscribers and billed monthly (workplace subscribers and D-2 students are enrolled immediately from entry or ARC registration). If you hold qualifying equivalent coverage from home, you can submit proof to NHIS to apply for an exemption.</li>
+            <li><strong>Driver's License Exchange (If Needed):</strong> Holders of eligible foreign licenses can exchange them at a Road Traffic Authority (KoROAD) Driver's License Examination Office using an Apostille/embassy confirmation and a <strong>Certificate of Entry &amp; Exit (출입국에 관한 사실증명)</strong>.</li>
+            <li><strong>Year-End Tax Settlement Setup (Workers):</strong> Submit a copy of your ARC to your employer's HR/payroll team so you are registered for income tax withholding and eligible for Year-End Tax Settlement deductions (such as the 15%–17% Monthly Rent Tax Credit).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Stage 4: Essential Certificates &amp; Where to Issue Them</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Certificate</th>
+                  <th class="p-2.5 text-left border-b">Purpose &amp; Contents</th>
+                  <th class="p-2.5 text-left border-b">Where to Issue</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Certificate of Alien Registration<br/>(외국인등록사실증명서)</td>
+                  <td class="p-2.5">Proves registration status, visa type, stay period, and current/past address history (equivalent to 주민등록등·초본)</td>
+                  <td class="p-2.5">Gov24 (free online), Community Center, Gu Office, Immigration</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Certificate of Domestic Residence<br/>(국내거소신고사실증명서)</td>
+                  <td class="p-2.5">Proves F-4 Overseas Korean residence registration and address history</td>
+                  <td class="p-2.5">Gov24 (free online), Community Center, Gu Office, Immigration</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Certificate of Entry &amp; Exit<br/>(출입국에 관한 사실증명)</td>
+                  <td class="p-2.5">Proves Korean entry/departure dates (for license exchange, visa extension, stay duration)</td>
+                  <td class="p-2.5">Gov24 (free online), Community Center, Immigration</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Family / Marriage Relation Cert.<br/>(가족관계·혼인관계증명서)</td>
+                  <td class="p-2.5">Issued under a Korean spouse's name after marriage registration to prove family ties</td>
+                  <td class="p-2.5">Supreme Court Electronic Family Registry (efamily.scourt.go.kr), Community Center</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">外国人入境韩国后，日常生活的各项手续环环相扣——在拿到 13 位外国人登录号之前，几乎无法开通完整手机实名与网银服务。本文按<strong>标准办理顺序</strong>梳理了入境后从合法居留、通信金融到医保税务的 4 阶段全流程，以及日常最常开具的 4 类官方证明书。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 1 阶段：合法身份与住址登记（最先办理）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>外国人登录（或 F-4 国内居所申报）：</strong>停留超过 90 天者须在<strong>入境后 90 天内</strong>在 <strong>HiKorea (hikorea.go.kr)</strong> 预约并前往管辖出入境·外国人厅办理，领取<strong>外国人登录证（ARC）</strong>或国内居所申报证（F-4）。拿到 13 位登录号后，才能开启后续通信、银行与医保手续。<em>提示：</em>在实体卡寄到前若急需身份证明，可先开具<strong>外国人登录事实证明书（외국인등록사실증명서）</strong>。</li>
+            <li><strong>住址证明与确定日期：</strong>外国人不办理韩国人的“迁入申报”，而是在申请 ARC 时提交租房合同、宿舍居住确认书等完成住址登记。租房时务必前往居民中心或互联网登记所加盖<strong>确定日期（확정일자）</strong>以保护押金。日后搬家须在 <strong>15 天内</strong>（F-4 为 14 天内）办理住址变更申报，以免产生罚款。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 2 阶段：通信实名与银行开户（获取本人认证手段）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>办理本人名义实名手机：</strong>拿到 ARC 后，需将此前用护照办理的预付卡更换为绑定 <strong>ARC 名义</strong>的后付/实名套餐，这样才能使用韩国网站与 App 必备的手机本人认证（PASS 等）。</li>
+            <li><strong>银行开户与签发电子认证书：</strong>携带 ARC、护照及在职/在学证明（金融交易目的确认材料）前往银行网点开户，同时开通手机银行并申办<strong>金融认证书</strong>或<strong>共同证书</strong>，以便在政府24、Hometax 免费开具各类证明。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 3 阶段：医疗、驾照与税务登记</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>国民健康保险自动加入：</strong>在韩居留满 <strong>6 个月</strong>的外籍人士将自动加入地区医保并收到缴费单（职场加入者及 D-2 留学生自入境或登录日起即刻适用）。若在本国已持有符合条件的医疗保险，可提交证明向健保公团申请豁免。</li>
+            <li><strong>换领韩国驾照（按需）：</strong>持合规本国驾照者可携带海牙认证（Apostille）或大使馆确认书及<strong>出入境事实证明</strong>，前往道路交通公团驾照考场换领。</li>
+            <li><strong>年末结算与税务登记（上班族）：</strong>入职后向公司提交 ARC 复印件，纳入代扣代缴及年末结算体系（可享月租税额抵扣等优惠）。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 4 阶段：不同场景常用的 4 大官方证明书</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">证明书名称</th>
+                  <th class="p-2.5 text-left border-b">用途与内容</th>
+                  <th class="p-2.5 text-left border-b">开具渠道</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">外国人登录事实证明书<br/>(외국인등록사실증명서)</td>
+                  <td class="p-2.5">证明登录状态、签证类型、居留期限及现/过往住址记录（相当于韩国居民登录抄本）</td>
+                  <td class="p-2.5">政府24（在线免费）、居民中心、区厅、出入境厅</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">国内居所申报事实证明书<br/>(국내거소신고사실증명서)</td>
+                  <td class="p-2.5">证明 F-4 在外同胞居所申报事实及住址变更记录</td>
+                  <td class="p-2.5">政府24（在线免费）、居民中心、区厅、出入境厅</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">出入境事实证明<br/>(출입국에 관한 사실증명)</td>
+                  <td class="p-2.5">证明韩国出入境日期记录（换驾照、续签、居住时长证明）</td>
+                  <td class="p-2.5">政府24（在线免费）、居民中心、出入境厅</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">家族关系/婚姻关系证明书<br/>(가족관계·혼인관계증명서)</td>
+                  <td class="p-2.5">与韩国籍配偶登记结婚后以配偶名义开具，用于证明亲属关系</td>
+                  <td class="p-2.5">大法院电子家族关系系统、居民中心</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">외국인이 한국에 입국한 뒤 법적 체류와 일상생활(통신·금융·주거·의료)을 원활하게 시작하려면 <strong>순서대로</strong> 등록 절차를 밟아야 합니다. 13자리 외국인등록번호가 발급되어야 이후 휴대폰 본인인증과 은행·건강보험 절차가 열리기 때문입니다. 입국 직후부터 정착 단계별 필수 등록과 자주 발급받는 4대 증명서를 한눈에 정리했습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1단계: 법적 신분 및 체류지 등록 (가장 먼저 해야 할 일)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>외국인등록 (또는 국내거소신고):</strong> 90일을 초과해 체류할 경우 <strong>입국일로부터 90일 이내</strong>에 <strong>하이코리아(hikorea.go.kr)</strong>에서 방문 예약 후 관할 출입국·외국인청을 방문해 신청합니다. 발급 결과물은 <strong>외국인등록증(ARC)</strong> 또는 국내거소신고증(재외동포 F-4)입니다. 이 13자리 등록번호가 나와야 통신·은행·건강보험이 모두 열립니다. <em>참고:</em> 실물 카드 수령 전 급히 신분 증명이 필요할 때는 <strong>외국인등록사실증명서</strong>를 발급받아 제출할 수 있습니다.</li>
+            <li><strong>체류지 입증 및 확정일자:</strong> 외국인은 내국인의 '전입신고' 대신 외국인등록 시 체류지 입증서류(임대차계약서, 기숙사 거주확인서, 거주숙소제공확인서 등)를 제출해 주소를 등록합니다. 전·월세 보증금을 보호받으려면 주민센터나 인터넷등기소에서 계약서에 <strong>확정일자</strong>를 꼭 받아두세요. 이사할 때는 이사한 날로부터 <strong>15일 이내</strong>(F-4 거소신고자는 14일 이내)에 주민센터·구청 또는 하이코리아에서 체류지 변경신고를 해야 과태료를 피할 수 있습니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2단계: 통신 및 금융 등록 (본인인증 수단 확보)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>본인 명의 휴대폰 개통:</strong> 외국인등록증이 나오면 여권 명의로 개통했던 선불폰 등을 <strong>외국인등록증 명의(후불 요금제 등)</strong>로 전환해야 합니다. 한국 웹사이트와 앱의 휴대폰 본인인증(PASS 등)을 쓰기 위해 필수입니다.</li>
+            <li><strong>한국 은행 계좌 개설 및 인증서 발급:</strong> 외국인등록증, 여권, 재직·재학증명서(금융거래목적 확인서류)를 지참해 은행 창구에서 계좌를 개설합니다. 이때 모바일 뱅킹과 함께 <strong>금융인증서</strong> 또는 <strong>공동인증서</strong>를 꼭 발급받으세요. 정부24·홈택스에서 민원 서류를 온라인으로 무료 발급받으려면 인증서가 반드시 필요합니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3단계: 의료·운전·세무 등록 (생활 밀착형)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>국민건강보험 가입 및 확인:</strong> 한국에 <strong>6개월 이상</strong> 거주한 외국인은 자동으로 건강보험 지역가입자로 당연 가입되어 고지서가 발송됩니다(직장가입자와 D-2 유학생 등은 입국일·외국인등록일부터 즉시 적용). 본국에서 이미 유사한 의료보험에 가입되어 있는 등 법정 면제 사유가 있다면 공단에 증빙서류를 내고 제외 신청을 할 수 있습니다.</li>
+            <li><strong>운전면허증 교환 발급 (필요시):</strong> 본국 면허증이 있다면 아포스티유 또는 대사관 확인서, <strong>출입국에 관한 사실증명</strong> 등을 준비해 도로교통공단 운전면허시험장에서 한국 면허증으로 교환 발급받을 수 있습니다.</li>
+            <li><strong>연말정산 및 세무 등록 (근로자):</strong> 취업 시 회사에 외국인등록증 사본을 제출해 원천징수 및 연말정산 대상자로 등록하세요(이후 월세 세액공제 등 신청 가능).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4단계: 상황별로 자주 떼는 4대 주요 증명서</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">서류명</th>
+                  <th class="p-2.5 text-left border-b">용도 및 내용</th>
+                  <th class="p-2.5 text-left border-b">발급처</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">외국인등록사실증명서</td>
+                  <td class="p-2.5">외국인등록 여부, 체류자격, 체류기간, 현재 및 과거 주소지 이력 증명 (내국인의 '주민등록등·초본' 역할)</td>
+                  <td class="p-2.5">정부24(온라인 무료), 주민센터, 구청, 출입국관서</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">국내거소신고사실증명서</td>
+                  <td class="p-2.5">F-4(재외동포) 비자 소지자의 거소신고 사실 및 주소지 이력 증명</td>
+                  <td class="p-2.5">정부24(온라인 무료), 주민센터, 구청, 출입국관서</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">출입국에 관한 사실증명</td>
+                  <td class="p-2.5">한국 입국 및 출국 기록 증명 (면허 교환, 비자 연장, 거주 기간 입증 등)</td>
+                  <td class="p-2.5">정부24(온라인 무료), 주민센터, 출입국관서</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">가족관계등록부 / 혼인관계증명서</td>
+                  <td class="p-2.5">한국인 배우자와 혼인신고 후 배우자 기준으로 발급받아 가족관계 입증 시 사용</td>
+                  <td class="p-2.5">대법원 전자가족관계등록시스템, 주민센터</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓国に入国した後、合法的な滞在と日常生活（通信・銀行・住まい・医療）をスムーズに始めるには、<strong>正しい順番</strong>で手続きを進めることが重要です。13桁の外国人登録番号が発行されて初めて、携帯本人確認や銀行取引が可能になるためです。4ステップの定着ロードマップと主要証明書をまとめました。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ステップ1：法的身分と滞在地の登録（最優先）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>外国人登録（またはF-4国内居所申告）：</strong>90日を超えて滞在する場合、<strong>入国から90日以内</strong>に <strong>HiKorea (hikorea.go.kr)</strong> で訪問予約をして管轄出入国・外国人庁で申請し、<strong>外国人登録証（ARC）</strong>を受け取ります。カード到着前に急ぎ証明が必要な場合は<strong>外国人登録事実証明書</strong>を発行します。</li>
+            <li><strong>滞在地立証と確定日付：</strong>韓国人の転入届の代わりに、賃貸契約書や寮の居住確認書で住所登録を行います。保証金保護のため住民センター等で契約書に<strong>確定日付</strong>を受け、引越し時は<strong>15日以内</strong>（F-4は14日以内）に滞在地変更届を提出してください。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ステップ2：通信と金融の登録（本人確認手段の確保）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ARC名義での携帯電話契約：</strong>パスポートで開通したプリペイドSIMをARC名義の回線へ切り替えることで、韓国サイト・アプリで必須の携帯本人確認（PASS等）が使えるようになります。</li>
+            <li><strong>銀行口座開設と電子証明書：</strong>ARC・パスポート・在職/在学証明書を持参して口座を開設し、ネットバンキングと同時に<strong>金融認証書</strong>または<strong>共同認証書</strong>を発行します（政府24やHometaxでの無料書類発行に必須）。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ステップ3：医療・運転免許・税務の登録</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>国民健康保険の自動加入：</strong>韓国に<strong>6か月以上</strong>滞在する外国人は自動的に地域加入者となります（職場加入者やD-2留学生は入国・登録日から即時適用）。本国の医療保険など免除要件を満たす場合は除外申請が可能です。</li>
+            <li><strong>運転免許証の切替（必要時）：</strong>アポスティーユ・大使館確認書と<strong>出入国事実証明書</strong>を用意し、運転免許試験場で韓国免許へ切替できます。</li>
+            <li><strong>年末調整・税務登録：</strong>勤務先にARCの写しを提出し、源泉徴収および年末調整の対象者として登録します。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ステップ4：よく使う主要4大証明書一覧</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">書類名</th>
+                  <th class="p-2.5 text-left border-b">用途・内容</th>
+                  <th class="p-2.5 text-left border-b">発行先</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">外国人登録事実証明書</td>
+                  <td class="p-2.5">登録有無・在留資格・滞在期間・現/過去住所履歴の証明（住民登録抄本に相当）</td>
+                  <td class="p-2.5">政府24（オンライン無料）、住民センター、出入国庁</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">国内居所申告事実証明書</td>
+                  <td class="p-2.5">F-4在外同胞の居所申告事実と住所履歴の証明</td>
+                  <td class="p-2.5">政府24（オンライン無料）、住民センター、出入国庁</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">出入国に関する事実証明</td>
+                  <td class="p-2.5">韓国の出入国履歴の証明（免許切替・ビザ延長・滞在期間証明）</td>
+                  <td class="p-2.5">政府24（オンライン無料）、住民センター、出入国庁</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">家族関係・婚姻関係証明書</td>
+                  <td class="p-2.5">韓国人配偶者との婚姻届後、配偶者基準で発行して家族関係を証明</td>
+                  <td class="p-2.5">大法院電子家族関係登録システム、住民センター</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">外國人入境韓國後，各項生活手續必須<strong>依序辦理</strong>——在取得 13 碼外國人登錄號之前，無法開通完整手機實名認證與網銀服務。本文整理入韓後的 4 階段必辦流程與最常申請的 4 大官方證明書。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 1 階段：合法身分與居留地登記（最優先）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>外國人登錄（或 F-4 國內居所申報）：</strong>停留超過 90 天須於<strong>入境 90 天內</strong>至 <strong>HiKorea (hikorea.go.kr)</strong> 預約並前往出入境廳申辦，取得<strong>外國人登錄證（ARC）</strong>或居所申報證。取得 13 碼編號前若急需證明，可先申請<strong>外國人登錄事實證明書</strong>。</li>
+            <li><strong>居留地證明與確定日期：</strong>以租賃合約或宿舍證明完成地址登記，並至居民中心或網路登記所加蓋<strong>確定日期（확정일자）</strong>保護押金；搬家須於 <strong>15 天內</strong>（F-4 為 14 天內）申報居留地變更。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 2 階段：電信實名與銀行開戶</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>本人名義手機門號：</strong>取得 ARC 後將預付門號轉為 ARC 名義，才能使用韓國網站與 App 的手機實名認證（PASS 等）。</li>
+            <li><strong>銀行開戶與電子憑證：</strong>攜帶 ARC、護照與在職/在學證明至銀行開戶，同時開通網銀並申辦<strong>金融憑證</strong>或<strong>共同憑證</strong>（政府24、Hometax 免費線上申辦必備）。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 3 階段：醫療、駕照與稅務登記</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>國民健康保險：</strong>在韓居住滿 <strong>6 個月</strong>自動納入地區健保（職場投保與 D-2 留學生自入境/登錄日起適用）；若於母國已投保符合條件之醫療險可檢附證明申請豁免。</li>
+            <li><strong>駕照換領（視需求）：</strong>備妥海牙認證（Apostille）或駐外館處確認書及<strong>出入境事實證明</strong>至監理站換領。</li>
+            <li><strong>年底結算與稅務登記：</strong>上班族入職時向公司提交 ARC 影本完成報稅登記。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 4 階段：常用 4 大官方證明書一覽</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">文件名稱</th>
+                  <th class="p-2.5 text-left border-b">用途與內容</th>
+                  <th class="p-2.5 text-left border-b">申請管道</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">外國人登錄事實證明書</td>
+                  <td class="p-2.5">證明登錄狀態、簽證別、居留效期與現/過往地址紀錄（相當於韓國戶籍謄本）</td>
+                  <td class="p-2.5">政府24（線上免費）、居民中心、區廳、出入境廳</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">國內居所申報事實證明書</td>
+                  <td class="p-2.5">證明 F-4 在外同胞居所申報與地址紀錄</td>
+                  <td class="p-2.5">政府24（線上免費）、居民中心、區廳、出入境廳</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">出入境事實證明</td>
+                  <td class="p-2.5">證明韓國出入境日期紀錄（換駕照、續簽、居住期間證明）</td>
+                  <td class="p-2.5">政府24（線上免費）、居民中心、出入境廳</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">家族關係/婚姻關係證明書</td>
+                  <td class="p-2.5">與韓籍配偶結婚登記後以配偶名義申請，證明親屬關係</td>
+                  <td class="p-2.5">大法院電子家族關係系統、居民中心</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Sau khi nhập cảnh Hàn Quốc, các thủ tục hành chính đều nối tiếp nhau—bạn cần có mã số đăng ký 13 chữ số trước khi mở sim chính chủ, ngân hàng và bảo hiểm. Dưới đây là <strong>lộ trình 4 bước chuẩn xác</strong> cùng danh sách 4 loại giấy tờ thường dùng nhất.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 1: Đăng ký tư cách pháp lý &amp; Địa chỉ cư trú</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Đăng ký người nước ngoài (ARC / F-4):</strong> Bắt buộc trong vòng <strong>90 ngày</strong> kể từ ngày nhập cảnh nếu ở trên 90 ngày. Đặt lịch trên <strong>HiKorea (hikorea.go.kr)</strong> và đến cục xuất nhập cảnh để nhận thẻ ARC. Nếu cần chứng minh gấp trước khi nhận thẻ cứng, hãy xin <strong>Giấy xác nhận đăng ký người nước ngoài (외국인등록사실증명서)</strong>.</li>
+            <li><strong>Chứng minh cư trú &amp; Ngày xác định:</strong> Nộp hợp đồng thuê nhà hoặc xác nhận ký túc xá khi làm ARC, đồng thời xin dấu <strong>Ngày xác định (확정일자)</strong> để bảo vệ tiền cọc. Khi chuyển nhà phải khai báo đổi địa chỉ trong <strong>15 ngày</strong> (14 ngày với F-4).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 2: Viễn thông &amp; Ngân hàng</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Sim điện thoại chính chủ ARC:</strong> Chuyển sim hộ chiếu sang gói thuê bao gắn với số ARC để dùng xác thực PASS trên các website Hàn Quốc.</li>
+            <li><strong>Tài khoản ngân hàng &amp; Chứng thư số:</strong> Mang ARC, hộ chiếu và giấy xác nhận việc làm/nhập học đến ngân hàng để mở tài khoản, kích hoạt mobile banking và cấp <strong>Chứng thư tài chính</strong> hoặc <strong>Chứng thư số liên kết</strong> (cần để tải giấy tờ miễn phí trên Gov24/Hometax).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 3: Y tế, Bằng lái &amp; Thuế</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Bảo hiểm Y tế Quốc gia (NHIS):</strong> Tự động tham gia sau <strong>6 tháng</strong> cư trú (lao động tại công ty và du học sinh D-2 áp dụng ngay). Có thể nộp hồ sơ xin miễn nếu đã có bảo hiểm tương đương ở nước nhà.</li>
+            <li><strong>Đổi bằng lái xe:</strong> Chuẩn bị hợp pháp hóa lãnh sự/Apostille và <strong>Giấy xác nhận xuất nhập cảnh</strong> để đổi tại trung tâm sát hạch lái xe KoROAD.</li>
+            <li><strong>Đăng ký thuế cuối năm:</strong> Nộp bản sao ARC cho công ty khi đi làm để được khấu trừ thuế cuối năm.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 4: 4 loại giấy tờ quan trọng thường dùng</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Tên giấy tờ</th>
+                  <th class="p-2.5 text-left border-b">Công dụng</th>
+                  <th class="p-2.5 text-left border-b">Nơi cấp</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Giấy xác nhận đăng ký người nước ngoài<br/>(외국인등록사실증명서)</td>
+                  <td class="p-2.5">Chứng minh tình trạng cư trú, loại visa và lịch sử địa chỉ (tương đương 주민등록초본)</td>
+                  <td class="p-2.5">Gov24 (miễn phí), Trung tâm dân cư, Cục XNC</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Giấy xác nhận cư trú trong nước<br/>(국내거소신고사실증명서)</td>
+                  <td class="p-2.5">Chứng minh đăng ký cư trú &amp; địa chỉ cho visa F-4</td>
+                  <td class="p-2.5">Gov24 (miễn phí), Trung tâm dân cư, Cục XNC</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Giấy xác nhận xuất nhập cảnh<br/>(출입국에 관한 사실증명)</td>
+                  <td class="p-2.5">Chứng minh ngày nhập/xuất cảnh (đổi bằng lái, gia hạn visa)</td>
+                  <td class="p-2.5">Gov24 (miễn phí), Trung tâm dân cư, Cục XNC</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Giấy chứng nhận quan hệ gia đình/hôn nhân</td>
+                  <td class="p-2.5">Cấp theo tên vợ/chồng Hàn Quốc sau khi đăng ký kết hôn</td>
+                  <td class="p-2.5">Hệ thống gia đình điện tử Tòa án tối cao, Trung tâm dân cư</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">หลังจากเดินทางเข้าเกาหลีใต้ ขั้นตอนการลงทะเบียนด้านกฎหมายและชีวิตประจำวันจะเชื่อมโยงกันเป็นลำดับ คุณต้องได้รับเลขประจำตัว 13 หลักก่อนจึงจะเปิดใช้งานซิมรายเดือน ธนาคาร และประกันสุขภาพได้สมบูรณ์ ด้านล่างคือ<strong>ลำดับ 4 ขั้นตอน</strong>และเอกสารสำคัญ 4 รายการที่ต้องใช้บ่อยที่สุด</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 1: ลงทะเบียนสถานะทางกฎหมายและที่อยู่ (ทำก่อนเป็นอันดับแรก)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>การลงทะเบียนคนต่างด้าว (ARC / F-4):</strong> ต้องดำเนินการภายใน <strong>90 วัน</strong> นับจากวันเข้าเมืองหากพำนักเกิน 90 วัน จองคิวผ่าน <strong>HiKorea (hikorea.go.kr)</strong> เพื่อรับบัตร ARC (หากต้องใช้หลักฐานด่วนก่อนได้บัตรแข็ง ให้ขอ<strong>หนังสือรับรองการลงทะเบียนคนต่างด้าว</strong>)</li>
+            <li><strong>การยืนยันที่อยู่และวันที่แน่นอน:</strong> ใช้สัญญาเช่าหรือหนังสือรับรองหอพักยื่นพร้อมคำขอ ARC และควรประทับตรา<strong>วันที่แน่นอน (확정일자)</strong> เพื่อคุ้มครองเงินมัดจำ เมื่อย้ายบ้านต้องแจ้งย้ายที่อยู่ภายใน <strong>15 วัน</strong> (14 วันสำหรับ F-4)</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 2: โทรคมนาคมและการเงิน (สร้างระบบยืนยันตัวตน)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>เปิดเบอร์มือถือในชื่อบัตร ARC:</strong> เปลี่ยนซิมพาสปอร์ตเป็นซิมที่ผูกกับบัตร ARC เพื่อใช้ระบบยืนยันตัวตน PASS ในเว็บไซต์และแอปเกาหลี</li>
+            <li><strong>เปิดบัญชีธนาคารและออกใบรับรองดิจิทัล:</strong> นำ ARC พาสปอร์ต และหนังสือรับรองการทำงาน/การเรียนไปเปิดบัญชี พร้อมขอ<strong>ใบรับรองทางการเงิน</strong>หรือ<strong>ใบรับรองดิจิทัล</strong> (จำเป็นสำหรับการขอเอกสารฟรีบน Gov24 และ Hometax)</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 3: สุขภาพ ใบขับขี่ และภาษี</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ประกันสุขภาพแห่งชาติ (NHIS):</strong> เข้าระบบอัตโนมัติเมื่อพำนักครบ <strong>6 เดือน</strong> (พนักงานบริษัทและนักศึกษา D-2 มีผลทันที) หากมีประกันจากประเทศบ้านเกิดตามเกณฑ์สามารถยื่นขอยกเว้นได้</li>
+            <li><strong>การเปลี่ยนใบขับขี่:</strong> เตรียมเอกสารรับรองสถานทูต/Apostille และ<strong>หนังสือรับรองการเข้า-ออกเมือง</strong>ไปยื่นที่ศูนย์สอบใบขับขี่ KoROAD</li>
+            <li><strong>การลงทะเบียนภาษีปลายปี:</strong> ส่งสำเนาบัตร ARC ให้ฝ่ายบุคคลของบริษัทเมื่อเริ่มทำงาน</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 4: 4 เอกสารสำคัญที่ต้องขอใช้งานบ่อย</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">ชื่อเอกสาร</th>
+                  <th class="p-2.5 text-left border-b">การใช้งาน</th>
+                  <th class="p-2.5 text-left border-b">สถานที่ออกเอกสาร</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">หนังสือรับรองการลงทะเบียนคนต่างด้าว<br/>(외국인등록사실증명서)</td>
+                  <td class="p-2.5">ยืนยันสถานะ วีซ่า ระยะเวลาพำนัก และประวัติที่อยู่ (เทียบเท่าทะเบียนราษฎร)</td>
+                  <td class="p-2.5">Gov24 (ฟรีออนไลน์), ศูนย์ชุมชน, ตม.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">หนังสือรับรองถิ่นที่อยู่ในประเทศ<br/>(국내거소신고사실증명서)</td>
+                  <td class="p-2.5">ยืนยันการแจ้งถิ่นที่อยู่และประวัติที่อยู่สำหรับวีซ่า F-4</td>
+                  <td class="p-2.5">Gov24 (ฟรีออนไลน์), ศูนย์ชุมชน, ตม.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">หนังสือรับรองการเข้า-ออกเมือง<br/>(출입국에 관한 사실증명)</td>
+                  <td class="p-2.5">ยืนยันวันเข้า-ออกเกาหลี (เปลี่ยนใบขับขี่ ต่อวีซ่า)</td>
+                  <td class="p-2.5">Gov24 (ฟรีออนไลน์), ศูนย์ชุมชน, ตม.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">ใบรับรองความสัมพันธ์ครอบครัว/สมรส</td>
+                  <td class="p-2.5">ออกภายใต้ชื่อคู่สมรสชาวเกาหลีหลังจดทะเบียนสมรส</td>
+                  <td class="p-2.5">ระบบครอบครัวอิเล็กทรอนิกส์ศาลฎีกา, ศูนย์ชุมชน</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `
+    }
   }
 ];
 
