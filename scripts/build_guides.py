@@ -1415,9 +1415,9 @@ def render_guide_html(
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
 
   <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="{home_rel}" class="flex items-center space-x-2.5">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-emerald-800 to-teal-600 flex items-center justify-center text-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="{home_rel}" class="flex items-center space-x-2.5 shrink-0 whitespace-nowrap">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-emerald-800 to-teal-600 flex items-center justify-center text-white shadow-sm shrink-0">
           <i data-lucide="home" class="w-5 h-5"></i>
         </div>
         <span class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight">
@@ -1425,7 +1425,7 @@ def render_guide_html(
         </span>
       </a>
 
-      <nav class="hidden md:flex items-center space-x-6 text-sm font-semibold text-slate-600">
+      <nav class="hidden lg:flex items-center space-x-5 xl:space-x-6 text-sm font-semibold text-slate-600 whitespace-nowrap">
         <a href="{home_rel}" class="hover:text-emerald-700 transition-colors">{html.escape(t["navHome"])}</a>
         <a href="{home_rel}#calculator" class="hover:text-emerald-700 transition-colors">{html.escape(t["navCalculator"])}</a>
         <a href="{home_rel}#guides" class="text-emerald-700 font-bold">{html.escape(t["navGuides"])}</a>
@@ -1434,7 +1434,7 @@ def render_guide_html(
         <a href="{up}contact.html{lang_q}" class="hover:text-emerald-700 transition-colors">{html.escape(t["navContact"])}</a>
       </nav>
 
-      <div class="flex items-center space-x-2">
+      <div class="flex items-center space-x-2 shrink-0">
         <select
           id="guideLangSelect"
           aria-label="Language"
