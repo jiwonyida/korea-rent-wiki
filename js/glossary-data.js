@@ -721,5 +721,50 @@ window.GLOSSARY_TERMS = [
       vi: "Tuyệt đối không chuyển đi hoặc đổi địa chỉ cư trú trước khi quyền thuê hiển thị chính thức trên Sổ đăng ký nhà đất.",
       th: "ห้ามย้ายออกหรือแจ้งย้ายที่อยู่ก่อนที่การจดทะเบียนจะปรากฏในโฉนดที่ดินอย่างเป็นทางการ ต้องรอให้จดทะเบียนเสร็จสมบูรณ์ก่อนเสมอ"
     }
+  },
+  {
+    id: "dagagu-jutaek",
+    koTerm: "다가구주택",
+    romanization: "Dagagu-jutaek",
+    category: "housing",
+    keywords: [
+      "Multi-Family House",
+      "Multi-family house",
+      "Dagagu-jutaek",
+      "다가구주택",
+      "다가구",
+      "多户住宅",
+      "多戶住宅",
+      "多世帯住宅",
+      "Nhà nhiều hộ",
+      "บ้านรวมหลายยูนิต"
+    ],
+    title: {
+      en: "Dagagu-jutaek (다가구주택 / Multi-Family House)",
+      ko: "다가구주택 (단독 소유 다세대 형태 주택)",
+      zh: "多户住宅 (다가구주택 / 单一产权独栋多户)",
+      "zh-tw": "多戶住宅 (다가구주택 / 單一產權獨棟多戶)",
+      ja: "多世帯住宅 / タガグ住宅 (다가구주택)",
+      vi: "Nhà nhiều hộ chung sổ (다가구주택)",
+      th: "บ้านรวมหลายยูนิต (다가구주택)"
+    },
+    short: {
+      en: "A detached multi-unit residential building (up to 3 residential floors) owned under a single title by one landlord, where individual rooms/units cannot be sold or mortgaged separately—unlike Dasaedae (다세대주택 / Villa).",
+      ko: "한 건물 안에 여러 가구가 독립적으로 살지만, 호실별 구분 등기 없이 건물 전체가 집주인 1명(또는 공동)의 단일 소유로 등기되어 있는 단독주택 형태의 건물(주택 층수 3개 층 이하)입니다.",
+      zh: "一栋建筑内包含多户独立居住空间，但各房间没有独立产权登记、整栋建筑归同一房东单一所有的独栋多户住宅（住宅层数 3 层以下），与每户独立产权的“多世代住宅（다세대주택）”不同。",
+      "zh-tw": "一棟建築內包含多戶獨立居住空間，但各房號無獨立產權登記、整棟建築歸同一房東單一所有的獨棟多戶住宅（住宅樓層 3 層以下），與分戶產權的「多世代住宅（다세대주택）」不同。",
+      ja: "1つの建物に複数世帯が独立して住むものの、部屋ごとの区分登記がなく建物全体が1人の家主の単独名義で登記されている戸建型共同住宅（住宅階数3階以下）です。",
+      vi: "Tòa nhà có nhiều phòng/hộ ở độc lập nhưng toàn bộ tòa nhà chỉ đứng chung một sổ đỏ thuộc sở hữu của một chủ nhà (tối đa 3 tầng ở), không tách sổ riêng từng phòng như nhà Dasaedae (Villa).",
+      th: "อาคารที่พักอาศัยที่มีหลายห้องเช่าแยกเป็นสัดส่วน แต่ทั้งอาคารมีโฉนดรวมเพียงฉบับเดียวเป็นกรรมสิทธิ์ของเจ้าของบ้านคนเดียว (ชั้นที่อยู่อาศัยไม่เกิน 3 ชั้น) ต่างจาก Dasaedae ที่มีโฉนดแยกแต่ละห้อง"
+    },
+    tip: {
+      en: "Always sum ALL existing tenants' deposits (선순위 보증금) plus building loans before signing, and attach a unit floor plan (도면) if filing Imchagwon Deunggi.",
+      ko: "건물 전체가 한 등기이므로 내 앞선 세입자들의 보증금 합계(선순위 보증금)와 근저당 합계를 반드시 확인해야 하며, 임차권등기명령 시 호실 도면 첨부가 필수입니다.",
+      zh: "由于整栋共用一本登记簿，签约前务必核查在您之前的其他租客押金总额（先顺位押金）与抵押贷款总额；申请租赁权登记命令时须附房间平面图。",
+      "zh-tw": "因整棟共用同一本登記簿，簽約前務必確認先順位房客押金總額與貸款總額；聲請租賃權登記命令時須檢附房號平面圖。",
+      ja: "建物全体で1つの登記簿のため、他の入居者の先順位保証金合計と抵当権の確認が不可欠です。賃借権登記命令の際は部屋の位置図（도면）の添付が必須です。",
+      vi: "Vì cả tòa nhà dùng chung một sổ, hãy kiểm tra tổng tiền cọc của các người thuê trước (선순위 보증금) cộng nợ vay trước khi ký, và nhớ kèm sơ đồ phòng khi xin Lệnh đăng ký quyền thuê.",
+      th: "เนื่องจากใช้โฉนดเดียวทั้งอาคาร ควรตรวจสอบยอดเงินมัดจำของผู้เช่ารายก่อนหน้าทั้งหมดรวมกับหนี้จำนองก่อนเซ็นสัญญา และต้องแนบแผนผังห้องหากยื่นขอคำสั่งจดทะเบียนสิทธิการเช่า"
+    }
   }
 ];
