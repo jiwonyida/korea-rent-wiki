@@ -4448,6 +4448,40 @@ const articlesData = [
             <li><strong>Proof of Residence &amp; Fixed Date:</strong> Instead of a Korean citizen's move-in report (전입신고), foreigners register their address using Proof of Residence (lease contract, dorm confirmation, or Confirmation of Residence) during ARC filing. For Jeonse/Wolse leases, also get a <strong>Fixed Date (확정일자)</strong> at the community center or Internet Registry to protect your deposit. Whenever you move, report your address change within <strong>15 days</strong> (14 days for F-4) at the community center, gu office, or HiKorea to avoid fines.</li>
           </ul>
 
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Comparison</th>
+                  <th class="p-2.5 text-left border-b">ARC (외국인등록증)</th>
+                  <th class="p-2.5 text-left border-b">Certificate of Alien Registration (외국인등록사실증명서)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Format &amp; Equivalent</td>
+                  <td class="p-2.5">Physical plastic ID card (like 주민등록증)</td>
+                  <td class="p-2.5">Official paper/PDF certificate (like 주민등록등·초본)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Address Info</td>
+                  <td class="p-2.5">Shows current registered address on the back</td>
+                  <td class="p-2.5">Can include full past &amp; current address change history</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Where &amp; Fee</td>
+                  <td class="p-2.5">Immigration Office (35,000 KRW)</td>
+                  <td class="p-2.5">Gov24 (free online) or Community Center (2,000 KRW)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Main Use</td>
+                  <td class="p-2.5">Daily ID, opening bank accounts, mobile carrier verification</td>
+                  <td class="p-2.5">Before physical ARC arrives, Imchagwon Deunggi court filing, bank/school/visa submissions</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Stage 2: Telecom &amp; Banking (Unlock Digital Identity Verification)</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>ARC-Registered Mobile Phone:</strong> After receiving your ARC, switch any passport-based prepaid SIM to a postpaid/prepaid plan registered under your <strong>ARC number</strong>. This is mandatory to use Korean mobile identity verification (PASS, SMS auth) across apps and websites.</li>
@@ -4506,6 +4540,40 @@ const articlesData = [
             <li><strong>外国人登录（或 F-4 国内居所申报）：</strong>停留超过 90 天者须在<strong>入境后 90 天内</strong>在 <strong>HiKorea (hikorea.go.kr)</strong> 预约并前往管辖出入境·外国人厅办理，领取<strong>外国人登录证（ARC）</strong>或国内居所申报证（F-4）。拿到 13 位登录号后，才能开启后续通信、银行与医保手续。<em>提示：</em>在实体卡寄到前若急需身份证明，可先开具<strong>外国人登录事实证明书（외국인등록사실증명서）</strong>。</li>
             <li><strong>住址证明与确定日期：</strong>外国人不办理韩国人的“迁入申报”，而是在申请 ARC 时提交租房合同、宿舍居住确认书等完成住址登记。租房时务必前往居民中心或互联网登记所加盖<strong>确定日期（확정일자）</strong>以保护押金。日后搬家须在 <strong>15 天内</strong>（F-4 为 14 天内）办理住址变更申报，以免产生罚款。</li>
           </ul>
+
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">对比项目</th>
+                  <th class="p-2.5 text-left border-b">外国人登录证 (ARC)</th>
+                  <th class="p-2.5 text-left border-b">外国人登录事实证明书 (외국인등록사실증명서)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">形式与对应证件</td>
+                  <td class="p-2.5">实体塑料身份证件（相当于韩国身份证）</td>
+                  <td class="p-2.5">官方纸质/PDF 证明文件（相当于韩国居民登录抄本）</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">住址信息</td>
+                  <td class="p-2.5">背面仅印有当前登记住址</td>
+                  <td class="p-2.5">可完整显示历次住址变更记录与搬入日期</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">办理渠道与费用</td>
+                  <td class="p-2.5">出入境·外国人厅（制卡费 35,000 韩元）</td>
+                  <td class="p-2.5">政府24（在线免费）或居民中心（2,000 韩元）</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">核心用途</td>
+                  <td class="p-2.5">日常随身证件、银行开户、手机实名认证</td>
+                  <td class="p-2.5">实体卡寄到前替代证明、申请租赁权登记命令、银行/学校提交</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 2 阶段：通信实名与银行开户（获取本人认证手段）</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
@@ -4566,6 +4634,40 @@ const articlesData = [
             <li><strong>체류지 입증 및 확정일자:</strong> 외국인은 내국인의 '전입신고' 대신 외국인등록 시 체류지 입증서류(임대차계약서, 기숙사 거주확인서, 거주숙소제공확인서 등)를 제출해 주소를 등록합니다. 전·월세 보증금을 보호받으려면 주민센터나 인터넷등기소에서 계약서에 <strong>확정일자</strong>를 꼭 받아두세요. 이사할 때는 이사한 날로부터 <strong>15일 이내</strong>(F-4 거소신고자는 14일 이내)에 주민센터·구청 또는 하이코리아에서 체류지 변경신고를 해야 과태료를 피할 수 있습니다.</li>
           </ul>
 
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">비교 항목</th>
+                  <th class="p-2.5 text-left border-b">외국인등록증 (ARC)</th>
+                  <th class="p-2.5 text-left border-b">외국인등록사실증명서</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">형태 및 내국인 비유</td>
+                  <td class="p-2.5">실물 플라스틱 신분증 (내국인의 '주민등록증')</td>
+                  <td class="p-2.5">종이·PDF 공식 증명 서류 (내국인의 '주민등록등·초본')</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">주소 기재 범위</td>
+                  <td class="p-2.5">카드 뒷면에 현재 체류지 주소만 기재</td>
+                  <td class="p-2.5">현재 주소뿐 아니라 과거 체류지 변동 이력·전입일 포함 가능</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">발급처 및 수수료</td>
+                  <td class="p-2.5">출입국·외국인청 (발급 수수료 35,000원)</td>
+                  <td class="p-2.5">정부24(온라인 무료) 또는 주민센터(2,000원)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">주요 활용</td>
+                  <td class="p-2.5">일상 신분 확인, 은행 계좌 개설, 휴대폰 개통·본인인증</td>
+                  <td class="p-2.5">ARC 수령 전 임시 증명, 임차권등기명령 신청, 관공서·은행 제출용</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2단계: 통신 및 금융 등록 (본인인증 수단 확보)</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>본인 명의 휴대폰 개통:</strong> 외국인등록증이 나오면 여권 명의로 개통했던 선불폰 등을 <strong>외국인등록증 명의(후불 요금제 등)</strong>로 전환해야 합니다. 한국 웹사이트와 앱의 휴대폰 본인인증(PASS 등)을 쓰기 위해 필수입니다.</li>
@@ -4624,6 +4726,40 @@ const articlesData = [
             <li><strong>外国人登録（またはF-4国内居所申告）：</strong>90日を超えて滞在する場合、<strong>入国から90日以内</strong>に <strong>HiKorea (hikorea.go.kr)</strong> で訪問予約をして管轄出入国・外国人庁で申請し、<strong>外国人登録証（ARC）</strong>を受け取ります。カード到着前に急ぎ証明が必要な場合は<strong>外国人登録事実証明書</strong>を発行します。</li>
             <li><strong>滞在地立証と確定日付：</strong>韓国人の転入届の代わりに、賃貸契約書や寮の居住確認書で住所登録を行います。保証金保護のため住民センター等で契約書に<strong>確定日付</strong>を受け、引越し時は<strong>15日以内</strong>（F-4は14日以内）に滞在地変更届を提出してください。</li>
           </ul>
+
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">比較項目</th>
+                  <th class="p-2.5 text-left border-b">外国人登録証 (ARC)</th>
+                  <th class="p-2.5 text-left border-b">外国人登録事実証明書</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">形式と韓国人での相当書類</td>
+                  <td class="p-2.5">プラスチック製身分証（住民登録証に相当）</td>
+                  <td class="p-2.5">紙・PDFの公的証明書（住民登録抄本に相当）</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">住所履歴</td>
+                  <td class="p-2.5">裏面に現在の滞在地のみ記載</td>
+                  <td class="p-2.5">過去の滞在地変更履歴・届出日もすべて記載可能</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">発行先と手数料</td>
+                  <td class="p-2.5">出入国・外国人庁（35,000ウォン）</td>
+                  <td class="p-2.5">政府24（オンライン無料）または住民センター（2,000ウォン）</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">主な用途</td>
+                  <td class="p-2.5">日常の身分証明、口座開設、携帯契約・本人確認</td>
+                  <td class="p-2.5">カード到着前の証明、賃借権登記命令、銀行・学校提出用</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ステップ2：通信と金融の登録（本人確認手段の確保）</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
@@ -4684,6 +4820,40 @@ const articlesData = [
             <li><strong>居留地證明與確定日期：</strong>以租賃合約或宿舍證明完成地址登記，並至居民中心或網路登記所加蓋<strong>確定日期（확정일자）</strong>保護押金；搬家須於 <strong>15 天內</strong>（F-4 為 14 天內）申報居留地變更。</li>
           </ul>
 
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">比較項目</th>
+                  <th class="p-2.5 text-left border-b">外國人登錄證 (ARC)</th>
+                  <th class="p-2.5 text-left border-b">外國人登錄事實證明書</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">形式與對應證件</td>
+                  <td class="p-2.5">實體塑膠身分證（相當於韓國身分證）</td>
+                  <td class="p-2.5">官方紙本/PDF 證明書（相當於韓國戶籍謄本）</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">住址紀錄</td>
+                  <td class="p-2.5">背面僅記載目前居住地址</td>
+                  <td class="p-2.5">可完整顯示歷次居留地變更紀錄與申報日</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">申請管道與費用</td>
+                  <td class="p-2.5">出入境廳（製卡費 35,000 韓元）</td>
+                  <td class="p-2.5">政府24（線上免費）或居民中心（2,000 韓元）</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">主要用途</td>
+                  <td class="p-2.5">日常身分查驗、銀行開戶、手機實名認證</td>
+                  <td class="p-2.5">實體卡寄達前替代證明、聲請租賃權登記命令、機關提交用</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">第 2 階段：電信實名與銀行開戶</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>本人名義手機門號：</strong>取得 ARC 後將預付門號轉為 ARC 名義，才能使用韓國網站與 App 的手機實名認證（PASS 等）。</li>
@@ -4743,6 +4913,40 @@ const articlesData = [
             <li><strong>Chứng minh cư trú &amp; Ngày xác định:</strong> Nộp hợp đồng thuê nhà hoặc xác nhận ký túc xá khi làm ARC, đồng thời xin dấu <strong>Ngày xác định (확정일자)</strong> để bảo vệ tiền cọc. Khi chuyển nhà phải khai báo đổi địa chỉ trong <strong>15 ngày</strong> (14 ngày với F-4).</li>
           </ul>
 
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Tiêu chí</th>
+                  <th class="p-2.5 text-left border-b">Thẻ ARC (외국인등록증)</th>
+                  <th class="p-2.5 text-left border-b">Giấy xác nhận đăng ký (외국인등록사실증명서)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Hình thức</td>
+                  <td class="p-2.5">Thẻ cứng định danh (tương đương CCCD/주민등록증)</td>
+                  <td class="p-2.5">Giấy/PDF hành chính (tương đương Trích lục cư trú/주민등록초본)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Thông tin địa chỉ</td>
+                  <td class="p-2.5">Chỉ in địa chỉ hiện tại ở mặt sau</td>
+                  <td class="p-2.5">Hiển thị cả lịch sử thay đổi địa chỉ cũ và ngày đăng ký</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Nơi cấp &amp; Phí</td>
+                  <td class="p-2.5">Cục Xuất nhập cảnh (35.000 KRW)</td>
+                  <td class="p-2.5">Gov24 (miễn phí online) hoặc Trung tâm dân cư (2.000 KRW)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Công dụng chính</td>
+                  <td class="p-2.5">Định danh hàng ngày, mở ngân hàng, đăng ký sim</td>
+                  <td class="p-2.5">Chứng minh trước khi nhận thẻ cứng, nộp Lệnh đăng ký quyền thuê, nộp ngân hàng/trường</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">Bước 2: Viễn thông &amp; Ngân hàng</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
             <li><strong>Sim điện thoại chính chủ ARC:</strong> Chuyển sim hộ chiếu sang gói thuê bao gắn với số ARC để dùng xác thực PASS trên các website Hàn Quốc.</li>
@@ -4801,6 +5005,40 @@ const articlesData = [
             <li><strong>การลงทะเบียนคนต่างด้าว (ARC / F-4):</strong> ต้องดำเนินการภายใน <strong>90 วัน</strong> นับจากวันเข้าเมืองหากพำนักเกิน 90 วัน จองคิวผ่าน <strong>HiKorea (hikorea.go.kr)</strong> เพื่อรับบัตร ARC (หากต้องใช้หลักฐานด่วนก่อนได้บัตรแข็ง ให้ขอ<strong>หนังสือรับรองการลงทะเบียนคนต่างด้าว</strong>)</li>
             <li><strong>การยืนยันที่อยู่และวันที่แน่นอน:</strong> ใช้สัญญาเช่าหรือหนังสือรับรองหอพักยื่นพร้อมคำขอ ARC และควรประทับตรา<strong>วันที่แน่นอน (확정일자)</strong> เพื่อคุ้มครองเงินมัดจำ เมื่อย้ายบ้านต้องแจ้งย้ายที่อยู่ภายใน <strong>15 วัน</strong> (14 วันสำหรับ F-4)</li>
           </ul>
+
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">หัวข้อเปรียบเทียบ</th>
+                  <th class="p-2.5 text-left border-b">บัตร ARC (외국인등록증)</th>
+                  <th class="p-2.5 text-left border-b">หนังสือรับรองการลงทะเบียน (외국인등록사실증명서)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">รูปแบบเอกสาร</td>
+                  <td class="p-2.5">บัตรแข็งประจำตัว (เทียบเท่าบัตรประชาชนเกาหลี)</td>
+                  <td class="p-2.5">เอกสารราชการกระดาษ/PDF (เทียบเท่าทะเบียนราษฎร)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">ข้อมูลที่อยู่</td>
+                  <td class="p-2.5">แสดงเฉพาะที่อยู่ปัจจุบันด้านหลังบัตร</td>
+                  <td class="p-2.5">แสดงประวัติการย้ายที่อยู่ย้อนหลังและวันที่แจ้งเข้าพักทั้งหมดได้</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">สถานที่ออกและค่าธรรมเนียม</td>
+                  <td class="p-2.5">สำนักงานตรวจคนเข้าเมือง (35,000 วอน)</td>
+                  <td class="p-2.5">Gov24 (ฟรีออนไลน์) หรือศูนย์ชุมชน (2,000 วอน)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">การใช้งานหลัก</td>
+                  <td class="p-2.5">ยืนยันตัวตนประจำวัน เปิดบัญชีธนาคาร เปิดเบอร์มือถือ</td>
+                  <td class="p-2.5">ใช้แทนก่อนได้บัตรแข็ง ยื่นคำสั่งจดทะเบียนสิทธิการเช่า ยื่นธนาคาร/โรงเรียน</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">ขั้นที่ 2: โทรคมนาคมและการเงิน (สร้างระบบยืนยันตัวตน)</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
