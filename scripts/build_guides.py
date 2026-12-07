@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html
+import json
 import re
 import shutil
 from pathlib import Path
@@ -404,12 +405,112 @@ def parse_faqs(source: str) -> list[dict]:
 
 
 def lang_url(code: str, subpath: str = "") -> str:
-    """Return full URL for a language page. subpath is '' or 'guides/slug.html'."""
+    """Return full clean URL (no .html) for a language page. subpath is '' or 'guides/slug.html'."""
     lang = next(l for l in LANGS if l["code"] == code)
     prefix = f"{BASE_URL}/{lang['dir']}" if lang["dir"] else BASE_URL
     if subpath:
-        return f"{prefix}/{subpath.lstrip('/')}"
+        clean = re.sub(r"\.html$", "", subpath.lstrip("/"))
+        return f"{prefix}/{clean}"
     return f"{prefix}/"
+
+
+def strip_html_tags(raw: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw))).strip()
+
+
+def build_index_jsonld(lang_cfg: dict, seo: dict, canonical: str, faqs: list[dict]) -> str:
+    code = lang_cfg["code"]
+    org = {
+        "@type": "Organization",
+        "@id": f"{BASE_URL}/#organization",
+        "name": "Korea Rent Wiki",
+        "url": f"{BASE_URL}/",
+        "logo": f"{BASE_URL}/favicon.svg",
+        "description": "Non-profit Korean housing, lease protection, and settlement information archive for foreign residents in South Korea.",
+    }
+    website = {
+        "@type": "WebSite",
+        "@id": f"{BASE_URL}/#website",
+        "url": canonical,
+        "name": seo["og_title"],
+        "description": seo["description"],
+        "inLanguage": lang_cfg["html_lang"],
+        "publisher": {"@id": f"{BASE_URL}/#organization"},
+    }
+    faq_page = {
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": strip_html_tags(fq["q"][code]),
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": strip_html_tags(fq["a"][code]),
+                },
+            }
+            for fq in faqs
+        ],
+    }
+    payload = {"@context": "https://schema.org", "@graph": [org, website, faq_page]}
+    return json.dumps(payload, ensure_ascii=False, indent=2).replace("</", "<\\/")
+
+
+def build_guide_jsonld(lang_cfg: dict, t: dict, article: dict, canonical: str) -> str:
+    code = lang_cfg["code"]
+    home_url = lang_url(code)
+    article_schema = {
+        "@type": "Article",
+        "headline": article["title"][code],
+        "description": article["excerpt"][code],
+        "image": f"{BASE_URL}/assets/og-image.png",
+        "datePublished": article["publishDate"],
+        "dateModified": LAST_VERIFIED,
+        "inLanguage": lang_cfg["html_lang"],
+        "keywords": ", ".join(article.get("tags", [])),
+        "author": {
+            "@type": "Organization",
+            "name": "Korea Rent Wiki Editorial Team",
+            "url": f"{BASE_URL}/about",
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Korea Rent Wiki",
+            "url": f"{BASE_URL}/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": f"{BASE_URL}/favicon.svg",
+            },
+        },
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": canonical,
+        },
+    }
+    breadcrumb_schema = {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": t["navHome"],
+                "item": home_url,
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": t["navGuides"],
+                "item": f"{home_url}#guides",
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": article["title"][code],
+                "item": canonical,
+            },
+        ],
+    }
+    payload = {"@context": "https://schema.org", "@graph": [article_schema, breadcrumb_schema]}
+    return json.dumps(payload, ensure_ascii=False, indent=2).replace("</", "<\\/")
 
 
 def lang_href(code: str, depth: int, subpath: str = "") -> str:
@@ -533,6 +634,15 @@ def render_index_html(
   <meta property="og:description" content="{html.escape(seo["og_desc"])}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{canonical}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{html.escape(seo["og_title"])}">
+  <meta name="twitter:description" content="{html.escape(seo["og_desc"])}">
+  <meta name="twitter:image" content="{BASE_URL}/assets/og-image.png">
+
+  <!-- Structured Data (SEO & GEO) -->
+  <script type="application/ld+json">
+{build_index_jsonld(lang_cfg, seo, canonical, faqs)}
+  </script>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -1287,6 +1397,13 @@ def render_guide_html(
   <meta property="og:type" content="article">
   <meta property="og:url" content="{canonical}">
   <meta property="og:image" content="{BASE_URL}/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{title_esc} | {html.escape(seo["guide_title_suffix"])}">
+  <meta name="twitter:description" content="{excerpt_esc}">
+  <meta name="twitter:image" content="{BASE_URL}/assets/og-image.png">
+  <script type="application/ld+json">
+{build_guide_jsonld(lang_cfg, t, article, canonical)}
+  </script>
   <link rel="icon" type="image/svg+xml" href="{up}favicon.svg">
   <meta name="google-adsense-account" content="ca-pub-9178467904391459">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9178467904391459" crossorigin="anonymous"></script>
@@ -1456,8 +1573,8 @@ def build_sitemap(articles: list[dict]) -> str:
   </url>"""
         )
 
-    # Trust & Legal pages
-    for legal in ("glossary.html", "about.html", "contact.html", "privacy.html", "terms.html"):
+    # Trust & Legal pages (clean URLs without .html to match Cloudflare Pages)
+    for legal in ("glossary", "about", "contact", "privacy", "terms"):
         url_blocks.append(
             f"""  <url>
     <loc>{BASE_URL}/{legal}</loc>
@@ -1490,6 +1607,36 @@ def build_sitemap(articles: list[dict]) -> str:
 """
 
 
+def build_llms_txt(articles: list[dict]) -> str:
+    """Generate /llms.txt for AI search engines and LLM agents (GEO)."""
+    lines = [
+        "# Korea Rent Wiki (코리아 렌트 위키)",
+        "",
+        "> Non-profit Korean housing, lease protection, and settlement information archive for foreign residents in South Korea, verified against the Korean Housing Lease Protection Act, Licensed Real Estate Agents Act, and Immigration Act.",
+        "",
+        f"- Canonical Base URL: {BASE_URL}/",
+        "- Supported Languages: English (`/`), Korean (`/ko/`), Simplified Chinese (`/zh/`), Traditional Chinese (`/zh-tw/`), Japanese (`/ja/`), Vietnamese (`/vi/`), Thai (`/th/`)",
+        "- Verification Sources: Ministry of Government Legislation (law.go.kr), Supreme Court Internet Registry (iros.go.kr), Supreme Court Electronic Litigation (ecfs.scourt.go.kr), Gov24 (gov.kr), HiKorea (hikorea.go.kr), Hometax (hometax.go.kr), MOLIT (molit.go.kr)",
+        f"- Last Verified: {LAST_VERIFIED}",
+        "",
+        "## Core Tools & Reference Pages",
+        f"- [Move-In Cost & Statutory Brokerage Fee Calculator]({BASE_URL}/#calculator): Simulates deposit, monthly rent, management fee, and statutory realtor fee + 10% VAT.",
+        f"- [Multilingual Korean Rental Glossary]({BASE_URL}/glossary): Interactive 7-language glossary covering Jeonse, Wolse, Fixed Date, Opposing Power, Imchagwon Deunggi, Dagagu-jutaek, ARC, Certificate of Alien Registration, and Cancelled Entries.",
+        f"- [About & Verification Standard]({BASE_URL}/about)",
+        "",
+        "## Guides (English / Korean / 7 Languages)",
+    ]
+    for art in articles:
+        en_title = art["title"]["en"]
+        ko_title = art["title"]["ko"]
+        en_excerpt = art["excerpt"]["en"]
+        en_url = lang_url("en", f"guides/{art['id']}")
+        ko_url = lang_url("ko", f"guides/{art['id']}")
+        lines.append(f"- [{en_title}]({en_url}) ([한국어]({ko_url})): {en_excerpt}")
+    lines.append("")
+    return "\n".join(lines)
+
+
 def main() -> None:
     stale_en = ROOT / "en"
     if stale_en.exists():
@@ -1517,7 +1664,8 @@ def main() -> None:
             total_pages += 1
 
     (ROOT / "sitemap.xml").write_text(build_sitemap(articles), encoding="utf-8")
-    print(f"Generated {total_pages} localized HTML pages across {len(LANGS)} languages and updated sitemap.xml")
+    (ROOT / "llms.txt").write_text(build_llms_txt(articles), encoding="utf-8")
+    print(f"Generated {total_pages} localized HTML pages across {len(LANGS)} languages, sitemap.xml, and llms.txt")
 
 
 if __name__ == "__main__":
