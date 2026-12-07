@@ -164,22 +164,22 @@
 
   <!-- 1. NAVIGATION HEADER -->
   <header class="sticky top-0 z-40 w-full glass-nav border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="#hero" class="flex items-center space-x-3 group">
-        <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-emerald-800 to-teal-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
-          <i data-lucide="home" class="w-6 h-6"></i>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#hero" class="flex items-center space-x-3 group min-w-0 shrink">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-2xl bg-gradient-to-tr from-emerald-800 to-teal-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+          <i data-lucide="home" class="w-5 h-5 sm:w-6 sm:h-6"></i>
         </div>
-        <div>
-          <span class="block text-xl font-extrabold text-slate-900 tracking-tight leading-none" data-i18n="brandName">
+        <div class="min-w-0">
+          <span class="block text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight leading-none whitespace-nowrap truncate" data-i18n="brandName">
             韓国賃貸ウィキ
           </span>
-          <span class="block text-xs text-slate-500 font-medium mt-1" data-i18n="brandSubtitle">
+          <span class="hidden sm:block text-xs text-slate-500 font-medium mt-1 truncate max-w-[220px] xl:max-w-[300px]" data-i18n="brandSubtitle">
             在韓外国人のための韓国賃貸情報＆定着ガイド非営利アーカイブ
           </span>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+      <nav class="hidden lg:flex items-center space-x-5 xl:space-x-7 text-sm font-semibold text-slate-600 whitespace-nowrap shrink-0">
         <a href="#hero" class="hover:text-emerald-700 transition-colors" data-i18n="navHome">ホーム</a>
         <a href="#calculator" class="hover:text-emerald-700 transition-colors" data-i18n="navCalculator">初期費用計算機</a>
         <a href="#guides" class="hover:text-emerald-700 transition-colors" data-i18n="navGuides">賃貸ガイド</a>
@@ -189,11 +189,11 @@
       </nav>
 
       <!-- Desktop Language Switcher -->
-      <div class="hidden md:flex items-center space-x-4">
+      <div class="hidden lg:flex items-center space-x-4 shrink-0">
         <div class="relative">
           <button
             id="langDropdownBtn"
-            class="flex items-center space-x-2 px-3.5 py-2 rounded-xl border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 transition-all shadow-sm">
+            class="flex items-center space-x-2 px-3.5 py-2 rounded-xl border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 transition-all shadow-sm whitespace-nowrap">
             <span id="currentLangFlag">🇯🇵</span>
             <span id="currentLangLabel">日本語</span>
             <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
@@ -235,7 +235,7 @@
       </div>
 
       <!-- Mobile Menu & Language Selector -->
-      <div class="md:hidden flex items-center space-x-2">
+      <div class="lg:hidden flex items-center space-x-2 shrink-0">
         <select
           id="mobileLangSelect"
           aria-label="Language"
@@ -297,15 +297,15 @@
         <span data-i18n="heroBadge">2026 在韓外国人向け公式賃貸コンパス</span>
       </div>
 
-      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight max-w-4xl mx-auto" data-i18n="heroTitle">
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-[1.2] sm:leading-[1.15] max-w-4xl mx-auto break-keep text-balance" data-i18n="heroTitle">
         韓国で安心して暮らせる家を、確かな知識で見つけよう。
       </h1>
 
-      <p class="mt-4 text-xl sm:text-2xl font-semibold text-slate-700 max-w-3xl mx-auto" data-i18n="heroSubtitle">
+      <p class="mt-4 text-lg sm:text-xl font-semibold text-slate-700 max-w-3xl mx-auto leading-relaxed break-keep text-balance" data-i18n="heroSubtitle">
         チョンセ・ウォルセの仕組みや初期費用を正しく把握し、安心して契約に備えましょう。
       </p>
 
-      <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="heroDescription">
+      <p class="mt-4 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed break-keep" data-i18n="heroDescription">
         韓国の不動産実務知識と住宅賃貸借保護法・公式行政手続きを基準に検証した、在韓外国人向けの非営利情報アーカイブです。
       </p>
 
