@@ -3920,6 +3920,493 @@ const articlesData = [
         </div>
       `
     }
+  },
+  {
+    id: "foreigner-joint-and-financial-certificate-guide",
+    category: "living",
+    tags: ["Joint Certificate", "Financial Certificate", "공동인증서", "금융인증서"],
+    readTime: 8,
+    publishDate: "2026-12-07",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
+    },
+    accentColor: "from-blue-600 to-indigo-800",
+    title: {
+      en: "How Foreigners Can Get & Use Korean Joint & Financial Certificates (공동·금융인증서)",
+      zh: "在韩外国人如何申办“共同证书（공동인증서）”与“金融认证书”？用途与避坑全攻略",
+      ko: "외국인 공동인증서·금융인증서 발급 방법과 필수 사용처 총정리 (정부24·홈택스·전자소송)",
+      ja: "外国人の韓国「共同認証書・金融認証書」発行方法と使い道まとめ（政府24・Hometax・電子訴訟）",
+      "zh-tw": "在韓外國人如何申辦「共同憑證（공동인증서）」與「金融憑證」？用途與避坑全攻略",
+      vi: "Cách người nước ngoài đăng ký & sử dụng Chứng thư số (공동·금융인증서) tại Hàn Quốc",
+      th: "วิธีขอและใช้งานใบรับรองดิจิทัลเกาหลี (공동·금융인증서) สำหรับชาวต่างชาติ"
+    },
+    excerpt: {
+      en: "Need to log in to Gov24, Hometax for Wolse tax credits, or Supreme Court Electronic Litigation? Learn how foreigners get Joint & Financial Certificates and avoid the #1 name-mismatch error.",
+      zh: "想在韩国办理月租退税（Hometax）、开具政府24证明或在线申请租赁权登记命令，都离不开共同证书和金融认证书。本文详解银行办理流程与英文姓名拼写避坑指南。",
+      ko: "월세 세액공제(홈택스), 확정일자·체류지 서류 발급(정부24), 임차권등기명령(전자소송)까지! 외국인이 은행에서 공동·금융인증서를 발급받는 절차와 영문 성명 불일치 해결법을 정리했습니다.",
+      ja: "Hometaxの月税控除、政府24の書類発行、電子訴訟での賃借権登記命令に必須の共同認証書・金融認証書。銀行での発行手順と氏名表記不一致の対処法を解説します。",
+      "zh-tw": "想在韓國辦理月租退稅（Hometax）、申請政府24證明或線上聲請租賃權登記命令，都少不了共同憑證與金融憑證。本文詳解銀行申辦流程與英文姓名拼寫避坑指南。",
+      vi: "Cần đăng nhập Gov24, Hometax để hoàn thuế Wolse hay nộp hồ sơ Tố tụng điện tử? Xem hướng dẫn từng bước cách mở Chứng thư số liên kết và Chứng thư tài chính cho người nước ngoài.",
+      th: "ต้องการเข้า Gov24, Hometax เพื่อขอลดหย่อนภาษีค่าเช่าบ้าน หรือยื่นศาลอิเล็กทรอนิกส์ใช่ไหม? เรียนรู้วิธีขอใบรับรองดิจิทัลและวิธีแก้ปัญหาชื่อภาษาอังกฤษไม่ตรงกัน"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">When living or renting a home in South Korea, you will quickly discover that an email and password are not enough to access government, tax, or court portals. Almost every official service requires a Korean digital identity certificate—most commonly a <strong>Joint Certificate (공동인증서)</strong> or a <strong>Financial Certificate (금융인증서)</strong>. Here is how they differ, where you will use them, and how foreigners can issue them without getting stuck.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Joint Certificate vs. Financial Certificate vs. Simple Auth</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Type</th>
+                  <th class="p-2.5 text-left border-b">How It Works</th>
+                  <th class="p-2.5 text-left border-b">Validity</th>
+                  <th class="p-2.5 text-left border-b">Best Use Cases</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Joint Certificate (공동인증서)</td>
+                  <td class="p-2.5">Encrypted file stored on PC, USB, or phone (10+ char password)</td>
+                  <td class="p-2.5">1 year</td>
+                  <td class="p-2.5">Supreme Court Electronic Litigation (전자소송), Internet Registry, all legacy portals</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Financial Certificate (금융인증서)</td>
+                  <td class="p-2.5">Stored in bank cloud; unlocked with a 6-digit PIN</td>
+                  <td class="p-2.5">3 years</td>
+                  <td class="p-2.5">Daily banking, Gov24, Hometax, and most public websites without file copying</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Simple Auth (간편인증)</td>
+                  <td class="p-2.5">KakaoTalk, Naver, Toss, or PASS app push</td>
+                  <td class="p-2.5">Per login</td>
+                  <td class="p-2.5">Quick login on Gov24/Hometax (only works if telecom &amp; ARC name match)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 5 Essential Places Foreign Renters Use Digital Certificates</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Gov24 (정부24):</strong> Download your Certificate of Alien Registration (외국인등록사실증명서) or Building Ledger (건축물대장) for free, or apply for Fixed Date online.</li>
+            <li><strong>Hometax (국세청 홈택스):</strong> Claim the <strong>15%–17% Monthly Rent Tax Credit (월세 세액공제)</strong>, register housing cash receipts, and download Year-End Tax Settlement records.</li>
+            <li><strong>Supreme Court Electronic Litigation (대법원 전자소송):</strong> File a <strong>Leasehold Rights Registration Order (임차권등기명령)</strong> or Payment Order online if your landlord delays returning your deposit.</li>
+            <li><strong>National Health Insurance (NHIS) &amp; HiKorea:</strong> Check health insurance billing, print payment certificates, and handle online immigration notices.</li>
+            <li><strong>Korean Internet Banking &amp; Transfers:</strong> Send large Jeonse/Wolse deposits, download official bank transfer receipts (이체확인증), and set up utility auto-pay.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Step-by-Step Issuance Guide for Foreigners</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Step 1 — Prepare Requirements:</strong> You need your <strong>Alien Registration Card (ARC)</strong>, <strong>Passport</strong>, and a <strong>Korean mobile phone number registered under your ARC</strong> (prepaid tourist SIMs without ARC registration cannot pass Korean identity verification).</li>
+            <li><strong>Step 2 — Visit a Bank Branch in Person:</strong> Most Korean banks (KB, Shinhan, Woori, Hana, NH, IBK) require foreigners to visit a physical branch once to activate internet/mobile banking and receive a security card or OTP device. Tell the teller: <em>"인터넷뱅킹 신청하고 공동인증서·금융인증서 발급받고 싶어요."</em></li>
+            <li><strong>Step 3 — Issue Both Certificates (Free):</strong> Log in to your bank's app or PC website, go to the Authentication Center (인증센터), and issue the standard personal <strong>Joint Certificate (은행·보험용, free)</strong> and <strong>Financial Certificate (금융인증서, free)</strong>. You do <em>not</em> need the paid 4,400 KRW universal certificate unless a specific institution demands it.</li>
+            <li><strong>Step 4 — Copy or Sync &amp; Test:</strong> If you issued a Joint Certificate on your phone, use "Export Certificate (인증서 내보내기)" to copy it to your PC for court/tax sites, then test logging in to Gov24 or Hometax.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. The #1 Foreigner Pitfall: Name Spelling &amp; Order Mismatch</h3>
+          <p>If your certificate or mobile verification keeps failing with an identity error, check your English name across three places: <strong>(1) ARC card</strong>, <strong>(2) Mobile carrier registration</strong>, and <strong>(3) Bank system</strong>. A missing middle name, extra space, hyphen, or <code>LAST FIRST</code> vs. <code>FIRST LAST</code> mismatch will block authentication. Always ask your bank and mobile carrier to match your ARC spelling character-for-character.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Frequently Asked Questions</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. What happens when my certificate expires?</strong> You can renew it for free online or in your bank app starting 30 days before expiration. If it already expired, simply re-issue it in the bank app (as long as your OTP/security card is active).</li>
+            <li><strong>Q. Can I get one with only a passport (no ARC)?</strong> Banks may open a basic account with a passport, but without an ARC and ARC-linked Korean phone number, government portals like Gov24 and Hometax generally cannot verify your identity.</li>
+          </ul>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">在韩国租房和长期生活时，很快就会发现只靠邮箱和密码根本无法登录政府、税务或法院网站。几乎所有官方在线服务都需要使用韩国数字身份凭证——即<strong>共同证书（공동인증서，原公认证书）</strong>或<strong>金融认证书（금융인증서）</strong>。本文为您详解两者的区别、核心用途以及外籍人士在银行申办的完整步骤与避坑要点。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 共同证书 vs 金融认证书 vs 简易认证有何区别？</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">类型</th>
+                  <th class="p-2.5 text-left border-b">保存与验证方式</th>
+                  <th class="p-2.5 text-left border-b">有效期</th>
+                  <th class="p-2.5 text-left border-b">最适用场景</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">共同证书 (공동인증서)</td>
+                  <td class="p-2.5">加密文件保存在电脑/U盘/手机（10位以上密码）</td>
+                  <td class="p-2.5">1 年</td>
+                  <td class="p-2.5">大法院电子诉讼（租赁权登记命令）、互联网登记所、各类传统政务网站</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">金融认证书 (금융인증서)</td>
+                  <td class="p-2.5">保存在金融结算院云端，6位数字 PIN 码验证</td>
+                  <td class="p-2.5">3 年</td>
+                  <td class="p-2.5">日常网银、政府24、Hometax，无需导出文件即可跨设备登录</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">简易认证 (간편인증)</td>
+                  <td class="p-2.5">KakaoTalk、Naver、Toss、PASS 推送确认</td>
+                  <td class="p-2.5">单次登录</td>
+                  <td class="p-2.5">政府24/Hometax 快速登录（前提是手机实名与 ARC 姓名完全一致）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 在韩租房与生活必用的 5 大场景</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>政府24（정부24）：</strong>免费开具外国人登录事实证明书（외국인등록사실증명서）、建筑台账，或在线申请确定日期。</li>
+            <li><strong>国税厅 Hometax（홈택스）：</strong>年末申请<strong>月租税额抵扣（15%~17%）</strong>、补登住宅租赁现金收据及下载年终结算资料。</li>
+            <li><strong>大法院电子诉讼与互联网登记所：</strong>房东不退押金时，在线申请<strong>租赁权登记命令（임차권등기명령）</strong>、支付命令及查阅登记簿。</li>
+            <li><strong>国民健康保险公团（NHIS）与 HiKorea：</strong>查询健保缴费明细、打印缴费证明及办理线上居留相关业务。</li>
+            <li><strong>银行大额转账与凭证下载：</strong>支付全租/月租押金、下载官方转账确认书（이체확인증）用于退税举证。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 外籍人士申办 4 步流程</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>第 1 步 — 备齐条件：</strong>需持有<strong>外国人登录证（ARC）</strong>、<strong>护照</strong>，以及<strong>绑定本人 ARC 的韩国实名手机号</strong>（未实名的旅游预付卡无法通过验证）。</li>
+            <li><strong>第 2 步 — 亲自前往银行网点开通网银：</strong>韩国主流银行（国民、新韩、友利、韩亚、农协等）通常要求外国人首次亲自到柜台开通网银并领取安全卡或 OTP 密码器。可直接向柜员出示：<em>"인터넷뱅킹 신청하고 공동인증서·금융인증서 발급받고 싶어요."</em></li>
+            <li><strong>第 3 步 — 在银行 App 免费签发：</strong>进入银行 App 或官网的“认证中心（인증센터）”，分别签发免费的个人<strong>共同证书（银行·保险用）</strong>和<strong>金融认证书</strong>（通常无需花 4,400 韩元购买通用版）。</li>
+            <li><strong>第 4 步 — 导入电脑并测试登录：</strong>若需在电脑端使用共同证书（如电子诉讼），可在手机银行使用“导出证书（인증서 내보내기）”传至电脑，随后测试登录政府24或 Hometax。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 最大避坑点：英文姓名拼写与顺序不一致</h3>
+          <p>若认证频频报错，90% 是因为 <strong>ARC 证件</strong>、<strong>韩国运营商手机实名</strong>、<strong>银行系统</strong>三处的英文姓名拼写不一致（例如空格、连字符、中间名遗漏或 <code>姓 名</code> 与 <code>名 姓</code> 顺序颠倒）。办理时务必请银行和通信社严格按照 ARC 上的字母与空格逐字录入。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 常见问题（FAQ）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. 证书到期了怎么办？</strong> 到期前 30 天内可在银行 App 免费续期（갱신）；若已过期，只要 OTP 或安全卡还在，也可直接在 App 内免费重新签发。</li>
+            <li><strong>Q. 只有护照没有 ARC 能办吗？</strong> 部分银行可凭护照开户，但没有 ARC 和 ARC 实名手机号，就无法在政府24或 Hometax 完成身份核验。</li>
+          </ul>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">한국에서 집을 구하고 생활하다 보면 이메일·비밀번호만으로는 정부 기관이나 은행, 법원 사이트를 이용할 수 없다는 점을 금방 체감하게 됩니다. 한국 공공·금융 서비스 대부분은 <strong>공동인증서(구 공인인증서)</strong> 또는 <strong>금융인증서</strong>를 요구합니다. 두 인증서의 차이점, 실제 사용처, 외국인 발급 방법과 가장 흔한 오류 해결법까지 한 번에 정리했습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 공동인증서 vs 금융인증서 vs 간편인증 비교</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">구분</th>
+                  <th class="p-2.5 text-left border-b">저장 및 인증 방식</th>
+                  <th class="p-2.5 text-left border-b">유효기간</th>
+                  <th class="p-2.5 text-left border-b">주 용도 및 특징</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">공동인증서 (구 공인인증서)</td>
+                  <td class="p-2.5">PC·USB·휴대폰에 파일 저장 (10자리 이상 비밀번호)</td>
+                  <td class="p-2.5">1년</td>
+                  <td class="p-2.5">대법원 전자소송(임차권등기명령), 인터넷등기소 등 모든 공공·사법 사이트 호환</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">금융인증서</td>
+                  <td class="p-2.5">금융결제원 클라우드 저장 (숫자 6자리 PIN)</td>
+                  <td class="p-2.5">3년</td>
+                  <td class="p-2.5">은행·정부24·홈택스 등에서 파일 복사 없이 간편 로그인 가능</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">간편인증 (카카오·네이버·PASS)</td>
+                  <td class="p-2.5">모바일 앱 푸시 승인</td>
+                  <td class="p-2.5">매회 인증</td>
+                  <td class="p-2.5">정부24·홈택스 빠른 로그인 (통신사·ARC 명의 일치 필수)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 외국인 주거·생활 필수 사용처 5가지</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>정부24 (gov.kr):</strong> 외국인등록사실증명서, 건축물대장 무료 발급 및 온라인 확정일자 신청 시 사용합니다.</li>
+            <li><strong>국세청 홈택스 (hometax.go.kr):</strong> 연말정산 <strong>월세 세액공제(15%~17%)</strong> 신청, 월세 현금영수증 등록, 소득·세액 공제 자료 조회에 필수입니다.</li>
+            <li><strong>대법원 전자소송 &amp; 인터넷등기소:</strong> 보증금을 못 돌려받을 때 <strong>임차권등기명령</strong>이나 지급명령을 온라인으로 직접 신청할 수 있습니다.</li>
+            <li><strong>국민건강보험공단 &amp; 하이코리아:</strong> 건강보험료 납부확인서 발급, 피부양자 등록, 체류 민원 확인 등에 쓰입니다.</li>
+            <li><strong>시중 은행 인터넷·모바일뱅킹:</strong> 전세·월세 보증금 이체, 월세 세액공제 증빙용 이체확인증 발급, 공과금 자동이체 설정에 필요합니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 외국인 발급 방법 4단계 (무료)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>1단계 — 사전 준비물:</strong> <strong>외국인등록증(ARC)</strong>, <strong>여권</strong>, 그리고 <strong>ARC 명의로 개통된 한국 휴대폰 번호</strong>가 있어야 합니다(선불 유심은 본인인증이 제한될 수 있음).</li>
+            <li><strong>2단계 — 은행 영업점 방문 및 인터넷뱅킹 가입:</strong> 외국인은 최초 1회 주거래 은행(국민·신한·우리·하나·농협·기업 등) 창구에 방문해 인터넷뱅킹을 신청하고 OTP 또는 보안카드를 수령해야 합니다. 창구에서 <em>"인터넷뱅킹 신청하고 공동인증서·금융인증서 발급받고 싶어요"</em>라고 요청하세요.</li>
+            <li><strong>3단계 — 은행 앱·웹에서 인증서 무료 발급:</strong> 은행 앱 또는 PC 홈페이지의 '인증센터'에서 무료 개인용 <strong>공동인증서(은행·보험용)</strong>와 <strong>금융인증서</strong>를 각각 발급받으세요. 특별한 사유가 없다면 유료 범용 인증서(4,400원)는 결제할 필요가 없습니다.</li>
+            <li><strong>4단계 — PC 내보내기 및 정상 작동 테스트:</strong> 폰에서 공동인증서를 발급받았다면 '인증서 내보내기'로 PC에 복사해 두고, 정부24나 홈택스에 실제 로그인이 되는지 확인하세요.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 가장 흔한 오류: 영문 성명 스펠링·띄어쓰기 불일치</h3>
+          <p>인증서 발급이나 본인인증이 계속 실패한다면 <strong>① 외국인등록증(ARC)</strong>, <strong>② 휴대폰 통신사 가입 정보</strong>, <strong>③ 은행 계좌 정보</strong> 세 곳의 영문 성명 스펠링·띄어쓰기·성/이름 순서(<code>LAST FIRST</code> vs <code>FIRST LAST</code>)가 다른 경우입니다. 은행 창구와 통신사에 ARC에 적힌 영문 표기와 한 글자도 틀리지 않게 맞춰 달라고 요청하세요.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 자주 묻는 질문 (FAQ)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. 유효기간이 끝나면 은행에 또 가야 하나요?</strong> 아니요. 만료 30일 전부터 은행 앱·웹에서 무료로 갱신할 수 있으며, 만료되었더라도 보안카드나 OTP가 있으면 창구 방문 없이 앱에서 재발급할 수 있습니다.</li>
+            <li><strong>Q. 여권만 있고 아직 외국인등록증이 없으면 발급이 안 되나요?</strong> 여권만으로 통장 개설은 가능하지만, 공공기관(정부24·홈택스 등) 연동용 인증서와 휴대폰 본인인증은 외국인등록증(ARC) 발급 후부터 정상 이용이 가능합니다.</li>
+          </ul>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓国で部屋を借りて生活すると、メールアドレスとパスワードだけでは政府機関・税務署・裁判所のサイトにログインできないことに気づきます。韓国の主要なオンライン手続きでは<strong>共同認証書（공동인증서）</strong>または<strong>金融認証書（금융인증서）</strong>が必須です。違い・使い道・外国人向けの発行手順をまとめました。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 共同認証書 vs 金融認証書 vs 簡易認証の違い</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">種類</th>
+                  <th class="p-2.5 text-left border-b">保存・認証方式</th>
+                  <th class="p-2.5 text-left border-b">有効期間</th>
+                  <th class="p-2.5 text-left border-b">主な用途</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">共同認証書 (공동인증서)</td>
+                  <td class="p-2.5">PC・USB・スマホに保存（10桁以上のパスワード）</td>
+                  <td class="p-2.5">1年</td>
+                  <td class="p-2.5">大法院電子訴訟（賃借権登記命令）、インターネット登記所など全公共サイト</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">金融認証書 (금융인증서)</td>
+                  <td class="p-2.5">クラウド保存（6桁の暗証番号 PIN）</td>
+                  <td class="p-2.5">3年</td>
+                  <td class="p-2.5">銀行、政府24、Hometax でファイルコピー不要で手軽に利用</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">簡易認証 (간편인증)</td>
+                  <td class="p-2.5">Kakao・Naver・PASS アプリ承認</td>
+                  <td class="p-2.5">都度</td>
+                  <td class="p-2.5">政府24・Hometax の簡易ログイン（携帯・ARC表記の一致が必要）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 住まい・生活で使う主な5つの場面</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>政府24（정부24）：</strong>外国人登録事実証明書や建築物台帳の無料発行、確定日付のオンライン申請。</li>
+            <li><strong>国税庁 Hometax（홈택스）：</strong><strong>月税税額控除（15〜17%）</strong>や家賃現金領収書の申請。</li>
+            <li><strong>大法院電子訴訟・登記所：</strong>保証金未返還時の<strong>賃借権登記命令</strong>申請や登記簿閲覧。</li>
+            <li><strong>国民健康保険公団・HiKorea：</strong>保険料納付確認書の発行や各種オンライン届出。</li>
+            <li><strong>銀行振込と振込証明書：</strong>保証金・家賃の送金と年末調整用の振込確認書発行。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 外国人の発行手順（4ステップ）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ステップ1 — 準備物：</strong><strong>外国人登録証（ARC）</strong>、<strong>パスポート</strong>、<strong>ARC名義の韓国携帯番号</strong>を用意します。</li>
+            <li><strong>ステップ2 — 銀行窓口でネットバンキング登録：</strong>初回は銀行窓口へ行き、ネットバンキング登録とOTP/セキュリティカードを受け取ります。</li>
+            <li><strong>ステップ3 — 銀行アプリで無料発行：</strong>銀行アプリ・サイトの「認証センター」から無料の個人用<strong>共同認証書（銀行・保険用）</strong>と<strong>金融認証書</strong>を発行します。</li>
+            <li><strong>ステップ4 — PCへのコピーとテスト：</strong>電子訴訟などをPCで行う場合は「認証書エクスポート（인증서 내보내기）」でPCへ移行し、政府24等でログインを確認してください。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 最大の注意点：アルファベット表記の不一致</h3>
+          <p>認証エラーが出る原因のほとんどは、<strong>ARC・携帯電話会社・銀行</strong>の3か所で英語氏名のスペルやスペース、姓・名の順番が一致していないことです。窓口でARCの表記通りに完全一致させてもらってください。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. よくある質問（FAQ）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. 有効期限が切れたら？</strong> 満了30日前から銀行アプリで無料更新でき、期限切れ後もOTPがあればアプリで再発行可能です。</li>
+            <li><strong>Q. パスポートだけで作れますか？</strong> 公共機関での本人確認にはARCとARC紐付けの携帯番号が必要です。</li>
+          </ul>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">在韓國租屋與長期生活時，只靠 Email 與密碼無法登入韓國政府、稅務或法院網站。幾乎所有官方線上服務都需要使用韓國數位身分憑證——即<strong>共同憑證（공동인증서，原公認認證書）</strong>或<strong>金融憑證（금융인증서）</strong>。本文完整整理兩者差異、必用場景與外國人銀行申辦攻略。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 共同憑證 vs 金融憑證 vs 簡易認證比較</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">類型</th>
+                  <th class="p-2.5 text-left border-b">儲存與驗證方式</th>
+                  <th class="p-2.5 text-left border-b">效期</th>
+                  <th class="p-2.5 text-left border-b">適用場景</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">共同憑證 (공동인증서)</td>
+                  <td class="p-2.5">加密檔存於電腦/隨身碟/手機（10碼以上密碼）</td>
+                  <td class="p-2.5">1 年</td>
+                  <td class="p-2.5">大法院電子訴訟（租賃權登記命令）、網路登記所等各類官方網站</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">金融憑證 (금융인증서)</td>
+                  <td class="p-2.5">雲端儲存，以 6 位數 PIN 碼驗證</td>
+                  <td class="p-2.5">3 年</td>
+                  <td class="p-2.5">日常網銀、政府24、Hometax，免匯出檔案即可跨裝置登入</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">簡易認證 (간편인증)</td>
+                  <td class="p-2.5">KakaoTalk、Naver、Toss、PASS 推播確認</td>
+                  <td class="p-2.5">單次</td>
+                  <td class="p-2.5">政府24/Hometax 快速登入（需手機實名與 ARC 姓名完全一致）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 韓國租屋與生活必用的 5 大平台</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>政府24（정부24）：</strong>免費申請外國人登錄事實證明書（외국인등록사실증명서）、建築物台帳或線上確定日期。</li>
+            <li><strong>國稅廳 Hometax（홈택스）：</strong>申報<strong>月租稅額抵扣（15%～17%）</strong>、補登現金收據與下載報稅資料。</li>
+            <li><strong>大法院電子訴訟與網路登記所：</strong>房東不退押金時，線上聲請<strong>租賃權登記命令（임차권등기명령）</strong>與查閱登記簿。</li>
+            <li><strong>國民健康保險公團與 HiKorea：</strong>查詢健保繳費紀錄與辦理居留相關線上申辦。</li>
+            <li><strong>銀行轉帳與證明下載：</strong>支付押金與房租、下載正式匯款證明書（이체확인증）。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 外國人申辦 4 步驟</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>步驟 1 — 準備證件：</strong><strong>外國人登錄證（ARC）</strong>、<strong>護照</strong>與<strong>綁定本人 ARC 之韓國門號</strong>。</li>
+            <li><strong>步驟 2 — 銀行臨櫃開通網銀：</strong>外國人首次須親赴銀行櫃檯開通網路銀行並領取 OTP 或安全卡。</li>
+            <li><strong>步驟 3 — 於銀行 App 免費簽發：</strong>進入銀行「認證中心（인증센터）」免費簽發個人用<strong>共同憑證</strong>與<strong>金融憑證</strong>。</li>
+            <li><strong>步驟 4 — 匯出至電腦並測試：</strong>若需在電腦使用電子訴訟，透過「憑證匯出（인증서 내보내기）」傳至電腦後測試登入政府24或 Hometax。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 最常見錯誤：英文姓名拼寫不一致</h3>
+          <p>若認證失敗，通常是 <strong>ARC、電信公司實名資料、銀行帳戶</strong>三處的英文姓名空格、連字號或姓/名順序不同，務必請櫃檯依 ARC 逐字核對一致。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 常見問題（FAQ）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. 到期怎麼辦？</strong> 到期前 30 天內可於銀行 App 免費展期，過期後有 OTP 亦可線上重發。</li>
+            <li><strong>Q. 只有護照能辦嗎？</strong> 政府24與 Hometax 等官方身分驗證須具備 ARC 與 ARC 實名門號。</li>
+          </ul>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Khi thuê nhà và sinh sống tại Hàn Quốc, email và mật khẩu là không đủ để đăng nhập vào các cổng dịch vụ công, thuế hay tòa án. Hầu hết các trang chính thức đều yêu cầu <strong>Chứng thư số liên kết (공동인증서)</strong> hoặc <strong>Chứng thư tài chính (금융인증서)</strong>. Dưới đây là hướng dẫn chi tiết cách đăng ký và sử dụng cho người nước ngoài.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. So sánh Chứng thư số liên kết vs. Chứng thư tài chính vs. Xác thực nhanh</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Loại</th>
+                  <th class="p-2.5 text-left border-b">Cách lưu trữ</th>
+                  <th class="p-2.5 text-left border-b">Hiệu lực</th>
+                  <th class="p-2.5 text-left border-b">Ứng dụng tốt nhất</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Chứng thư số liên kết (공동인증서)</td>
+                  <td class="p-2.5">Lưu file trên PC/USB/điện thoại (mật khẩu ≥ 10 ký tự)</td>
+                  <td class="p-2.5">1 năm</td>
+                  <td class="p-2.5">Tố tụng điện tử (Lệnh đăng ký quyền thuê), Sổ đăng ký nhà đất, mọi cổng công</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Chứng thư tài chính (금융인증서)</td>
+                  <td class="p-2.5">Lưu trên đám mây, mở khóa bằng mã PIN 6 số</td>
+                  <td class="p-2.5">3 năm</td>
+                  <td class="p-2.5">Ngân hàng, Gov24, Hometax không cần chép file</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Xác thực nhanh (간편인증)</td>
+                  <td class="p-2.5">KakaoTalk, Naver, Toss, PASS</td>
+                  <td class="p-2.5">Mỗi lần</td>
+                  <td class="p-2.5">Đăng nhập nhanh Gov24/Hometax (tên nhà mạng &amp; ARC phải khớp)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 5 nơi người thuê nhà nước ngoài bắt buộc phải dùng</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Gov24 (정부24):</strong> Cấp miễn phí Giấy xác nhận đăng ký người nước ngoài (외국인등록사실증명서) và Sổ kiến trúc.</li>
+            <li><strong>Hometax (홈택스):</strong> Đăng ký <strong>Khấu trừ thuế tiền thuê nhà (15%–17%)</strong> và hóa đơn tiền mặt cuối năm.</li>
+            <li><strong>Tố tụng điện tử (전자소송):</strong> Nộp <strong>Lệnh đăng ký quyền thuê nhà (임차권등기명령)</strong> khi chủ nhà chậm trả cọc.</li>
+            <li><strong>Bảo hiểm Y tế Quốc gia (NHIS) &amp; HiKorea:</strong> Tra cứu bảo hiểm và thủ tục cư trú.</li>
+            <li><strong>Ngân hàng trực tuyến:</strong> Chuyển tiền cọc và tải sao kê chuyển khoản (이체확인증).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Quy trình 4 bước đăng ký (Miễn phí)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Bước 1 — Chuẩn bị:</strong> Thẻ <strong>ARC</strong>, <strong>Hộ chiếu</strong> và <strong>Số điện thoại Hàn Quốc đăng ký theo ARC</strong>.</li>
+            <li><strong>Bước 2 — Ra chi nhánh ngân hàng:</strong> Lần đầu người nước ngoài cần đến quầy ngân hàng mở Internet Banking và nhận thẻ bảo mật/OTP.</li>
+            <li><strong>Bước 3 — Cấp trên ứng dụng ngân hàng:</strong> Vào mục Trung tâm chứng thực (인증센터) để cấp miễn phí cả Chứng thư số liên kết và Chứng thư tài chính cá nhân.</li>
+            <li><strong>Bước 4 — Chuyển sang PC &amp; kiểm tra:</strong> Dùng tính năng Xuất chứng thư (인증서 내보내기) để chép sang máy tính khi cần nộp hồ sơ tòa án.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Lỗi phổ biến nhất: Sai khác tên tiếng Anh</h3>
+          <p>Nếu xác thực báo lỗi, hãy kiểm tra xem tên tiếng Anh trên <strong>ARC</strong>, <strong>nhà mạng</strong> và <strong>ngân hàng</strong> có khớp từng ký tự, dấu cách và thứ tự Họ/Tên hay không.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Câu hỏi thường gặp (FAQ)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. Hết hạn thì làm sao?</strong> Gia hạn miễn phí trên app ngân hàng trong vòng 30 ngày trước khi hết hạn, hoặc cấp lại nếu còn OTP.</li>
+            <li><strong>Q. Chỉ có hộ chiếu (chưa có ARC) có làm được không?</strong> Cần có ARC và số điện thoại gắn ARC để xác thực trên Gov24/Hometax.</li>
+          </ul>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">เมื่อเช่าบ้านและอาศัยอยู่ในเกาหลีใต้ อีเมลและรหัสผ่านอย่างเดียวไม่เพียงพอสำหรับเว็บไซต์ราชการ ภาษี หรือศาล เกือบทุกบริการทางการต้องใช้<strong>ใบรับรองดิจิทัลเกาหลี (공동인증서)</strong> หรือ<strong>ใบรับรองทางการเงิน (금융인증서)</strong> บทความนี้สรุปความแตกต่าง ช่องทางใช้งาน และวิธีขอรับสำหรับชาวต่างชาติ</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. เปรียบเทียบ 공동인증서 vs 금융인증서 vs ยืนยันตัวตนแบบง่าย</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">ประเภท</th>
+                  <th class="p-2.5 text-left border-b">การจัดเก็บ</th>
+                  <th class="p-2.5 text-left border-b">อายุ</th>
+                  <th class="p-2.5 text-left border-b">การใช้งานหลัก</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">ใบรับรองดิจิทัล (공동인증서)</td>
+                  <td class="p-2.5">ไฟล์ใน PC/USB/มือถือ (รหัสผ่าน 10+ ตัว)</td>
+                  <td class="p-2.5">1 ปี</td>
+                  <td class="p-2.5">ศาลอิเล็กทรอนิกส์ (คำสั่งจดทะเบียนสิทธิการเช่า), โฉนดออนไลน์ และเว็บราชการทั้งหมด</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">ใบรับรองทางการเงิน (금융인증서)</td>
+                  <td class="p-2.5">ระบบคลาวด์ ใช้ PIN 6 หลัก</td>
+                  <td class="p-2.5">3 ปี</td>
+                  <td class="p-2.5">ธนาคาร, Gov24, Hometax โดยไม่ต้องย้ายไฟล์</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">ยืนยันแบบง่าย (간편인증)</td>
+                  <td class="p-2.5">KakaoTalk, Naver, Toss, PASS</td>
+                  <td class="p-2.5">ต่อครั้ง</td>
+                  <td class="p-2.5">เข้า Gov24/Hometax รวดเร็ว (ชื่อซิมและ ARC ต้องตรงกัน)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 5 บริการสำคัญที่ผู้เช่าชาวต่างชาติต้องใช้</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Gov24 (정부24):</strong> ขอหนังสือรับรองการลงทะเบียนคนต่างด้าว (외국인등록사실증명서) และทะเบียนอาคารฟรี</li>
+            <li><strong>Hometax (홈택스):</strong> ยื่นขอ<strong>ลดหย่อนภาษีค่าเช่าบ้าน (15%–17%)</strong> และใบเสร็จเงินสดปลายปี</li>
+            <li><strong>ศาลอิเล็กทรอนิกส์ (전자소송):</strong> ยื่นขอ<strong>คำสั่งจดทะเบียนสิทธิการเช่า (임차권등기명령)</strong> เมื่อเจ้าของบ้านไม่คืนมัดจำ</li>
+            <li><strong>ประกันสุขภาพแห่งชาติ (NHIS) &amp; HiKorea:</strong> ตรวจสอบค่าเบี้ยและเอกสารการพำนัก</li>
+            <li><strong>ธนาคารออนไลน์:</strong> โอนเงินมัดจำและดาวน์โหลดสลิปโอนเงินทางการ (이체확인증)</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ขั้นตอนการขอรับ 4 ขั้น (ฟรี)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ขั้นที่ 1 — เตรียมเอกสาร:</strong> บัตร <strong>ARC</strong>, <strong>หนังสือเดินทาง</strong> และ<strong>เบอร์มือถือเกาหลีที่ลงทะเบียนด้วย ARC</strong></li>
+            <li><strong>ขั้นที่ 2 — ไปสาขาธนาคาร:</strong> ชาวต่างชาติต้องไปเปิดใช้งานอินเทอร์เน็ตแบงก์กิ้งและรับ OTP/บัตรความปลอดภัยที่เคาน์เตอร์ธนาคารครั้งแรก</li>
+            <li><strong>ขั้นที่ 3 — ออกใบรับรองในแอปธนาคาร:</strong> เข้าเมนูศูนย์รับรอง (인증센터) เพื่อออกทั้ง 공동인증서 และ 금융인증서 ฟรี</li>
+            <li><strong>ขั้นที่ 4 — ย้ายลง PC และทดสอบ:</strong> ใช้เมนูส่งออกใบรับรอง (인증서 내보내기) ลงคอมพิวเตอร์สำหรับยื่นศาลหรือภาษี</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. ปัญหาที่พบบ่อยที่สุด: ตัวสะกดชื่อภาษาอังกฤษไม่ตรงกัน</h3>
+          <p>หากระบบแจ้งข้อผิดพลาด ให้ตรวจสอบว่าตัวสะกด ช่องว่าง และลำดับชื่อ-นามสกุลบน <strong>ARC</strong>, <strong>ค่ายมือถือ</strong> และ<strong>ธนาคาร</strong> ตรงกันทุกตัวอักษร</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. คำถามที่พบบ่อย (FAQ)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. หมดอายุต้องทำอย่างไร?</strong> ต่ออายุฟรีในแอปธนาคารได้ล่วงหน้า 30 วัน หรือออกใหม่ผ่านแอปหากยังมี OTP</li>
+            <li><strong>Q. มีแค่พาสปอร์ตทำได้ไหม?</strong> เว็บไซต์ราชการอย่าง Gov24 และ Hometax ต้องใช้บัตร ARC และเบอร์มือถือที่ผูกกับ ARC</li>
+          </ul>
+        </div>
+      `
+    }
   }
 ];
 
