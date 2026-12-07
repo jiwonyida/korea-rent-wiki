@@ -766,5 +766,54 @@ window.GLOSSARY_TERMS = [
       vi: "Vì cả tòa nhà dùng chung một sổ, hãy kiểm tra tổng tiền cọc của các người thuê trước (선순위 보증금) cộng nợ vay trước khi ký, và nhớ kèm sơ đồ phòng khi xin Lệnh đăng ký quyền thuê.",
       th: "เนื่องจากใช้โฉนดเดียวทั้งอาคาร ควรตรวจสอบยอดเงินมัดจำของผู้เช่ารายก่อนหน้าทั้งหมดรวมกับหนี้จำนองก่อนเซ็นสัญญา และต้องแนบแผนผังห้องหากยื่นขอคำสั่งจดทะเบียนสิทธิการเช่า"
     }
+  },
+  {
+    id: "gongdong-injeungseo",
+    koTerm: "공동인증서",
+    romanization: "Gongdong-injeungseo",
+    category: "admin",
+    keywords: [
+      "Korean digital certificate",
+      "Joint Certificate",
+      "digital certificate",
+      "공동·금융인증서",
+      "공동인증서",
+      "韩国共同证书",
+      "共同证书",
+      "韓國電子憑證",
+      "電子憑證",
+      "韓国の電子証明書",
+      "電子証明書",
+      "chứng thư số",
+      "ใบรับรองดิจิทัลเกาหลี",
+      "ใบรับรองดิจิทัล"
+    ],
+    title: {
+      en: "Gongdong-injeungseo (공동인증서 / Korean Joint Digital Certificate)",
+      ko: "공동인증서 (구 공인인증서 · 금융인증서)",
+      zh: "韩国共同证书 (공동인증서 / 原公认认证书)",
+      "zh-tw": "韓國共同憑證 / 電子憑證 (공동인증서)",
+      ja: "共同認証書 / 電子証明書 (공동인증서)",
+      vi: "Chứng thư số liên kết Hàn Quốc (공동인증서)",
+      th: "ใบรับรองดิจิทัลเกาหลี (공동인증서)"
+    },
+    short: {
+      en: "An official Korean digital identity certificate (formerly known as 공인인증서, alongside 금융인증서) issued via a Korean bank and required to log in and sign documents on Gov24, Hometax, and Supreme Court Electronic Litigation.",
+      ko: "한국 은행 등에서 발급받는 전자서명 신분증(구 공인인증서, 금융인증서 포함)으로, 정부24(확정일자·등본), 홈택스(월세 세액공제), 대법원 전자소송(임차권등기명령) 등 주요 공공·사법 온라인 서비스 이용 시 필수입니다.",
+      zh: "在韩国银行等机构申办的数字电子身份凭证（原公认证书，常与金融认证书通用），用于登录政府24、国税厅 Hometax（月租退税）及大法院电子诉讼（在线申请租赁权登记命令）等韩国官方平台。",
+      "zh-tw": "於韓國銀行等機構申辦之數位電子身分憑證（原公認認證書，亦含金融憑證），用於登入政府24、國稅廳 Hometax（月租退稅）及大法院電子訴訟（線上聲請租賃權登記命令）等官方服務。",
+      ja: "韓国の銀行などで発行される公的電子署名証明書（旧・公認認証書、金融認証書を含む）で、政府24・Hometax（年末調整）・大法院電子訴訟（賃借権登記命令）のオンライン手続きに必要です。",
+      vi: "Chứng thư số định danh chính thức tại Hàn Quốc (trước đây gọi là 공인인증서, cùng với 금융인증서) cấp qua ngân hàng Hàn Quốc, cần thiết để đăng nhập Gov24, Hometax và cổng Tố tụng điện tử.",
+      th: "ใบรับรองตัวตนดิจิทัลทางการของเกาหลีใต้ที่ออกผ่านธนาคารเกาหลี (เดิมคือ 공인인증서 รวมถึง 금융인증서) ใช้สำหรับเข้าสู่ระบบและลงนามออนไลน์ใน Gov24, Hometax และศาลอิเล็กทรอนิกส์"
+    },
+    tip: {
+      en: "Visit any Korean bank branch with your ARC and passport to enable internet banking and issue a Joint or Financial Certificate (valid for 1–3 years); make sure your ARC name matches your bank account.",
+      ko: "외국인등록증(ARC)과 여권을 지참해 주거래 은행 창구에서 인터넷뱅킹을 개설한 뒤 무료 발급받을 수 있습니다. 휴대폰 본인인증을 위해 통신사·은행 영문 성명 스펠링 일치 여부를 꼭 확인하세요.",
+      zh: "携带外国人登录证（ARC）与护照前往韩国银行网点开通网银即可免费申办；办理前请核对银行账户、ARC 与手机实名认证的英文姓名拼写完全一致。",
+      "zh-tw": "攜帶外國人登錄證（ARC）與護照至韓國銀行臨櫃開通網路銀行即可免費申辦；申辦前請確認銀行、ARC 與手機實名之英文姓名拼寫完全一致。",
+      ja: "外国人登録証（ARC）とパスポートを持って韓国の銀行窓口でネットバンキングを開設すれば無料で発行できます。銀行・ARC・携帯名義のアルファベット表記一致を必ず確認してください。",
+      vi: "Mang theo ARC và hộ chiếu đến chi nhánh ngân hàng Hàn Quốc để mở internet banking và cấp miễn phí; nhớ kiểm tra tên tiếng Anh trên ARC và tài khoản ngân hàng khớp nhau.",
+      th: "นำบัตร ARC และหนังสือเดินทางไปเปิดใช้งานอินเทอร์เน็ตแบงก์กิ้งที่สาขาธนาคารเกาหลีเพื่อขอรับใบรับรองได้ฟรี โดยควรตรวจสอบให้ตัวสะกดชื่อภาษาอังกฤษตรงกับบัตร ARC ทุกตัวอักษร"
+    }
   }
 ];
