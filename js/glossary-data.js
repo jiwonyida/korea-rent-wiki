@@ -678,5 +678,48 @@ window.GLOSSARY_TERMS = [
       vi: "Khi xin cấp mới hoặc gia hạn ARC, bạn bắt buộc phải nộp hợp đồng thuê nhà hoặc giấy xác nhận chỗ ở.",
       th: "ในการยื่นขอหรือต่ออายุบัตร ARC จำเป็นต้องใช้สัญญาเช่าหรือหนังสือรับรองที่พักอาศัยทุกครั้ง"
     }
+  },
+  {
+    id: "imchagwon-deunggi",
+    koTerm: "임차권등기명령",
+    romanization: "Imchagwon-deunggi-myeongnyeong",
+    category: "safety",
+    keywords: [
+      "Leasehold Rights Registration Order",
+      "임차권등기명령",
+      "임차권등기",
+      "租赁权登记命令",
+      "租賃權登記命令",
+      "賃借権登記命令",
+      "Lệnh đăng ký quyền thuê nhà",
+      "คำสั่งจดทะเบียนสิทธิการเช่า"
+    ],
+    title: {
+      en: "Imchagwon-deunggi-myeongnyeong (임차권등기명령 / Leasehold Rights Registration Order)",
+      ko: "임차권등기명령 (Leasehold Rights Registration Order)",
+      zh: "租赁权登记命令 (임차권등기명령)",
+      "zh-tw": "租賃權登記命令 (임차권등기명령)",
+      ja: "賃借権登記命令 (임차권등기명령)",
+      vi: "Lệnh đăng ký quyền thuê nhà (임차권등기명령)",
+      th: "คำสั่งจดทะเบียนสิทธิการเช่า (임차권등기명령)"
+    },
+    short: {
+      en: "A court order allowing a tenant whose lease ended without deposit return to record their lease right on the Property Registry, preserving Opposing Power and Priority Repayment even after moving out.",
+      ko: "임대차 기간이 끝났는데도 보증금을 돌려받지 못한 세입자가 법원 결정을 통해 등기부등본에 임차권을 등재하여, 이사(전출·체류지 변경) 후에도 대항력과 우선변제권을 유지하게 해주는 제도입니다.",
+      zh: "租期届满但房东未退还押金时，租客可向法院申请将租赁权登记在不动产登记簿上，从而在搬离并迁出住址后仍保留对抗力与优先受偿权的法律制度。",
+      "zh-tw": "租期屆滿但房東未返還押金時，房客可向法院聲請將租賃權登記於不動產登記簿上，使搬離並遷出戶籍或居留地後仍保有對抗力與優先受償權之制度。",
+      ja: "賃貸借期間が満了しても保証金が返還されない場合、裁判所の決定により登記簿謄本へ賃借権を登記し、転居・住所変更後も対抗力と優先弁済権を維持できる制度です。",
+      vi: "Quyết định của tòa án cho phép người thuê đã hết hạn hợp đồng nhưng chưa nhận lại tiền cọc ghi nhận quyền thuê lên Sổ đăng ký nhà đất, giúp giữ nguyên quyền đối kháng và ưu tiên hoàn trả ngay cả sau khi chuyển đi.",
+      th: "คำสั่งศาลที่ช่วยให้ผู้เช่าซึ่งหมดสัญญาแล้วแต่ยังไม่ได้รับเงินมัดจำคืน สามารถจดทะเบียนสิทธิการเช่าลงในโฉนดที่ดิน เพื่อรักษาสิทธิการต่อต้านและสิทธิรับชำระหนี้ก่อนใครแม้จะย้ายออกไปแล้ว"
+    },
+    tip: {
+      en: "NEVER move out or report an address change before the registration appears on the Property Registry (등기부등본); wait until registration is completed.",
+      ko: "법원에 신청만 해두고 등기부등본에 실제 등재되기 전에 먼저 전출(체류지 변경신고)하면 기존 대항력을 잃을 수 있으므로 반드시 등기 완료 확인 후 이사하세요.",
+      zh: "切勿在法院受理后、登记簿尚未正式记载前提前搬离或变更住址申报；务必确认登记簿已记载完成后再迁出。",
+      "zh-tw": "切勿在僅提出聲請、尚未正式記載於登記簿前就先行搬離或變更居留地；務必確認登記完成後再遷出。",
+      ja: "裁判所への申請直後ではなく、必ず登記簿謄本への記載完了を確認してから転居・住所変更届を行ってください。",
+      vi: "Tuyệt đối không chuyển đi hoặc đổi địa chỉ cư trú trước khi quyền thuê hiển thị chính thức trên Sổ đăng ký nhà đất.",
+      th: "ห้ามย้ายออกหรือแจ้งย้ายที่อยู่ก่อนที่การจดทะเบียนจะปรากฏในโฉนดที่ดินอย่างเป็นทางการ ต้องรอให้จดทะเบียนเสร็จสมบูรณ์ก่อนเสมอ"
+    }
   }
 ];
