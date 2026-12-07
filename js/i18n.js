@@ -721,7 +721,7 @@ const translations = {
 
     // Hero Section
     heroBadge: "Cẩm nang Thuê nhà Hàn Quốc 2026",
-    heroTitle: "Thuê nhà tại Hàn Quốc an toàn, minh bạch mọi chi phí.",
+    heroTitle: "Thuê nhà tại Hàn Quốc<br>an toàn, minh bạch mọi chi phí.",
     heroSubtitle: "Hiểu rõ tiền cọc Jeonse/Wolse, so sánh chi phí thực tế và chuẩn bị hợp đồng vững vàng.",
     heroDescription: "Kho lưu trữ thông tin nhà ở phi lợi nhuận được kiểm chứng theo Luật Bảo vệ Thuê nhà Hàn Quốc và thủ tục hành chính chính thức, dành cho du học sinh và người nước ngoài tại Hàn Quốc.",
     btnHeroGuides: "Xem cẩm nang thuê nhà",
@@ -832,7 +832,7 @@ const translations = {
 
     // Hero Section
     heroBadge: "คู่มือเช่าบ้านในเกาหลีใต้ 2026",
-    heroTitle: "หาบ้านเช่าในเกาหลีอย่างมั่นใจ รู้ครบทุกค่าใช้จ่ายจริง",
+    heroTitle: "หาบ้านเช่าในเกาหลีอย่างมั่นใจ<br>รู้ครบทุกค่าใช้จ่ายจริง",
     heroSubtitle: "เข้าใจระบบมัดจำ Jeonse/Wolse เปรียบเทียบค่าใช้จ่ายจริง และเตรียมสัญญาอย่างปลอดภัย",
     heroDescription: "คลังข้อมูลที่อยู่อาศัยไม่แสวงหาผลกำไรที่ตรวจสอบตามกฎหมายคุ้มครองการเช่าบ้านของเกาหลีใต้และขั้นตอนราชการอย่างเป็นทางการ เพื่อนักศึกษาต่างชาติและชาวต่างชาติในเกาหลี",
     btnHeroGuides: "อ่านคู่มือเช่าบ้าน",
