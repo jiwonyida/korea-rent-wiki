@@ -13,7 +13,7 @@ I18N_JS = ROOT / "js" / "i18n.js"
 ARTICLES_JS = ROOT / "js" / "articles.js"
 APP_JS = ROOT / "js" / "app.js"
 BASE_URL = "https://korearentwiki.com"
-ASSET_VERSION = "20261207g"
+ASSET_VERSION = "20261207h"
 LAST_VERIFIED = "2026-12-07"
 
 LANGS = [
@@ -847,11 +847,11 @@ def render_index_html(
   <!-- 3. THREE CORE DIFFERENTIATORS -->
   <section class="py-16 md:py-24 bg-white border-y border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-14">
-        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight" data-i18n="diffTitle">
+      <div class="text-center max-w-4xl mx-auto mb-14">
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight leading-[1.35] break-keep text-balance" data-i18n="diffTitle">
           {html.escape(t["diffTitle"])}
         </h2>
-        <p class="mt-4 text-base md:text-lg text-slate-600" data-i18n="diffSubtitle">
+        <p class="mt-4 text-base md:text-lg text-slate-600 leading-relaxed break-keep text-balance max-w-3xl mx-auto" data-i18n="diffSubtitle">
           {html.escape(t["diffSubtitle"])}
         </p>
       </div>
