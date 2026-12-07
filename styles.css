@@ -59,9 +59,13 @@ input[type="range"] {
   margin-bottom: 0.75rem;
 }
 
+.article-body-content p,
+.article-body-content li {
+  line-height: 1.8;
+}
+
 .article-body-content p {
   margin-bottom: 1rem;
-  line-height: 1.75;
 }
 
 .article-body-content ul,
@@ -71,4 +75,23 @@ input[type="range"] {
 
 .article-body-content strong {
   color: #0f172a;
+}
+
+/* Improved Korean typography & line spacing */
+html[lang="ko"] body {
+  line-height: 1.75;
+  word-break: keep-all;
+}
+
+html[lang="ko"] h1,
+html[lang="ko"] h2,
+html[lang="ko"] h3,
+html[lang="ko"] h4 {
+  line-height: 1.4 !important;
+  word-break: keep-all;
+}
+
+html[lang="ko"] p,
+html[lang="ko"] li {
+  line-height: 1.85;
 }
