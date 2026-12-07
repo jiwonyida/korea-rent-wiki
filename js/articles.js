@@ -3512,7 +3512,7 @@ const articlesData = [
     id: "leasehold-registration-order-deposit-recovery",
     category: "safety",
     tags: ["Imchagwon Deunggi", "Deposit Return", "임차권등기명령", "Legal Remedy"],
-    readTime: 6,
+    readTime: 9,
     publishDate: "2026-12-07",
     author: {
       name: "Korea Rent Wiki Editorial Team",
@@ -3540,128 +3540,383 @@ const articlesData = [
     content: {
       en: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">If your lease has ended and your landlord refuses or delays returning your deposit (보증금), the most dangerous mistake a foreign tenant can make is moving out and reporting a new address at HiKorea or the community center right away. Doing so destroys your <strong>Opposing Power (대항력)</strong> and <strong>Priority Repayment Right (우선변제권)</strong>. Under Article 3-3 of the Housing Lease Protection Act, you must first secure a <strong>Leasehold Rights Registration Order (임차권등기명령)</strong>.</p>
+          <p class="lead text-lg font-medium text-slate-700">If your lease has ended and your landlord refuses or delays returning your deposit (보증금), the most dangerous mistake a foreign tenant can make is moving out and reporting a new address right away. Under South Korea's Housing Lease Protection Act, your legal priority depends on maintaining physical occupancy and your registered address. Moving out before securing a <strong>Leasehold Rights Registration Order (임차권등기명령)</strong> immediately destroys your <strong>Opposing Power (대항력)</strong> and <strong>Priority Repayment Right (우선변제권)</strong>.</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Golden Rule: Do Not Change Your Address Before Registration Completes</h3>
-          <p>Your legal priority over later creditors depends on maintaining physical occupancy and your registered address (전입신고 / 체류지 변경신고). Filing an application with the court is <em>not</em> enough—you must wait until the court order is served and the leasehold right actually appears on the <strong>Property Registry (등기부등본)</strong> before moving out or updating your ARC address.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Why Foreign Tenants Face Extra Risk: ARC Address Rules vs. Opposing Power</h3>
+          <p>Foreign residents must report a change of residence (체류지 변경신고) within <strong>15 days</strong> of moving under the Immigration Act (14 days for F-4 Overseas Koreans). Because of this strict deadline, many foreign tenants rush to move into their next apartment and update their ARC address at HiKorea or the local community center before receiving their old deposit. The moment your address registration leaves the old home, your Opposing Power vanishes—meaning if the property goes to auction or the landlord takes out a new loan, you lose your place in line. <strong>Imchagwon Deunggi (Article 3-3)</strong> solves this trap by recording your lease directly on the Property Registry so your priority survives even after you move out.</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Step-by-Step Action Plan</h3>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Pre-Filing Eligibility Checklist</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>Step 1 — Send Written Termination &amp; Deposit Demand:</strong> Keep SMS/KakaoTalk proof and send a Certified Mail notice (내용증명) via Korea Post stating the lease termination date and demanding full deposit return.</li>
-            <li><strong>Step 2 — Apply for Imchagwon Deunggi (임차권등기명령):</strong> Once the lease period has expired and the deposit remains unpaid, apply at the district court having jurisdiction over the property—or online via Supreme Court Electronic Litigation (전자소송)—with your lease contract, Fixed Date proof, Certificate of Alien Registration (외국인등록사실증명서), and Property Registry copy.</li>
-            <li><strong>Step 3 — Verify Registry Entry, Then Move Out:</strong> Check a fresh Property Registry (등기부등본) to confirm the leasehold right is recorded in Section B (을구). Only then can you safely hand over the keys and register your new address without losing priority.</li>
+            <li><strong>Lease Has Actually Ended:</strong> You can file starting the day <em>after</em> the contract end date—or after the 3-month notice period expires following an implicit renewal (묵시적 갱신) termination notice.</li>
+            <li><strong>Deposit Remains Unpaid:</strong> Even if only <em>part</em> of your deposit is withheld (for example, the landlord unfairly deducts millions of KRW), you can still apply for the unpaid portion.</li>
+            <li><strong>Existing vs. New Priority:</strong> If you already had Opposing Power and a Fixed Date (확정일자), registration preserves them retroactively. If you never registered your address before, you gain priority from the date the leasehold registration is recorded.</li>
           </ul>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Claiming Delay Interest &amp; Free Legal Support</h3>
-          <p>Once you deliver the home (or return keys after leasehold registration is complete) and the deposit remains unpaid, you can claim statutory delay interest (<strong>5% per year</strong> under the Civil Act, and <strong>12% per year</strong> after a court payment order or lawsuit is served). If you have HUG or SGI deposit insurance, leasehold registration is also a required step to file an insurance payout claim. For free multilingual legal help, contact the <strong>Korea Legal Aid Corporation (132)</strong> or the <strong>Housing Lease Dispute Mediation Committee</strong>.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Required Documents &amp; the Multi-Family House (다가구주택) Trap</h3>
+          <p>You can apply in person at the district court governing the property or online via Supreme Court Electronic Litigation (전자소송) if you hold a Korean digital certificate. Prepare the following:</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Application Form (임차권등기명령 신청서):</strong> States the lease dates, deposit amount, unpaid balance, and reason for filing.</li>
+            <li><strong>Lease Contract Copy with Fixed Date Stamp:</strong> Proof of your original contract and 확정일자.</li>
+            <li><strong>Certificate of Alien Registration (외국인등록사실증명서):</strong> Issued at a community center or Gov24, showing when you registered your address at the property (equivalent to 주민등록초본 for Korean citizens).</li>
+            <li><strong>Property Registry (등기부등본):</strong> Full copy including cancelled entries (말소사항 포함).</li>
+            <li><strong>Proof of Lease Termination:</strong> KakaoTalk/SMS screenshots or a Certified Mail notice (내용증명) proving you notified the landlord that you are not renewing.</li>
+            <li><strong>Floor/Unit Sketch (도면) — Critical for Multi-Family Houses:</strong> If you rented one unit inside a detached/multi-family house (다가구주택) where the building has a single title rather than separate unit titles, you <em>must</em> attach a simple floor plan marking the exact room/floor you occupied, or the court will issue a correction order (보정명령).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Cost, Timeline, and the Golden Rule Before Moving Out</h3>
+          <p>Court filing fees, registration license tax, and service postage typically total around <strong>30,000–50,000 KRW</strong>, and under Article 3-3(8) of the Housing Lease Protection Act you have the legal right to claim these expenses back from the landlord. Processing normally takes <strong>2 to 4 weeks</strong>. <strong>Never move out or change your ARC address right after submitting the application</strong>—wait until the court decision is served and you verify on a newly issued Property Registry (등기부등본) Section B (을구) that the leasehold right is officially recorded.</p>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 my-4">
+            <strong>Copy-Paste Korean Notice Template (Send via KakaoTalk/SMS &amp; Certified Mail):</strong><br/>
+            "임대차 계약 기간 만료일(YYYY.MM.DD)에 맞춰 계약을 종료하며, 만기일에 보증금 전액(OOO원)의 반환을 요청합니다. 만기일까지 보증금이 반환되지 않을 경우 주택임대차보호법에 따라 임차권등기명령 신청 및 법정 지연이자를 청구할 예정임을 알려드립니다."
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Next Steps After Registration: Interest, Insurance &amp; Legal Remedies</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Situation</th>
+                  <th class="p-2.5 text-left border-b">Recommended Action</th>
+                  <th class="p-2.5 text-left border-b">Key Benefit</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Enrolled in HUG / SGI</td>
+                  <td class="p-2.5">Submit insurance claim after registry completion &amp; move-out</td>
+                  <td class="p-2.5">Insurer pays deposit first, then recovers from landlord</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">No Insurance (Clear Facts)</td>
+                  <td class="p-2.5">File Payment Order (지급명령)</td>
+                  <td class="p-2.5">Faster &amp; cheaper than full trial; enables seizure/auction</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Landlord Avoids Service</td>
+                  <td class="p-2.5">Deposit Return Lawsuit (보증금반환청구소송)</td>
+                  <td class="p-2.5">Allows service by public notice (공시송달)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Once you return the keys after leasehold registration is complete, you can claim statutory delay interest: <strong>5% per year</strong> under the Civil Act, rising to <strong>12% per year</strong> under the Litigation Promotion Act after a payment order or lawsuit is served. For free multilingual assistance, call the <strong>Korea Legal Aid Corporation (132)</strong> or consult the <strong>Housing Lease Dispute Mediation Committee</strong>.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. Frequently Asked Questions</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. Should I cancel the registration before the landlord pays me?</strong> No. Returning the deposit and cancelling the leasehold registration are <em>not</em> simultaneous obligations—the landlord must pay the full deposit (plus interest/fees) first, and you cancel the registration afterward.</li>
+            <li><strong>Q. What if the landlord ignores court mail?</strong> The court will attempt re-service or ask for a residence check. Keep your filing receipt and respond promptly to any court correction notice (보정명령).</li>
+          </ul>
         </div>
       `,
       zh: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">如果租约已经到期而房东却迟迟不退还押金（보증금），外籍租客最容易犯的致命错误就是直接搬离新家并去 HiKorea 或居民中心办理住址变更——这会瞬间让您丧失<strong>对抗力（대항력）</strong>与<strong>优先受偿权（우선변제권）</strong>。依据韩国《住宅租赁保护法》第3条之3，您必须先办理<strong>租赁权登记命令（임차권등기명령）</strong>。</p>
+          <p class="lead text-lg font-medium text-slate-700">如果租约已经到期而房东却迟迟不退还押金（보증금），外籍租客最容易犯的致命错误就是直接搬离新家并变更住址。根据韩国《住宅租赁保护法》，租客的顺位保护依赖于实际居住与住址登记。一旦在拿到押金前迁出住址，您的<strong>对抗力（대항력）</strong>与<strong>优先受偿权（우선변제권）</strong>就会瞬间归零。此时必须先完成<strong>租赁权登记命令（임차권등기명령）</strong>。</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 铁律：在登记簿正式记载完成前，绝对不要迁出住址</h3>
-          <p>仅仅向法院提交申请还不够。必须等法院裁定送达、且新的<strong>不动产登记簿（등기부등본）乙区</strong>已明确记载您的“住宅租赁权登记”后，您才能放心交还钥匙并办理 ARC 住址变更，这样原有的顺位与对抗力才会继续保留。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 外籍租客更容易踩坑的原因：15 天住址变更规定</h3>
+          <p>根据韩国《出入境管理法》，外国人搬家后必须在 <strong>15 天内</strong>（F-4 在外同胞为 14 天内）办理住址变更申报（체류지 변경신고）。许多租客为了不违反出入境规定，押金还没收到就急着搬去新房并更新 ARC 地址，结果导致原房屋的对抗力立刻丧失。一旦原房屋进入拍卖或房东新增抵押贷款，您的押金顺位就会排到后面。通过《住宅租赁保护法》第3条之3的<strong>租赁权登记命令</strong>，把租赁权直接写进不动产登记簿，就能让您搬家后依然保住原有顺位。</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 押金未退时的标准应对 3 步骤</h3>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 申请前的 3 项必备条件</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>第 1 步 — 留存书面催告证据（내용증명）：</strong>保留短信/KakaoTalk 沟通记录，并通过韩国邮政寄送“内容证明”，明确载明租约到期日及要求全额退还押金。</li>
-            <li><strong>第 2 步 — 向管辖法院申请租赁权登记命令：</strong>租约届满且房东仍未退款的次日起，即可携带租房合同、确定日期证明、外国人登录事实证明书（외국인등록사실증명서）及登记簿副本，前往房产所在地的地方法院或通过大法院电子诉讼网站（전자소송）在线申请。</li>
-            <li><strong>第 3 步 — 确认登记完成再搬离：</strong>再次查询登记簿确认已登载完毕后，再腾空房屋并迁出住址；若已投保 HUG/SGI 押金返还保险，完成该登记也是申请保险理赔的必备前提。</li>
+            <li><strong>租约必须已正式结束：</strong>合同到期日次日起即可申请；若属于“默示更新（묵시적 갱신）”期间通知解约，则需在通知满 3 个月后租约正式终止时申请。</li>
+            <li><strong>押金未全额退还：</strong>哪怕房东只扣留了其中一部分押金（例如无理扣除高额修缮费），也可以针对未退还的金额申请登记。</li>
+            <li><strong>原有顺位保留 vs 新取得：</strong>此前已办理住址登记和确定日期（확정일자）的租客，登记后顺位追溯保留；若此前未登记，则自完成登记之日起取得对抗力与优先受偿权。</li>
           </ul>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 追讨延迟利息与免费法律援助</h3>
-          <p>在完成租赁权登记并交付房屋（归还钥匙）后，若房东仍拖欠押金，您可依法请求法定延迟利息（民法规定为<strong>年 5%</strong>，向法院申请支付命令或诉讼送达后适用《诉讼促进特例法》的<strong>年 12%</strong>）。遇到困难时可拨打<strong>大韩法律救助公团（132）</strong>或向<strong>住宅租赁纠纷调解委员会</strong>寻求免费法律咨询与协助。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 准备材料清单与“多户住宅（다가구주택）”图纸陷阱</h3>
+          <p>您可前往房屋所在地管辖地方法院窗口提交，或使用韩国共同证书登录大法院电子诉讼网站（전자소송）在线办理，需准备以下材料：</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>租赁权登记命令申请书（임차권등기명령 신청서）：</strong>写明租期、押金总额、未退金额及申请事由。</li>
+            <li><strong>盖有确定日期（확정일자）的租房合同复印件。</strong></li>
+            <li><strong>外国人登录事实证明书（외국인등록사실증명서）：</strong>相当于韩国人的居民登录抄本，可在居民中心或政府24开具，用于证明您何时在该地址完成住址登记。</li>
+            <li><strong>不动产登记簿副本（등기부등본）：</strong>建议勾选“包含注销事项（말소사항 포함）”。</li>
+            <li><strong>租约终止证明：</strong>表明已通知不续约的短信/KakaoTalk 截图，或邮局寄送的内容证明（내용증명）。</li>
+            <li><strong>平面图/房间位置图（도면）— 独栋/多户住宅必看：</strong>如果您租的是整栋只有一个产权的“多户住宅（다가구주택）”中的某一间，必须手绘或附上标注具体楼层与房间位置的平面图，否则法院会下达补正命令（보정명령）延误进度。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 费用、耗时与搬离前的铁律</h3>
+          <p>申请印花税、登记许可税与送达邮资合计约 <strong>3 万~5 万韩元</strong>，依《住宅租赁保护法》第3条之3第8项，该费用可依法向房东追偿。整体流程通常需 <strong>2~4 周</strong>。<strong>切记：向法院递交申请并不等于生效！</strong>必须确认法院裁定已送达、且最新<strong>登记簿副本（등기부등본）乙区</strong>已正式记载您的租赁权后，才可交还钥匙并办理 ARC 住址变更。</p>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 my-4">
+            <strong>可直接复制发送给房东的韩文催告模板（短信/KakaoTalk/内容证明）：</strong><br/>
+            "임대차 계약 기간 만료일(YYYY.MM.DD)에 맞춰 계약을 종료하며, 만기일에 보증금 전액(OOO원)의 반환을 요청합니다. 만기일까지 보증금이 반환되지 않을 경우 주택임대차보호법에 따라 임차권등기명령 신청 및 법정 지연이자를 청구할 예정임을 알려드립니다."
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 完成登记后的下一步：延迟利息、保险理赔与法律途径</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">自身情况</th>
+                  <th class="p-2.5 text-left border-b">后续应对方式</th>
+                  <th class="p-2.5 text-left border-b">核心优势</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">已投保 HUG / SGI</td>
+                  <td class="p-2.5">登记完成并搬离后申请保险理赔</td>
+                  <td class="p-2.5">保险公司先行赔付押金，再向房东追偿</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">未投保（事实清楚）</td>
+                  <td class="p-2.5">申请法院支付命令（지급명령）</td>
+                  <td class="p-2.5">成本低、速度快，生效后可直接申请强制执行/拍卖</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">房东失联或拒收传票</td>
+                  <td class="p-2.5">提起押金返还诉讼（보증금반환청구소송）</td>
+                  <td class="p-2.5">可适用公示送达（공시송달），避免房东恶意拖延</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>完成租赁权登记并归还钥匙（房屋交付）后，若房东仍拖欠押金，可依法请求法定延迟利息（民法规定为<strong>年 5%</strong>，支付命令或诉讼送达后适用《诉讼促进特例法》<strong>年 12%</strong>）。需要免费法律援助时，可拨打<strong>大韩法律救助公团（132）</strong>或联系<strong>住宅租赁纠纷调解委员会</strong>。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. 常见问题解答（FAQ）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. 房东要求“先注销租赁权登记再退押金”，可以答应吗？</strong> 绝对不行。法律上退还押金与注销登记并非同时履行义务，务必在全额收到押金、延迟利息及登记费用后再办理注销。</li>
+            <li><strong>Q. 房东故意不收法院邮寄的裁定书怎么办？</strong> 法院会尝试再次送达或要求核实房东地址，请留意电子诉讼通知并及时配合补正。</li>
+          </ul>
         </div>
       `,
       ko: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">계약 기간이 끝났는데도 임대인이 보증금을 돌려주지 않을 때, 외국인 임차인이 가장 주의해야 할 점은 <strong>보증금을 받기 전에 먼저 이사하고 체류지 변경신고(전출)를 해버리는 것</strong>입니다. 이 경우 기존 <strong>대항력</strong>과 <strong>우선변제권</strong>이 즉시 소멸하므로, 주택임대차보호법 제3조의3에 따른 <strong>임차권등기명령</strong>을 반드시 먼저 완료해야 합니다.</p>
+          <p class="lead text-lg font-medium text-slate-700">계약 기간이 끝났는데도 임대인이 보증금을 돌려주지 않을 때, 외국인 임차인이 가장 흔히 저지르는 치명적인 실수는 <strong>보증금을 받기 전에 먼저 이사하고 체류지 변경신고(전출)를 해버리는 것</strong>입니다. 주택임대차보호법상 임차인의 권리는 '실제 거주'와 '주민등록(체류지 등록)'이 유지될 때만 보호되므로, 먼저 이사하면 기존 <strong>대항력</strong>과 <strong>우선변제권</strong>이 즉시 소멸합니다. 이를 막기 위해 반드시 <strong>임차권등기명령</strong>을 먼저 완료해야 합니다.</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 절대 원칙: 등기부등본에 기재되기 전에 먼저 전출하지 마세요</h3>
-          <p>법원에 신청서를 접수했다고 해서 바로 보호되는 것이 아닙니다. 법원의 결정이 임대인에게 송달되어 <strong>등기부등본 을구</strong>에 임차권등기가 실제로 기재된 것을 확인한 뒤에 이사하고 체류지 변경신고를 해야 기존의 대항력과 우선변제권이 그대로 유지됩니다.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 외국인이 특히 위험한 이유: 체류지 변경신고(15일)와의 충돌</h3>
+          <p>출입국관리법상 외국인은 이사한 날로부터 <strong>15일 이내</strong>(재외동포 F-4 거소신고자는 14일 이내)에 체류지 변경신고를 해야 과태료를 피할 수 있습니다. 이 기한 때문에 보증금을 못 받은 상태에서 급하게 새집으로 이사하고 하이코리아나 주민센터에서 체류지 변경을 해버리는 경우가 많습니다. 하지만 체류지가 변경되는 순간 기존 집의 대항력이 사라져, 집이 경매로 넘어가거나 집주인이 새 대출을 받으면 후순위로 밀리게 됩니다. <strong>임차권등기명령(주택임대차보호법 제3조의3)</strong>을 등기부등본에 올리면 이사 후에도 기존 대항력과 우선변제권이 그대로 유지됩니다.</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 보증금 미반환 시 단계별 대응 절차</h3>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 신청 전 필수 확인 요건 3가지</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>1단계 — 해지 통지 및 내용증명 발송:</strong> 문자·카카오톡으로 계약 만료 및 반환 요청 기록을 남기고, 우체국 내용증명으로 반환 기한과 계좌번호를 공식 통지하세요.</li>
-            <li><strong>2단계 — 임차권등기명령 신청:</strong> 계약 종료일 다음 날부터 임차주택 소재지 관할 지방법원 또는 대법원 전자소송 사이트에서 신청할 수 있습니다. 임대차계약서, 확정일자 확인서, 외국인등록사실증명서(또는 국내거소신고사실증명), 등기부등본 등을 첨부합니다.</li>
-            <li><strong>3단계 — 등기 완료 확인 후 퇴거·보증보험 청구:</strong> 등기부등본에 임차권등기가 완료된 후 열쇠를 인도하고 이사하세요. HUG·SGI 전세보증보험 이행청구를 진행할 때도 임차권등기 완료가 필수 요건입니다.</li>
+            <li><strong>임대차 종료 확정:</strong> 계약 만료일 다음 날부터 신청할 수 있습니다. 묵시적 갱신 상태에서 해지를 통지한 경우에는 임대인이 통지를 받은 날로부터 3개월이 지나 계약이 종료된 다음 날부터 신청 가능합니다.</li>
+            <li><strong>보증금 미반환:</strong> 보증금 전액뿐만 아니라 수리비 공제 등을 이유로 <strong>일부 금액만 돌려받지 못한 경우</strong>에도 미반환 금액에 대해 신청할 수 있습니다.</li>
+            <li><strong>권리 유지 vs 신규 취득:</strong> 기존에 대항력과 확정일자를 갖추고 있었다면 그 순위가 그대로 유지되며, 기존에 대항력이 없었던 경우라도 임차권등기가 완료된 시점부터 대항력과 우선변제권을 새로 취득합니다.</li>
           </ul>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 지연이자 청구 및 무료 법률 지원</h3>
-          <p>임차권등기 완료 후 주택을 인도(열쇠 반납)했는데도 보증금이 지급되지 않으면, 법정 지연손해금(민법상 <strong>연 5%</strong>, 지급명령·소송 송달 이후 소송촉진특례법상 <strong>연 12%</strong>)을 청구할 수 있습니다. 혼자 대응하기 어렵다면 <strong>대한법률구조공단(국번 없이 132)</strong>이나 <strong>주택임대차분쟁조정위원회</strong>를 통해 무료 상담과 지원을 받을 수 있습니다.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 준비 서류 및 다가구주택 '도면' 주의사항</h3>
+          <p>임차주택 소재지 관할 지방법원에 직접 방문하거나, 공동·금융인증서가 있다면 <strong>대법원 전자소송(ecfs.scourt.go.kr)</strong>으로 온라인 신청할 수 있습니다.</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>임차권등기명령 신청서:</strong> 임대차 계약 기간, 보증금, 미반환 금액, 신청 취지 및 이유 기재.</li>
+            <li><strong>임대차계약서 사본:</strong> 확정일자 날인이 확인되는 계약서 전체.</li>
+            <li><strong>외국인등록사실증명서(또는 국내거소신고사실증명서):</strong> 내국인의 주민등록초본에 해당하는 서류로, 주민센터나 정부24에서 발급받아 최초 체류지 등록 시점을 입증합니다.</li>
+            <li><strong>부동산 등기부등본:</strong> 인터넷등기소에서 '말소사항 포함'으로 발급하는 것이 좋습니다.</li>
+            <li><strong>계약 종료 입증 자료:</strong> 갱신 거절 의사를 밝힌 문자·카카오톡 대화 내역 또는 우체국 내용증명.</li>
+            <li><strong>건물 도면(다가구주택·단독주택 일부 임차 시 필수):</strong> 아파트·오피스텔·다세대(빌라)처럼 호수별 등기가 따로 있는 집합건물이 아니라, 건물 전체가 하나의 등기로 묶인 <strong>다가구주택</strong>의 특정 방을 빌린 경우에는 반드시 해당 층과 호실 위치를 표시한 도면을 첨부해야 보정명령 없이 한 번에 통과됩니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 비용·소요 기간 및 이사 전 절대 원칙</h3>
+          <p>인지대, 송달료, 등록면허세, 등기신청수수료 등을 합쳐 보통 <strong>약 3만~5만 원</strong> 정도가 들며, 주택임대차보호법 제3조의3 제8항에 따라 이 비용은 임대인에게 청구할 수 있습니다. 신청부터 등기 완료까지는 보통 <strong>2~4주</strong>가 소요됩니다. <strong>절대 법원 접수증만 받고 먼저 이사하지 마세요.</strong> 결정문이 임대인에게 송달되어 <strong>등기부등본 을구</strong>에 '주택임차권'이 실제로 기재된 것을 확인한 뒤에 열쇠를 넘기고 체류지 변경신고를 해야 안전합니다.</p>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 my-4">
+            <strong>내용증명·문자 발송용 실전 문구 예시:</strong><br/>
+            "임대차 계약 기간 만료일(YYYY.MM.DD)에 맞춰 계약을 종료하며, 만기일에 보증금 전액(OOO원)의 반환을 요청합니다. 만기일까지 보증금이 반환되지 않을 경우 주택임대차보호법에 따라 임차권등기명령 신청 및 법정 지연이자를 청구할 예정임을 알려드립니다."
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 임차권등기 완료 후 상황별 후속 조치 및 지연이자</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">상황 구분</th>
+                  <th class="p-2.5 text-left border-b">권장 후속 절차</th>
+                  <th class="p-2.5 text-left border-b">핵심 포인트</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">HUG·SGI 보증보험 가입자</td>
+                  <td class="p-2.5">임차권등기 완료 및 퇴거 후 이행청구</td>
+                  <td class="p-2.5">보증기관이 먼저 보증금을 지급하고 임대인에게 구상권 행사</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">미가입자 (다툼 없음)</td>
+                  <td class="p-2.5">지급명령 신청</td>
+                  <td class="p-2.5">정식 소송보다 빠르고 저렴하며, 확정 시 강제경매·압류 가능</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">임대인 연락 두절·송달 회피</td>
+                  <td class="p-2.5">보증금반환청구소송 제기</td>
+                  <td class="p-2.5">송달이 안 될 경우 공시송달로 판결 확보 가능</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>임차권등기 완료 후 집을 비우고 열쇠를 인도했는데도 보증금이 들어오지 않는다면, 법정 지연손해금(민법상 <strong>연 5%</strong>, 지급명령·소송 부본 송달 이후 소송촉진특례법상 <strong>연 12%</strong>)을 청구할 수 있습니다. 혼자 진행하기 어렵다면 <strong>대한법률구조공단(국번 없이 132)</strong>이나 <strong>주택임대차분쟁조정위원회</strong>에서 무료 상담 및 소송 지원을 받을 수 있습니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. 자주 묻는 질문 (FAQ)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. 집주인이 "임차권등기를 먼저 말소해 주면 보증금을 보내겠다"고 합니다.</strong> 절대 먼저 말소하면 안 됩니다. 판례상 보증금 반환이 선이행 의무이므로, 보증금 전액과 지연이자·등기비용을 모두 입금받은 뒤에 말소 신청을 해주세요.</li>
+            <li><strong>Q. 임대인이 법원 우편물을 일부러 안 받으면(폐문부재) 어떻게 되나요?</strong> 법원에서 재송달 또는 주소보정명령을 내리게 됩니다. 전자소송 알림을 수시로 확인해 주소보정이나 집행관 송달을 신청하면 진행이 멈추지 않습니다.</li>
+          </ul>
         </div>
       `,
       ja: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">契約期間が満了したにもかかわらず家主が保証金を返還しない場合、外国人借主が最も避けるべきミスは「先に引っ越して住所変更届（転出）を出してしまうこと」です。これをすると既存の<strong>対抗力（대항력）</strong>と<strong>優先弁済権（우선변済権）</strong>を失うため、住宅賃貸借保護法第3条の3に基づく<strong>賃借権登記命令（임차권등기명령）</strong>を先に完了させる必要があります。</p>
+          <p class="lead text-lg font-medium text-slate-700">契約期間が満了したにもかかわらず家主が保証金を返還しない場合、外国人借主が最も陥りやすい危険なミスは「返金前に先に引っ越して住所変更届（転出）を出してしまうこと」です。韓国の住宅賃貸借保護法では、居住と住所登録の継続が権利保護の前提となるため、先に退去すると既存の<strong>対抗力（대항력）</strong>と<strong>優先弁済権（우선변제권）</strong>が即座に消滅します。必ず先に<strong>賃借権登記命令（임차권등기명령）</strong>を完了させてください。</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 鉄則：登記簿に記載されるまで住所変更をしない</h3>
-          <p>裁判所へ申請しただけでは不十分です。決定が送達され、最新の<strong>登記簿謄本（등기부등본）乙区</strong>に賃借権登記が記載されたことを必ず確認してから鍵を返却・転居することで、従来の順位と対抗力が維持されます。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 外国人が特に注意すべき理由：15日以内の住所変更義務とのジレンマ</h3>
+          <p>出入国管理法上、外国人は転居から<strong>15日以内</strong>（F-4は14日以内）に滞在地変更届を提出する義務があります。そのため保証金を受け取る前に新居へ移りARCの住所を変更してしまうケースが多発しますが、旧住所から登録が抜けた瞬間に順位を失います。<strong>賃借権登記命令（法第3条の3）</strong>を登記簿へ記載すれば、転居・住所変更後も従来の対抗力と優先弁済権が維持されます。</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 保証金未返還時のステップ別対応</h3>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 申請前の必須条件チェックリスト</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>ステップ1 — 内容証明郵便（내용증명）の送付：</strong>SMSやカカオトークの記録を残したうえで、韓国郵便局から解約意思と保証金返還を求める内容証明を送付します。</li>
-            <li><strong>ステップ2 — 賃借権登記命令の申請：</strong>契約終了日の翌日から、物件所在地を管轄する地方裁判所または大法院電子訴訟（전자소송）で申請できます。契約書、確定日付証明、外国人登録事実証明書などを提出します。</li>
-            <li><strong>ステップ3 — 登記完了の確認後に退去：</strong>登記簿への記載完了を確認してから退去し、HUG・SGI保証保険に加入している場合は保険金請求手続きへ進みます。</li>
+            <li><strong>賃貸借契約の終了：</strong>契約満了日の翌日から申請可能です（黙示更新後の解約通知は3か月経過後）。</li>
+            <li><strong>保証金の未返還：</strong>全額だけでなく、修繕費等の不当控除により<strong>一部のみ未返還</strong>の場合でも申請できます。</li>
+            <li><strong>順位の維持・取得：</strong>既存の対抗力・確定日付がある場合はそのまま維持され、なかった場合も登記完了時から新たに取得します。</li>
           </ul>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 遅延損害金の請求と無料法律相談</h3>
-          <p>賃借権登記完了後に物件を明け渡しても返金されない場合、法定の遅延利息（民法上<strong>年5%</strong>、支払命令・訴訟送達後は訴訟促進特例法により<strong>年12%</strong>）を請求できます。手続きが難しい場合は<strong>大韓法律救助公団（132）</strong>や<strong>住宅賃貸借紛争調停委員会</strong>の無料相談を活用してください。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 必要書類と「多世帯住宅（다가구주택）」図面の注意点</h3>
+          <p>管轄地方裁判所への窓口提出、または韓国の電子証明書があれば<strong>大法院電子訴訟（전자소송）</strong>でオンライン申請が可能です。</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>賃借権登記命令申請書</strong>および<strong>確定日付印のある賃貸契約書の写し</strong>。</li>
+            <li><strong>外国人登録事実証明書（외국인등록사실증명서）：</strong>住民センターやGov24で発行し、当該住所への登録日を証明します。</li>
+            <li><strong>不動産登記簿謄本（등기부등본）：</strong>抹消事項を含む形式で発行します。</li>
+            <li><strong>契約終了の証拠：</strong>更新拒絶を伝えたSMS・カカオトーク履歴または内容証明郵便（내용증명）。</li>
+            <li><strong>部屋の位置図（도면）：</strong>棟全体が1つの登記になっている<strong>多世帯住宅（다가구주택）</strong>の一部を借りていた場合、借用した階・部屋を明示した図面の添付が必須です。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 費用・期間と退去前の鉄則</h3>
+          <p>印紙代・登録免許税などの実費は合計<strong>約3万〜5万ウォン</strong>で、法第3条の3第8項に基づき家主へ請求できます。完了までは通常<strong>2〜4週間</strong>かかります。<strong>申請直後に退去せず、必ず最新の登記簿謄本（乙区）に賃借権が記載されたことを確認してから鍵を返却・転居してください。</strong></p>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 my-4">
+            <strong>韓国語での通知文例（カカオトーク・内容証明用）：</strong><br/>
+            "임대차 계약 기간 만료일(YYYY.MM.DD)에 맞춰 계약을 종료하며, 만기일에 보증금 전액(OOO원)의 반환을 요청합니다. 만기일까지 보증금이 반환되지 않을 경우 주택임대차보호법에 따라 임차권등기명령 신청 및 법정 지연이자를 청구할 예정임을 알려드립니다."
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 登記完了後の法的措置と遅延損害金</h3>
+          <p>HUG・SGI保証保険加入者は登記完了・退去後に保険金請求へ進めます。未加入で家主と争いがない場合は<strong>支払命令（지급명령）</strong>、連絡不能の場合は<strong>保証金返還請求訴訟（公示送達可）</strong>が有効です。登記完了後の物件明渡し後は<strong>年5%</strong>（支払命令・訴訟送達後は<strong>年12%</strong>）の遅延利息を請求できます。無料相談は<strong>大韓法律救助公団（132）</strong>をご利用ください。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. よくある質問（FAQ）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. 家主から「先に登記を抹消すれば返金する」と言われました。</strong> 応じてはいけません。保証金全額と利息・費用の受領後に抹消するのが原則です。</li>
+            <li><strong>Q. 家主が裁判所の郵便を受け取らない場合は？</strong> 電子訴訟の補正通知に従って住所補正や執行官送達を申請すれば手続きを継続できます。</li>
+          </ul>
         </div>
       `,
       "zh-tw": `
         <div class="prose max-w-none">
           <p class="lead text-lg font-medium text-slate-700">若租約期滿後房東遲遲不返還押金（보증금），外籍房客最致命的錯誤就是在未拿回押金前就先行搬離並辦理 ARC 居留地變更——這會導致原有的<strong>對抗力（대항력）</strong>與<strong>優先受償權（우선변제권）</strong>立即消滅。依韓國《住宅租賃保護法》第3條之3，務必先完成<strong>租賃權登記命令（임차권등기명령）</strong>。</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 黃金原則：登記簿正式記載前，切勿遷出居留地</h3>
-          <p>僅向法院遞件聲請並不足夠，必須等到法院裁定送達並確認最新<strong>不動產登記簿（등기부등본）乙區</strong>已記載「住宅租賃權登記」後，再交還鑰匙與辦理住址變更，才能完整保留原有順位。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 外籍租客更容易踩雷的原因：15 天居留地變更規定</h3>
+          <p>依韓國《出入境管理法》，外國人搬家後須於 <strong>15 天內</strong>（F-4 為 14 天內）辦理居留地變更申報。許多房客為了遵守移民法規，在還沒拿到押金前就急著搬家並更改 ARC 地址，導致原租屋處的對抗力立刻失效。透過<strong>租賃權登記命令</strong>將租賃權正式登載於不動產登記簿，即可在搬離後繼續保有原有順位與優先受償權。</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 押金未返還時的 3 步驟應對流程</h3>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 聲請前的 3 項必備條件</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>步驟 1 — 寄發存證信函（내용증명）：</strong>保留簡訊與 KakaoTalk 紀錄，並透過韓國郵局寄發內容證明，正式催告返還押金。</li>
-            <li><strong>步驟 2 — 聲請租賃權登記命令：</strong>租約到期隔日起即可向房屋所在地之地方法院或大法院電子訴訟平台（전자소송）聲請，備妥租約、確定日期證明與外國人登錄事實證明書（외국인등록사실증명서）。</li>
-            <li><strong>步驟 3 — 確認登記完成再搬離：</strong>查驗登記簿已登載完成後再點交退租；若有投保 HUG/SGI 押金返還保險，完成登記亦是申請理賠的必要條件。</li>
+            <li><strong>租約已正式結束：</strong>合約到期隔日起即可聲請（默示更新後通知解約者，須滿 3 個月租約終止後始得聲請）。</li>
+            <li><strong>押金未全額返還：</strong>即使僅被扣除部分押金，仍可就未返還餘額提出聲請。</li>
+            <li><strong>順位維持與取得：</strong>原本已具備對抗力與確定日期者，登記後溯及維持原順位；原本未登記者，自登記完成日起取得對抗力。</li>
           </ul>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 延遲利息請求與免費法律協助</h3>
-          <p>完成租賃權登記並返還房屋後若仍未獲退款，可依法請求法定延遲利息（民法規定為<strong>年利率 5%</strong>，經法院支付命令或訴訟送達後依《訴訟促進特例法》為<strong>年利率 12%</strong>）。需要協助時可聯繫<strong>大韓法律救助公團（132）</strong>或<strong>住宅租賃紛爭調解委員會</strong>。</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 應備文件與「多戶住宅（다가구주택）」圖面提醒</h3>
+          <p>可至房屋所在地之地方法院遞件，或持韓國電子憑證透過<strong>大法院電子訴訟平台（전자소송）</strong>線上聲請：</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>租賃權登記命令聲請書</strong>與<strong>蓋有確定日期（확정일자）之租約影本</strong>。</li>
+            <li><strong>外國人登錄事實證明書（외국인등록사실증명서）：</strong>於居民中心或政府24申請，用以證明居留地登記起始日。</li>
+            <li><strong>不動產登記簿謄本（등기부등본）：</strong>建議申請「含註銷事項（말소사항 포함）」。</li>
+            <li><strong>終止租約證明：</strong>簡訊/KakaoTalk 對話截圖或郵局存證信函（내용증명）。</li>
+            <li><strong>房間位置圖（도면）：</strong>若承租整棟僅有一筆登記的<strong>多戶住宅（다가구주택）</strong>其中一間，務必附上標明樓層與房號的簡圖，否則將收到法院補正命令。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 費用、時間與搬離前鐵則</h3>
+          <p>規費、登記許可稅與郵資合計約 <strong>3 萬～5 萬韓元</strong>，依法可向房東請求負擔，整體流程約需 <strong>2～4 週</strong>。<strong>切勿僅憑收件證明就搬走</strong>，務必確認最新登記簿乙區已記載租賃權後，再點交鑰匙與變更 ARC 地址。</p>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 my-4">
+            <strong>韓文催告範本（可複製傳送給房東）：</strong><br/>
+            "임대차 계약 기간 만료일(YYYY.MM.DD)에 맞춰 계약을 종료하며, 만기일에 보증금 전액(OOO원)의 반환을 요청합니다. 만기일까지 보증금이 반환되지 않을 경우 주택임대차보호법에 따라 임차권등기명령 신청 및 법정 지연이자를 청구할 예정임을 알려드립니다."
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 登記完成後之後續救濟與延遲利息</h3>
+          <p>投保 HUG/SGI 者於登記完成並搬離後即可申請理賠；未投保者可視情況聲請<strong>支付命令（지급명령）</strong>或提起<strong>押金返還訴訟</strong>。完成登記並返還房屋後仍未獲退款，可請求法定延遲利息（民法<strong>年利率 5%</strong>，支付命令或訴訟送達後依《訴訟促進特例法》<strong>年利率 12%</strong>）。免費諮詢請撥<strong>大韓法律救助公團（132）</strong>。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. 常見問題（FAQ）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. 房東要求「先塗銷登記再退押金」可以嗎？</strong> 不行。務必確認全額押金、利息與規費均已入帳後再辦理塗銷。</li>
+            <li><strong>Q. 房東拒收法院公文怎麼辦？</strong> 請留意電子訴訟通知並依指示辦理地址補正或執行官送達即可繼續程序。</li>
+          </ul>
         </div>
       `,
       vi: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Khi hết hạn hợp đồng nhưng chủ nhà chậm trễ hoặc từ chối trả tiền cọc (보증금), sai lầm nguy hiểm nhất là dọn đi và đổi địa chỉ trên thẻ ARC ngay lập tức. Việc này làm mất hoàn toàn <strong>Quyền đối kháng (대항력)</strong> và <strong>Quyền ưu tiên hoàn trả (우선변제권)</strong>. Theo Điều 3-3 Luật Bảo vệ Thuê nhà Hàn Quốc, bạn cần xin <strong>Lệnh đăng ký quyền thuê nhà (임차권등기명령)</strong> trước.</p>
+          <p class="lead text-lg font-medium text-slate-700">Khi hết hạn hợp đồng nhưng chủ nhà chậm trễ hoặc từ chối trả tiền cọc (보증금), sai lầm nguy hiểm nhất là dọn đi và đổi địa chỉ trên thẻ ARC ngay lập tức. Theo Luật Bảo vệ Thuê nhà Hàn Quốc, quyền ưu tiên của bạn phụ thuộc vào việc duy trì cư trú thực tế và đăng ký địa chỉ. Dọn đi trước khi có <strong>Lệnh đăng ký quyền thuê nhà (임차권등기명령)</strong> sẽ làm mất ngay <strong>Quyền đối kháng (대항력)</strong> và <strong>Quyền ưu tiên hoàn trả (우선변제권)</strong>.</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Nguyên tắc vàng: Không đổi địa chỉ trước khi đăng ký hoàn tất</h3>
-          <p>Việc mới nộp đơn lên tòa án là chưa đủ. Bạn phải chờ tòa án tống đạt quyết định và kiểm tra trên <strong>Sổ đăng ký nhà đất (등기부등본)</strong> mục B (을구) thấy đã ghi nhận quyền thuê nhà, sau đó mới bàn giao chìa khóa và đổi địa chỉ ARC.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Vì sao người nước ngoài dễ gặp rủi ro hơn: Quy định đổi địa chỉ ARC 15 ngày</h3>
+          <p>Theo Luật Xuất nhập cảnh Hàn Quốc, người nước ngoài phải khai báo đổi nơi cư trú trong vòng <strong>15 ngày</strong> (14 ngày với visa F-4) sau khi chuyển nhà. Nhiều người vội chuyển đi và đổi địa chỉ ARC để tránh bị phạt hành chính, vô tình làm mất quyền đối kháng đối với căn nhà cũ. Khi thực hiện <strong>Lệnh đăng ký quyền thuê (Điều 3-3)</strong>, quyền thuê của bạn được ghi trực tiếp lên Sổ đăng ký nhà đất nên vẫn được bảo toàn ngay cả sau khi chuyển đi.</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Quy trình 3 bước đòi lại tiền cọc</h3>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Điều kiện cần trước khi nộp đơn</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>Bước 1 — Gửi thư bảo đảm (내용증명):</strong> Lưu lại tin nhắn/KakaoTalk và gửi thông báo yêu cầu trả cọc chính thức qua Bưu điện Hàn Quốc.</li>
-            <li><strong>Bước 2 — Nộp đơn xin Lệnh đăng ký quyền thuê:</strong> Từ ngày sau khi hết hạn hợp đồng, nộp đơn tại Tòa án địa phương nơi có nhà thuê hoặc qua cổng Tố tụng điện tử (전자소송) kèm hợp đồng thuê, Ngày xác định (확정일자) và Giấy xác nhận đăng ký người nước ngoài (외국인등록사실증명서).</li>
-            <li><strong>Bước 3 — Kiểm tra sổ đăng ký rồi mới chuyển đi:</strong> Sau khi quyền thuê hiển thị trên sổ đăng ký, bạn có thể chuyển đi an toàn hoặc làm thủ tục yêu cầu bồi thường bảo hiểm HUG/SGI.</li>
+            <li><strong>Hợp đồng đã thực sự chấm dứt:</strong> Có thể nộp từ ngày sau khi hết hạn hợp đồng (hoặc sau 3 tháng kể từ ngày thông báo chấm dứt gia hạn mặc nhiên).</li>
+            <li><strong>Tiền cọc chưa được hoàn trả đầy đủ:</strong> Ngay cả khi chủ nhà chỉ giữ lại một phần tiền cọc, bạn vẫn có quyền nộp đơn cho phần còn thiếu.</li>
+            <li><strong>Bảo toàn vs. Xác lập mới:</strong> Nếu trước đó đã có quyền đối kháng và Ngày xác định (확정일자), thứ tự ưu tiên được giữ nguyên; nếu chưa có, quyền được xác lập từ ngày hoàn tất đăng ký.</li>
           </ul>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Yêu cầu lãi chậm trả &amp; Hỗ trợ pháp lý miễn phí</h3>
-          <p>Sau khi đăng ký quyền thuê và bàn giao nhà mà vẫn chưa nhận được cọc, bạn có quyền yêu cầu tiền lãi chậm trả (<strong>5%/năm</strong> theo Bộ luật Dân sự, và <strong>12%/năm</strong> sau khi tòa án tống đạt lệnh thanh toán hoặc đơn kiện). Liên hệ <strong>Tổng công ty Trợ giúp Pháp lý Hàn Quốc (132)</strong> hoặc <strong>Ủy ban Hòa giải Tranh chấp Thuê nhà</strong> để được hỗ trợ miễn phí.</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Hồ sơ cần chuẩn bị &amp; Lưu ý sơ đồ nhà nhiều hộ (다가구주택)</h3>
+          <p>Bạn có thể nộp trực tiếp tại Tòa án địa phương nơi có nhà thuê hoặc nộp online qua cổng Tố tụng điện tử (전자소송) nếu có chứng thư số:</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Đơn xin Lệnh đăng ký quyền thuê</strong> và <strong>Bản sao hợp đồng có dấu Ngày xác định (확정일자)</strong>.</li>
+            <li><strong>Giấy xác nhận đăng ký người nước ngoài (외국인등록사실증명서):</strong> Xin tại trung tâm dân cư hoặc Gov24 để chứng minh ngày đăng ký địa chỉ.</li>
+            <li><strong>Sổ đăng ký nhà đất (등기부등본):</strong> Nên in bản bao gồm các mục đã xóa (말소사항 포함).</li>
+            <li><strong>Bằng chứng chấm dứt hợp đồng:</strong> Tin nhắn SMS/KakaoTalk hoặc thư bảo đảm (내용증명).</li>
+            <li><strong>Sơ đồ vị trí phòng (도면):</strong> Nếu bạn thuê một phòng trong nhà nhiều hộ chung một sổ (다가구주택), bắt buộc phải đính kèm sơ đồ đánh dấu rõ tầng và phòng đang ở.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Chi phí, thời gian và nguyên tắc vàng trước khi chuyển đi</h3>
+          <p>Tổng lệ phí tòa án và thuế đăng ký khoảng <strong>30.000–50.000 KRW</strong> (bạn có quyền yêu cầu chủ nhà hoàn trả khoản này theo luật), thời gian xử lý khoảng <strong>2–4 tuần</strong>. <strong>Tuyệt đối không chuyển đi ngay sau khi nộp đơn</strong>—hãy đợi đến khi kiểm tra thấy mục B (을구) trên Sổ đăng ký nhà đất hiển thị quyền thuê rồi mới trả chìa khóa và đổi địa chỉ ARC.</p>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 my-4">
+            <strong>Mẫu thông báo tiếng Hàn (gửi qua KakaoTalk/SMS hoặc thư bảo đảm):</strong><br/>
+            "임대차 계약 기간 만료일(YYYY.MM.DD)에 맞춰 계약을 종료하며, 만기일에 보증금 전액(OOO원)의 반환을 요청합니다. 만기일까지 보증금이 반환되지 않을 경우 주택임대차보호법에 따라 임차권등기명령 신청 및 법정 지연이자를 청구할 예정임을 알려드립니다."
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. Bước tiếp theo sau đăng ký &amp; Lãi chậm trả</h3>
+          <p>Nếu có bảo hiểm HUG/SGI, bạn có thể nộp hồ sơ yêu cầu bồi thường sau khi đăng ký xong và dọn ra. Nếu không có bảo hiểm, hãy cân nhắc nộp đơn xin <strong>Lệnh thanh toán (지급명령)</strong> hoặc <strong>Kiện đòi tiền cọc</strong>. Sau khi bàn giao nhà với quyền thuê đã đăng ký, bạn có thể đòi lãi chậm trả <strong>5%/năm</strong> (tăng lên <strong>12%/năm</strong> sau khi tòa án tống đạt lệnh thanh toán hoặc đơn kiện). Gọi <strong>132 (Tổng công ty Trợ giúp Pháp lý Hàn Quốc)</strong> để được tư vấn miễn phí.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. Câu hỏi thường gặp (FAQ)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. Chủ nhà yêu cầu xóa đăng ký trước rồi mới trả cọc thì sao?</strong> Tuyệt đối không đồng ý. Chỉ làm thủ tục xóa đăng ký sau khi đã nhận đủ tiền cọc, lãi và chi phí.</li>
+            <li><strong>Q. Chủ nhà cố tình không nhận thư tòa án thì sao?</strong> Theo dõi thông báo trên cổng Tố tụng điện tử để nộp yêu cầu tống đạt lại hoặc tống đạt qua chấp hành viên.</li>
+          </ul>
         </div>
       `,
       th: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">หากสัญญาเช่าหมดอายุแล้วแต่เจ้าของบ้านไม่ยอมคืนเงินมัดจำ (보증금) ข้อผิดพลาดที่อันตรายที่สุดสำหรับผู้เช่าชาวต่างชาติคือการรีบย้ายออกและแจ้งเปลี่ยนที่อยู่บัตร ARC ทันที เพราะจะทำให้เสีย<strong>สิทธิการต่อต้าน (대항력)</strong> และ<strong>สิทธิได้รับชำระหนี้ก่อนใคร (우선변제권)</strong> ตามมาตรา 3-3 ของกฎหมายคุ้มครองผู้เช่าบ้าน คุณต้องยื่นขอ<strong>คำสั่งจดทะเบียนสิทธิการเช่า (임차권등기명령)</strong> ก่อนเสมอ</p>
+          <p class="lead text-lg font-medium text-slate-700">หากสัญญาเช่าหมดอายุแล้วแต่เจ้าของบ้านไม่ยอมคืนเงินมัดจำ (보증금) ข้อผิดพลาดที่อันตรายที่สุดสำหรับผู้เช่าชาวต่างชาติคือการรีบย้ายออกและแจ้งเปลี่ยนที่อยู่บัตร ARC ทันที ภายใต้กฎหมายคุ้มครองผู้เช่าบ้านเกาหลี สิทธิของท่านจะคงอยู่ต่อเมื่อยังพักอาศัยและมีชื่อในทะเบียนที่อยู่เดิม การย้ายออกก่อนได้รับ<strong>คำสั่งจดทะเบียนสิทธิการเช่า (임차권등기명령)</strong> จะทำให้เสีย<strong>สิทธิการต่อต้าน (대항력)</strong> และ<strong>สิทธิได้รับชำระหนี้ก่อนใคร (우선변제권)</strong> ทันที</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. กฎเหล็ก: ห้ามแจ้งย้ายที่อยู่จนกว่าการจดทะเบียนจะเสร็จสมบูรณ์</h3>
-          <p>การยื่นคำร้องต่อศาลอย่างเดียวยังไม่เพียงพอ ต้องรอให้ศาลส่งคำสั่งและตรวจสอบใน<strong>โฉนดที่ดิน (등기부등본)</strong> หมวด B (을구) ว่ามีการบันทึกสิทธิการเช่าเรียบร้อยแล้ว จึงค่อยคืนกุญแจและแจ้งเปลี่ยนที่อยู่บนบัตร ARC</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ทำไมชาวต่างชาติจึงเสี่ยงกว่า: กฎแจ้งย้ายที่อยู่ ARC ภายใน 15 วัน</h3>
+          <p>ตามกฎหมายตรวจคนเข้าเมือง ชาวต่างชาติต้องแจ้งเปลี่ยนที่อยู่ภายใน <strong>15 วัน</strong> หลังย้ายบ้าน (14 วันสำหรับวีซ่า F-4) หลายคนจึงรีบย้ายออกและเปลี่ยนที่อยู่บนบัตร ARC ก่อนได้รับเงินมัดจำคืนเพื่อเลี่ยงค่าปรับ ส่งผลให้เสียลำดับสิทธิในบ้านหลังเก่าทันที การจดทะเบียนสิทธิการเช่า (มาตรา 3-3) จะบันทึกสิทธิลงในโฉนดที่ดินโดยตรง ทำให้สิทธิของท่านยังคงอยู่แม้ย้ายออกไปแล้ว</p>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. ขั้นตอนการดำเนินการ 3 ขั้น</h3>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. เช็กลิสต์เงื่อนไขก่อนยื่นคำร้อง</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>ขั้นที่ 1 — ส่งจดหมายรับรอง (내용증명):</strong> เก็บหลักฐานแชท SMS/KakaoTalk และส่งจดหมายแจ้งทวงเงินมัดจำอย่างเป็นทางการผ่านไปรษณีย์เกาหลี</li>
-            <li><strong>ขั้นที่ 2 — ยื่นขอคำสั่งจดทะเบียนสิทธิการเช่า:</strong> นับจากวันถัดจากวันสิ้นสุดสัญญา สามารถยื่นคำร้องต่อศาลแขวงในเขตที่ตั้งบ้านเช่าหรือผ่านระบบศาลอิเล็กทรอนิกส์ (전자소송) พร้อมสัญญาเช่า หลักฐานวันที่แน่นอน และหนังสือรับรองการลงทะเบียนคนต่างด้าว (외국인등록사실증명서)</li>
-            <li><strong>ขั้นที่ 3 — ตรวจสอบโฉนดแล้วจึงย้ายออก:</strong> เมื่อเห็นการจดทะเบียนบนโฉนดแล้ว สามารถย้ายออกได้อย่างปลอดภัย หรือใช้เป็นเอกสารยื่นเคลมประกันเงินมัดจำ HUG/SGI</li>
+            <li><strong>สัญญาเช่าสิ้นสุดลงแล้ว:</strong> ยื่นได้ตั้งแต่วันถัดจากวันครบกำหนดสัญญา (หรือครบ 3 เดือนหลังแจ้งยกเลิกกรณีต่อสัญญาอัตโนมัติ)</li>
+            <li><strong>ยังไม่ได้รับเงินมัดจำครบถ้วน:</strong> แม้เจ้าของบ้านจะหักเงินไว้เพียงบางส่วน ก็สามารถยื่นขอจดทะเบียนสำหรับยอดที่ค้างคืนได้</li>
+            <li><strong>การรักษาสิทธิเดิม vs สิทธิใหม่:</strong> หากมีสิทธิการต่อต้านและวันที่แน่นอน (확정일자) อยู่แล้ว ลำดับสิทธิจะคงอยู่ต่อเนื่อง หากไม่เคยมีมาก่อน จะได้รับสิทธิตั้งแต่วันที่จดทะเบียนเสร็จสมบูรณ์</li>
           </ul>
 
-          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. การเรียกดอกเบี้ยล่าช้าและความช่วยเหลือทางกฎหมายฟรี</h3>
-          <p>หลังจากจดทะเบียนสิทธิการเช่าและส่งมอบห้องคืนแล้ว หากเจ้าของบ้านยังไม่คืนเงิน สามารถเรียกดอกเบี้ยล่าช้าตามกฎหมายได้ (<strong>5% ต่อปี</strong> ตามประมวลกฎหมายแพ่ง และ <strong>12% ต่อปี</strong> หลังศาลส่งคำสั่งชำระหนี้หรือหมายฟ้อง) หากต้องการความช่วยเหลือฟรี ติดต่อ <strong>สำนักงานช่วยเหลือทางกฎหมายเกาหลี (โทร 132)</strong> หรือคณะกรรมการไกล่เกลี่ยข้อพิพาทการเช่าบ้าน</p>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. เอกสารที่ต้องเตรียมและข้อควรระวังสำหรับบ้านหลายยูนิต (다가구주택)</h3>
+          <p>ยื่นด้วยตนเองที่ศาลแขวงในเขตที่ตั้งบ้านเช่า หรือยื่นออนไลน์ผ่านระบบศาลอิเล็กทรอนิกส์ (전자소송) หากมีใบรับรองดิจิทัลเกาหลี:</p>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>คำร้องขอคำสั่งจดทะเบียนสิทธิการเช่า</strong> และ<strong>สำเนาสัญญาเช่าที่มีตราประทับวันที่แน่นอน (확정일자)</strong></li>
+            <li><strong>หนังสือรับรองการลงทะเบียนคนต่างด้าว (외국인등록사실증명서):</strong> ขอได้ที่ศูนย์ชุมชนหรือ Gov24 เพื่อยืนยันวันที่แจ้งเข้าพัก</li>
+            <li><strong>โฉนดที่ดิน (등기부등본):</strong> ควรพิมพ์แบบรวมรายการที่ถูกยกเลิกแล้ว (말소사항 포함)</li>
+            <li><strong>หลักฐานการสิ้นสุดสัญญา:</strong> ภาพหน้าจอแชท SMS/KakaoTalk หรือจดหมายรับรอง (내용증명)</li>
+            <li><strong>แผนผังห้อง (도면):</strong> หากเช่าห้องในบ้านรวมหลายยูนิตที่มีโฉนดเดียว (다가구주택) ต้องแนบแผนผังระบุชั้นและตำแหน่งห้องอย่างชัดเจน มิฉะนั้นศาลจะสั่งให้แก้ไขเพิ่มเติม</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. ค่าใช้จ่าย ระยะเวลา และกฎเหล็กก่อนย้ายออก</h3>
+          <p>ค่าธรรมเนียมศาลและภาษีจดทะเบียนรวมประมาณ <strong>30,000–50,000 วอน</strong> (เรียกร้องคืนจากเจ้าของบ้านได้ตามกฎหมาย) ใช้เวลาดำเนินการราว <strong>2–4 สัปดาห์</strong> <strong>ห้ามย้ายออกทันทีหลังยื่นคำร้อง</strong> ต้องรอจนตรวจสอบในโฉนดที่ดินหมวด B (을구) ว่ามีการบันทึกสิทธิการเช่าเรียบร้อยแล้ว จึงค่อยคืนกุญแจและแจ้งเปลี่ยนที่อยู่บัตร ARC</p>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 my-4">
+            <strong>ตัวอย่างข้อความแจ้งเจ้าของบ้านภาษาเกาหลี (ส่งทาง KakaoTalk/SMS หรือจดหมายรับรอง):</strong><br/>
+            "임대차 계약 기간 만료일(YYYY.MM.DD)에 맞춰 계약을 종료하며, 만기일에 보증금 전액(OOO원)의 반환을 요청합니다. 만기일까지 보증금이 반환되지 않을 경우 주택임대차보호법에 따라 임차권등기명령 신청 및 법정 지연이자를 청구할 예정임을 알려드립니다."
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. ขั้นตอนถัดไปหลังจดทะเบียนและดอกเบี้ยล่าช้า</h3>
+          <p>ผู้ที่ทำประกัน HUG/SGI สามารถยื่นเคลมหลังจดทะเบียนและย้ายออกได้ทันที ส่วนผู้ที่ไม่ได้ทำประกันสามารถยื่นขอ<strong>คำสั่งชำระหนี้ (지급명령)</strong> หรือ<strong>ฟ้องเรียกเงินมัดจำคืน</strong> หลังจดทะเบียนและส่งมอบห้องคืนแล้ว สามารถเรียกดอกเบี้ยล่าช้าได้ <strong>5% ต่อปี</strong> (เพิ่มเป็น <strong>12% ต่อปี</strong> หลังศาลส่งคำสั่งชำระหนี้หรือหมายฟ้อง) ติดต่อ <strong>สำนักงานช่วยเหลือทางกฎหมายเกาหลี (โทร 132)</strong> เพื่อรับคำปรึกษาฟรี</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. คำถามที่พบบ่อย (FAQ)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Q. เจ้าของบ้านขอให้ถอนจดทะเบียนก่อนแล้วค่อยโอนเงินคืน ทำได้หรือไม่?</strong> ห้ามทำเด็ดขาด ต้องได้รับเงินมัดจำ ดอกเบี้ย และค่าใช้จ่ายครบถ้วนก่อนจึงค่อยดำเนินการถอนจดทะเบียน</li>
+            <li><strong>Q. หากเจ้าของบ้านจงใจไม่รับจดหมายจากศาลต้องทำอย่างไร?</strong> ติดตามแจ้งเตือนในระบบศาลอิเล็กทรอนิกส์เพื่อยื่นขอส่งหมายใหม่หรือส่งผ่านเจ้าพนักงานบังคับคดี</li>
+          </ul>
         </div>
       `
     }
