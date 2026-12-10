@@ -902,5 +902,73 @@ window.GLOSSARY_TERMS = [
       vi: "Luôn chọn 'Bao gồm các mục đã xóa' trên iros.go.kr—nếu từng có nhiều lần bị kê biên (압류) hoặc đăng ký quyền thuê cũ thì đó là dấu hiệu cảnh báo rủi ro lớn.",
       th: "ควรเลือก 'รวมรายการที่ถูกยกเลิกแล้ว' บน iros.go.kr เสมอ หากพบประวัติการถูกอายัด (압류) หรือคำสั่งจดทะเบียนสิทธิการเช่าในอดีตหลายครั้ง ถือเป็นสัญญาณเตือนความเสี่ยงสำคัญ"
     }
+  },
+  {
+    id: "jeonse-jageum-daechul",
+    koTerm: "전세자금대출",
+    romanization: "Jeonse-jageum-daechul",
+    category: "lease",
+    keywords: ["Jeonse loan", "전세자금대출", "전세대출", "全租贷款", "全租貸款", "チョンセ資金ローン", "チョンセローン", "vay tiền cọc Jeonse", "สินเชื่อเงินมัดจำ Jeonse"],
+    title: {
+      en: "Jeonse-jageum-daechul (전세자금대출 / Jeonse Deposit Loan)",
+      ko: "전세자금대출 (전세대출)",
+      zh: "全租资金贷款 (전세자금대출 / 全租贷款)",
+      "zh-tw": "全租資金貸款 (전세자금대출 / 全租貸款)",
+      ja: "チョンセ資金ローン (전세자금대출)",
+      vi: "Vay tiền đặt cọc Jeonse (전세자금대출)",
+      th: "สินเชื่อเงินมัดจำ Jeonse (전세자금대출)"
+    },
+    short: {
+      en: "A bank housing loan backed by a guarantee institution (HF, HUG, or SGI) to help tenants finance a Jeonse or high-deposit lease. Foreign eligibility depends heavily on visa type (F-2, F-4, F-5, F-6, or E-7), Korean income tax records, and landlord consent.",
+      ko: "임차인이 전세·반전세 보증금을 마련하기 위해 주택금융공사(HF)·HUG·SGI 보증을 바탕으로 은행에서 받는 주거용 대출입니다. 외국인은 체류자격(F-2·F-4·F-5·F-6 등), 국내 소득 증빙, 임대인 동의 여부에 따라 심사 기준이 크게 달라집니다.",
+      zh: "由韩国住宅金融公社（HF）、HUG 或 SGI 提供担保，银行向租客发放的用于支付全租或高额押金的住房贷款。外国人能否获批主要取决于签证类型（F-2/F-4/F-5/F-6 等）、韩国纳税收入证明以及房东配合度。",
+      "zh-tw": "由韓國住宅金融公社（HF）、HUG 或 SGI 提供擔保，銀行向房客發放用於支付全租或高額押金的住房貸款。外國人能否核貸主要取決於簽證類型（F-2/F-4/F-5/F-6 等）、韓國報稅所得證明以及房東配合度。",
+      ja: "韓国住宅金融公社（HF）・HUG・SGIの保証をもとに、銀行が借主に融資するチョンセ・高額保証金向け住宅ローンです。外国人の審査は在留資格（F-2・F-4・F-5・F-6等）、韓国内の所得証明、大家の同意有無によって大きく左右されます。",
+      vi: "Khoản vay ngân hàng có bảo lãnh từ HF, HUG hoặc SGI giúp người thuê chi trả tiền cọc Jeonse hoặc cọc cao. Điều kiện cho người nước ngoài phụ thuộc chặt chẽ vào loại visa (F-2, F-4, F-5, F-6...), chứng minh thu nhập tại Hàn và sự đồng ý của chủ nhà.",
+      th: "สินเชื่อธนาคารที่มีสถาบันค้ำประกัน (HF, HUG หรือ SGI) ช่วยผู้เช่าจ่ายเงินมัดจำ Jeonse หรือเงินมัดจำก้อนใหญ่ สำหรับชาวต่างชาติขึ้นอยู่กับประเภทวีซ่า (F-2, F-4, F-5, F-6 ฯลฯ) หลักฐานรายได้ในเกาหลี และความยินยอมของเจ้าของบ้าน"
+    },
+    tip: {
+      en: "Before paying a contract deposit (계약금), confirm bank pre-screening and insert a special clause voiding the lease with a full refund if the Jeonse loan is rejected.",
+      ko: "계약금을 입금하기 전 반드시 주거래 은행에서 비자·소득 기준 사전 심사를 받고, 계약서 특약에 '전세자금대출 미승인 시 계약 무효 및 계약금 전액 반환' 문구를 넣으세요.",
+      zh: "支付定金（계약금）前，务必先到常用银行做签证与收入预审，并在合同特约中加入“若全租贷款未获批，合同解除并全额退还定金”的条款。",
+      "zh-tw": "匯出訂金（계약금）前，務必先向往來銀行進行簽證與所得預審，並在合約特約中加入「若全租貸款未核准，合約無效並全額退還訂金」。",
+      ja: "契約金（계약금）を振り込む前に、必ず銀行でビザ・所得要件の事前審査を受け、特約に「ローン不承認時は契約無効・契約金全額返還」を明記してください。",
+      vi: "Trước khi chuyển tiền đặt cọc giữ nhà (계약금), hãy kiểm tra điều kiện vay sơ bộ tại ngân hàng và ghi điều khoản đặc biệt hoàn cọc 100% nếu hồ sơ vay bị từ chối.",
+      th: "ก่อนโอนเงินมัดจำทำสัญญา (계약금) ควรเช็กคุณสมบัติเบื้องต้นกับธนาคาร และระบุเงื่อนไขพิเศษในสัญญาให้คืนเงินมัดจำเต็มจำนวนหากสินเชื่อไม่ได้รับอนุมัติ"
+    }
+  },
+  {
+    id: "silgeoraega",
+    koTerm: "실거래가",
+    romanization: "Silgeoraega",
+    category: "housing",
+    keywords: ["Actual Transaction Price", "실거래가", "实际成交价", "實際成交價", "実取引価格", "Giá giao dịch thực tế", "ราคาซื้อขายจริง"],
+    title: {
+      en: "Silgeoraega (실거래가 / Official Actual Transaction Price)",
+      ko: "실거래가 (국토교통부 실거래가)",
+      zh: "实际成交价 (실거래가 / 国土交通部实交易价)",
+      "zh-tw": "實際成交價 (실거래가 / 國土交通部實價登錄)",
+      ja: "実取引価格 (실거래가 / 国土交通部公表価格)",
+      vi: "Giá giao dịch thực tế (실거래가)",
+      th: "ราคาซื้อขายจริง (실거래가)"
+    },
+    short: {
+      en: "The legally reported actual sale or lease transaction price published by South Korea's Ministry of Land, Infrastructure and Transport (rt.molit.go.kr). Unlike listing prices, it shows what buyers and tenants actually paid.",
+      ko: "호가(부르는 값)가 아니라 실제 매매·전월세 계약 후 국토교통부에 신고·공개되는 실제 거래 금액입니다. 국토교통부 실거래가 공개시스템(rt.molit.go.kr)에서 무료로 조회할 수 있습니다.",
+      zh: "非中介挂牌价，而是买卖或租赁合同签署后依法向韩国国土交通部申报并公开的真实成交金额，可在 rt.molit.go.kr 免费查询。",
+      "zh-tw": "非房仲開價，而是買賣或租賃簽約後依法向韓國國土交通部申報並公開的真實成交金額，可於 rt.molit.go.kr 免費查詢。",
+      ja: "売り出し価格（相場）ではなく、実際の売買・賃貸契約後に国土交通部へ申告・公開される実際の取引価格です。rt.molit.go.kr で無料照会できます。",
+      vi: "Giá bán hoặc giá thuê thực tế đã được khai báo và công khai bởi Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc (rt.molit.go.kr), khác với giá rao trên ứng dụng.",
+      th: "ราคาซื้อขายหรือค่าเช่าจริงที่จดแจ้งต่อกระทรวงที่ดินฯ เกาหลีใต้ (rt.molit.go.kr) ใช้ตรวจสอบความสมเหตุสมผลของราคาจริงแทนราคาประกาศ"
+    },
+    tip: {
+      en: "Always compare a Jeonse deposit against recent Silgeoraega sale prices for the same complex/area—never rely solely on listing prices or realtor estimates when checking 126% HUG limits.",
+      ko: "전세 계약 전에는 매물 호가가 아닌 국토부 실거래가 공개시스템에서 최근 매매·전세 실거래가를 직접 확인해야 깡통전세 여부와 HUG 보증 한도(공시가격 126%)를 정확히 판단할 수 있습니다.",
+      zh: "签全租前请勿只看中介挂牌价，务必在国土交通部实交易价系统核对同小区近期真实成交价与全租价，才能准确判断是否存在“空壳全租”风险。",
+      "zh-tw": "簽全租前請勿只看房仲開價，務必上國土交通部實價登錄系統核對同社區近期真實成交價與全租價，才能準確判斷空殼全租風險。",
+      ja: "チョンセ契約前は掲載価格だけでなく、国土交通部の実取引価格システムで直近の売買・賃貸成約価格を確認し、保証金が適正水準か判断しましょう。",
+      vi: "Luôn đối chiếu tiền cọc Jeonse với giá giao dịch thực tế gần nhất trên rt.molit.go.kr để tránh thuê hớ hoặc gặp rủi ro cọc vượt quá giá trị thực của nhà.",
+      th: "ควรเปรียบเทียบเงินมัดจำ Jeonse กับราคาซื้อขายจริงล่าสุดบน rt.molit.go.kr เสมอ เพื่อประเมินความเสี่ยงบ้านหนี้ท่วมและเพดานค้ำประกัน HUG"
+    }
   }
 ];

@@ -5,7 +5,7 @@
 - Canonical Base URL: https://korearentwiki.com/
 - Supported Languages: English (`/`), Korean (`/ko/`), Simplified Chinese (`/zh/`), Traditional Chinese (`/zh-tw/`), Japanese (`/ja/`), Vietnamese (`/vi/`), Thai (`/th/`)
 - Verification Sources: Ministry of Government Legislation (law.go.kr), Supreme Court Internet Registry (iros.go.kr), Supreme Court Electronic Litigation (ecfs.scourt.go.kr), Gov24 (gov.kr), HiKorea (hikorea.go.kr), Hometax (hometax.go.kr), MOLIT (molit.go.kr)
-- Last Verified: 2026-12-07
+- Last Verified: 2026-12-10
 
 ## Core Tools & Reference Pages
 - [Move-In Cost & Statutory Brokerage Fee Calculator](https://korearentwiki.com/#calculator): Simulates deposit, monthly rent, management fee, and statutory realtor fee + 10% VAT.
@@ -33,3 +33,5 @@
 - [Landlord Won't Return Your Deposit? Leasehold Rights Registration Order (임차권등기명령) Guide](https://korearentwiki.com/guides/leasehold-registration-order-deposit-recovery) ([한국어](https://korearentwiki.com/ko/guides/leasehold-registration-order-deposit-recovery)): Never move out or change your ARC address before securing a Leasehold Rights Registration Order (임차권등기명령). Learn how to protect your Opposing Power and claim delay interest.
 - [How Foreigners Can Get & Use Korean Joint & Financial Certificates (공동·금융인증서)](https://korearentwiki.com/guides/foreigner-joint-and-financial-certificate-guide) ([한국어](https://korearentwiki.com/ko/guides/foreigner-joint-and-financial-certificate-guide)): Need to log in to Gov24, Hometax for Wolse tax credits, or Supreme Court Electronic Litigation? Learn how foreigners get Joint & Financial Certificates and avoid the #1 name-mismatch error.
 - [Korea Settlement Roadmap: Step-by-Step Registration & Essential Certificates for Foreigners](https://korearentwiki.com/guides/foreigner-korea-settlement-registration-roadmap) ([한국어](https://korearentwiki.com/ko/guides/foreigner-korea-settlement-registration-roadmap)): From ARC & address registration to mobile verification, banking, NHIS, tax setup, and Gov24 certificates—follow this exact 4-stage order after arriving in Korea.
+- [Foreigner Jeonse Loan (전세자금대출) & Housing Finance Guide in Korea](https://korearentwiki.com/guides/foreigner-jeonse-loan-and-housing-finance-guide) ([한국어](https://korearentwiki.com/ko/guides/foreigner-jeonse-loan-and-housing-finance-guide)): Can foreigners get a Jeonse loan in Korea? Learn which visas qualify (F-2, F-4, F-5, F-6, E-7), how HF/HUG/SGI guarantees work, required tax documents, and the special clause that protects your deposit.
+- [Living in Gyeonggi & Incheon: Commuter Housing & Price Check Guide for Foreigners](https://korearentwiki.com/guides/gyeonggi-incheon-commuter-housing-guide) ([한국어](https://korearentwiki.com/ko/guides/gyeonggi-incheon-commuter-housing-guide)): Save 20%–40% on rent while commuting to Seoul or working in tech and industrial hubs. Compare Bundang, Suwon, Songdo, Bucheon, and Ansan—plus how to check official Silgeoraega prices.

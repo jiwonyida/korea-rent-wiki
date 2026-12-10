@@ -5090,6 +5090,954 @@ const articlesData = [
         </div>
       `
     }
+  },
+  {
+    id: "foreigner-jeonse-loan-and-housing-finance-guide",
+    category: "lease",
+    tags: ["Jeonse Loan", "Housing Finance", "F-Visa", "전세자금대출"],
+    readTime: 6,
+    publishDate: "2026-12-10",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
+    },
+    accentColor: "from-sky-600 to-indigo-800",
+    title: {
+      en: "Foreigner Jeonse Loan (전세자금대출) & Housing Finance Guide in Korea",
+      zh: "韩国外国人全租资金贷款（전세자금대출）申请条件、签证限制与特约避坑指南",
+      ko: "외국인 전세자금대출(전세대출) 가능 비자·조건·서류 및 거절 피하는 특약 가이드",
+      ja: "外国人の韓国チョンセ資金ローン（전세자금대출）条件・必要書類・特約ガイド",
+      "zh-tw": "韓國外國人全租資金貸款（전세자금대출）申請條件、簽證限制與特約避坑指南",
+      vi: "Hướng dẫn vay tiền đặt cọc Jeonse (전세자금대출) cho người nước ngoài tại Hàn Quốc",
+      th: "คู่มือสินเชื่อเงินมัดจำ Jeonse (전세자금대출) สำหรับชาวต่างชาติในเกาหลีใต้"
+    },
+    excerpt: {
+      en: "Can foreigners get a Jeonse loan in Korea? Learn which visas qualify (F-2, F-4, F-5, F-6, E-7), how HF/HUG/SGI guarantees work, required tax documents, and the special clause that protects your deposit.",
+      zh: "外国人在韩国能申请全租贷款吗？全面解析 F-2/F-4/F-5/F-6 及 E-7 签证准入条件、HF/HUG/SGI 担保差异、纳税证明材料与防定金损失的必备特约。",
+      ko: "외국인도 한국 은행에서 전세자금대출을 받을 수 있을까? F-2·F-4·F-5·F-6·E-7 비자별 가능 여부, HF·HUG·SGI 보증 차이, 소득 증빙 서류와 계약금 날리지 않는 특약 문구를 정리했습니다.",
+      ja: "外国人も韓国でチョンセ資金ローンを組める？F-2/F-4/F-5/F-6・E-7ビザ別の可否、HF/HUG/SGI保証の違い、所得証明書類と契約金を守る特約を解説します。",
+      "zh-tw": "外國人在韓國能申請全租貸款嗎？完整解析 F-2/F-4/F-5/F-6 及 E-7 簽證准入條件、HF/HUG/SGI 擔保差異、報稅證明與防訂金損失必備特約。",
+      vi: "Người nước ngoài có vay được tiền cọc Jeonse tại Hàn Quốc không? Tìm hiểu điều kiện theo visa (F-2, F-4, F-5, F-6, E-7), bảo lãnh HF/HUG/SGI và điều khoản bảo vệ tiền đặt cọc.",
+      th: "ชาวต่างชาติขอสินเชื่อเงินมัดจำ Jeonse ในเกาหลีได้หรือไม่? เช็กเงื่อนไขตามวีซ่า (F-2, F-4, F-5, F-6, E-7) ระบบค้ำประกัน HF/HUG/SGI เอกสารรายได้ และเงื่อนไขพิเศษป้องกันเสียเงินมัดจำ"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Yes, foreign residents in South Korea can apply for a <strong>Jeonse Loan (전세자금대출)</strong> at major commercial banks (such as KB, Shinhan, Hana, Woori, and NH), but eligibility is strictly tied to your <strong>visa status, Korean income tax records, credit history, and guarantee approval</strong> from HF, HUG, or SGI. Unlike Korean citizens, foreigners are generally ineligible for government-subsidized low-interest policy loans (such as Beotimmok Jeonse Loan), except in specific cases like F-6 marriage migrants or certain permanent residents.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Foreign Visa Eligibility Overview</h3>
+          <p>Each bank sets its own internal underwriting rules, so always verify with your primary bank branch before paying a contract deposit. In practice, eligibility typically breaks down as follows:</p>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Visa Category</th>
+                  <th class="p-2.5 text-left border-b">Loan Availability</th>
+                  <th class="p-2.5 text-left border-b">Typical Bank Requirements</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">F-5 (Permanent) / F-6 (Spouse)</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">Widely Available</td>
+                  <td class="p-2.5">Closest to Korean citizen terms; F-6 households may qualify for policy loans if spouse/household criteria are met.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">F-2 (Resident) / F-4 (Overseas Korean)</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">Available (Income-Dependent)</td>
+                  <td class="p-2.5">Requires verifiable Korean income (at least 1 year of tax filing preferred), ARC, and stable credit score.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">E-7 (Specialist) / E-series</td>
+                  <td class="p-2.5 font-semibold text-amber-700">Selective / Case-by-Case</td>
+                  <td class="p-2.5">Only select banks/branches approve; requires strong employer, sufficient remaining visa validity, and higher salary.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">D-2 / D-4 / D-10 (Student/Job Seeker)</td>
+                  <td class="p-2.5 font-semibold text-rose-700">Generally Not Eligible</td>
+                  <td class="p-2.5">Lacks long-term Korean earned income and residency stability; consider Wolse or university housing instead.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. How HF, HUG, and SGI Guarantees Differ</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HF (Korea Housing Finance Corporation / 한국주택금융공사):</strong> Evaluates the tenant's annual income and credit. Often requires lower landlord involvement, making landlords less hesitant, though foreign limits may be capped more conservatively.</li>
+            <li><strong>HUG (Korea Housing &amp; Urban Guarantee Corporation / 주택도시보증공사):</strong> Focuses heavily on the property's safety (126% official price LTV cap and no senior debt issues) and includes deposit return protection. Requires landlord notice or consent for claim assignment.</li>
+            <li><strong>SGI (Seoul Guarantee Insurance / 서울보증):</strong> Offers higher deposit limits and covers apartments or higher-value leases, but strictly requires landlord cooperation for pledge/assignment notification (질권설정 또는 채권양도 통지).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Essential Documents &amp; Application Timeline</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Identity &amp; Residency:</strong> Valid Passport, Alien Registration Card (ARC), and <strong>Certificate of Alien Registration (외국인등록사실증명서)</strong> from Gov24.</li>
+            <li><strong>Income &amp; Employment:</strong> Certificate of Employment (재직증명서) and official <strong>Income Certificate (소득금액증명원)</strong> from Hometax (hometax.go.kr) or Withholding Tax Receipt (근로소득원천징수영수증).</li>
+            <li><strong>Lease &amp; Property:</strong> Signed standard lease stamped with <strong>Fixed Date (확정일자)</strong>, receipt for at least 5% contract deposit, and updated <strong>Property Registry (등기부등본)</strong>.</li>
+            <li><strong>Timing:</strong> Visit your bank <strong>before</strong> signing the lease for pre-screening, and submit the formal loan application at least <strong>3–4 weeks</strong> before your move-in balance date.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Must-Have Special Clause to Protect Your Contract Deposit</h3>
+          <p>Never pay a 5%–10% contract deposit (계약금) without a loan-contingency special clause. If the bank or guarantee institution rejects the property or your visa—or if the landlord refuses required bank notifications—you could lose your deposit without this wording:</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>Korean Clause to Show Your Agent:</strong> "본 계약은 임차인의 전세자금대출 실행을 조건으로 하며, 임대인 또는 목적물의 사유나 보증기관 심사 거절로 대출이 승인되지 않을 경우 본 계약은 무효로 하고 임대인은 수령한 계약금 전액을 즉시 반환한다. 임대인은 대출 실행에 필요한 채권양도 통지 등에 적극 협조한다."</div>
+          <p class="text-xs text-slate-500 mt-4"><em>Disclaimer: Loan products, interest rates, and foreigner underwriting policies change frequently by bank and branch. Always obtain written pre-consultation from your bank before signing any lease.</em></p>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">결론부터 말하면 <strong>외국인도 한국 시중은행(KB국민·신한·하나·우리·NH농협 등)에서 전세자금대출을 받을 수 있습니다.</strong> 다만 내국인과 달리 <strong>체류자격(비자), 국내 소득·납세 증빙, 신용점수, 보증기관(HF·HUG·SGI) 심사</strong>를 훨씬 까다롭게 봅니다. 또한 버팀목 전세자금대출 같은 정부 지원 저금리 정책대출은 원칙적으로 내국인 대상이므로, F-6(결혼이민) 등 일부 예외를 제외하면 일반 시중은행 전세대출 상품을 이용해야 합니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 비자별 전세자금대출 가능 여부</h3>
+          <p>은행과 지점마다 외국인 심사 내규가 다르므로 계약금을 넣기 전 반드시 주거래 은행에서 사전 상담을 받아야 합니다. 실무상 비자별 가능 범위는 다음과 같습니다.</p>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">체류자격 (비자)</th>
+                  <th class="p-2.5 text-left border-b">대출 가능성</th>
+                  <th class="p-2.5 text-left border-b">주요 은행 심사 기준</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">F-5 (영주) · F-6 (결혼이민)</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">대부분 가능</td>
+                  <td class="p-2.5">내국인에 가장 준하는 심사 적용. F-6은 배우자·세대 요건 충족 시 정책대출 검토 가능.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">F-2 (거주) · F-4 (재외동포)</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">가능 (소득·신용 중심)</td>
+                  <td class="p-2.5">국내 1년 이상 근로·사업소득 신고 내역, 외국인등록증, 국내 신용점수 필수.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">E-7 (특정활동) 등 취업비자</td>
+                  <td class="p-2.5 font-semibold text-amber-700">일부 은행 제한적 가능</td>
+                  <td class="p-2.5">취급 지점 제한적, 잔여 체류기간·우량 직장 재직·일정 연봉 이상 등 추가 조건 요구.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">D-2 · D-4 · D-10 (유학·구직)</td>
+                  <td class="p-2.5 font-semibold text-rose-700">원칙적으로 불가</td>
+                  <td class="p-2.5">장기 국내 근로소득 및 체류 안정성 부족으로 전세대출 거절. 보증부 월세·기숙사 권장.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 보증기관 3사(HF · HUG · SGI) 차이점</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HF (한국주택금융공사):</strong> 임차인의 연소득과 신용도를 중심으로 한도를 산정합니다. 집주인 동의나 질권설정 절차가 비교적 간단해 임대인 협조를 얻기 수월한 편입니다.</li>
+            <li><strong>HUG (주택도시보증공사, 전세금안심대출):</strong> 집의 안전성(공시가격 126% 이내 등)을 엄격히 보며, 대출과 동시에 <strong>보증금 반환보증</strong>이 함께 가입되는 장점이 있습니다. 단, 채권양도 통지 등 임대인 협조가 필요합니다.</li>
+            <li><strong>SGI (서울보증):</strong> 고액 전세 보증금까지 폭넓게 취급하지만, 임대인 앞 질권설정·채권양도 통지 및 선순위 채권 기준을 까다롭게 봅니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 필수 준비 서류와 신청 일정</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>신분·체류 서류:</strong> 여권, 외국인등록증(ARC), 정부24(gov.kr)에서 발급한 <strong>외국인등록사실증명서</strong>(또는 국내거소신고사실증명서).</li>
+            <li><strong>소득·재직 서류:</strong> 재직증명서, 국세청 홈택스(hometax.go.kr) 발급 <strong>소득금액증명원</strong> 또는 회사 직인 찍힌 근로소득원천징수영수증.</li>
+            <li><strong>임대차·주택 서류:</strong> <strong>확정일자</strong>를 받은 임대차계약서 원본, 보증금의 5% 이상 납입 영수증(계약금 이체확인증), 최신 <strong>등기부등본</strong>.</li>
+            <li><strong>신청 타이밍:</strong> 계약 전 은행 사전 한도 조회 → 계약 체결 → 잔금일 최소 <strong>3~4주 전</strong> 정식 대출 접수 순서로 진행해야 안전합니다.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 계약금 날리지 않는 필수 특약 &amp; 거절 사유</h3>
+          <p>은행에서 사전 한도가 나왔더라도 막상 집(위반건축물·과다 근저당·신탁 등기)이나 임대인 협조 거부로 최종 대출이 거절되는 일이 흔합니다. 계약서에 아래 특약을 반드시 넣으세요.</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>계약서 특약 예시:</strong> "본 계약은 임차인의 전세자금대출 실행을 조건으로 하며, 임대인 또는 목적물의 사유나 보증기관 심사 거절로 대출이 승인되지 않을 경우 본 계약은 무효로 하고 임대인은 수령한 계약금 전액을 즉시 반환한다. 임대인은 대출 실행에 필요한 채권양도 통지 등에 적극 협조한다."</div>
+          <p class="text-xs text-slate-500 mt-4"><em>안내: 대출 상품, 금리, 외국인 취급 기준은 은행과 시점에 따라 수시로 변경되므로 계약 전 반드시 주거래 은행 지점에서 직접 가능 여부를 확인하시기 바랍니다.</em></p>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">可以，在韩外国人确实可以向 KB、新韩、韩亚、友利、NH 农协等主要商业银行申请<strong>全租资金贷款（전세자금대출）</strong>，但审核条件比韩国公民更严格，高度依赖您的<strong>签证类型、韩国纳税收入证明、信用分以及担保机构（HF/HUG/SGI）批准</strong>。除 F-6 结婚移民等特定情况外，外国人通常无法申请政府低息政策性贷款（如 버팀목 전세대출）。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 不同签证的全租贷款准入情况</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">签证类型</th>
+                  <th class="p-2.5 text-left border-b">可贷情况</th>
+                  <th class="p-2.5 text-left border-b">银行常见要求</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">F-5（永住）/ F-6（结婚移民）</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">普遍可办</td>
+                  <td class="p-2.5">最接近韩国人标准；F-6 家庭符合条件时可探讨政策性贷款。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">F-2（居住）/ F-4（在外同胞）</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">可办（看重收入与信用）</td>
+                  <td class="p-2.5">需韩国连续 1 年以上报税收入记录、外国人登录证（ARC）及良好信用分。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">E-7（特定活动）等工作签</td>
+                  <td class="p-2.5 font-semibold text-amber-700">部分银行有限办理</td>
+                  <td class="p-2.5">仅限部分支行受理，对剩余签证有效期、雇主资质和年薪要求较高。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">D-2 / D-4 / D-10（留学·求职）</td>
+                  <td class="p-2.5 font-semibold text-rose-700">原则上不可</td>
+                  <td class="p-2.5">缺乏长期韩国工资纳税记录，建议选择押金月租（Wolse）或学校宿舍。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 三大担保机构（HF / HUG / SGI）区别</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HF（韩国住宅金融公社）：</strong>主要按租客个人收入与信用核定额度，对房东配合要求较低，房东较容易接受。</li>
+            <li><strong>HUG（住宅城市保证公社）：</strong>严格核查房屋安全性（如公示价 126% 上限），可同步捆绑押金返还保险，但需向房东发出债权转让通知。</li>
+            <li><strong>SGI（首尔保证保险）：</strong>适合较高额度的全租房源，但通常要求办理质权设定或债权转让通知，需房东明确配合。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 核心材料与办理时间线</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>身份材料：</strong>护照、外国人登录证（ARC）、Gov24 开具的<strong>外国人登录事实证明书</strong>。</li>
+            <li><strong>收入材料：</strong>在职证明书、Hometax（hometax.go.kr）开具的<strong>所得金额证明</strong>或预扣税凭证。</li>
+            <li><strong>房屋与合同：</strong>已盖<strong>确定日期（확정일자）</strong>的租赁合同原件、至少 5% 定金转账凭证、最新<strong>不动产登记簿</strong>。</li>
+            <li><strong>时间建议：</strong>签约前先做银行预审，签约后至少在付尾款入住前 <strong>3~4 周</strong>提交正式贷款申请。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 保护定金不打水漂的必备特约</h3>
+          <p>若因房屋存在违建、抵押过高或房东拒绝配合通知而导致贷款被拒，没有特约条款可能会损失定金。务必在合同加入：</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>可直接给中介看的韩文条款：</strong> "본 계약은 임차인의 전세자금대출 실행을 조건으로 하며, 임대인 또는 목적물의 사유나 보증기관 심사 거절로 대출이 승인되지 않을 경우 본 계약은 무효로 하고 임대인은 수령한 계약금 전액을 즉시 반환한다. 임대인은 대출 실행에 필요한 채권양도 통지 등에 적극 협조한다."</div>
+          <p class="text-xs text-slate-500 mt-4"><em>提示：各银行及支行针对外籍人士的授信政策与利率会动态调整，支付定金前请务必向经办银行确认最新标准。</em></p>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">可以，在韓外國人確實可向 KB、新韓、韓亞、友利、NH 農協等商業銀行申請<strong>全租資金貸款（전세자금대출）</strong>，但審核標準比韓國公民嚴格，主要取決於您的<strong>簽證類別、韓國報稅所得證明、信用評分以及擔保機構（HF／HUG／SGI）核准</strong>。除 F-6 結婚移民等少數例外，外國人原則上無法申請政府低利政策性貸款。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 各類簽證全租貸款資格比較</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">簽證類別</th>
+                  <th class="p-2.5 text-left border-b">核貸可能性</th>
+                  <th class="p-2.5 text-left border-b">銀行常見審核條件</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">F-5（永住）／F-6（結婚移民）</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">普遍可申請</td>
+                  <td class="p-2.5">最接近韓國公民標準；F-6 家庭符合條件時可評估政策性貸款。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">F-2（居住）／F-4（在外同胞）</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">可申請（重視所得與信用）</td>
+                  <td class="p-2.5">須具備韓國 1 年以上報稅所得紀錄、外國人登錄證（ARC）與良好信用分數。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">E-7（特定活動）等工作簽</td>
+                  <td class="p-2.5 font-semibold text-amber-700">部分銀行有限度受理</td>
+                  <td class="p-2.5">僅限特定分行辦理，對剩餘簽證效期、雇主規模與年薪要求較高。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">D-2／D-4／D-10（留學・求職）</td>
+                  <td class="p-2.5 font-semibold text-rose-700">原則上無法申請</td>
+                  <td class="p-2.5">缺乏長期韓國薪資報稅紀錄，建議改選月租（Wolse）或學校宿舍。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 三大擔保機構（HF／HUG／SGI）差異</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HF（韓國住宅金融公社）：</strong>主要依房客年所得與信用核定額度，對房東配合要求較低，房東較易接受。</li>
+            <li><strong>HUG（住宅都市保證公社）：</strong>嚴格檢視房屋安全性（如公告價 126% 上限），可同時涵蓋押金返還保險，但須向房東寄發債權轉讓通知。</li>
+            <li><strong>SGI（首爾保證保險）：</strong>可承作較高額度的全租物件，但通常須辦理質權設定或債權轉讓通知，需要房東明確配合。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 必備文件與申請時程</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>身分文件：</strong>護照、外國人登錄證（ARC）、Gov24 申請之<strong>外國人登錄事實證明書</strong>。</li>
+            <li><strong>所得文件：</strong>在職證明書、Hometax（hometax.go.kr）核發之<strong>所得金額證明</strong>或扣繳憑單。</li>
+            <li><strong>房屋與合約：</strong>已蓋<strong>確定日期（확정일자）</strong>之租賃合約正本、至少 5% 訂金匯款證明、最新<strong>不動產登記簿</strong>。</li>
+            <li><strong>建議時程：</strong>簽約前先向銀行預審，簽約後務必於交屋付尾款前至少 <strong>3～4 週</strong>正式送件。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 保住訂金的必備特約條款</h3>
+          <p>若因物件違建、抵押過高或房東拒絕配合通知導致貸款遭拒，缺少特約恐損失訂金，請務必加入以下條款：</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>可直接提供給房仲的韓文條款：</strong> "본 계약은 임차인의 전세자금대출 실행을 조건으로 하며, 임대인 또는 목적물의 사유나 보증기관 심사 거절로 대출이 승인되지 않을 경우 본 계약은 무효로 하고 임대인은 수령한 계약금 전액을 즉시 반환한다. 임대인은 대출 실행에 필요한 채권양도 통지 등에 적극 협조한다."</div>
+          <p class="text-xs text-slate-500 mt-4"><em>提醒：各銀行與分行對外籍人士的貸款政策與利率會隨時調整，匯出訂金前請務必向承辦銀行確認最新規範。</em></p>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">外国籍の居住者でも、韓国の主要商業銀行（KB国民・新韓・ハナ・ウリ・NH農協など）で<strong>チョンセ資金ローン（전세자금대출）</strong>を利用できます。ただし、審査は韓国人より厳格で、<strong>在留資格（ビザ）、韓国内の納税・所得証明、信用スコア、保証機関（HF・HUG・SGI）の承認</strong>が鍵となります。政府の低金利政策ローンは原則韓国人向け（F-6結婚移民等の一部例外あり）です。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ビザ別の利用可否一覧</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">在留資格（ビザ）</th>
+                  <th class="p-2.5 text-left border-b">融資の可否</th>
+                  <th class="p-2.5 text-left border-b">銀行の主な審査条件</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">F-5（永住）・F-6（結婚移民）</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">広く利用可能</td>
+                  <td class="p-2.5">韓国人に最も近い条件。F-6世帯は要件を満たせば政策ローンの検討も可能。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">F-2（居住）・F-4（在外同胞）</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">利用可能（所得・信用重視）</td>
+                  <td class="p-2.5">韓国内での1年以上の所得申告実績、外国人登録証（ARC）、安定した信用スコアが必要。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">E-7（特定活動）など就労ビザ</td>
+                  <td class="p-2.5 font-semibold text-amber-700">一部銀行で限定的</td>
+                  <td class="p-2.5">取扱支店が限られ、残存在留期間や勤務先規模、一定以上の年収が求められます。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">D-2・D-4・D-10（留学・求職）</td>
+                  <td class="p-2.5 font-semibold text-rose-700">原則利用不可</td>
+                  <td class="p-2.5">長期的な韓国内所得証明がないため不可。ウォルセや学生寮の選択が現実的です。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 保証機関3社（HF・HUG・SGI）の違い</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HF（韓国住宅金融公社）：</strong>借主の年収と信用を中心に限度額を算定。大家への通知手続きが比較的簡素で協力を得やすい傾向があります。</li>
+            <li><strong>HUG（住宅都市保証公社）：</strong>物件の安全性（公示価格126%以内など）を厳格に審査し、保証金返還保証もセットになります。債権譲渡通知への大家の協力が必要です。</li>
+            <li><strong>SGI（ソウル保証保険）：</strong>高額保証金にも対応しますが、質権設定や債権譲渡通知など大家の同意・協力が必須です。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 必要書類と申請スケジュール</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>本人確認：</strong>パスポート、外国人登録証（ARC）、Gov24発行の<strong>外国人登録事実証明書</strong>。</li>
+            <li><strong>所得・在職：</strong>在職証明書、Hometax発行の<strong>所得金額証明書</strong>または源泉徴収領収書。</li>
+            <li><strong>物件・契約：</strong><strong>確定日付</strong>入りの賃貸契約書原本、契約金5%以上の振込控え、最新の<strong>登記簿謄本</strong>。</li>
+            <li><strong>時期：</strong>契約前に銀行で事前相談し、残金日の少なくとも<strong>3〜4週間前</strong>に本申請してください。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 契約金を守る必須特約</h3>
+          <p>物件側の問題や大家の非協力でローンが不承認となった場合に備え、契約書に必ず次の特約を記載しましょう。</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>韓国語特約例文：</strong> "본 계약은 임차인의 전세자금대출 실행을 조건으로 하며, 임대인 또는 목적물의 사유나 보증기관 심사 거절로 대출이 승인되지 않을 경우 본 계약은 무효로 하고 임대인은 수령한 계약금 전액을 즉시 반환한다. 임대인은 대출 실행에 필요한 채권양도 통지 등에 적극 협조한다."</div>
+          <p class="text-xs text-slate-500 mt-4"><em>※融資条件・金利・外国人審査基準は銀行および時期により変動するため、契約前に必ず取引銀行窓口でご確認ください。</em></p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Có, người nước ngoài tại Hàn Quốc có thể vay <strong>tiền đặt cọc Jeonse (전세자금대출)</strong> tại các ngân hàng thương mại lớn (KB, Shinhan, Hana, Woori, NH), nhưng điều kiện xét duyệt phụ thuộc chặt chẽ vào <strong>loại visa, hồ sơ khai thuế thu nhập tại Hàn Quốc, điểm tín dụng và bảo lãnh từ HF, HUG hoặc SGI</strong>. Các gói vay ưu đãi chính phủ thường chỉ dành cho công dân Hàn Quốc (trừ một số trường hợp như visa F-6).</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Điều kiện vay theo từng loại visa</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Loại visa</th>
+                  <th class="p-2.5 text-left border-b">Khả năng vay</th>
+                  <th class="p-2.5 text-left border-b">Yêu cầu phổ biến của ngân hàng</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">F-5 (Vĩnh trú) / F-6 (Kết hôn)</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">Phổ biến</td>
+                  <td class="p-2.5">Gần giống công dân Hàn; hộ gia đình F-6 có thể đủ điều kiện vay gói chính sách nếu đạt chuẩn.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">F-2 (Cư trú) / F-4 (Kiều bào)</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">Có thể vay</td>
+                  <td class="p-2.5">Cần hồ sơ thu nhập đóng thuế tại Hàn tối thiểu 1 năm, thẻ ARC và điểm tín dụng ổn định.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">E-7 (Chuyên môn) / Lao động</td>
+                  <td class="p-2.5 font-semibold text-amber-700">Hạn chế theo chi nhánh</td>
+                  <td class="p-2.5">Chỉ một số ngân hàng hỗ trợ; yêu cầu công ty uy tín, mức lương tốt và thời hạn visa còn dài.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">D-2 / D-4 / D-10 (Du học / Tìm việc)</td>
+                  <td class="p-2.5 font-semibold text-rose-700">Không đủ điều kiện</td>
+                  <td class="p-2.5">Không có thu nhập chịu thuế dài hạn; nên chọn thuê Wolse hoặc ký túc xá.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. So sánh 3 tổ chức bảo lãnh (HF / HUG / SGI)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HF:</strong> Đánh giá dựa trên thu nhập và tín dụng của người thuê; ít đòi hỏi thủ tục phức tạp với chủ nhà.</li>
+            <li><strong>HUG:</strong> Kiểm tra chặt độ an toàn của ngôi nhà (giới hạn 126% giá công bố) và tích hợp bảo hiểm hoàn cọc, nhưng cần thông báo chuyển nhượng quyền đòi nợ tới chủ nhà.</li>
+            <li><strong>SGI:</strong> Hỗ trợ hạn mức cao hơn cho căn hộ giá trị lớn, nhưng bắt buộc chủ nhà hợp tác ký thông báo cầm cố/chuyển nhượng quyền.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Hồ sơ cần chuẩn bị &amp; thời điểm nộp</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Giấy tờ tùy thân:</strong> Hộ chiếu, thẻ ARC và <strong>Giấy xác nhận đăng ký người nước ngoài</strong> từ Gov24.</li>
+            <li><strong>Thu nhập &amp; việc làm:</strong> Giấy xác nhận công tác và <strong>Giấy chứng nhận thu nhập (소득금액증명원)</strong> từ Hometax.</li>
+            <li><strong>Hợp đồng &amp; nhà ở:</strong> Hợp đồng đã đóng dấu <strong>Ngày cố định (확정일자)</strong>, biên lai cọc tối thiểu 5% và <strong>Sổ đăng ký nhà đất</strong> mới nhất.</li>
+            <li><strong>Thời gian:</strong> Kiểm tra hạn mức sơ bộ trước khi ký và nộp hồ sơ chính thức ít nhất <strong>3–4 tuần</strong> trước ngày nhận nhà.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Điều khoản đặc biệt bảo vệ tiền đặt cọc</h3>
+          <p>Luôn thêm điều khoản hủy hợp đồng hoàn cọc 100% nếu ngân hàng hoặc tổ chức bảo lãnh từ chối hồ sơ do lỗi nhà hoặc chủ nhà không hợp tác:</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>Mẫu tiếng Hàn cho môi giới:</strong> "본 계약은 임차인의 전세자금대출 실행을 조건으로 하며, 임대인 또는 목적물의 사유나 보증기관 심사 거절로 대출이 승인되지 않을 경우 본 계약은 무효로 하고 임대인은 수령한 계약금 전액을 즉시 반환한다. 임대인은 대출 실행에 필요한 채권양도 통지 등에 적극 협조한다."</div>
+          <p class="text-xs text-slate-500 mt-4"><em>Lưu ý: Chính sách cho vay người nước ngoài thay đổi tùy ngân hàng và thời điểm; hãy xác nhận trực tiếp tại quầy trước khi đặt cọc.</em></p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">ชาวต่างชาติในเกาหลีใต้สามารถขอ<strong>สินเชื่อเงินมัดจำ Jeonse (전세자금대출)</strong> จากธนาคารพาณิชย์หลัก (KB, Shinhan, Hana, Woori, NH) ได้ แต่เกณฑ์อนุมัติขึ้นอยู่กับ<strong>ประเภทวีซ่า หลักฐานรายได้และภาษีในเกาหลี คะแนนเครดิต และการค้ำประกันจาก HF, HUG หรือ SGI</strong> โดยสินเชื่อดอกเบี้ยต่ำของรัฐส่วนใหญ่มักจำกัดเฉพาะพลเมืองเกาหลี (ยกเว้นบางกรณี เช่น วีซ่า F-6)</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. เกณฑ์การขอสินเชื่อแยกตามประเภทวีซ่า</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">ประเภทวีซ่า</th>
+                  <th class="p-2.5 text-left border-b">โอกาสอนุมัติ</th>
+                  <th class="p-2.5 text-left border-b">เงื่อนไขสำคัญของธนาคาร</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">F-5 (ถาวร) / F-6 (สมรส)</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">ขอได้กว้างขวาง</td>
+                  <td class="p-2.5">ใกล้เคียงเกณฑ์คนเกาหลี วีซ่า F-6 อาจเข้าเกณฑ์สินเชื่อนโยบายรัฐได้หากครบเงื่อนไข</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">F-2 (พำนัก) / F-4 (เชื้อสายเกาหลี)</td>
+                  <td class="p-2.5 font-semibold text-emerald-700">ขอได้ (เน้นรายได้และเครดิต)</td>
+                  <td class="p-2.5">ต้องมีประวัติยื่นภาษีรายได้ในเกาหลีอย่างน้อย 1 ปี บัตร ARC และเครดิตที่ดี</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">E-7 (ผู้เชี่ยวชาญ) / วีซ่าทำงาน</td>
+                  <td class="p-2.5 font-semibold text-amber-700">จำกัดเฉพาะบางสาขา</td>
+                  <td class="p-2.5">รับเฉพาะบางธนาคาร ต้องมีนายจ้างมั่นคง เงินเดือนสูง และอายุวีซ่าเหลือเพียงพอ</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">D-2 / D-4 / D-10 (เรียน / หางาน)</td>
+                  <td class="p-2.5 font-semibold text-rose-700">ไม่เข้าเกณฑ์</td>
+                  <td class="p-2.5">ไม่มีรายได้เสียภาษีระยะยาว แนะนำเช่าแบบ Wolse หรือหอพักมหาวิทยาลัย</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. ความแตกต่างของสถาบันค้ำประกัน (HF / HUG / SGI)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>HF:</strong> ประเมินจากรายได้และเครดิตของผู้เช่า ขั้นตอนกับเจ้าของบ้านไม่ซับซ้อนมาก</li>
+            <li><strong>HUG:</strong> ตรวจความปลอดภัยของบ้านอย่างเข้มงวด (เช่น เพดาน 126% ของราคาประเมิน) พร้อมคุ้มครองเงินมัดจำ แต่ต้องแจ้งโอนสิทธิให้เจ้าของบ้านทราบ</li>
+            <li><strong>SGI:</strong> รองรับวงเงินมัดจำสูง แต่ต้องได้รับความร่วมมือจากเจ้าของบ้านในการจดแจ้งสิทธิ/จำนำสิทธิ</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. เอกสารสำคัญและกำหนดเวลายื่นกู้</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>เอกสารตัวตน:</strong> พาสปอร์ต บัตร ARC และ<strong>หนังสือรับรองการลงทะเบียนคนต่างด้าว</strong>จาก Gov24</li>
+            <li><strong>เอกสารรายได้:</strong> หนังสือรับรองการทำงาน และ<strong>ใบรับรองรายได้ (소득금액증명원)</strong> จาก Hometax</li>
+            <li><strong>เอกสารสัญญาและบ้าน:</strong> สัญญาเช่าที่ประทับตรา<strong>วันที่แน่นอน (확정일자)</strong> สลิปมัดจำ 5% ขึ้นไป และ<strong>โฉนดที่ดิน</strong>ล่าสุด</li>
+            <li><strong>เวลา:</strong> ปรึกษาธนาคารก่อนเซ็นสัญญา และยื่นกู้จริงล่วงหน้าอย่างน้อย <strong>3–4 สัปดาห์</strong>ก่อนวันเข้าอยู่</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. เงื่อนไขพิเศษป้องกันเสียเงินมัดจำทำสัญญา</h3>
+          <p>ควรระบุเงื่อนไขพิเศษในสัญญาให้คืนเงินมัดจำเต็มจำนวนหากสินเชื่อไม่ผ่านเนื่องจากปัญหาตัวบ้านหรือเจ้าของบ้านไม่ให้ความร่วมมือ:</p>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 my-2"><strong>ข้อความภาษาเกาหลีสำหรับนายหน้า:</strong> "본 계약은 임차인의 전세자금대출 실행을 조건으로 하며, 임대인 또는 목적물의 사유나 보증기관 심사 거절로 대출이 승인되지 않을 경우 본 계약은 무효로 하고 임대인은 수령한 계약금 전액을 즉시 반환한다. 임대인은 대출 실행에 필요한 채권양도 통지 등에 적극 협조한다."</div>
+          <p class="text-xs text-slate-500 mt-4"><em>หมายเหตุ: เกณฑ์สินเชื่อและดอกเบี้ยสำหรับชาวต่างชาติเปลี่ยนแปลงตามนโยบายแต่ละธนาคาร ควรตรวจสอบกับสาขาธนาคารโดยตรงก่อนโอนเงินมัดจำ</em></p>
+        </div>
+      `
+    }
+  },
+  {
+    id: "gyeonggi-incheon-commuter-housing-guide",
+    category: "finding",
+    tags: ["Gyeonggi", "Incheon", "Commuter Guide", "실거래가"],
+    readTime: 6,
+    publishDate: "2026-12-10",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
+    },
+    accentColor: "from-teal-600 to-emerald-800",
+    title: {
+      en: "Living in Gyeonggi & Incheon: Commuter Housing & Price Check Guide for Foreigners",
+      zh: "韩国京畿道与仁川租房通勤指南：热门城市对比、交通卡选择与实交易价核查",
+      ko: "수도권(경기·인천) 외국인 주거·통근 가이드: 분당·수원·송도·부천 비교와 실거래가 확인법",
+      ja: "京畿道・仁川（首都圏）の外国人住まい・通勤ガイド：主要エリア比較と実取引価格の確認法",
+      "zh-tw": "韓國京畿道與仁川租屋通勤指南：熱門城市比較、交通卡選擇與實價登錄查驗",
+      vi: "Cẩm nang thuê nhà & đi làm tại Gyeonggi và Incheon cho người nước ngoài",
+      th: "คู่มือเช่าบ้านและเดินทางในคยองกี-อินชอน สำหรับชาวต่างชาติที่ทำงานหรือเรียนใกล้โซล"
+    },
+    excerpt: {
+      en: "Save 20%–40% on rent while commuting to Seoul or working in tech and industrial hubs. Compare Bundang, Suwon, Songdo, Bucheon, and Ansan—plus how to check official Silgeoraega prices.",
+      zh: "想兼顾首尔通勤或科技园区工作，同时节省 20%–40% 房租？全面对比板桥盆唐、水原、松岛、富川与安山居住环境，并教你用国土部实交易价系统防踩坑。",
+      ko: "서울보다 보증금·월세를 20~40% 아끼면서도 출퇴근이 편한 경기·인천 핵심 주거지(분당·판교, 수원, 송도, 부천, 안산)를 비교하고, 국토교통부 실거래가 확인법과 통근 교통카드 전략을 정리했습니다.",
+      ja: "ソウルより家賃・保証金を20〜40%抑えつつ通勤しやすい盆唐・水原・松島・富川・安山を比較し、国土交通部の実取引価格確認法と通勤パス選びを解説します。",
+      "zh-tw": "想兼顧首爾通勤或科技園區工作，同時省下 20%～40% 房租？完整比較盆唐板橋、水原、松島、富川與安山居住環境，並教你查詢國土部實價登錄防踩雷。",
+      vi: "Tiết kiệm 20%–40% tiền thuê nhà khi sống tại Gyeonggi và Incheon mà vẫn thuận tiện đi làm ở Seoul. So sánh Bundang, Suwon, Songdo, Bucheon, Ansan và cách tra cứu giá giao dịch thực tế.",
+      th: "ประหยัดค่าเช่า 20%–40% เมื่อเทียบกับโซลพร้อมเดินทางสะดวก เปรียบเทียบย่าน Bundang, Suwon, Songdo, Bucheon และ Ansan รวมถึงวิธีเช็กราคาซื้อขายจริง (실거래가)"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Nearly half of South Korea's foreign residents live outside Seoul in <strong>Gyeonggi-do and Incheon</strong>, where newer officetels and apartments typically cost <strong>20%–40% less</strong> than comparable Seoul neighborhoods. With express rail links like <strong>GTX-A, the Shinbundang Line, and the Airport Railroad (AREX)</strong>, commuting to Gangnam or Seoul Station often takes just 25–45 minutes.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Top Gyeonggi &amp; Incheon Residential Hubs Compared</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Area</th>
+                  <th class="p-2.5 text-left border-b">Key Transit</th>
+                  <th class="p-2.5 text-left border-b">Typical Studio Wolse</th>
+                  <th class="p-2.5 text-left border-b">Best For</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Bundang / Pangyo (Seongnam)</td>
+                  <td class="p-2.5">Shinbundang, Suin-Bundang, GTX-A (Seongnam)</td>
+                  <td class="p-2.5">10M–20M / 750K–1.2M KRW</td>
+                  <td class="p-2.5">Tech/IT professionals &amp; Gangnam commuters seeking clean parks</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Suwon (Yeongtong / Gwanggyo)</td>
+                  <td class="p-2.5">Shinbundang, Line 1, Suin-Bundang</td>
+                  <td class="p-2.5">5M–15M / 550K–850K KRW</td>
+                  <td class="p-2.5">Samsung/semiconductor workers &amp; Sungkyunkwan/Ajou students</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Songdo (Incheon)</td>
+                  <td class="p-2.5">Incheon Line 1, M-Bus to Gangnam/Seoul</td>
+                  <td class="p-2.5">5M–15M / 600K–950K KRW</td>
+                  <td class="p-2.5">International campus students, bio/logistics expats, families</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Bucheon / Gwangmyeong</td>
+                  <td class="p-2.5">Line 7, Line 1, KTX Gwangmyeong</td>
+                  <td class="p-2.5">5M–10M / 500K–750K KRW</td>
+                  <td class="p-2.5">Budget-conscious commuters to Yeouido, Gasan Digital, or Hongdae</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Ansan / Siheung</td>
+                  <td class="p-2.5">Line 4, Suin-Bundang, Seohae Line</td>
+                  <td class="p-2.5">3M–10M / 400K–650K KRW</td>
+                  <td class="p-2.5">Manufacturing/industrial workers &amp; multicultural community hubs</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Commuter Transit Pass Strategy (K-Pass vs. Climate Card)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>K-Pass (The Gyeonggi Pass / Incheon I-Pass):</strong> Unlike Seoul's Climate Card—which generally does not cover Gyeonggi/Incheon buses or most suburban subway segments—<strong>K-Pass</strong> works nationwide across Gyeonggi red buses, Incheon buses, Shinbundang Line, and GTX-A, refunding 20%–53% of monthly fares after 15+ rides.</li>
+            <li><strong>Check Express &amp; Last-Mile Access:</strong> Before signing a lease, test your door-to-door commute on Naver Map during 08:00–09:00 AM, as express bus queues and GTX transfer walks can add 15–20 minutes.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Verify Actual Transaction Prices (실거래가) &amp; Regional Risks</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Check Official Silgeoraega (실거래가):</strong> Look up recent actual sale and lease prices on MOLIT's official portal (<strong>rt.molit.go.kr</strong>) rather than relying solely on app listing prices.</li>
+            <li><strong>Inspect Building Ledger &amp; Multi-Family Debt:</strong> In industrial or villa-dense districts (like parts of Ansan, Suwon, or Bucheon), confirm on the Building Ledger (건축물대장) that your unit is legally residential—not an illegal rooftop or office conversion—and check total prior deposits in <em>Dagagu-jutaek</em> (multi-family houses).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Post-Move-In Admin Checklist</h3>
+          <p>After moving to Gyeonggi or Incheon, complete your <strong>ARC address change within 15 days</strong> (14 days for F-4) at your new local City/Gu/Dong office or via HiKorea, and obtain your <strong>Fixed Date (확정일자)</strong> on the exact same day.</p>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">한국 체류 외국인의 절반 가까이가 서울 외곽의 <strong>경기도와 인천</strong>에 거주합니다. 서울 주요 대학가·업무지구보다 <strong>보증금·월세가 평균 20~40% 저렴</strong>하면서도 신축 오피스텔·아파트 선택지가 넓고, <strong>GTX-A·신분당선·공항철도(AREX)·광역버스(M버스)</strong>를 이용하면 강남·서울역까지 25~45분 내외로 출퇴근할 수 있기 때문입니다.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 경기·인천 주요 외국인 주거·통근 거점 비교</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">지역</th>
+                  <th class="p-2.5 text-left border-b">핵심 교통망</th>
+                  <th class="p-2.5 text-left border-b">원룸·오피스텔 월세 시세(예시)</th>
+                  <th class="p-2.5 text-left border-b">추천 대상</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">성남 분당 · 판교</td>
+                  <td class="p-2.5">신분당선, 수인분당선, GTX-A(성남역)</td>
+                  <td class="p-2.5">보증금 1,000만~2,000만 / 75만~120만 원</td>
+                  <td class="p-2.5">판교 IT·테크 직장인, 강남 출퇴근자, 쾌적한 공원 환경 선호자</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">수원 영통 · 광교</td>
+                  <td class="p-2.5">신분당선, 1호선, 수인분당선</td>
+                  <td class="p-2.5">보증금 500만~1,500만 / 55만~85만 원</td>
+                  <td class="p-2.5">삼성·반도체 종사자, 성균관대·아주대·경희대 유학생</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">인천 송도국제도시</td>
+                  <td class="p-2.5">인천 1호선, 강남·서울역행 M버스</td>
+                  <td class="p-2.5">보증금 500만~1,500만 / 60만~95만 원</td>
+                  <td class="p-2.5">인천글로벌캠퍼스 유학생, 바이오·물류 종사자, 가족 단위</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">부천 · 광명</td>
+                  <td class="p-2.5">7호선, 1호선, KTX 광명역</td>
+                  <td class="p-2.5">보증금 500만~1,000만 / 50만~75만 원</td>
+                  <td class="p-2.5">가산디지털단지·여의도·홍대 방면 가성비 통근자</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">안산 · 시흥</td>
+                  <td class="p-2.5">4호선, 수인분당선, 서해선</td>
+                  <td class="p-2.5">보증금 300만~1,000만 / 40만~65만 원</td>
+                  <td class="p-2.5">반월·시화공단 제조업 종사자, 다국적 커뮤니티·생활 인프라 필요자</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 수도권 출퇴근 교통카드 전략 (기후동행카드 vs K-패스)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>경기·인천 거주자는 K-패스(The 경기패스 · 인천 I-패스)가 유리:</strong> 서울 기후동행카드는 일부 협약 구간을 제외하면 경기도 광역버스와 신분당선·GTX-A 등에서 사용할 수 없습니다. 반면 <strong>K-패스</strong>는 전국 지하철·광역버스·GTX 환승까지 모두 적용되며 월 15회 이상 이용 시 20~53%를 환급해 줍니다.</li>
+            <li><strong>출근 시간대 실측 필수:</strong> 계약 전 네이버 지도에서 평일 오전 8시 기준으로 집 앞 정류장 배차 간격과 GTX·광역버스 환승 대기 시간까지 확인하세요.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 국토교통부 실거래가 확인 &amp; 수도권 매물 주의사항</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>실거래가(rt.molit.go.kr) 직접 조회:</strong> 부동산 앱에 올라온 호가만 믿지 말고 국토교통부 실거래가 공개시스템에서 최근 매매·전월세 <strong>실거래가</strong>를 확인해야 전세가율(깡통전세 여부)과 적정 월세를 정확히 가늠할 수 있습니다.</li>
+            <li><strong>근린생활시설·다가구주택 선순위 확인:</strong> 산업단지·역세권 인근 빌라나 원룸 중에는 '근린생활시설(사무실)'을 주거용으로 불법 개조한 매물(전입신고·보증보험 거절 위험)이 있으므로 <strong>건축물대장</strong>과 <strong>등기부등본</strong>, 다가구주택 선순위 보증금 총액을 반드시 체크하세요.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 이사 후 행정 처리 체크리스트</h3>
+          <p>경기·인천으로 이사한 경우 <strong>15일 이내</strong>(F-4는 14일 이내)에 관할 시·군·구청 또는 행정복지센터(또는 하이코리아 온라인)에서 체류지 변경신고(전입신고)를 마치고, 같은 날 <strong>확정일자</strong>를 받아 보증금 대항력과 우선변제권을 확보하세요.</p>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韩国近半数外籍居民选择住在首尔周边的<strong>京畿道与仁川</strong>。相比首尔核心区，这里的次新写字楼与公寓租金通常<strong>低 20%–40%</strong>，且依托 <strong>GTX-A、新盆唐线、机场铁路与广域巴士（M Bus）</strong>，通勤江南或首尔站仅需 25–45 分钟。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 京畿道与仁川热门居住区对比</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">地区</th>
+                  <th class="p-2.5 text-left border-b">主要交通</th>
+                  <th class="p-2.5 text-left border-b">单间/写字楼参考月租</th>
+                  <th class="p-2.5 text-left border-b">适合人群</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">城南 盆唐 / 板桥</td>
+                  <td class="p-2.5">新盆唐线、水仁盆唐线、GTX-A</td>
+                  <td class="p-2.5">押金 1000–2000 万 / 75–120 万韩元</td>
+                  <td class="p-2.5">板桥 IT 工程师、江南通勤族</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">水原 灵通 / 光教</td>
+                  <td class="p-2.5">新盆唐线、1 号线、水仁盆唐线</td>
+                  <td class="p-2.5">押金 500–1500 万 / 55–85 万韩元</td>
+                  <td class="p-2.5">三星半导体员工、成均馆/亚洲大学留学生</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">仁川 松岛国际都市</td>
+                  <td class="p-2.5">仁川 1 号线、江南/首尔站 M 巴士</td>
+                  <td class="p-2.5">押金 500–1500 万 / 60–95 万韩元</td>
+                  <td class="p-2.5">松岛国际校区学生、生物/物流从业者及家庭</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">富川 / 光明</td>
+                  <td class="p-2.5">7 号线、1 号线、KTX 光明站</td>
+                  <td class="p-2.5">押金 500–1000 万 / 50–75 万韩元</td>
+                  <td class="p-2.5">加山数码园区、汝矣岛及弘大高性价比通勤族</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">安山 / 始兴</td>
+                  <td class="p-2.5">4 号线、水仁盆唐线、西海线</td>
+                  <td class="p-2.5">押金 300–1000 万 / 40–65 万韩元</td>
+                  <td class="p-2.5">制造业从业者及偏好国际化社区配套人群</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 首都圈通勤交通卡选择（K-Pass 优先）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>优先办 K-Pass（The 京畿 Pass / 仁川 I-Pass）：</strong>首尔气候同行卡不覆盖大部分京畿广域巴士与新盆唐线、GTX-A，而 <strong>K-Pass</strong> 全国通用且每月乘车满 15 次可返现 20%–53%。</li>
+            <li><strong>实测早高峰换乘：</strong>签约前请用 Naver Map 查询工作日早上 8 点出发的门到门耗时。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 核查国土交通部实际成交价（실거래가）与防坑</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>查询真实成交价：</strong>不要只看中介挂牌价，请到 <strong>rt.molit.go.kr</strong> 核对同小区近期买卖与租赁<strong>实际成交价（실거래가）</strong>，判断押金是否安全。</li>
+            <li><strong>核查建筑用途与多户负债：</strong>在工业区或别墅区看房时，务必核对建筑物台账是否为合法住宅（警惕“近邻生活设施”违规改建住宅），并排查整栋多户住宅（다가구주택）在先押金总额。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 搬家后行政登记清单</h3>
+          <p>迁入京畿道或仁川后，须在 <strong>15 天内</strong>（F-4 为 14 天内）到当地居民中心、市政府或 HiKorea 完成住址变更申报，并在当天办理<strong>确定日期（확정일자）</strong>。</p>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓國近半數外籍居民住在首爾周邊的<strong>京畿道與仁川</strong>。相較首爾核心區，這裡的新成屋商辦宅與公寓租金通常<strong>便宜 20%～40%</strong>，且透過 <strong>GTX-A、新盆唐線、機場鐵路與廣域巴士（M Bus）</strong>，通勤江南或首爾站多只需 25～45 分鐘。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 京畿道與仁川熱門居住區比較</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">地區</th>
+                  <th class="p-2.5 text-left border-b">主要交通</th>
+                  <th class="p-2.5 text-left border-b">套房／商辦宅參考月租</th>
+                  <th class="p-2.5 text-left border-b">適合族群</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">城南 盆唐／板橋</td>
+                  <td class="p-2.5">新盆唐線、水仁盆唐線、GTX-A</td>
+                  <td class="p-2.5">押金 1000～2000 萬／75～120 萬韓元</td>
+                  <td class="p-2.5">板橋科技業上班族、江南通勤族</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">水原 靈通／光教</td>
+                  <td class="p-2.5">新盆唐線、1 號線、水仁盆唐線</td>
+                  <td class="p-2.5">押金 500～1500 萬／55～85 萬韓元</td>
+                  <td class="p-2.5">三星半導體員工、成均館／亞洲大學留學生</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">仁川 松島國際都市</td>
+                  <td class="p-2.5">仁川 1 號線、江南／首爾站 M 巴士</td>
+                  <td class="p-2.5">押金 500～1500 萬／60～95 萬韓元</td>
+                  <td class="p-2.5">松島國際校區學生、生技物流外派族與家庭</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">富川／光明</td>
+                  <td class="p-2.5">7 號線、1 號線、KTX 光明站</td>
+                  <td class="p-2.5">押金 500～1000 萬／50～75 萬韓元</td>
+                  <td class="p-2.5">加山數位園區、汝矣島與弘大高CP值通勤族</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">安山／始興</td>
+                  <td class="p-2.5">4 號線、水仁盆唐線、西海線</td>
+                  <td class="p-2.5">押金 300～1000 萬／40～65 萬韓元</td>
+                  <td class="p-2.5">製造業從業者及重視多國生活機能者</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 首都圈通勤交通卡策略（優先選 K-Pass）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>優先申請 K-Pass（The 京畿 Pass／仁川 I-Pass）：</strong>首爾氣候同行卡不適用大多數京畿廣域巴士、新盆唐線與 GTX-A，而 <strong>K-Pass</strong> 全國通用且每月搭乘滿 15 次可回饋 20%～53%。</li>
+            <li><strong>實測早高峰時間：</strong>簽約前請用 Naver Map 實測平日上午 8 點出發的完整通勤時間。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 查詢國土部實際成交價（실거래가）與避雷重點</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>核對實價登錄：</strong>切勿只看房仲開價，務必上 <strong>rt.molit.go.kr</strong> 查詢同社區近期買賣與租賃<strong>實際成交價（실거래가）</strong>，確認押金比例安全。</li>
+            <li><strong>查驗建築用途與多戶負債：</strong>工業區或別墅區看房時，務必確認建築物臺帳為合法住宅，並留意獨棟多戶宅（다가구주택）的前順位押金總額。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 搬遷後行政辦理清單</h3>
+          <p>搬入京畿道或仁川後，須於 <strong>15 天內</strong>（F-4 為 14 天內）向當地居民中心或 HiKorea 完成地址變更申報，並於同日辦理<strong>確定日期（확정일자）</strong>。</p>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">韓国在住外国人の約半数はソウル近郊の<strong>京畿道・仁川</strong>に暮らしています。ソウル中心部より家賃・保証金が<strong>20〜40%安く</strong>、築浅オフィステルやアパートの選択肢が豊富で、<strong>GTX-A・新盆唐線・空港鉄道（AREX）</strong>を使えば江南やソウル駅まで25〜45分で通勤可能です。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 京畿道・仁川の主要エリア比較</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">エリア</th>
+                  <th class="p-2.5 text-left border-b">主な路線</th>
+                  <th class="p-2.5 text-left border-b">ワンルーム・オフィステル相場</th>
+                  <th class="p-2.5 text-left border-b">おすすめ層</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">城南 盆唐・板橋</td>
+                  <td class="p-2.5">新盆唐線、水仁盆唐線、GTX-A</td>
+                  <td class="p-2.5">保証金1,000〜2,000万 / 月75〜120万ウォン</td>
+                  <td class="p-2.5">板橋ITエンジニア、江南通勤者</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">水原 霊通・光教</td>
+                  <td class="p-2.5">新盆唐線、1号線、水仁盆唐線</td>
+                  <td class="p-2.5">保証金500〜1,500万 / 月55〜85万ウォン</td>
+                  <td class="p-2.5">サムスン・半導体関係者、成均館・亜洲大留学生</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">仁川 松島国際都市</td>
+                  <td class="p-2.5">仁川1号線、江南・ソウル駅Mバス</td>
+                  <td class="p-2.5">保証金500〜1,500万 / 月60〜95万ウォン</td>
+                  <td class="p-2.5">国際キャンパス学生、バイオ・物流駐在員・家族</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">富川・光明</td>
+                  <td class="p-2.5">7号線、1号線、KTX光明駅</td>
+                  <td class="p-2.5">保証金500〜1,000万 / 月50〜75万ウォン</td>
+                  <td class="p-2.5">加山デジタル団地・汝矣島・弘大方面のコスパ通勤</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">安山・始興</td>
+                  <td class="p-2.5">4号線、水仁盆唐線、西海線</td>
+                  <td class="p-2.5">保証金300〜1,000万 / 月40〜65万ウォン</td>
+                  <td class="p-2.5">製造業勤務者、多国籍コミュニティ重視層</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 首都圏の通勤パス選び（K-Passが有利）</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>京畿・仁川居住者はK-Pass（The京畿パス・仁川Iパス）：</strong>ソウルの気候同行カードは京畿の広域バスや新盆唐線・GTX-Aの多くで使えません。<strong>K-Pass</strong>なら広域バスやGTXも対象で月15回以上利用で20〜53%還元されます。</li>
+            <li><strong>朝8時台の乗換時間を確認：</strong>契約前にNaverマップで平日朝の実質通勤時間を確認しましょう。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 実取引価格（실거래가）と地域特有リスクの確認</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>国土交通部「実取引価格」を照会：</strong>掲載価格だけでなく <strong>rt.molit.go.kr</strong> で直近の売買・賃貸の<strong>実取引価格（실거래가）</strong>を確認し、保証金の安全性を判断してください。</li>
+            <li><strong>違法用途変更と多世帯債務に注意：</strong>工業団地周辺などでは事務所用途の違法住居や多世帯住宅（다가구주택）の先順位保証金リスクに注意し、建築物台帳を必ず確認しましょう。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. 引越し後の行政手続き</h3>
+          <p>京畿道・仁川へ転居したら<strong>15日以内</strong>（F-4は14日以内）に管轄の住民センターまたはHiKoreaで住所変更届を出し、同日に<strong>確定日付</strong>を取得してください。</p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">Gần một nửa người nước ngoài tại Hàn Quốc sinh sống ở <strong>Gyeonggi và Incheon</strong>, nơi căn hộ và officetel mới thường <strong>rẻ hơn 20%–40%</strong> so với Seoul. Nhờ tuyến <strong>GTX-A, tuyến Shinbundang và tàu sân bay AREX</strong>, thời gian di chuyển vào Gangnam hoặc Ga Seoul chỉ mất khoảng 25–45 phút.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. So sánh các khu vực phổ biến tại Gyeonggi &amp; Incheon</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">Khu vực</th>
+                  <th class="p-2.5 text-left border-b">Giao thông chính</th>
+                  <th class="p-2.5 text-left border-b">Giá Wolse tham khảo</th>
+                  <th class="p-2.5 text-left border-b">Phù hợp với</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Bundang / Pangyo (Seongnam)</td>
+                  <td class="p-2.5">Shinbundang, Suin-Bundang, GTX-A</td>
+                  <td class="p-2.5">Cọc 10–20 triệu / 750K–1.2 triệu KRW</td>
+                  <td class="p-2.5">Nhân viên IT Pangyo &amp; người đi làm tại Gangnam</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Suwon (Yeongtong / Gwanggyo)</td>
+                  <td class="p-2.5">Shinbundang, Line 1, Suin-Bundang</td>
+                  <td class="p-2.5">Cọc 5–15 triệu / 550K–850K KRW</td>
+                  <td class="p-2.5">Kỹ sư Samsung, sinh viên ĐH Sungkyunkwan/Ajou</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Songdo (Incheon)</td>
+                  <td class="p-2.5">Incheon Line 1, xe buýt M đi Gangnam</td>
+                  <td class="p-2.5">Cọc 5–15 triệu / 600K–950K KRW</td>
+                  <td class="p-2.5">Sinh viên quốc tế, chuyên gia sinh học/logistics, gia đình</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Bucheon / Gwangmyeong</td>
+                  <td class="p-2.5">Line 7, Line 1, KTX Gwangmyeong</td>
+                  <td class="p-2.5">Cọc 5–10 triệu / 500K–750K KRW</td>
+                  <td class="p-2.5">Người đi làm ở Gasan Digital, Yeouido, Hongdae</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Ansan / Siheung</td>
+                  <td class="p-2.5">Line 4, Suin-Bundang, Seohae</td>
+                  <td class="p-2.5">Cọc 3–10 triệu / 400K–650K KRW</td>
+                  <td class="p-2.5">Công nhân/kỹ thuật viên khu công nghiệp &amp; cộng đồng đa quốc gia</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. Chiến lược thẻ đi lại (Ưu tiên K-Pass)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Dùng K-Pass (The Gyeonggi Pass / Incheon I-Pass):</strong> Thẻ Climate Card của Seoul không áp dụng cho phần lớn xe buýt liên vùng Gyeonggi, tuyến Shinbundang hay GTX-A. <strong>K-Pass</strong> dùng được toàn quốc và hoàn 20%–53% tiền vé khi đi từ 15 chuyến/tháng.</li>
+            <li><strong>Kiểm tra giờ cao điểm:</strong> Thử lộ trình trên Naver Map lúc 8:00 sáng trước khi ký hợp đồng.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Kiểm tra Giá giao dịch thực tế (실거래가) &amp; rủi ro khu vực</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Tra cứu trên rt.molit.go.kr:</strong> Luôn đối chiếu <strong>Giá giao dịch thực tế (실거래가)</strong> thay vì chỉ tin giá rao để tránh rủi ro cọc vượt giá nhà.</li>
+            <li><strong>Kiểm tra sổ công trình:</strong> Ở khu công nghiệp hoặc khu nhà villa, hãy kiểm tra mục đích sử dụng hợp pháp trên Sổ công trình và tổng cọc ưu tiên của nhà nhiều hộ (다가구주택).</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. Thủ tục hành chính sau khi chuyển nhà</h3>
+          <p>Sau khi chuyển sang Gyeonggi hoặc Incheon, hãy khai báo đổi địa chỉ ARC trong vòng <strong>15 ngày</strong> (14 ngày với visa F-4) tại trung tâm dân cư hoặc HiKorea và xin dấu <strong>Ngày cố định (확정일자)</strong> trong cùng ngày.</p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700">ชาวต่างชาติในเกาหลีใต้เกือบครึ่งหนึ่งอาศัยอยู่ใน<strong>คยองกีโดและอินชอน</strong> ซึ่งมีออฟฟิศเทลและอพาร์ตเมนต์ใหม่ในราคาที่<strong>ถูกกว่าโซล 20%–40%</strong> และด้วยรถไฟความเร็วสูง <strong>GTX-A, สาย Shinbundang และ AREX</strong> ทำให้เดินทางเข้ากังนัมหรือสถานีโซลได้ภายใน 25–45 นาที</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. เปรียบเทียบย่านยอดนิยมในคยองกีโดและอินชอน</h3>
+          <div class="overflow-x-auto my-4">
+            <table class="min-w-full text-xs border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5 text-left border-b">ย่าน</th>
+                  <th class="p-2.5 text-left border-b">รถไฟฟ้า/รถเมล์หลัก</th>
+                  <th class="p-2.5 text-left border-b">ค่าเช่า Wolse โดยประมาณ</th>
+                  <th class="p-2.5 text-left border-b">เหมาะสำหรับ</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr>
+                  <td class="p-2.5 font-semibold">Bundang / Pangyo (ซองนัม)</td>
+                  <td class="p-2.5">Shinbundang, Suin-Bundang, GTX-A</td>
+                  <td class="p-2.5">มัดจำ 10–20 ล้าน / 750K–1.2 ล้านวอน</td>
+                  <td class="p-2.5">พนักงานไอที Pangyo และคนทำงานย่านกังนัม</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Suwon (ยองทง / ควังกโย)</td>
+                  <td class="p-2.5">Shinbundang, สาย 1, Suin-Bundang</td>
+                  <td class="p-2.5">มัดจำ 5–15 ล้าน / 550K–850K วอน</td>
+                  <td class="p-2.5">พนักงานซัมซุง และนักศึกษา ม.ซองคยูนกวาน/อาจู</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Songdo (อินชอน)</td>
+                  <td class="p-2.5">Incheon สาย 1, รถบัส M เข้ากังนัม</td>
+                  <td class="p-2.5">มัดจำ 5–15 ล้าน / 600K–950K วอน</td>
+                  <td class="p-2.5">นักศึกษาแคมปัสอินเตอร์ พนักงานสายไบโอ/โลจิสติกส์ และครอบครัว</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Bucheon / Gwangmyeong</td>
+                  <td class="p-2.5">สาย 7, สาย 1, KTX ควังมยอง</td>
+                  <td class="p-2.5">มัดจำ 5–10 ล้าน / 500K–750K วอน</td>
+                  <td class="p-2.5">คนทำงานย่าน Gasan Digital, ยออีโด, ฮงแด ที่เน้นความคุ้มค่า</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Ansan / Siheung</td>
+                  <td class="p-2.5">สาย 4, Suin-Bundang, Seohae</td>
+                  <td class="p-2.5">มัดจำ 3–10 ล้าน / 400K–650K วอน</td>
+                  <td class="p-2.5">แรงงานนิคมอุตสาหกรรมและชุมชนต่างชาติขนาดใหญ่</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. การเลือกบัตรโดยสาร (แนะนำ K-Pass)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ใช้บัตร K-Pass (The Gyeonggi Pass / Incheon I-Pass):</strong> บัตร Climate Card ของโซลไม่ครอบคลุมรถบัสข้ามเขตคยองกี สาย Shinbundang หรือ GTX-A ส่วนใหญ่ แต่ <strong>K-Pass</strong> ใช้ได้ทั่วประเทศและคืนเงิน 20%–53% เมื่อเดินทางครบ 15 เที่ยวต่อเดือน</li>
+            <li><strong>เช็กเวลาเร่งด่วนจริง:</strong> ทดลองค้นหาเส้นทางบน Naver Map ช่วง 08:00 น. ก่อนเซ็นสัญญา</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ตรวจสอบราคาซื้อขายจริง (실거래가) และความเสี่ยง</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>เช็กบน rt.molit.go.kr:</strong> ตรวจสอบ<strong>ราคาซื้อขายจริง (실거래가)</strong> ของอาคารเดียวกันย้อนหลังเพื่อประเมินความเสี่ยงเรื่องเงินมัดจำ</li>
+            <li><strong>เช็กทะเบียนอาคารและหนี้บ้านหลายยูนิต:</strong> ตรวจสอบว่าเป็นที่พักอาศัยถูกกฎหมายและเช็กยอดมัดจำรวมของอาคารแบบ Dagagu-jutaek</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">4. เช็กลิสต์แจ้งย้ายที่อยู่หลังเข้าอยู่</h3>
+          <p>เมื่อย้ายเข้าคยองกีโดหรืออินชอน ต้องแจ้งย้ายที่อยู่บนบัตร ARC ภายใน <strong>15 วัน</strong> (14 วันสำหรับ F-4) ที่ศูนย์ชุมชนหรือ HiKorea พร้อมประทับตรา<strong>วันที่แน่นอน (확정일자)</strong> ในวันเดียวกัน</p>
+        </div>
+      `
+    }
   }
 ];
 
