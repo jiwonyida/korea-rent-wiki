@@ -5123,7 +5123,7 @@ const articlesData = [
     content: {
       en: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Yes, foreign residents in South Korea can apply for a <strong>Jeonse Loan (전세자금대출)</strong> at major commercial banks (such as KB, Shinhan, Hana, Woori, and NH), but eligibility is strictly tied to your <strong>visa status, Korean income tax records, credit history, and guarantee approval</strong> from HF, HUG, or SGI. Unlike Korean citizens, foreigners are generally ineligible for government-subsidized low-interest policy loans (such as Beotimmok Jeonse Loan), except in specific cases like F-6 marriage migrants or certain permanent residents.</p>
+          <p class="lead text-lg font-medium text-slate-700">Yes, foreign residents in South Korea can apply for a <strong>Jeonse Loan (전세자금대출)</strong> at major commercial banks (such as KB, Shinhan, Hana, Woori, and NH), but eligibility is strictly tied to your <strong>visa status, Korean income tax records, credit history, and guarantee approval</strong> from HF, HUG, or SGI. Government-subsidized Housing &amp; Urban Fund policy loans (such as Beotimmok Jeonse Loan) are generally restricted when a foreign national is the household head, except in family-household cases—such as F-6 marriage migrants or F-5/F-2 holders sharing a household with Korean lineal ascendants/descendants.</p>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Foreign Visa Eligibility Overview</h3>
           <p>Each bank sets its own internal underwriting rules, so always verify with your primary bank branch before paying a contract deposit. In practice, eligibility typically breaks down as follows:</p>
@@ -5140,12 +5140,12 @@ const articlesData = [
                 <tr>
                   <td class="p-2.5 font-semibold">F-5 (Permanent) / F-6 (Spouse)</td>
                   <td class="p-2.5 font-semibold text-emerald-700">Widely Available</td>
-                  <td class="p-2.5">Closest to Korean citizen terms; F-6 households may qualify for policy loans if spouse/household criteria are met.</td>
+                  <td class="p-2.5">Closest to Korean citizen terms; F-6 spouses and F-5/F-2 holders in a household with Korean lineal family (parents/children) may qualify for Housing &amp; Urban Fund policy loans if household head/member criteria are met.</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">F-2 (Resident) / F-4 (Overseas Korean)</td>
                   <td class="p-2.5 font-semibold text-emerald-700">Available (Income-Dependent)</td>
-                  <td class="p-2.5">Requires verifiable Korean income (at least 1 year of tax filing preferred), ARC, and stable credit score.</td>
+                  <td class="p-2.5">Requires verifiable Korean income (at least 1 year of tax filing preferred), ARC (F-2) or Overseas Korean Resident Card (국내거소신고증, F-4), and stable credit score.</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">E-7 (Specialist) / E-series</td>
@@ -5170,7 +5170,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Essential Documents &amp; Application Timeline</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>Identity &amp; Residency:</strong> Valid Passport, Alien Registration Card (ARC), and <strong>Certificate of Alien Registration (외국인등록사실증명서)</strong> from Gov24.</li>
+            <li><strong>Identity &amp; Residency:</strong> Valid Passport, Alien Registration Card (ARC) or Overseas Korean Resident Card (국내거소신고증 for F-4), and <strong>Certificate of Alien Registration (외국인등록사실증명서)</strong> or <strong>Certificate of Domestic Residence Report (국내거소신고사실증명서)</strong> from Gov24.</li>
             <li><strong>Income &amp; Employment:</strong> Certificate of Employment (재직증명서) and official <strong>Income Certificate (소득금액증명원)</strong> from Hometax (hometax.go.kr) or Withholding Tax Receipt (근로소득원천징수영수증).</li>
             <li><strong>Lease &amp; Property:</strong> Signed standard lease stamped with <strong>Fixed Date (확정일자)</strong>, receipt for at least 5% contract deposit, and updated <strong>Property Registry (등기부등본)</strong>.</li>
             <li><strong>Timing:</strong> Visit your bank <strong>before</strong> signing the lease for pre-screening, and submit the formal loan application at least <strong>3–4 weeks</strong> before your move-in balance date.</li>
@@ -5184,7 +5184,7 @@ const articlesData = [
       `,
       ko: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">결론부터 말하면 <strong>외국인도 한국 시중은행(KB국민·신한·하나·우리·NH농협 등)에서 전세자금대출을 받을 수 있습니다.</strong> 다만 내국인과 달리 <strong>체류자격(비자), 국내 소득·납세 증빙, 신용점수, 보증기관(HF·HUG·SGI) 심사</strong>를 훨씬 까다롭게 봅니다. 또한 버팀목 전세자금대출 같은 정부 지원 저금리 정책대출은 원칙적으로 내국인 대상이므로, F-6(결혼이민) 등 일부 예외를 제외하면 일반 시중은행 전세대출 상품을 이용해야 합니다.</p>
+          <p class="lead text-lg font-medium text-slate-700">결론부터 말하면 <strong>외국인도 한국 시중은행(KB국민·신한·하나·우리·NH농협 등)에서 전세자금대출을 받을 수 있습니다.</strong> 다만 내국인과 달리 <strong>체류자격(비자), 국내 소득·납세 증빙, 신용점수, 보증기관(HF·HUG·SGI) 심사</strong>를 훨씬 까다롭게 봅니다. 또한 주택도시기금(버팀목 전세자금대출 등) 정책대출은 외국인 본인이 세대주일 때 원칙적으로 제한되지만, 내국인 배우자와 혼인한 F-6(결혼이민)이나 내국인 직계존비속(부모·자녀)과 세대를 합가한 F-5·F-2 등 일부 가족 요건 예외를 제외하면 일반 시중은행 전세대출 상품을 이용해야 합니다.</p>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 비자별 전세자금대출 가능 여부</h3>
           <p>은행과 지점마다 외국인 심사 내규가 다르므로 계약금을 넣기 전 반드시 주거래 은행에서 사전 상담을 받아야 합니다. 실무상 비자별 가능 범위는 다음과 같습니다.</p>
@@ -5201,12 +5201,12 @@ const articlesData = [
                 <tr>
                   <td class="p-2.5 font-semibold">F-5 (영주) · F-6 (결혼이민)</td>
                   <td class="p-2.5 font-semibold text-emerald-700">대부분 가능</td>
-                  <td class="p-2.5">내국인에 가장 준하는 심사 적용. F-6은 배우자·세대 요건 충족 시 정책대출 검토 가능.</td>
+                  <td class="p-2.5">내국인에 가장 준하는 심사 적용. 내국인 배우자와 혼인한 F-6 및 내국인 직계존비속(부모·자녀)과 세대를 합가한 F-5·F-2는 세대주·세대원 요건 충족 시 주택도시기금 정책대출 검토 가능.</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">F-2 (거주) · F-4 (재외동포)</td>
                   <td class="p-2.5 font-semibold text-emerald-700">가능 (소득·신용 중심)</td>
-                  <td class="p-2.5">국내 1년 이상 근로·사업소득 신고 내역, 외국인등록증, 국내 신용점수 필수.</td>
+                  <td class="p-2.5">국내 1년 이상 근로·사업소득 신고 내역, 외국인등록증(또는 F-4 국내거소신고증), 국내 신용점수 필수.</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">E-7 (특정활동) 등 취업비자</td>
@@ -5231,7 +5231,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 필수 준비 서류와 신청 일정</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>신분·체류 서류:</strong> 여권, 외국인등록증(ARC), 정부24(gov.kr)에서 발급한 <strong>외국인등록사실증명서</strong>(또는 국내거소신고사실증명서).</li>
+            <li><strong>신분·체류 서류:</strong> 여권, 외국인등록증(ARC) 또는 국내거소신고증(F-4), 정부24(gov.kr)에서 발급한 <strong>외국인등록사실증명서</strong>(또는 국내거소신고사실증명서).</li>
             <li><strong>소득·재직 서류:</strong> 재직증명서, 국세청 홈택스(hometax.go.kr) 발급 <strong>소득금액증명원</strong> 또는 회사 직인 찍힌 근로소득원천징수영수증.</li>
             <li><strong>임대차·주택 서류:</strong> <strong>확정일자</strong>를 받은 임대차계약서 원본, 보증금의 5% 이상 납입 영수증(계약금 이체확인증), 최신 <strong>등기부등본</strong>.</li>
             <li><strong>신청 타이밍:</strong> 계약 전 은행 사전 한도 조회 → 계약 체결 → 잔금일 최소 <strong>3~4주 전</strong> 정식 대출 접수 순서로 진행해야 안전합니다.</li>
@@ -5245,7 +5245,7 @@ const articlesData = [
       `,
       zh: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">可以，在韩外国人确实可以向 KB、新韩、韩亚、友利、NH 农协等主要商业银行申请<strong>全租资金贷款（전세자금대출）</strong>，但审核条件比韩国公民更严格，高度依赖您的<strong>签证类型、韩国纳税收入证明、信用分以及担保机构（HF/HUG/SGI）批准</strong>。除 F-6 结婚移民等特定情况外，外国人通常无法申请政府低息政策性贷款（如 버팀목 전세대출）。</p>
+          <p class="lead text-lg font-medium text-slate-700">可以，在韩外国人确实可以向 KB、新韩、韩亚、友利、NH 农协等主要商业银行申请<strong>全租资金贷款（전세자금대출）</strong>，但审核条件比韩国公民更严格，高度依赖您的<strong>签证类型、韩国纳税收入证明、信用分以及担保机构（HF/HUG/SGI）批准</strong>。住宅城市基金（如 버팀목 全租贷款）等政府政策性贷款在外国人本人为户主时原则上受限，但与韩国籍配偶结婚的 F-6 或与韩国籍直系亲属（父母/子女）合户的 F-5/F-2 等符合家庭户主要求时可例外申请。</p>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 不同签证的全租贷款准入情况</h3>
           <div class="overflow-x-auto my-4">
@@ -5261,12 +5261,12 @@ const articlesData = [
                 <tr>
                   <td class="p-2.5 font-semibold">F-5（永住）/ F-6（结婚移民）</td>
                   <td class="p-2.5 font-semibold text-emerald-700">普遍可办</td>
-                  <td class="p-2.5">最接近韩国人标准；F-6 家庭符合条件时可探讨政策性贷款。</td>
+                  <td class="p-2.5">最接近韩国人标准；与韩国籍配偶结婚的 F-6 以及与韩国籍直系亲属（父母/子女）合户的 F-5、F-2 符合户主/家庭条件时可探讨政策性贷款。</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">F-2（居住）/ F-4（在外同胞）</td>
                   <td class="p-2.5 font-semibold text-emerald-700">可办（看重收入与信用）</td>
-                  <td class="p-2.5">需韩国连续 1 年以上报税收入记录、外国人登录证（ARC）及良好信用分。</td>
+                  <td class="p-2.5">需韩国连续 1 年以上报税收入记录、外国人登录证（或 F-4 国内居所申告证）及良好信用分。</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">E-7（特定活动）等工作签</td>
@@ -5291,7 +5291,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 核心材料与办理时间线</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>身份材料：</strong>护照、外国人登录证（ARC）、Gov24 开具的<strong>外国人登录事实证明书</strong>。</li>
+            <li><strong>身份材料：</strong>护照、外国人登录证（ARC）或国内居所申告证（F-4）、Gov24 开具的<strong>外国人登录事实证明书</strong>（或国内居所申告事实证明书）。</li>
             <li><strong>收入材料：</strong>在职证明书、Hometax（hometax.go.kr）开具的<strong>所得金额证明</strong>或预扣税凭证。</li>
             <li><strong>房屋与合同：</strong>已盖<strong>确定日期（확정일자）</strong>的租赁合同原件、至少 5% 定金转账凭证、最新<strong>不动产登记簿</strong>。</li>
             <li><strong>时间建议：</strong>签约前先做银行预审，签约后至少在付尾款入住前 <strong>3~4 周</strong>提交正式贷款申请。</li>
@@ -5305,7 +5305,7 @@ const articlesData = [
       `,
       "zh-tw": `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">可以，在韓外國人確實可向 KB、新韓、韓亞、友利、NH 農協等商業銀行申請<strong>全租資金貸款（전세자금대출）</strong>，但審核標準比韓國公民嚴格，主要取決於您的<strong>簽證類別、韓國報稅所得證明、信用評分以及擔保機構（HF／HUG／SGI）核准</strong>。除 F-6 結婚移民等少數例外，外國人原則上無法申請政府低利政策性貸款。</p>
+          <p class="lead text-lg font-medium text-slate-700">可以，在韓外國人確實可向 KB、新韓、韓亞、友利、NH 農協等商業銀行申請<strong>全租資金貸款（전세자금대출）</strong>，但審核標準比韓國公民嚴格，主要取決於您的<strong>簽證類別、韓國報稅所得證明、信用評分以及擔保機構（HF／HUG／SGI）核准</strong>。住宅都市基金等政府政策性貸款在外國人本人為戶長時原則上受限，但與韓國籍配偶結婚的 F-6 或與韓國籍直系親屬（父母／子女）合戶的 F-5、F-2 等符合家庭戶長要件時可例外評估。</p>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 各類簽證全租貸款資格比較</h3>
           <div class="overflow-x-auto my-4">
@@ -5321,12 +5321,12 @@ const articlesData = [
                 <tr>
                   <td class="p-2.5 font-semibold">F-5（永住）／F-6（結婚移民）</td>
                   <td class="p-2.5 font-semibold text-emerald-700">普遍可申請</td>
-                  <td class="p-2.5">最接近韓國公民標準；F-6 家庭符合條件時可評估政策性貸款。</td>
+                  <td class="p-2.5">最接近韓國公民標準；與韓國籍配偶結婚之 F-6 及與韓國籍直系親屬（父母／子女）合戶之 F-5、F-2 符合戶長與家庭要件時可評估政策性貸款。</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">F-2（居住）／F-4（在外同胞）</td>
                   <td class="p-2.5 font-semibold text-emerald-700">可申請（重視所得與信用）</td>
-                  <td class="p-2.5">須具備韓國 1 年以上報稅所得紀錄、外國人登錄證（ARC）與良好信用分數。</td>
+                  <td class="p-2.5">須具備韓國 1 年以上報稅所得紀錄、外國人登錄證（或 F-4 國內居所申報證）與良好信用分數。</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">E-7（特定活動）等工作簽</td>
@@ -5351,7 +5351,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 必備文件與申請時程</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>身分文件：</strong>護照、外國人登錄證（ARC）、Gov24 申請之<strong>外國人登錄事實證明書</strong>。</li>
+            <li><strong>身分文件：</strong>護照、外國人登錄證（ARC）或國內居所申報證（F-4）、Gov24 申請之<strong>外國人登錄事實證明書</strong>（或國內居所申報事實證明書）。</li>
             <li><strong>所得文件：</strong>在職證明書、Hometax（hometax.go.kr）核發之<strong>所得金額證明</strong>或扣繳憑單。</li>
             <li><strong>房屋與合約：</strong>已蓋<strong>確定日期（확정일자）</strong>之租賃合約正本、至少 5% 訂金匯款證明、最新<strong>不動產登記簿</strong>。</li>
             <li><strong>建議時程：</strong>簽約前先向銀行預審，簽約後務必於交屋付尾款前至少 <strong>3～4 週</strong>正式送件。</li>
@@ -5365,7 +5365,7 @@ const articlesData = [
       `,
       ja: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">外国籍の居住者でも、韓国の主要商業銀行（KB国民・新韓・ハナ・ウリ・NH農協など）で<strong>チョンセ資金ローン（전세자금대출）</strong>を利用できます。ただし、審査は韓国人より厳格で、<strong>在留資格（ビザ）、韓国内の納税・所得証明、信用スコア、保証機関（HF・HUG・SGI）の承認</strong>が鍵となります。政府の低金利政策ローンは原則韓国人向け（F-6結婚移民等の一部例外あり）です。</p>
+          <p class="lead text-lg font-medium text-slate-700">外国籍の居住者でも、韓国の主要商業銀行（KB国民・新韓・ハナ・ウリ・NH農協など）で<strong>チョンセ資金ローン（전세자금대출）</strong>を利用できます。ただし、審査は韓国人より厳格で、<strong>在留資格（ビザ）、韓国内の納税・所得証明、信用スコア、保証機関（HF・HUG・SGI）の承認</strong>が鍵となります。住宅都市基金の低金利政策ローンは外国人本人が世帯主の場合は原則制限されますが、韓国籍配偶者と婚姻したF-6や韓国籍の直系尊卑属（父母・子）と同一世帯のF-5・F-2等は世帯要件により対象となる場合があります。</p>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. ビザ別の利用可否一覧</h3>
           <div class="overflow-x-auto my-4">
@@ -5381,12 +5381,12 @@ const articlesData = [
                 <tr>
                   <td class="p-2.5 font-semibold">F-5（永住）・F-6（結婚移民）</td>
                   <td class="p-2.5 font-semibold text-emerald-700">広く利用可能</td>
-                  <td class="p-2.5">韓国人に最も近い条件。F-6世帯は要件を満たせば政策ローンの検討も可能。</td>
+                  <td class="p-2.5">韓国人に最も近い条件。F-6世帯や韓国籍の直系尊卑属（父母・子）と同一世帯のF-5・F-2は世帯主・世帯員要件を満たせば政策ローンの検討も可能。</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">F-2（居住）・F-4（在外同胞）</td>
                   <td class="p-2.5 font-semibold text-emerald-700">利用可能（所得・信用重視）</td>
-                  <td class="p-2.5">韓国内での1年以上の所得申告実績、外国人登録証（ARC）、安定した信用スコアが必要。</td>
+                  <td class="p-2.5">韓国内での1年以上の所得申告実績、外国人登録証（F-2）または国内居所申告証（F-4）、安定した信用スコアが必要。</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">E-7（特定活動）など就労ビザ</td>
@@ -5411,7 +5411,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 必要書類と申請スケジュール</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>本人確認：</strong>パスポート、外国人登録証（ARC）、Gov24発行の<strong>外国人登録事実証明書</strong>。</li>
+            <li><strong>本人確認：</strong>パスポート、外国人登録証（ARC）または国内居所申告証（F-4）、Gov24発行の<strong>外国人登録事実証明書</strong>（または国内居所申告事実証明書）。</li>
             <li><strong>所得・在職：</strong>在職証明書、Hometax発行の<strong>所得金額証明書</strong>または源泉徴収領収書。</li>
             <li><strong>物件・契約：</strong><strong>確定日付</strong>入りの賃貸契約書原本、契約金5%以上の振込控え、最新の<strong>登記簿謄本</strong>。</li>
             <li><strong>時期：</strong>契約前に銀行で事前相談し、残金日の少なくとも<strong>3〜4週間前</strong>に本申請してください。</li>
@@ -5425,7 +5425,7 @@ const articlesData = [
       `,
       vi: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">Có, người nước ngoài tại Hàn Quốc có thể vay <strong>tiền đặt cọc Jeonse (전세자금대출)</strong> tại các ngân hàng thương mại lớn (KB, Shinhan, Hana, Woori, NH), nhưng điều kiện xét duyệt phụ thuộc chặt chẽ vào <strong>loại visa, hồ sơ khai thuế thu nhập tại Hàn Quốc, điểm tín dụng và bảo lãnh từ HF, HUG hoặc SGI</strong>. Các gói vay ưu đãi chính phủ thường chỉ dành cho công dân Hàn Quốc (trừ một số trường hợp như visa F-6).</p>
+          <p class="lead text-lg font-medium text-slate-700">Có, người nước ngoài tại Hàn Quốc có thể vay <strong>tiền đặt cọc Jeonse (전세자금대출)</strong> tại các ngân hàng thương mại lớn (KB, Shinhan, Hana, Woori, NH), nhưng điều kiện xét duyệt phụ thuộc chặt chẽ vào <strong>loại visa, hồ sơ khai thuế thu nhập tại Hàn Quốc, điểm tín dụng và bảo lãnh từ HF, HUG hoặc SGI</strong>. Các gói vay chính sách của Quỹ Nhà ở &amp; Đô thị (như Beotimmok) thường hạn chế khi người nước ngoài đứng tên chủ hộ, trừ trường hợp hộ gia đình như visa F-6 kết hôn với công dân Hàn hoặc F-5/F-2 sống chung hộ với cha mẹ/con cái mang quốc tịch Hàn.</p>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. Điều kiện vay theo từng loại visa</h3>
           <div class="overflow-x-auto my-4">
@@ -5441,12 +5441,12 @@ const articlesData = [
                 <tr>
                   <td class="p-2.5 font-semibold">F-5 (Vĩnh trú) / F-6 (Kết hôn)</td>
                   <td class="p-2.5 font-semibold text-emerald-700">Phổ biến</td>
-                  <td class="p-2.5">Gần giống công dân Hàn; hộ gia đình F-6 có thể đủ điều kiện vay gói chính sách nếu đạt chuẩn.</td>
+                  <td class="p-2.5">Gần giống công dân Hàn; F-6 và người giữ visa F-5/F-2 chung hộ gia đình với cha mẹ/con cái người Hàn có thể đủ điều kiện vay gói chính sách nếu đạt chuẩn chủ hộ/thành viên hộ.</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">F-2 (Cư trú) / F-4 (Kiều bào)</td>
                   <td class="p-2.5 font-semibold text-emerald-700">Có thể vay</td>
-                  <td class="p-2.5">Cần hồ sơ thu nhập đóng thuế tại Hàn tối thiểu 1 năm, thẻ ARC và điểm tín dụng ổn định.</td>
+                  <td class="p-2.5">Cần hồ sơ thu nhập đóng thuế tại Hàn tối thiểu 1 năm, thẻ ARC (F-2) hoặc Thẻ cư trú kiều bào (국내거소신고증, F-4) và điểm tín dụng ổn định.</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">E-7 (Chuyên môn) / Lao động</td>
@@ -5471,7 +5471,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Hồ sơ cần chuẩn bị &amp; thời điểm nộp</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>Giấy tờ tùy thân:</strong> Hộ chiếu, thẻ ARC và <strong>Giấy xác nhận đăng ký người nước ngoài</strong> từ Gov24.</li>
+            <li><strong>Giấy tờ tùy thân:</strong> Hộ chiếu, thẻ ARC hoặc Thẻ cư trú kiều bào (국내거소신고증, F-4), và <strong>Giấy xác nhận đăng ký người nước ngoài</strong> hoặc <strong>Giấy xác nhận cư trú trong nước (국내거소신고사실증명서)</strong> từ Gov24.</li>
             <li><strong>Thu nhập &amp; việc làm:</strong> Giấy xác nhận công tác và <strong>Giấy chứng nhận thu nhập (소득금액증명원)</strong> từ Hometax.</li>
             <li><strong>Hợp đồng &amp; nhà ở:</strong> Hợp đồng đã đóng dấu <strong>Ngày cố định (확정일자)</strong>, biên lai cọc tối thiểu 5% và <strong>Sổ đăng ký nhà đất</strong> mới nhất.</li>
             <li><strong>Thời gian:</strong> Kiểm tra hạn mức sơ bộ trước khi ký và nộp hồ sơ chính thức ít nhất <strong>3–4 tuần</strong> trước ngày nhận nhà.</li>
@@ -5485,7 +5485,7 @@ const articlesData = [
       `,
       th: `
         <div class="prose max-w-none">
-          <p class="lead text-lg font-medium text-slate-700">ชาวต่างชาติในเกาหลีใต้สามารถขอ<strong>สินเชื่อเงินมัดจำ Jeonse (전세자금대출)</strong> จากธนาคารพาณิชย์หลัก (KB, Shinhan, Hana, Woori, NH) ได้ แต่เกณฑ์อนุมัติขึ้นอยู่กับ<strong>ประเภทวีซ่า หลักฐานรายได้และภาษีในเกาหลี คะแนนเครดิต และการค้ำประกันจาก HF, HUG หรือ SGI</strong> โดยสินเชื่อดอกเบี้ยต่ำของรัฐส่วนใหญ่มักจำกัดเฉพาะพลเมืองเกาหลี (ยกเว้นบางกรณี เช่น วีซ่า F-6)</p>
+          <p class="lead text-lg font-medium text-slate-700">ชาวต่างชาติในเกาหลีใต้สามารถขอ<strong>สินเชื่อเงินมัดจำ Jeonse (전세자금대출)</strong> จากธนาคารพาณิชย์หลัก (KB, Shinhan, Hana, Woori, NH) ได้ แต่เกณฑ์อนุมัติขึ้นอยู่กับ<strong>ประเภทวีซ่า หลักฐานรายได้และภาษีในเกาหลี คะแนนเครดิต และการค้ำประกันจาก HF, HUG หรือ SGI</strong> ส่วนสินเชื่อนโยบายรัฐ (เช่น Beotimmok) โดยทั่วไปจะจำกัดหากชาวต่างชาติเป็นเจ้าบ้าน เว้นแต่กรณีครอบครัว เช่น วีซ่า F-6 ที่สมรสกับคนเกาหลี หรือผู้ถือวีซ่า F-5/F-2 ที่รวมทะเบียนบ้านกับบิดามารดาหรือบุตรสัญชาติเกาหลี</p>
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. เกณฑ์การขอสินเชื่อแยกตามประเภทวีซ่า</h3>
           <div class="overflow-x-auto my-4">
@@ -5501,12 +5501,12 @@ const articlesData = [
                 <tr>
                   <td class="p-2.5 font-semibold">F-5 (ถาวร) / F-6 (สมรส)</td>
                   <td class="p-2.5 font-semibold text-emerald-700">ขอได้กว้างขวาง</td>
-                  <td class="p-2.5">ใกล้เคียงเกณฑ์คนเกาหลี วีซ่า F-6 อาจเข้าเกณฑ์สินเชื่อนโยบายรัฐได้หากครบเงื่อนไข</td>
+                  <td class="p-2.5">ใกล้เคียงเกณฑ์คนเกาหลี วีซ่า F-6 และผู้ถือ F-5/F-2 ที่อยู่ร่วมครัวเรือนกับบิดามารดาหรือบุตรชาวเกาหลีอาจเข้าเกณฑ์สินเชื่อนโยบายรัฐได้หากครบเงื่อนไขเจ้าบ้านและสมาชิกครัวเรือน</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">F-2 (พำนัก) / F-4 (เชื้อสายเกาหลี)</td>
                   <td class="p-2.5 font-semibold text-emerald-700">ขอได้ (เน้นรายได้และเครดิต)</td>
-                  <td class="p-2.5">ต้องมีประวัติยื่นภาษีรายได้ในเกาหลีอย่างน้อย 1 ปี บัตร ARC และเครดิตที่ดี</td>
+                  <td class="p-2.5">ต้องมีประวัติยื่นภาษีรายได้ในเกาหลีอย่างน้อย 1 ปี บัตร ARC (F-2) หรือบัตรแจ้งถิ่นที่อยู่คนเชื้อสายเกาหลี (국내거소신고증, F-4) และเครดิตที่ดี</td>
                 </tr>
                 <tr>
                   <td class="p-2.5 font-semibold">E-7 (ผู้เชี่ยวชาญ) / วีซ่าทำงาน</td>
@@ -5531,7 +5531,7 @@ const articlesData = [
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. เอกสารสำคัญและกำหนดเวลายื่นกู้</h3>
           <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
-            <li><strong>เอกสารตัวตน:</strong> พาสปอร์ต บัตร ARC และ<strong>หนังสือรับรองการลงทะเบียนคนต่างด้าว</strong>จาก Gov24</li>
+            <li><strong>เอกสารตัวตน:</strong> พาสปอร์ต บัตร ARC หรือบัตรแจ้งถิ่นที่อยู่ (국내거소신고증 สำหรับ F-4) และ<strong>หนังสือรับรองการลงทะเบียนคนต่างด้าว</strong>หรือ<strong>หนังสือรับรองถิ่นที่อยู่ในประเทศ (국내거소신고사실증명서)</strong> จาก Gov24</li>
             <li><strong>เอกสารรายได้:</strong> หนังสือรับรองการทำงาน และ<strong>ใบรับรองรายได้ (소득금액증명원)</strong> จาก Hometax</li>
             <li><strong>เอกสารสัญญาและบ้าน:</strong> สัญญาเช่าที่ประทับตรา<strong>วันที่แน่นอน (확정일자)</strong> สลิปมัดจำ 5% ขึ้นไป และ<strong>โฉนดที่ดิน</strong>ล่าสุด</li>
             <li><strong>เวลา:</strong> ปรึกษาธนาคารก่อนเซ็นสัญญา และยื่นกู้จริงล่วงหน้าอย่างน้อย <strong>3–4 สัปดาห์</strong>ก่อนวันเข้าอยู่</li>
