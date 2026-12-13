@@ -1106,5 +1106,39 @@ window.GLOSSARY_TERMS = [
       vi: "Đừng mặc định Full-Option có sẵn lò vi sóng hay bộ phát Wi-Fi; hãy kiểm tra từng thiết bị khi xem nhà và ghi rõ trách nhiệm sửa chữa vào hợp đồng.",
       th: "อย่าเหมารวมว่า Full-Option จะมีไมโครเวฟหรือเราเตอร์ Wi-Fi ให้เสมอไป ควรเช็กเครื่องใช้ไฟฟ้าทุกชิ้นตอนดูห้องและระบุเงื่อนไขซ่อมบำรุงในสัญญา"
     }
+  },
+  {
+    id: "officetel",
+    koTerm: "오피스텔",
+    romanization: "Officetel",
+    category: "housing",
+    keywords: ["Officetel", "오피스텔", "商住两用", "商辦宅", "オフィステル", "ออฟฟิศเทล"],
+    title: {
+      en: "Officetel (오피스텔 / Mixed-Use Studio & Residence)",
+      ko: "오피스텔 (주거·업무 겸용 준주택)",
+      zh: "Officetel (오피스텔 / 商住两用公寓)",
+      "zh-tw": "Officetel (오피스텔 / 商住兩用商辦宅)",
+      ja: "オフィステル (오피스텔 / 住居・オフィス兼用物件)",
+      vi: "Officetel (오피스텔 / Căn hộ văn phòng đa năng)",
+      th: "ออฟฟิศเทล (오피스텔 / ห้องพักกึ่งสำนักงาน)"
+    },
+    short: {
+      en: "A Korean high-rise mixed-use building ('Office + Hotel') legally classified as a commercial/quasi-housing facility. Popular with expats for security, elevators, and built-in appliances, though exclusive floor ratio (45%–55%) is lower and management fees are higher than apartments.",
+      ko: "사무실(Office)과 주거(Hotel) 기능을 겸한 준주택 형태의 건물입니다. 엘리베이터·보안·풀옵션·주차 등 편의성이 뛰어나 외국인과 직장인 선호도가 높지만, 전용률(45~55%)이 낮아 관리비가 일반 원룸·아파트보다 높은 편입니다.",
+      zh: "集办公（Office）与居住（Hotel）于一体的韩国商住两用高层建筑，在法律上属“准住宅/业务设施”。因带电梯、门禁安保及精装家电而深受在韩外国人欢迎，但得房率较低（约 45%–55%）且管理费偏高。",
+      "zh-tw": "結合辦公（Office）與居住（Hotel）機能的韓國高樓層商辦宅，在法律上屬「準住宅／業務設施」。因具備電梯、門禁保全與全配家電而廣受外國人青睞，但公設比較高（專有率約 45%～55%）且管理費偏高。",
+      ja: "オフィス（Office）と住居（Hotel）を兼ねた韓国の準住宅型高層物件です。オートロック・エレベーター・家電付きで外国人にも人気ですが、専用面積率（45〜55%）が低く管理費が高めな点が特徴です。",
+      vi: "Loại hình tòa nhà kết hợp văn phòng và nhà ở ('Office + Hotel'), phổ biến với người nước ngoài nhờ có thang máy, bảo vệ và nội thất sẵn có, nhưng tỷ lệ diện tích sử dụng thực (45%–55%) thấp hơn và phí quản lý cao hơn chung cư.",
+      th: "อาคารสูงแบบผสมผสานสำนักงานและที่พักอาศัย (Office + Hotel) ที่ได้รับความนิยมในหมู่ชาวต่างชาติเพราะมีระบบรักษาความปลอดภัย ลิฟต์ และเครื่องใช้ไฟฟ้าครบ แต่อัตราพื้นที่ใช้สอยจริง (45%–55%) ต่ำกว่าและค่าส่วนกลางสูงกว่า"
+    },
+    tip: {
+      en: "Confirm that address registration (전입신고) is allowed! If the landlord registered the Officetel as 'business-use only' and bans 전입신고, you lose Opposing Power (deposit protection) and Wolse tax credits.",
+      ko: "계약 전 반드시 '전입신고 가능 여부'를 확인하세요! 임대인이 업무용 사업자 세금 혜택 때문에 전입신고 불가를 요구하는 경우, 보증금 대항력과 월세 세액공제를 모두 받을 수 없게 됩니다.",
+      zh: "签约前务必确认“是否允许住址申报（전입신고）”！若房东因商用税务优惠禁止租客登记住址，您将失去押金法律对抗力与年末月租税额抵扣资格。",
+      "zh-tw": "簽約前務必確認「是否可辦理地址申報（전입신고）」！若屋主因營業稅務優惠禁止房客登記地址，您將喪失押金對抗力與年底月租稅額抵扣資格。",
+      ja: "契約前に必ず「転入届（전입신고）の可否」を確認してください！大家が事業用節税のため転入届不可としている物件では、保証金の対抗力と家賃税額控除を受けられません。",
+      vi: "Luôn kiểm tra xem có được đăng ký địa chỉ (전입신고) hay không! Nếu chủ nhà đăng ký mục đích kinh doanh và cấm 전입신고, bạn sẽ mất quyền bảo vệ tiền cọc và hoàn thuế cuối năm.",
+      th: "ต้องตรวจสอบก่อนเซ็นสัญญาเสมอว่าแจ้งย้ายที่อยู่ (전입신고) ได้หรือไม่ หากเจ้าของห้องจดทะเบียนเป็นเชิงพาณิชย์และห้ามแจ้งย้ายเข้า คุณจะเสียสิทธิคุ้มครองเงินมัดจำและสิทธิลดหย่อนภาษีค่าเช่า"
+    }
   }
 ];
