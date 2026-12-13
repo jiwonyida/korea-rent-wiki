@@ -6038,6 +6038,444 @@ const articlesData = [
         </div>
       `
     }
+  },
+  {
+    id: "korean-rental-apps-and-fake-listing-guide",
+    category: "finding",
+    tags: ["Property Search", "Fake Listings", "Zigbang", "Dabang", "Naver Real Estate", "허위매물"],
+    readTime: 6,
+    publishDate: "2026-12-13",
+    author: {
+      name: "Korea Rent Wiki Editorial Team",
+      role: "Non-Profit Korean Housing & Lease Information Archive"
+    },
+    accentColor: "from-sky-600 to-indigo-800",
+    title: {
+      en: "How to Search Korean Rental Listings & Spot Fake Ads (허위매물) Before Visiting",
+      zh: "韩国租房看房渠道对比与防“虚假房源（허위매물）”实战指南",
+      ko: "한국 부동산 매물 탐색 & 허위매물 구별 실전 가이드 (직방·다방·네이버 부동산 구조 이해)",
+      ja: "韓国の賃貸物件検索サイト比較＆おとり物件（허위매물）の見分け方ガイド",
+      "zh-tw": "韓國租屋找房管道比較與識破「假房源（허위매물）」實戰指南",
+      vi: "Cách tìm nhà thuê tại Hàn Quốc & Nhận biết tin đăng ảo (허위매물) trước khi đi xem",
+      th: "วิธีค้นหาบ้านเช่าในเกาหลีใต้ & วิธีสังเกตประกาศปลอม (허위매물) ก่อนไปดูห้องจริง"
+    },
+    excerpt: {
+      en: "Before visiting a Korean realtor, learn how major listing channels work, why misleading bait prices appear, and 5 practical checks to filter out fake listings (허위매물).",
+      zh: "去韩国中介门店看房前，先了解主流找房渠道的运作逻辑、低价引流房源的套路，以及用官方数据核验真假房源的 5 个关键步骤。",
+      ko: "부동산 방문 전 꼭 알아야 할 한국 매물 탐색 채널별 특징과, 시세보다 싼 미끼·허위매물(허위매물)을 거르는 5가지 실전 검증 체크리스트를 정리했습니다.",
+      ja: "韓国の不動産屋へ行く前に知っておくべき物件検索サイトの仕組みと、相場より安いおとり物件（허위매물）を見抜く5つの実践チェックリストを解説します。",
+      "zh-tw": "去韓國房仲門市看房前，先掌握主流找房管道的運作邏輯、低價誘客房源套路，以及用官方資料核對真假房源的 5 個關鍵步驟。",
+      vi: "Trước khi đến văn phòng môi giới ở Hàn Quốc, hãy nắm rõ cách hoạt động của các kênh tìm phòng và 5 bước kiểm tra để lọc bỏ tin đăng ảo (허위매물).",
+      th: "ก่อนไปดูห้องกับนายหน้าเกาหลี มาทำความเข้าใจโครงสร้างเว็บหาบ้านหลักๆ พร้อม 5 วิธีตรวจสอบเพื่อคัดกรองประกาศหลอกลวง (허위매물)"
+    },
+    content: {
+      en: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>Summary:</strong> In South Korea, most rental listings are uploaded by local licensed realtors across multiple platforms at once, meaning the same room often appears on several apps—and outdated or bait ads (<strong>허위매물</strong>) remain common. Cross-checking official transaction prices on <strong>rt.molit.go.kr</strong> and verifying <strong>Exclusive Area (전용면적)</strong> before visiting saves hours of wasted trips.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. How Korean Rental Search Channels Differ</h3>
+          <p>Each platform serves a slightly different segment of the market. Using them as market-price benchmarks—rather than assuming every photo is still available—prevents disappointment on site.</p>
+          <div class="overflow-x-auto my-4">
+            <table class="w-full text-sm border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800">
+                <tr>
+                  <th class="p-2.5 text-left">Channel Type</th>
+                  <th class="p-2.5 text-left">Strongest Property Types</th>
+                  <th class="p-2.5 text-left">Key Strengths &amp; Watchouts for Foreigners</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-2.5 font-semibold">Naver Real Estate (네이버 부동산)</td>
+                  <td class="p-2.5">Apartments, Officetels, Villas</td>
+                  <td class="p-2.5">Shows realtor-verified listings, building floor plans, and links to official transaction history; Korean-only interface (use browser translation).</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Zigbang / Dabang (직방·다방)</td>
+                  <td class="p-2.5">One-Rooms, Two-Rooms, Officetels</td>
+                  <td class="p-2.5">Easy map-based filtering for studios and "Full-Option" units; always double-check whether listed prices reflect actual move-in terms or short-term promos.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">PeterPan (피터팬의 좋은방 구하기)</td>
+                  <td class="p-2.5">Direct landlord deals, lease transfers</td>
+                  <td class="p-2.5">Includes direct-from-tenant or landlord posts with lower fees, but requires extra caution: always verify ownership via <strong>iros.go.kr</strong> before paying any deposit.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Neighborhood Realtors (동네 부동산)</td>
+                  <td class="p-2.5">Live local inventory</td>
+                  <td class="p-2.5">Many newly vacated or landlord-exclusive rooms appear in local office windows before apps; visiting 2–3 offices near your target subway exit gives the truest availability.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 5 Warning Signs of a Fake or Bait Listing (허위매물)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Price 20%+ Below Nearby Listings:</strong> Under Korea's Licensed Real Estate Agents Act (공인중개사법), misleading or non-existent ads are illegal. If a renovated studio is listed far below the neighborhood average, check recent <strong>Silgeoraega (실거래가)</strong> on <strong>rt.molit.go.kr</strong>.</li>
+            <li><strong>"That Room Just Leased, Let Me Show Another":</strong> A classic bait-and-switch tactic where the agent claims the advertised room was taken minutes ago and steers you toward pricier or darker units.</li>
+            <li><strong>Studio-Style Wide-Angle Photos with No Window View:</strong> Over-bright, heavily cropped photos that hide exterior views, ceiling height, or mold-prone corners often indicate stock images or a different unit.</li>
+            <li><strong>Vague Building Address or Missing Floor/Area Specs:</strong> Legitimate ads state the legal neighborhood (동), floor level (avoiding unmentioned semi-basement 반지하 or rooftop 옥탑), and <strong>Exclusive Area (전용면적)</strong> in ㎡.</li>
+            <li><strong>Hidden Management Fee (관리비) Distortion:</strong> Some listings advertise ultra-low monthly rent (e.g., 350,000 KRW) while burying 200,000+ KRW in fixed management fees. Always add Rent + Management Fee together.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Pre-Visit Verification Checklist</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Confirm Exact Unit Availability by Message:</strong> Before traveling, message the realtor asking if the exact room in the listing is currently vacant and whether the advertised deposit, rent, and <strong>관리비</strong> apply to your move-in date.</li>
+            <li><strong>Check Realtor Registration:</strong> Every licensed agency must display its registration number (개설등록번호). You can verify active brokerage status and report false ads via the Ministry of Land, Infrastructure and Transport (<strong>molit.go.kr</strong>) and the Real Estate Advertisement Monitoring Center (<strong>budongsanwatch.kr</strong>).</li>
+            <li><strong>Verify Property &amp; Ownership Before Deposit:</strong> Never transfer holding money (가계약금) without checking the Property Registry on <strong>iros.go.kr</strong> and confirming the recipient's bank account matches the registered owner.</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-4"><em>Disclaimer: This guide provides general informational standards for navigating Korean rental listings and does not constitute legal or brokerage advice.</em></p>
+        </div>
+      `,
+      zh: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>核心摘要：</strong> 在韩国，同一套出租房源往往由多位持证中介同时上传到不同平台，因此跨平台重复房源以及过期或低价引流的<strong>“虚假房源（허위매물）”</strong>并不少见。看房前先在韩国国土交通部实交易价系统（<strong>rt.molit.go.kr</strong>）核对真实成交行情，并确认<strong>专用面积（전용면적）</strong>与管理费明细，能大幅减少白跑一趟的风险。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 韩国主流租房渠道特点对比</h3>
+          <p>不同平台覆盖的房源类型有所侧重，建议将其作为了解周边行情的参考工具，而非默认所有展示房源都一定可租。</p>
+          <div class="overflow-x-auto my-4">
+            <table class="w-full text-sm border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800">
+                <tr>
+                  <th class="p-2.5 text-left">渠道类型</th>
+                  <th class="p-2.5 text-left">主力房型</th>
+                  <th class="p-2.5 text-left">外国人使用要点与注意事项</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-2.5 font-semibold">Naver 房产 (네이버 부동산)</td>
+                  <td class="p-2.5">公寓、写字楼公寓(Officetel)、多户住宅</td>
+                  <td class="p-2.5">核验标识较严格，附带户型图与历史成交记录；界面仅支持韩文，建议配合浏览器翻译使用。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Zigbang / Dabang (직방·다방)</td>
+                  <td class="p-2.5">单间(One-Room)、两居室、Officetel</td>
+                  <td class="p-2.5">地图找房和精装筛选直观，但需确认标价是否为长期正常租约价，避免短租促销价误导。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">PeterPan (피터팬의 좋은방 구하기)</td>
+                  <td class="p-2.5">房东直租、租客转租</td>
+                  <td class="p-2.5">部分直租可省中介费，但缺乏第三方把关，汇款前务必自行在 <strong>iros.go.kr</strong> 核查登记簿权属。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">社区线下中介 (동네 부동산)</td>
+                  <td class="p-2.5">本地即时空房</td>
+                  <td class="p-2.5">许多刚退租或房东只委托本地中介的房源尚未上架 App，实地走访目标地铁站旁 2~3 家门店最准确。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 识破虚假/诱饵房源（허위매물）的 5 个信号</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>价格明显低于同区行情 20% 以上：</strong> 根据韩国《公认中介士法》，发布不存在或条件不实的广告属于违法行为。若精装单间报价异常低，请先对照 <strong>rt.molit.go.kr</strong> 的近期<strong>实际成交价（실거래가）</strong>。</li>
+            <li><strong>“那套刚租出去，先看别的吧”：</strong> 典型的引流话术，用不存在的低价好房把人约到门店，再推销高价或采光较差的房间。</li>
+            <li><strong>过度广角修图且看不到窗外实景：</strong> 灯光过亮、裁切严重且刻意避开窗景与墙角细节的照片，往往来自样板间或其它房源。</li>
+            <li><strong>楼层与实际面积标注含糊：</strong> 正规房源应明确标注行政洞（동）、具体楼层（警惕未写明的半地下 반지하 或屋塔房 옥탑）及平方米<strong>专用面积（전용면적）</strong>。</li>
+            <li><strong>刻意压低月租、抬高管理费（관리비）：</strong> 部分广告标示月租 35 万韩元，却将 20 万以上固定管理费隐藏在备注里。务必按“月租 + 管理费”合计比较。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 实地看房前核验清单</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>出发前用文字二次确认：</strong> 发消息向中介确认“该广告房源当前是否仍可看房”，以及所标押金、月租、<strong>관리비</strong>是否适用于您的入住日期。</li>
+            <li><strong>核查中介执业资质：</strong> 合法中介需公示开设登记号（개설등록번호）。相关虚假广告举报与制度规范可参考韩国国土交通部（<strong>molit.go.kr</strong>）及房地产广告市场监测中心（<strong>budongsanwatch.kr</strong>）。</li>
+            <li><strong>未核实登记簿前不汇定金：</strong> 支付任何意向金（가계약금）前，务必在 <strong>iros.go.kr</strong> 查询不动产登记簿，确认收款账户与产权人一致。</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-4"><em>免责声明：本文仅供在韩租房信息参考，不构成法律或专业不动产经纪建议。</em></p>
+        </div>
+      `,
+      ko: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>핵심 요약:</strong> 한국에서는 여러 공인중개사가 같은 매물을 동시에 플랫폼에 올리는 경우가 많아, 이미 계약된 매물이나 시세보다 싸게 올린 <strong>허위매물(미끼매물)</strong>을 구별하는 눈이 필수입니다. 방문 전 <strong>국토교통부 실거래가 공개시스템(rt.molit.go.kr)</strong>으로 시세를 대조하고 <strong>전용면적</strong>과 <strong>관리비</strong> 총액을 먼저 확인하세요.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 한국 주요 매물 탐색 채널별 특징</h3>
+          <p>각 플랫폼마다 주력 매물과 정보 구조가 다릅니다. 특정 앱을 맹신하기보다 시세 파악과 매물 비교의 기준으로 활용하는 것이 안전합니다.</p>
+          <div class="overflow-x-auto my-4">
+            <table class="w-full text-sm border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800">
+                <tr>
+                  <th class="p-2.5 text-left">채널 유형</th>
+                  <th class="p-2.5 text-left">강점 매물</th>
+                  <th class="p-2.5 text-left">장점 및 외국인 이용 시 주의점</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-2.5 font-semibold">네이버 부동산</td>
+                  <td class="p-2.5">아파트, 오피스텔, 빌라</td>
+                  <td class="p-2.5">집주인 확인 매물 표기와 실거래가·평면도 연동이 강점. 한국어 전용 UI라 브라우저 번역 활용 권장.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">직방 · 다방</td>
+                  <td class="p-2.5">원룸, 투룸, 오피스텔</td>
+                  <td class="p-2.5">지도 기반 필터와 풀옵션 검색이 편리. 단기임대 프로모션 가격이나 관리비 별도 표기 여부 확인 필수.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">피터팬의 좋은방 구하기</td>
+                  <td class="p-2.5">직거래, 단기 승계 매물</td>
+                  <td class="p-2.5">중개보수 절감 여지가 있으나 권리관계 검증을 본인이 직접 해야 하므로 등기부등본(<strong>iros.go.kr</strong>) 확인 필수.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">동네 공인중개사 직접 방문</td>
+                  <td class="p-2.5">실시간 공실, 전속 매물</td>
+                  <td class="p-2.5">앱에 올라오기 전의 급매물·신규 공실을 가장 정확히 확인할 수 있어, 희망 역 출구 인근 2~3곳 방문 추천.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 허위매물(미끼매물) 구별하는 5가지 신호</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>주변 시세보다 20% 이상 유독 저렴한 가격:</strong> 「공인중개사법」상 존재하지 않거나 실제와 다른 부당한 표시·광고는 금지되어 있습니다. 신축·풀옵션이 시세보다 지나치게 싸다면 <strong>국토교통부 실거래가 공개시스템(rt.molit.go.kr)</strong>에서 같은 동네 최근 <strong>실거래가</strong>를 먼저 확인하세요.</li>
+            <li><strong>"방금 계약됐는데 비슷한 다른 방 보여드릴게요":</strong> 전형적인 미끼매물 수법입니다. 광고한 방이 없다고 하며 더 비싸거나 조건이 나쁜 방으로 유도한다면 즉시 다른 중개사무소를 찾는 편이 안전합니다.</li>
+            <li><strong>과도한 광각·보정 사진 및 창밖 풍경 누락:</strong> 지나치게 밝거나 벽 모서리·창밖 뷰가 잘린 사진은 다른 호실 사진이거나 실제 채광·곰팡이를 가리는 경우가 많습니다.</li>
+            <li><strong>층수·전용면적(㎡) 표기 모호:</strong> 정상 매물은 법정동, 정확한 층수(반지하·옥탑 여부 포함), <strong>전용면적</strong>을 명확히 표시합니다. 공급면적만 크게 적어 방이 넓어 보이게 하는 경우도 주의하세요.</li>
+            <li><strong>월세를 낮추고 관리비(관리비)로 돌린 꼼수:</strong> 월세 35만 원으로 올려놓고 고정 관리비 20만 원 이상을 별도 부과하는 방식입니다. 반드시 <strong>월세 + 고정 관리비</strong> 합산액으로 비교하세요.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 중개사무소 방문 전 필수 확인 체크리스트</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>방문 전 문자로 호실·조건 재확인:</strong> 출발 전 "해당 광고 매물이 현재 공실인지, 기재된 보증금·월세·관리비 조건 그대로 입주 가능한지" 문자나 메신저로 기록을 남기세요.</li>
+            <li><strong>개설등록번호 및 신고 창구 확인:</strong> 정상 중개사무소는 개설등록번호를 공개해야 합니다. 허위·과장 광고 의심 사례는 <strong>국토교통부(molit.go.kr)</strong> 또는 <strong>부동산 광고시장감시센터(budongsanwatch.kr)</strong>에서 기준 확인 및 신고가 가능합니다.</li>
+            <li><strong>가계약금 입금 전 등기부등본 열람:</strong> 방을 잡기 위해 소액(가계약금)을 보내기 전에도 반드시 <strong>인터넷등기소(iros.go.kr)</strong>에서 소유주와 근저당 여부를 먼저 확인하세요.</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-4"><em>안내: 본 가이드는 한국 부동산 매물 탐색 시 참고용 일반 정보를 제공하며, 개별 거래에 대한 법률·중개 자문을 대신하지 않습니다.</em></p>
+        </div>
+      `,
+      ja: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>要点まとめ：</strong> 韓国では複数の仲介業者が同じ物件を各サイトへ同時に掲載するため、すでに成約済みの物件や相場より安く見せる<strong>おとり物件（허위매물）</strong>が残っていることがあります。内見前に<strong>国土交通部の実取引価格システム（rt.molit.go.kr）</strong>で相場を照合し、<strong>専用面積（전용면적）</strong>と<strong>管理費（관리비）</strong>の合計を確認することが重要です。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 韓国の主な物件検索チャネルの特徴</h3>
+          <p>サイトごとに得意な物件タイプが異なります。すべての掲載物件が確実に空室と前提にせず、相場把握の基準として使い分けるのが安全です。</p>
+          <div class="overflow-x-auto my-4">
+            <table class="w-full text-sm border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800">
+                <tr>
+                  <th class="p-2.5 text-left">チャネル</th>
+                  <th class="p-2.5 text-left">強い物件タイプ</th>
+                  <th class="p-2.5 text-left">特徴と外国人の注意点</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-2.5 font-semibold">Naver 不動産 (네이버 부동산)</td>
+                  <td class="p-2.5">マンション、オフィステル、ヴィラ</td>
+                  <td class="p-2.5">大家確認済みマークや間取り図、実取引価格との連携が強み。韓国語のみのためブラウザ翻訳の併用推奨。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Zigbang / Dabang (직방・다방)</td>
+                  <td class="p-2.5">ワンルーム、ツールーム、オフィステル</td>
+                  <td class="p-2.5">地図検索やフルオプション絞り込みが便利。短期契約価格や管理費別表記の有無を必ず確認。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">PeterPan (피터팬의 좋은방 구하기)</td>
+                  <td class="p-2.5">個人間取引、契約引き継ぎ</td>
+                  <td class="p-2.5">仲介手数料を抑えられる反面、権利確認を自分で行う必要があるため <strong>iros.go.kr</strong> での登記確認が必須。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">駅周辺の地元不動産屋 (동네 부동산)</td>
+                  <td class="p-2.5">リアルタイムの空室情報</td>
+                  <td class="p-2.5">アプリ掲載前の新着空室を持っていることも多く、希望駅周辺で2〜3店舗回ると正確な空き状況がわかります。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. おとり物件（허위매물）を見抜く5つのサイン</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>周辺相場より20%以上不自然に安い：</strong> 韓国の「公認仲介士法」では虚偽・誇大広告が禁止されています。異常に安い場合は <strong>rt.molit.go.kr</strong> で同地域の直近の<strong>実取引価格（실거래가）</strong>を確認してください。</li>
+            <li><strong>「今ちょうど契約されたので別の部屋を」：</strong> 定番のおとり手口です。掲載部屋がないと言って高い部屋へ誘導されたら、別の不動産屋へ切り替えるのが無難です。</li>
+            <li><strong>広角加工された写真で窓の外が写っていない：</strong> 過度に明るい写真や壁・窓外が隠れた写真は、別室の写真やカビ・日当たり不良を隠している可能性があります。</li>
+            <li><strong>階数・専用面積（㎡）の記載が曖昧：</strong> 正規の広告は洞（동）、正確な階数（半地下・屋上部屋含む）、<strong>専用面積</strong>を明記します。</li>
+            <li><strong>家賃を低く見せかけて管理費（관리비）を高額設定：</strong> 家賃35万ウォンと表示しつつ固定管理費20万ウォン以上を別途請求するケースがあります。必ず「家賃＋管理費」の総額で比較しましょう。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 訪問前の確認チェックリスト</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>訪問前にメッセージで空室確認：</strong> 掲載物件が現在空室か、表示の保証金・家賃・管理費で入居できるかを事前に文章で確認しておきましょう。</li>
+            <li><strong>登録番号と通報窓口の確認：</strong> 正規業者は開設登録番号の掲示が義務付けられています。虚偽広告の基準や通報は韓国国土交通部（<strong>molit.go.kr</strong>）および不動産広告市場監視センター（<strong>budongsanwatch.kr</strong>）で確認できます。</li>
+            <li><strong>仮契約金の振込前に登記簿確認：</strong> 仮押さえ金（가계약금）を送る前でも、必ず <strong>iros.go.kr</strong> で所有者と抵当権を確認してください。</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-4"><em>免責事項：本ガイドは韓国での物件探しに関する一般的な情報提供を目的としており、法務・仲介の専門助言に代わるものではありません。</em></p>
+        </div>
+      `,
+      "zh-tw": `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>核心摘要：</strong> 在韓國，同一間租屋往往由多位持證房仲同時上傳至各平台，因此重複上架、已出租未下架或低價誘客的<strong>「假房源（허위매물）」</strong>相當常見。看房前先上韓國國土交通部實價登錄系統（<strong>rt.molit.go.kr</strong>）比對實際行情，並確認<strong>專用面積（전용면적）</strong>與管理費總額，能大幅減少白跑一趟的風險。</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. 韓國主流找房管道比較</h3>
+          <p>各平台側重的物件類型不同，建議將其作為掌握周邊行情的工具，而非預設所有頁面房源都一定可租。</p>
+          <div class="overflow-x-auto my-4">
+            <table class="w-full text-sm border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800">
+                <tr>
+                  <th class="p-2.5 text-left">管道類型</th>
+                  <th class="p-2.5 text-left">主力房型</th>
+                  <th class="p-2.5 text-left">外國人使用重點與注意事項</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-2.5 font-semibold">Naver 房產 (네이버 부동산)</td>
+                  <td class="p-2.5">大樓、住商混合(Officetel)、華廈</td>
+                  <td class="p-2.5">屋主確認標記較嚴謹，附平面圖與歷史成交價；介面為純韓文，建議搭配瀏覽器翻譯使用。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Zigbang / Dabang (직방·다방)</td>
+                  <td class="p-2.5">套房(One-Room)、兩房、Officetel</td>
+                  <td class="p-2.5">地圖找房與附家電篩選直覺，但需留意是否為短期促銷價或未含高額管理費。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">PeterPan (피터팬의 좋은방 구하기)</td>
+                  <td class="p-2.5">屋主自租、租客轉讓</td>
+                  <td class="p-2.5">有機會省下仲介費，但缺乏把關，匯款前務必自行至 <strong>iros.go.kr</strong> 查驗登記簿謄本產權。</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">社區實體房仲 (동네 부동산)</td>
+                  <td class="p-2.5">在地即時空房</td>
+                  <td class="p-2.5">許多剛退租或屋主僅委託在地店面的物件尚未上架 App，實地走訪目標捷運站旁 2～3 家門市最準確。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 識破假房源（허위매물）的 5 大警訊</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>價格明顯低於同區行情 20% 以上：</strong> 依韓國《公認仲介士法》，刊登不存在或不實廣告屬違法行為。若精裝套房報價異常低廉，請先對照 <strong>rt.molit.go.kr</strong> 的近期<strong>實際成交價（실거래가）</strong>。</li>
+            <li><strong>「那間剛租掉，先看別間吧」：</strong> 典型誘客話術，用不存在的低價好房把人約到門市後，再改推高價或採光較差的物件。</li>
+            <li><strong>過度廣角修圖且避開窗外實景：</strong> 過度打亮、裁切嚴重且看不到窗景與牆角的照片，常是樣品屋或挪用他間照片。</li>
+            <li><strong>樓層與實際面積標示模糊：</strong> 正常物件應明確標示行政洞（동）、確切樓層（含半地下 반지하 或頂樓加蓋 옥탑）與平方公尺<strong>專用面積（전용면적）</strong>。</li>
+            <li><strong>壓低月租、轉嫁至管理費（관리비）：</strong> 廣告寫月租 35 萬韓元，卻把 20 萬以上固定管理費藏在備註。務必以「月租 + 管理費」總額比較。</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. 預約看房前查核清單</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>出發前以文字再次確認：</strong> 傳訊向房仲確認該廣告物件目前是否確實為空房，以及所列保證金、月租、<strong>관리비</strong>是否適用於您的入住日。</li>
+            <li><strong>確認仲介執業資格：</strong> 合法房仲須公開開設登記號碼（개설등록번호）。相關規範與假廣告檢舉可參考韓國國土交通部（<strong>molit.go.kr</strong>）及不動產廣告市場監測中心（<strong>budongsanwatch.kr</strong>）。</li>
+            <li><strong>未查驗登記簿前切勿匯訂金：</strong> 支付任何保留金（가계약금）前，務必先至 <strong>iros.go.kr</strong> 查詢不動產登記簿，確認收款帳戶與屋主本人相符。</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-4"><em>免責聲明：本文僅供韓國租屋資訊參考，不構成法律或專業不動產仲介建議。</em></p>
+        </div>
+      `,
+      vi: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>Tóm tắt nhanh:</strong> Tại Hàn Quốc, nhiều văn phòng môi giới cùng đăng một căn phòng lên nhiều ứng dụng khác nhau, nên tin đã cho thuê hoặc tin mồi giá rẻ (<strong>허위매물</strong>) khá phổ biến. Trước khi đi xem nhà, hãy đối chiếu giá thực tế trên <strong>rt.molit.go.kr</strong> và kiểm tra kỹ <strong>Diện tích sử dụng riêng (전용면적)</strong> cùng tổng <strong>phí quản lý (관리비)</strong>.</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. So sánh các kênh tìm nhà phổ biến tại Hàn Quốc</h3>
+          <p>Mỗi nền tảng có thế mạnh riêng. Hãy dùng chúng để tham khảo mặt bằng giá khu vực thay vì mặc định mọi tin đăng đều còn phòng trống.</p>
+          <div class="overflow-x-auto my-4">
+            <table class="w-full text-sm border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800">
+                <tr>
+                  <th class="p-2.5 text-left">Kênh tìm kiếm</th>
+                  <th class="p-2.5 text-left">Loại nhà nổi bật</th>
+                  <th class="p-2.5 text-left">Lưu ý cho người nước ngoài</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-2.5 font-semibold">Naver Real Estate (네이버 부동산)</td>
+                  <td class="p-2.5">Chung cư, Officetel, Villa</td>
+                  <td class="p-2.5">Có nhãn xác minh chủ nhà, sơ đồ mặt bằng và lịch sử giao dịch; chỉ có tiếng Hàn (nên bật dịch trình duyệt).</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Zigbang / Dabang (직방·다방)</td>
+                  <td class="p-2.5">One-Room, Two-Room, Officetel</td>
+                  <td class="p-2.5">Lọc bản đồ và phòng Full-Option dễ dàng; cần kiểm tra kỹ giá thuê dài hạn hay giá khuyến mãi ngắn hạn.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">PeterPan (피터팬의 좋은방 구하기)</td>
+                  <td class="p-2.5">Thuê trực tiếp, sang nhượng hợp đồng</td>
+                  <td class="p-2.5">Có thể tiết kiệm phí môi giới nhưng bạn phải tự kiểm tra pháp lý sổ nhà đất trên <strong>iros.go.kr</strong> trước khi chuyển cọc.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Văn phòng môi giới địa phương (동네 부동산)</td>
+                  <td class="p-2.5">Phòng trống thực tế mới nhất</td>
+                  <td class="p-2.5">Nhiều phòng mới trả chưa kịp lên app nằm tại các văn phòng gần ga tàu điện ngầm; nên ghé trực tiếp 2–3 văn phòng quanh khu vực muốn ở.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 5 dấu hiệu nhận biết tin đăng ảo (허위매물)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Giá rẻ hơn mặt bằng chung trên 20%:</strong> Theo Luật Môi giới Bất động sản Hàn Quốc, quảng cáo sai sự thật hoặc không có thật là bất hợp pháp. Hãy kiểm tra <strong>Giá giao dịch thực tế (실거래가)</strong> trên <strong>rt.molit.go.kr</strong>.</li>
+            <li><strong>"Phòng đó vừa có người cọc rồi, xem phòng khác nhé":</strong> Chiêu bài câu khách điển hình nhằm dẫn bạn sang phòng đắt hơn hoặc tối hơn.</li>
+            <li><strong>Ảnh góc siêu rộng, chỉnh sáng quá mức và không thấy view cửa sổ:</strong> Dấu hiệu ảnh mẫu hoặc ảnh phòng khác dùng để che khuyết điểm ẩm mốc, thiếu sáng.</li>
+            <li><strong>Mập mờ số tầng và diện tích riêng (㎡):</strong> Tin uy tín luôn ghi rõ phường (동), số tầng cụ thể (tránh bán hầm 반지하 hoặc tầng áp mái 옥탑 không báo trước) và <strong>전용면적</strong>.</li>
+            <li><strong>Hạ tiền thuê nhà nhưng đẩy phí quản lý (관리비) lên cao:</strong> Ví dụ rao tiền thuê 350.000 KRW nhưng cộng thêm hơn 200.000 KRW phí quản lý cố định. Luôn tính tổng Tiền thuê + Phí quản lý.</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. Danh sách kiểm tra trước khi đi xem phòng</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>Nhắn tin xác nhận lại trước khi đi:</strong> Hỏi rõ môi giới xem đúng căn phòng trong tin đăng hiện có trống không và mức cọc/thuê/<strong>관리비</strong> đó có áp dụng cho ngày chuyển vào của bạn không.</li>
+            <li><strong>Kiểm tra mã đăng ký văn phòng môi giới:</strong> Văn phòng hợp pháp phải công khai số đăng ký hoạt động (개설등록번호). Bạn có thể tham khảo quy định và báo cáo tin giả qua Bộ Đất đai (<strong>molit.go.kr</strong>) hoặc Trung tâm Giám sát Quảng cáo Bất động sản (<strong>budongsanwatch.kr</strong>).</li>
+            <li><strong>Không chuyển cọc giữ chỗ khi chưa xem sổ nhà đất:</strong> Trước khi chuyển khoản bất kỳ khoản giữ chỗ nào (가계약금), luôn kiểm tra sổ đăng ký trên <strong>iros.go.kr</strong>.</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-4"><em>Lưu ý: Bài viết chỉ cung cấp thông tin tham khảo chung, không thay thế tư vấn pháp lý hoặc môi giới chuyên nghiệp.</em></p>
+        </div>
+      `,
+      th: `
+        <div class="prose max-w-none">
+          <p class="lead text-lg font-medium text-slate-700"><strong>สรุปสั้นๆ:</strong> ในเกาหลีใต้ นายหน้าหลายรายมักลงประกาศห้องเดียวกันซ้ำๆ ในหลายแพลตฟอร์ม ทำให้มีทั้งห้องที่ปล่อยเช่าไปแล้วและ<strong>ประกาศปลอมล่อลูกค้า (허위매물)</strong> ปะปนอยู่ ก่อนไปดูห้องควรเทียบราคาจริงบน <strong>rt.molit.go.kr</strong> และเช็ก<strong>พื้นที่ใช้สอยเฉพาะ (전용면적)</strong> รวมถึงยอดรวม<strong>ค่าส่วนกลาง (관리비)</strong> เสมอ</p>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">1. เปรียบเทียบช่องทางค้นหาบ้านเช่าหลักในเกาหลีใต้</h3>
+          <p>แต่ละแพลตฟอร์มมีจุดเด่นต่างกัน ควรใช้เพื่อเช็กราคากลางในย่านที่สนใจมากกว่าการเชื่อว่าทุกห้องที่แสดงยังว่างอยู่แน่นอน</p>
+          <div class="overflow-x-auto my-4">
+            <table class="w-full text-sm border border-slate-200 rounded-lg overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800">
+                <tr>
+                  <th class="p-2.5 text-left">ช่องทาง</th>
+                  <th class="p-2.5 text-left">ประเภทห้องเด่น</th>
+                  <th class="p-2.5 text-left">ข้อดีและข้อควรระวังสำหรับชาวต่างชาติ</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-2.5 font-semibold">Naver Real Estate (네이버 부동산)</td>
+                  <td class="p-2.5">อพาร์ตเมนต์, Officetel, วิลล่า</td>
+                  <td class="p-2.5">มีป้ายยืนยันจากเจ้าของห้อง ผังห้อง และประวัติราคาซื้อขายจริง แต่มีเฉพาะภาษาเกาหลี (แนะนำให้ใช้แปลหน้าเว็บ)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">Zigbang / Dabang (직방·다방)</td>
+                  <td class="p-2.5">One-Room, Two-Room, Officetel</td>
+                  <td class="p-2.5">กรองแผนที่และห้อง Full-Option ง่าย แต่ควรเช็กว่าเป็นราคากู้ยืมระยะยาวหรือราคาโปรโมชันระยะสั้น</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">PeterPan (피터팬의 좋은방 구하기)</td>
+                  <td class="p-2.5">เช่าตรงจากเจ้าของ / โอนสัญญา</td>
+                  <td class="p-2.5">ประหยัดค่านายหน้าได้ แต่ต้องตรวจสอบโฉนดบน <strong>iros.go.kr</strong> ด้วยตนเองอย่างละเอียดก่อนโอนเงินมัดจำ</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">สำนักงานนายหน้าท้องถิ่น (동네 부동산)</td>
+                  <td class="p-2.5">ห้องว่างจริงอัปเดตล่าสุด</td>
+                  <td class="p-2.5">ห้องว่างใหม่ๆ มักอยู่หน้าร้านนายหน้าใกล้สถานีรถไฟใต้ดินก่อนลงแอป แนะนำให้เดินเข้าไปถาม 2–3 ร้านในย่านเป้าหมาย</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">2. 5 สัญญาณเตือนประกาศปลอม / ห้องล่อลูกค้า (허위매물)</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ราคาถูกกว่าห้องใกล้เคียงเกิน 20%:</strong> ตามกฎหมายนายหน้าอสังหาริมทรัพย์ของเกาหลี การลงโฆษณาเท็จหรือไม่มีห้องอยู่จริงถือว่าผิดกฎหมาย ให้เทียบ<strong>ราคาซื้อขาย/เช่าจริง (실거래가)</strong> บน <strong>rt.molit.go.kr</strong> ก่อนเสมอ</li>
+            <li><strong>"ห้องนั้นเพิ่งมีคนจองไปเมื่อกี้ ดูอีกห้องแทนไหม":</strong> กลยุทธ์ล่อให้ไปที่ร้านแล้วพาไปดูห้องที่แพงกว่าหรือสภาพแย่กว่า</li>
+            <li><strong>รูปถ่ายมุมกว้างเกินจริงและไม่เห็นวิวนอกหน้าต่าง:</strong> มักเป็นการนำรูปห้องตัวอย่างหรือห้องอื่นมาใช้เพื่อปิดบังมุมอับหรือเชื้อรา</li>
+            <li><strong>ไม่ระบุชั้นหรือพื้นที่เฉพาะ (㎡) ให้ชัดเจน:</strong> ประกาศที่น่าเชื่อถือต้องระบุเขตย่อย (동) ชั้นที่อยู่ชัดเจน (รวมถึงชั้นกึ่งใต้ดิน 반지하 หรือดาดฟ้า 옥탑) และ<strong>พื้นที่ใช้สอยเฉพาะ (전용면적)</strong></li>
+            <li><strong>ตั้งค่าเช่าต่ำแล้วบวกค่าส่วนกลาง (관리비) สูง:</strong> เช่น ลงค่าเช่า 350,000 วอน แต่ซ่อนค่าส่วนกลางคงที่อีกกว่า 200,000 วอน ต้องคำนวณยอดรวม ค่าเช่า + ค่าส่วนกลาง เสมอ</li>
+          </ul>
+
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. เช็กลิสต์ก่อนเดินทางไปดูห้อง</h3>
+          <ul class="list-disc pl-6 space-y-1.5 text-slate-600">
+            <li><strong>ทักข้อความยืนยันห้องว่างก่อนออกเดินทาง:</strong> ถามย้ำว่าห้องในประกาศยังว่างอยู่จริงหรือไม่ และเงื่อนไขมัดจำ ค่าเช่า <strong>관리비</strong> ตรงกับวันเข้าอยู่ของคุณหรือไม่</li>
+            <li><strong>เช็กเลขทะเบียนสำนักงานนายหน้า:</strong> นายหน้าที่ถูกกฎหมายต้องแสดงเลขทะเบียน (개설등록번호) สามารถตรวจสอบเกณฑ์และแจ้งประกาศเท็จได้ที่กระทรวงที่ดินฯ (<strong>molit.go.kr</strong>) และศูนย์เฝ้าระวังโฆษณาอสังหาฯ (<strong>budongsanwatch.kr</strong>)</li>
+            <li><strong>ห้ามโอนเงินจองก่อนเช็กโฉนด:</strong> แม้เป็นเงินมัดจำจองเบื้องต้น (가계약금) ต้องตรวจสอบโฉนดบน <strong>iros.go.kr</strong> ให้ชื่อบัญชีตรงกับเจ้าของกรรมสิทธิ์ก่อนเสมอ</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-4"><em>หมายเหตุ: คู่มือนี้ให้ข้อมูลทั่วไปเพื่อประกอบการหาที่พักในเกาหลีใต้ ไม่ถือเป็นคำปรึกษาทางกฎหมายหรือบริการนายหน้า</em></p>
+        </div>
+      `
+    }
   }
 ];
 

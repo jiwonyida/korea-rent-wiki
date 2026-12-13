@@ -970,5 +970,141 @@ window.GLOSSARY_TERMS = [
       vi: "Luôn đối chiếu tiền cọc Jeonse với giá giao dịch thực tế gần nhất trên rt.molit.go.kr để tránh thuê hớ hoặc gặp rủi ro cọc vượt quá giá trị thực của nhà.",
       th: "ควรเปรียบเทียบเงินมัดจำ Jeonse กับราคาซื้อขายจริงล่าสุดบน rt.molit.go.kr เสมอ เพื่อประเมินความเสี่ยงบ้านหนี้ท่วมและเพดานค้ำประกัน HUG"
     }
+  },
+  {
+    id: "heowi-maemul",
+    koTerm: "허위매물",
+    romanization: "Heowi-maemul",
+    category: "safety",
+    keywords: ["Fake Listing", "Bait Listing", "허위매물", "미끼매물", "虚假房源", "假房源", "おとり物件", "Tin đăng ảo", "ประกาศปลอม"],
+    title: {
+      en: "Heowi-maemul (허위매물 / Fake or Bait Listing)",
+      ko: "허위매물 (미끼매물)",
+      zh: "虚假房源 (허위매물 / 诱饵房源)",
+      "zh-tw": "假房源 (허위매물 / 誘客假物件)",
+      ja: "おとり物件 (허위매물 / 虚偽広告)",
+      vi: "Tin đăng ảo (허위매물 / Tin mồi)",
+      th: "ประกาศปลอม / ห้องล่อลูกค้า (허위매물)"
+    },
+    short: {
+      en: "A non-existent, already-leased, or misleadingly priced rental advertisement posted to lure prospective tenants into visiting a brokerage office. Prohibited under Korea's Licensed Real Estate Agents Act.",
+      ko: "실제 존재하지 않거나 이미 계약이 끝난 방, 또는 보증금·월세·관리비 조건을 사실과 다르게 낮춰 적어 방문을 유도하는 부당·불법 광고 매물입니다.",
+      zh: "指实际不存在、已出租未下架，或故意压低租金/押金条件以吸引租客到店看房的虚假广告房源，在韩国《公认中介士法》中属于违法行为。",
+      "zh-tw": "指實際不存在、已出租未下架，或刻意壓低租金與押金條件以吸引房客到店看房的不實廣告物件，依韓國《公認仲介士法》屬違法行為。",
+      ja: "実際には存在しない、すでに成約済み、または家賃や保証金を相場より低く見せて来店を誘導する違法・不当広告物件です。韓国の公認仲介士法で禁止されています。",
+      vi: "Tin quảng cáo nhà không có thật, đã cho thuê nhưng vẫn treo, hoặc ghi giá rẻ hơn thực tế nhằm lôi kéo khách đến văn phòng môi giới. Hành vi này bị cấm theo Luật Môi giới Bất động sản Hàn Quốc.",
+      th: "ประกาศเช่าที่ไม่มีอยู่จริง ปล่อยเช่าไปแล้ว หรือตั้งราคาต่ำกว่าความจริงเพื่อล่อให้ลูกค้าเดินทางไปที่สำนักงานนายหน้า ซึ่งผิดกฎหมายนายหน้าอสังหาริมทรัพย์ของเกาหลีใต้"
+    },
+    tip: {
+      en: "Compare suspiciously cheap listings against actual transaction prices on rt.molit.go.kr and confirm unit availability in writing before traveling.",
+      ko: "시세보다 20% 이상 유독 싼 매물은 국토부 실거래가(rt.molit.go.kr)로 대조하고, 출발 전 해당 호실이 현재 공실인지 문자로 확인하세요.",
+      zh: "遇到明显低于行情的房源时，先在 rt.molit.go.kr 核对真实成交价，并在出发前发消息确认该房间当前确实可看。",
+      "zh-tw": "遇到明顯低於行情的物件時，先至 rt.molit.go.kr 核對真實成交價，並在出發前傳訊確認該間目前確實為空房。",
+      ja: "相場より極端に安い物件は rt.molit.go.kr で実取引価格を照合し、出発前に必ず該当部屋の空室状況をメッセージで確認しましょう。",
+      vi: "Hãy đối chiếu tin giá rẻ bất thường với giá giao dịch thực tế trên rt.molit.go.kr và nhắn tin xác nhận phòng còn trống trước khi đi xem.",
+      th: "หากพบห้องราคาถูกผิดปกติ ควรเทียบกับราคาจริงบน rt.molit.go.kr และทักข้อความยืนยันว่าห้องยังว่างก่อนออกเดินทางเสมอ"
+    }
+  },
+  {
+    id: "jeonyong-myeonjeok",
+    koTerm: "전용면적",
+    romanization: "Jeonyong-myeonjeok",
+    category: "housing",
+    keywords: ["Exclusive Area", "전용면적", "专用面积", "專用面積", "専用面積", "Diện tích sử dụng riêng", "พื้นที่ใช้สอยเฉพาะ"],
+    title: {
+      en: "Jeonyong-myeonjeok (전용면적 / Exclusive Living Area)",
+      ko: "전용면적 (실평수 기준)",
+      zh: "专用面积 (전용면적 / 实际套内面积)",
+      "zh-tw": "專用面積 (전용면적 / 實際室內面積)",
+      ja: "専用面積 (전용면적 / 専有面積)",
+      vi: "Diện tích sử dụng riêng (전용면적)",
+      th: "พื้นที่ใช้สอยเฉพาะ (전용면적)"
+    },
+    short: {
+      en: "The private interior floor space inside a rental unit that the tenant exclusively occupies, excluding shared hallways, stairs, elevators, and structural service areas.",
+      ko: "복도·계단·승강기 등 공용공간을 제외하고 세입자가 단독으로 사용하는 실제 내부 공간의 면적(㎡)입니다. 집 크기를 비교할 때 가장 정확한 기준입니다.",
+      zh: "指除去走廊、楼梯、电梯等公摊面积后，租客单独使用的室内实际面积（㎡），是衡量韩国房子真实大小的核心标准。",
+      "zh-tw": "指扣除走廊、樓梯、電梯等公共設施後，房客單獨使用的室內實際面積（㎡），是比較韓國房屋真實大小的核心標準。",
+      ja: "廊下・階段・エレベーターなどの共用部分を除き、入居者が単独で使用する実際の室内面積（㎡）です。部屋の広さを比べる最も正確な基準です。",
+      vi: "Diện tích thực tế bên trong căn phòng/căn hộ mà người thuê sử dụng riêng, không tính hành lang, cầu thang hay thang máy dùng chung.",
+      th: "พื้นที่ภายในห้องที่ผู้เช่าใช้งานได้จริงแต่เพียงผู้เดียว โดยไม่รวมทางเดิน บันได หรือลิฟต์ส่วนกลาง ใช้เป็นเกณฑ์เปรียบเทียบขนาดห้องที่แม่นยำที่สุด"
+    },
+    tip: {
+      en: "Always check Jeonyong-myeonjeok (전용면적) rather than Supply Area (공급면적), especially for Officetels where shared corridors can make Supply Area look twice as large.",
+      ko: "특히 오피스텔은 공용면적이 넓어 '공급면적'만 보면 방이 커 보일 수 있으므로 반드시 '전용면적(㎡)' 기준으로 비교하세요.",
+      zh: "尤其是写字楼公寓（Officetel）公摊较大，切勿只看“供给面积（공급면적）”，一定要以“专用面积（전용면적）”为准。",
+      "zh-tw": "尤其是住商混合（Officetel）公設比較高，切勿只看「供給面積（공급면적）」，務必以「專用面積（전용면적）」為準。",
+      ja: "特にオフィステルは共用部分が広く「供給面積」だけ見ると大きく見えるため、必ず「専用面積（㎡）」で比較してください。",
+      vi: "Đặc biệt với Officetel có diện tích chung lớn, luôn kiểm tra 전용면적 (diện tích riêng) thay vì 공급면적 (diện tích cung cấp) để tránh nhầm độ rộng phòng.",
+      th: "โดยเฉพาะห้องแบบ Officetel ที่มีพื้นที่ส่วนกลางกว้าง ควรดูที่ค่า 전용면적 เสมอ อย่าดูแค่พื้นที่รวม (공급면적)"
+    }
+  },
+  {
+    id: "pyeong",
+    koTerm: "평",
+    romanization: "Pyeong",
+    category: "housing",
+    keywords: ["Pyeong", "평", "坪", "坪(ピョン)", "พยอง"],
+    title: {
+      en: "Pyeong (평 / Traditional Korean Area Unit ≈ 3.3㎡)",
+      ko: "평 (면적 단위, 1평 ≈ 3.3058㎡)",
+      zh: "坪 (평 / 韩国面积单位 ≈ 3.3㎡)",
+      "zh-tw": "坪 (평 / 韓國面積單位 ≈ 3.3㎡)",
+      ja: "坪 / ピョン (평 / 面積単位 約3.3㎡)",
+      vi: "Pyeong (평 / Đơn vị diện tích ≈ 3,3㎡)",
+      th: "พยอง (평 / หน่วยวัดพื้นที่ ≈ 3.3 ตร.ม.)"
+    },
+    short: {
+      en: "A traditional Korean unit of floor area equal to approximately 3.3058 square meters (about 35.58 sq ft). Although official contracts use ㎡, realtors frequently speak in Pyeong.",
+      ko: "한국 부동산 실무에서 관습적으로 쓰이는 면적 단위로, 1평은 약 3.3058㎡입니다. 법적 계약서에는 ㎡로 적히지만 중개 현장에서는 여전히 '몇 평'으로 부릅니다.",
+      zh: "韩国房产市场常用的传统面积单位，1 坪约等于 3.3058 平方米。虽然官方合同使用 ㎡，但中介口头仍习惯用“几坪”来描述大小。",
+      "zh-tw": "韓國房產市場常用的面積單位，1 坪約等於 3.3058 平方公尺（與台灣坪數相近）。正式合約雖以 ㎡ 標示，房仲口頭仍常說幾坪。",
+      ja: "韓国の不動産現場で慣習的に使われる面積単位で、1坪は約3.3058㎡（日本の坪とほぼ同じ）です。契約書は㎡表記ですが会話ではよく使われます。",
+      vi: "Đơn vị đo diện tích truyền thống tại Hàn Quốc, 1 Pyeong xấp xỉ 3,3058 m². Hợp đồng chính thức ghi theo m² nhưng môi giới vẫn hay nói theo Pyeong.",
+      th: "หน่วยวัดพื้นที่แบบดั้งเดิมในวงการอสังหาฯ เกาหลี โดย 1 พยองเท่ากับประมาณ 3.3058 ตารางเมตร แม้ในสัญญาจะระบุเป็น ตร.ม. แต่นายหน้ามักเรียกเป็นพยอง"
+    },
+    tip: {
+      en: "Divide square meters (㎡) by 3.3 to estimate Pyeong—for example, a 20㎡ One-Room is roughly 6 Pyeong.",
+      ko: "간단히 '㎡ ÷ 3.3'으로 계산하면 됩니다. 예를 들어 전용 20㎡ 원룸은 약 6평, 33㎡는 약 10평입니다.",
+      zh: "快速换算公式为“平方米 ÷ 3.3”，例如 20㎡ 的单间约为 6 坪，33㎡ 约为 10 坪。",
+      "zh-tw": "快速換算公式為「平方公尺 ÷ 3.3」，例如 20㎡ 的套房約為 6 坪，33㎡ 約為 10 坪。",
+      ja: "「㎡ ÷ 3.3」で簡単に換算できます。例えば専用面積20㎡のワンルームは約6坪、33㎡は約10坪です。",
+      vi: "Lấy số m² chia cho 3,3 để ước lượng Pyeong: ví dụ phòng 20 m² tương đương khoảng 6 Pyeong.",
+      th: "คำนวณคร่าวๆ ได้โดยนำ ตร.ม. หารด้วย 3.3 เช่น ห้องขนาด 20 ตร.ม. จะเท่ากับประมาณ 6 พยอง"
+    }
+  },
+  {
+    id: "full-option",
+    koTerm: "풀옵션",
+    romanization: "Pul-opsyeon",
+    category: "housing",
+    keywords: ["Full-Option", "Furnished", "풀옵션", "精装全配", "全配套房", "フルオプション", "Đủ nội thất", "เฟอร์นิเจอร์ครบ"],
+    title: {
+      en: "Full-Option (풀옵션 / Pre-Furnished Appliance Rental)",
+      ko: "풀옵션 (기본 가전·가구 구비 매물)",
+      zh: "Full-Option (풀옵션 / 配齐基础家电家具)",
+      "zh-tw": "Full-Option (풀옵션 / 附基本家電家具)",
+      ja: "フルオプション (풀옵션 / 家電・家具付き物件)",
+      vi: "Full-Option (풀옵션 / Phòng trang bị sẵn nội thất)",
+      th: "Full-Option (풀옵션 / ห้องพร้อมเครื่องใช้ไฟฟ้าและเฟอร์นิเจอร์)"
+    },
+    short: {
+      en: "A Korean rental unit—most commonly One-Rooms and Officetels—that includes built-in or pre-installed major appliances such as a refrigerator, washing machine, air conditioner, induction stove, and sometimes a bed or desk.",
+      ko: "냉장고, 세탁기, 에어컨, 인덕션 등 생활에 필요한 기본 가전·가구가 미리 설치되어 있는 임대 매물입니다. 주로 원룸과 오피스텔에서 흔합니다.",
+      zh: "指已预先配备冰箱、洗衣机、空调、电磁炉等基本生活家电（部分含床和书桌）的出租房，在韩国单间（One-Room）和 Officetel 中最常见。",
+      "zh-tw": "指已預先配備冰箱、洗衣機、冷氣、電磁爐等基本生活家電（部分含床與書桌）的租屋物件，在韓國套房與 Officetel 中最常見。",
+      ja: "冷蔵庫・洗濯機・エアコン・IHコンロなどの基本家電（物件によってはベッドや机も）があらかじめ備え付けられた賃貸物件です。ワンルームやオフィステルで一般的です。",
+      vi: "Phòng cho thuê đã lắp đặt sẵn các thiết bị thiết yếu như tủ lạnh, máy giặt, điều hòa, bếp từ (và đôi khi có giường, tủ), rất phổ biến ở One-Room và Officetel.",
+      th: "ห้องเช่าที่มีเครื่องใช้ไฟฟ้าหลักติดตั้งไว้ให้แล้ว เช่น ตู้เย็น เครื่องซักผ้า แอร์ เตาไฟฟ้า (และบางแห่งมีเตียง/โต๊ะ) พบได้ทั่วไปใน One-Room และ Officetel"
+    },
+    tip: {
+      en: "Never assume 'Full-Option' includes a microwave, bedding, or Wi-Fi router; test every appliance during viewing and note existing wear in the lease.",
+      ko: "'풀옵션'이라도 전자레인지, 침대, 공유기 포함 여부는 집마다 다르므로 방문 시 직접 확인하고, 고장·노후 수리 책임은 특약에 명시하세요.",
+      zh: "“풀옵션”不一定包含微波炉、床上用品或路由器，看房时务必逐一确认并试机，并在特约中写明老化维修由房东负责。",
+      "zh-tw": "「풀옵션」不一定包含微波爐、寢具或網路分享器，看房時務必逐一確認並測試運轉，並在特約寫明自然老化由屋主負責維修。",
+      ja: "「フルオプション」でも電子レンジ・寝具・Wi-Fiルーターの有無は物件ごとに異なるため、内見時に全家電の動作確認を行いましょう。",
+      vi: "Đừng mặc định Full-Option có sẵn lò vi sóng hay bộ phát Wi-Fi; hãy kiểm tra từng thiết bị khi xem nhà và ghi rõ trách nhiệm sửa chữa vào hợp đồng.",
+      th: "อย่าเหมารวมว่า Full-Option จะมีไมโครเวฟหรือเราเตอร์ Wi-Fi ให้เสมอไป ควรเช็กเครื่องใช้ไฟฟ้าทุกชิ้นตอนดูห้องและระบุเงื่อนไขซ่อมบำรุงในสัญญา"
+    }
   }
 ];
