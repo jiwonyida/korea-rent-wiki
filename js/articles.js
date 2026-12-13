@@ -6052,10 +6052,10 @@ const articlesData = [
     accentColor: "from-sky-600 to-indigo-800",
     title: {
       en: "How to Search Korean Rental Listings & Spot Fake Ads (허위매물) Before Visiting",
-      zh: "韩国租房看房渠道对比与防“虚假房源（허위매물）”实战指南",
+      zh: "韩国租房避坑指南：找房渠道推荐 & 识别“假房源”技巧",
       ko: "한국 부동산 매물 탐색 & 허위매물 구별 실전 가이드 (직방·다방·네이버 부동산 구조 이해)",
       ja: "韓国の賃貸物件検索サイト比較＆おとり物件（허위매물）の見分け方ガイド",
-      "zh-tw": "韓國租屋找房管道比較與識破「假房源（허위매물）」實戰指南",
+      "zh-tw": "韓國租屋找房管道大評比！教你如何識破「假房源」實戰指南",
       vi: "Cách tìm nhà thuê tại Hàn Quốc & Nhận biết tin đăng ảo (허위매물) trước khi đi xem",
       th: "วิธีค้นหาบ้านเช่าในเกาหลีใต้ & วิธีสังเกตประกาศปลอม (허위매물) ก่อนไปดูห้องจริง"
     },
