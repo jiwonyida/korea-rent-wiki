@@ -6061,7 +6061,7 @@ const articlesData = [
     },
     excerpt: {
       en: "Before visiting a Korean realtor, learn how major listing channels work, why misleading bait prices appear, and 5 practical checks to filter out fake listings (허위매물).",
-      zh: "去韩国中介门店看房前，先了解主流找房渠道的运作逻辑、低价引流房源的套路，以及用官方数据核验真假房源的 5 个关键步骤。",
+      zh: "去韩国中介门店看房前，先了解主流找房渠道的运作逻辑、低价引流房源的套路，以及用官方数据核验房源真伪的 5 个关键步骤。",
       ko: "부동산 방문 전 꼭 알아야 할 한국 매물 탐색 채널별 특징과, 시세보다 싼 미끼·허위매물(허위매물)을 거르는 5가지 실전 검증 체크리스트를 정리했습니다.",
       ja: "韓国の不動産屋へ行く前に知っておくべき物件検索サイトの仕組みと、相場より安いおとり物件（허위매물）を見抜く5つの実践チェックリストを解説します。",
       "zh-tw": "去韓國房仲門市看房前，先掌握主流找房管道的運作邏輯、低價誘客房源套路，以及用官方資料核對真假房源的 5 個關鍵步驟。",
