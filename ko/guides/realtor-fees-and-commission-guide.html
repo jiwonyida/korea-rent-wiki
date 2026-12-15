@@ -34,7 +34,7 @@
       "description": "환산보증금 계산 공식[보증금 + (월세 × 100)]과 금액대별 법정 한도액, 현금영수증 발행 의무 등 외국인이 알아야 할 중개보수 룰을 정리했습니다.",
       "image": "https://korearentwiki.com/assets/og-image.png",
       "datePublished": "2026-11-30",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-15",
       "inLanguage": "ko",
       "keywords": "Realtor Commission, Legal Cap, VAT, Brokerage Law",
       "author": {
@@ -88,7 +88,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
-  <link rel="stylesheet" href="../../styles.css?v=20261213b">
+  <link rel="stylesheet" href="../../styles.css?v=20261215a">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
 
@@ -147,7 +147,7 @@
         <span class="text-slate-500 font-medium">· 7 분 소요</span>
         <span class="text-slate-500 font-medium">· 작성일: 2026-11-30</span>
         <span class="text-emerald-800 font-semibold bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-200">
-          법령·행정 기준 검증: 2026-12-13
+          법령·행정 기준 검증: 2026-12-15
         </span>
       </div>
 
@@ -206,6 +206,32 @@
             <li><strong>현금영수증 발행 의무:</strong> 중개보수가 10만 원 이상인 경우 현금·계좌이체 지급 시 소비자의 요청이 없어도 현금영수증 발행이 의무입니다.</li>
             <li><strong>지급 시기와 과다 청구 대응:</strong> 별도 약정이 없다면 중개보수는 계약 완료 시점인 <strong>잔금 지급일(입주일)</strong>에 지불합니다. 법정 한도를 넘겨 요구한다면 본 사이트 계산기로 확인한 뒤 거절하거나 관할 시·군·구청 부동산 담당부서에 신고할 수 있습니다.</li>
           </ul>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. 주택 임대차 법정 중개보수 상한요율표</h3>
+          <p>공인중개사법상 주택 임대차 중개보수는 <strong>환산보증금(보증금 + 월세 × 100)</strong>을 기준으로 산정하며, 합산액이 5,000만 원 미만일 때는 월세에 <strong>70</strong>을 곱합니다.</p>
+          <div class="overflow-x-auto my-4">
+            <table class="w-full text-sm text-left border border-slate-200 rounded-xl overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr><th class="p-3">환산 거래금액 구간</th><th class="p-3">상한 요율</th><th class="p-3">한도액 (부가세 별도)</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr><td class="p-3">5,000만 원 미만</td><td class="p-3 font-semibold">0.5%</td><td class="p-3 font-semibold">20만 원</td></tr>
+                <tr><td class="p-3">5,000만 원 이상 ~ 1억 원 미만</td><td class="p-3 font-semibold">0.4%</td><td class="p-3 font-semibold">30만 원</td></tr>
+                <tr><td class="p-3">1억 원 이상 ~ 6억 원 미만</td><td class="p-3 font-semibold">0.3%</td><td class="p-3">상한 한도 없음 (요율 적용)</td></tr>
+                <tr><td class="p-3">6억 원 이상 ~ 12억 원 미만</td><td class="p-3 font-semibold">0.4%</td><td class="p-3">상한 한도 없음 (요율 적용)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>실제 계산 예시:</strong> 보증금 <strong>1,000만 원</strong> / 월세 <strong>60만 원</strong> 원룸 계약 시<br>
+            1) 환산금액: 1,000만 + (60만 × 100) = 7,000만 원 (5,000만 원 이상이므로 ×100 적용)<br>
+            2) 상한요율 0.4% 적용: 7,000만 × 0.4% = <strong>28만 원</strong> (한도 30만 원 이내). 일반과세자 부동산이면 부가세 10%(28,000원)가 별도 청구될 수 있습니다.
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. 자주 묻는 질문 (FAQ)</h3>
+          <div class="space-y-3 text-sm text-slate-700">
+            <p><strong>Q. 간이과세자 부동산도 부가세 10%를 받을 수 있나요?</strong><br>아닙니다. 간이과세자는 일반과세자와 달리 10% 부가세를 별도 청구할 수 없으며(부당 청구 시 세무서·구청 신고 대상), 현금영수증 발급을 요청해 연말정산 소득공제에 활용할 수 있습니다.</p>
+            <p><strong>Q. 계약 기간 중 중도 퇴실할 때 중개수수료는 누가 내나요?</strong><br>임차인 사정으로 만기 전 퇴실할 때는 관행상 임차인이 다음 세입자를 구하는 중개보수를 부담하는 조건으로 임대인 동의를 구하는 경우가 많습니다.</p>
+          </div>
         </div>
       </div>
 
@@ -271,8 +297,8 @@
     </div>
   </footer>
 
-  <script src="../../js/glossary-data.js?v=20261213b"></script>
-  <script src="../../js/glossary-linker.js?v=20261213b" data-base="../../"></script>
+  <script src="../../js/glossary-data.js?v=20261215a"></script>
+  <script src="../../js/glossary-linker.js?v=20261215a" data-base="../../"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       if (window.lucide) lucide.createIcons();

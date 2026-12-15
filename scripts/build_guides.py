@@ -13,8 +13,8 @@ I18N_JS = ROOT / "js" / "i18n.js"
 ARTICLES_JS = ROOT / "js" / "articles.js"
 APP_JS = ROOT / "js" / "app.js"
 BASE_URL = "https://korearentwiki.com"
-ASSET_VERSION = "20261213b"
-LAST_VERIFIED = "2026-12-13"
+ASSET_VERSION = "20261215a"
+LAST_VERIFIED = "2026-12-15"
 
 LANGS = [
     {"code": "en", "html_lang": "en", "hreflang": "en", "dir": "", "label": "English", "short": "EN", "flag": "🇺🇸"},
@@ -1637,6 +1637,85 @@ def build_llms_txt(articles: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def parse_glossary_terms(source: str) -> list[dict]:
+    """Parse window.GLOSSARY_TERMS from js/glossary-data.js into Python dicts."""
+    terms: list[dict] = []
+    start = source.find("[")
+    if start == -1:
+        return terms
+    pos = start + 1
+    while pos < len(source):
+        brace = source.find("{", pos)
+        if brace == -1:
+            break
+        end = find_matching_brace(source, brace)
+        block = source[brace : end + 1]
+
+        def grab_str(key: str) -> str:
+            m = re.search(rf'\b{key}:\s*"((?:\\.|[^"\\])*)"', block)
+            return m.group(1).replace('\\"', '"') if m else ""
+
+        def grab_en(prop: str) -> str:
+            m = re.search(rf'\b{prop}:\s*\{{', block)
+            if not m:
+                return ""
+            obj_end = find_matching_brace(block, m.end() - 1)
+            obj_block = block[m.end() - 1 : obj_end + 1]
+            kv = parse_string_kv(obj_block)
+            return kv.get("en", "")
+
+        term_id = grab_str("id")
+        if term_id:
+            terms.append({
+                "id": term_id,
+                "koTerm": grab_str("koTerm"),
+                "romanization": grab_str("romanization"),
+                "category": grab_str("category"),
+                "title": grab_en("title"),
+                "short": grab_en("short"),
+                "tip": grab_en("tip"),
+            })
+        pos = end + 1
+    return terms
+
+
+def render_static_glossary_html(glossary_path: Path, terms: list[dict]) -> None:
+    """Pre-render English glossary cards into glossary.html so crawlers see full static content."""
+    if not glossary_path.exists() or not terms:
+        return
+    cat_labels = {
+        "lease": "Lease",
+        "safety": "Safety &amp; Law",
+        "housing": "Housing",
+        "admin": "Admin &amp; Visa",
+    }
+    cards: list[str] = []
+    for item in terms:
+        cat_label = cat_labels.get(item["category"], html.escape(item["category"]))
+        cards.append(
+            f'<article id="{html.escape(item["id"])}" class="scroll-mt-24 rounded-2xl border p-5 sm:p-6 transition-all border-slate-200 bg-white hover:border-emerald-300">\n'
+            f'  <div class="flex items-center justify-between gap-2 mb-2.5">\n'
+            f'    <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">{cat_label}</span>\n'
+            f'    <span class="text-xs font-mono text-slate-500">{html.escape(item["koTerm"])} · {html.escape(item["romanization"])}</span>\n'
+            f'  </div>\n'
+            f'  <h2 class="text-lg font-extrabold text-slate-900 mb-2">{html.escape(item["title"])}</h2>\n'
+            f'  <p class="text-sm text-slate-700 leading-relaxed mb-3">{html.escape(item["short"])}</p>\n'
+            f'  <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">\n'
+            f'    <span class="font-bold text-emerald-800">Practical Tip:</span> {html.escape(item["tip"])}\n'
+            f'  </div>\n'
+            f'</article>'
+        )
+    cards_html = "\n".join(cards)
+    raw = glossary_path.read_text(encoding="utf-8")
+    pattern = re.compile(
+        r'(<div id="glossaryList"[^>]*>).*?(</div>\s*<p id="glossaryEmpty")',
+        re.DOTALL,
+    )
+    updated, count = pattern.subn(rf'\1\n{cards_html}\n      \2', raw, count=1)
+    if count:
+        glossary_path.write_text(updated, encoding="utf-8")
+
+
 def main() -> None:
     stale_en = ROOT / "en"
     if stale_en.exists():
@@ -1662,6 +1741,11 @@ def main() -> None:
             guide_html = render_guide_html(lang_cfg, t, art, articles)
             (guides_dir / f"{art['id']}.html").write_text(guide_html, encoding="utf-8")
             total_pages += 1
+
+    glossary_js = ROOT / "js" / "glossary-data.js"
+    if glossary_js.exists():
+        terms = parse_glossary_terms(glossary_js.read_text(encoding="utf-8"))
+        render_static_glossary_html(ROOT / "glossary.html", terms)
 
     (ROOT / "sitemap.xml").write_text(build_sitemap(articles), encoding="utf-8")
     (ROOT / "llms.txt").write_text(build_llms_txt(articles), encoding="utf-8")

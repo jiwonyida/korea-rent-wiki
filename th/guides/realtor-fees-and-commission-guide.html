@@ -34,7 +34,7 @@
       "description": "ค่านายหน้าในเกาหลีถูกควบคุมเพดานตามกฎหมาย เรียนรู้สูตรคำนวณมูลค่าแปลงเพื่อไม่ให้ถูกเรียกเก็บเกินจริง",
       "image": "https://korearentwiki.com/assets/og-image.png",
       "datePublished": "2026-11-30",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-15",
       "inLanguage": "th",
       "keywords": "Realtor Commission, Legal Cap, VAT, Brokerage Law",
       "author": {
@@ -88,7 +88,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
-  <link rel="stylesheet" href="../../styles.css?v=20261213b">
+  <link rel="stylesheet" href="../../styles.css?v=20261215a">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
 
@@ -147,7 +147,7 @@
         <span class="text-slate-500 font-medium">· 7 นาทีในการอ่าน</span>
         <span class="text-slate-500 font-medium">· วันที่เผยแพร่: 2026-11-30</span>
         <span class="text-emerald-800 font-semibold bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-200">
-          ตรวจสอบตามกฎหมาย: 2026-12-13
+          ตรวจสอบตามกฎหมาย: 2026-12-15
         </span>
       </div>
 
@@ -201,6 +201,32 @@
 
           <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">3. ภาษีมูลค่าเพิ่ม (VAT 10%) และใบเสร็จเงินสด</h3>
           <p>เฉพาะสำนักงานนายหน้าที่จดทะเบียนแบบ <em>ผู้เสียภาษีทั่วไป (일반과세자)</em> เท่านั้นที่เรียกเก็บ VAT 10% เพิ่มได้ ส่วนแบบ <em>ผู้เสียภาษีอย่างง่าย (간이과세자)</em> ไม่มีสิทธิเก็บเพิ่ม 10% และค่านายหน้าตั้งแต่ 100,000 วอนขึ้นไปต้องออกใบเสร็จเงินสด (현금영수증) โดยชำระในวันย้ายเข้า</p>
+        
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">5. ตารางเพดานค่านายหน้าตามกฎหมายเกาหลีใต้</h3>
+          <p>ตามกฎหมายนายหน้าอสังหาริมทรัพย์เกาหลี ค่านายหน้าคำนวณจาก <strong>มูลค่าแปลง (เงินมัดจำ + ค่าเช่า × 100)</strong> หากต่ำกว่า 50 ล้านวอน ให้ใช้ตัวคูณ <strong>70</strong> แทน 100</p>
+          <div class="overflow-x-auto my-4">
+            <table class="w-full text-sm text-left border border-slate-200 rounded-xl overflow-hidden">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr><th class="p-3">ช่วงมูลค่าแปลง</th><th class="p-3">อัตราเพดานสูงสุด</th><th class="p-3">เพดานสูงสุด (ไม่รวม VAT)</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr><td class="p-3">ต่ำกว่า 50 ล้านวอน</td><td class="p-3 font-semibold">0.5%</td><td class="p-3 font-semibold">200,000 วอน</td></tr>
+                <tr><td class="p-3">50 ล้าน – ต่ำกว่า 100 ล้านวอน</td><td class="p-3 font-semibold">0.4%</td><td class="p-3 font-semibold">300,000 วอน</td></tr>
+                <tr><td class="p-3">100 ล้าน – ต่ำกว่า 600 ล้านวอน</td><td class="p-3 font-semibold">0.3%</td><td class="p-3">ไม่มีเพดานคงที่ (คำนวณตาม %)</td></tr>
+                <tr><td class="p-3">600 ล้าน – ต่ำกว่า 1,200 ล้านวอน</td><td class="p-3 font-semibold">0.4%</td><td class="p-3">ไม่มีเพดานคงที่ (คำนวณตาม %)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-700 my-3">
+            <strong>ตัวอย่างการคำนวณ:</strong> มัดจำ <strong>10 ล้านวอน</strong> ค่าเช่า <strong>600,000 วอน/เดือน</strong>:<br>
+            1) มูลค่าแปลง = 10 ล้าน + (600,000 × 100) = 70 ล้านวอน<br>
+            2) เพดาน 0.4%: 70 ล้าน × 0.4% = <strong>280,000 วอน</strong> (บวก VAT 10% หากสำนักงานจด VAT แบบทั่วไป)
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mt-6 mb-3">6. คำถามที่พบบ่อย (FAQ)</h3>
+          <div class="space-y-3 text-sm text-slate-700">
+            <p><strong>Q. สำนักงานที่จดภาษีแบบย่อ (간이과세자) เก็บ VAT 10% ได้ไหม?</strong><br>ไม่ได้ครับ และควรขอใบเสร็จเงินสด (현금영수증) ทุกครั้งหลังชำระเงิน</p>
+            <p><strong>Q. หากยกเลิกสัญญาก่อนกำหนด ใครจ่ายค่านายหน้า?</strong><br>ตามธรรมเนียมในเกาหลี ผู้เช่าที่ขอย้ายออกก่อนครบสัญญามักเป็นผู้รับผิดชอบค่านายหน้าหาผู้เช่ารายใหม่</p>
+          </div>
         </div>
       </div>
 
@@ -266,8 +292,8 @@
     </div>
   </footer>
 
-  <script src="../../js/glossary-data.js?v=20261213b"></script>
-  <script src="../../js/glossary-linker.js?v=20261213b" data-base="../../"></script>
+  <script src="../../js/glossary-data.js?v=20261215a"></script>
+  <script src="../../js/glossary-linker.js?v=20261215a" data-base="../../"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       if (window.lucide) lucide.createIcons();

@@ -5,7 +5,7 @@
 - Canonical Base URL: https://korearentwiki.com/
 - Supported Languages: English (`/`), Korean (`/ko/`), Simplified Chinese (`/zh/`), Traditional Chinese (`/zh-tw/`), Japanese (`/ja/`), Vietnamese (`/vi/`), Thai (`/th/`)
 - Verification Sources: Ministry of Government Legislation (law.go.kr), Supreme Court Internet Registry (iros.go.kr), Supreme Court Electronic Litigation (ecfs.scourt.go.kr), Gov24 (gov.kr), HiKorea (hikorea.go.kr), Hometax (hometax.go.kr), MOLIT (molit.go.kr)
-- Last Verified: 2026-12-13
+- Last Verified: 2026-12-15
 
 ## Core Tools & Reference Pages
 - [Move-In Cost & Statutory Brokerage Fee Calculator](https://korearentwiki.com/#calculator): Simulates deposit, monthly rent, management fee, and statutory realtor fee + 10% VAT.
